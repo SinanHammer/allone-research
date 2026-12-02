@@ -289,7 +289,14 @@ def main() -> None:
     print(f"semantic: {n_merged} text claims merged into others; relations "
           f"{dict(Counter(r.relation_type.value for r in sem_rels))}")
     from kb.verify import apply_to_store
+    from kb.writeback import OpLog, replay
 
+    log = OpLog(ROOT / "data" / "writeback" / "oplog.jsonl")
+    if log.read():
+        # levels first, so replayed refutations of level >= 2 claims are held for review exactly as
+        # they were when first written; then levels again with the write-back evidence included
+        apply_to_store(store)
+        print("write-back replay:", replay(store, log))
     print("verification:", apply_to_store(store))
     print("review queue (high-risk proposals):", len(store.review_queue()))
     store.close()

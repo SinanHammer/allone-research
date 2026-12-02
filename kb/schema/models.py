@@ -496,10 +496,22 @@ class Hypothesis(Record):
     prediction: Optional[str] = None
     success_criteria: Optional[str] = None
     preregistered_at: Optional[datetime] = None
+    # novelty check before testing: existing claims / earlier hypotheses (incl. failed ones) found
+    novelty_related: tuple[str, ...] = ()
+    novelty_note: Optional[str] = None
+    # expected information per unit cost, used to rank hypotheses (handoff §6)
+    priority: Optional[float] = None
+    result_evidence: tuple[str, ...] = Field(default=(), description="evidence ids written back by the test")
 
     @model_validator(mode="after")
     def _rules(self) -> "Hypothesis":
         _check_ids(self.based_on, "claim", "based_on")
+        _check_ids(self.result_evidence, "evidence", "result_evidence")
+        for r in self.novelty_related:
+            if kind_of(r) not in ("claim", "hypothesis"):
+                raise ValueError("novelty_related must reference claims or hypotheses")
+        if self.status in (HypothesisStatus.CONFIRMED, HypothesisStatus.REFUTED) and not self.result_evidence:
+            raise ValueError("a confirmed/refuted hypothesis must point to its result evidence")
         if self.goal_id:
             _check_ids([self.goal_id], "goal", "goal_id")
         if self.status in (HypothesisStatus.TESTING, HypothesisStatus.CONFIRMED, HypothesisStatus.REFUTED):

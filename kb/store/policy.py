@@ -10,7 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Callable, Optional
 
-from kb.schema import Claim, Record, Relation, RelationType
+from kb.schema import Claim, Hypothesis, Record, Relation, RelationType
 
 # fields a claim update may touch and still count as "appending consistent evidence"
 _APPEND_ONLY_FIELDS = {"assertions", "evidence"}
@@ -55,7 +55,17 @@ def classify(
             n = count_dependents(rec.id)
             if n >= policy.high_dependents:
                 reasons.append(f"changes {sorted(substantive)} of {rec.id} with {n} dependents")
+        elif isinstance(rec, Hypothesis) and rec.version > 1:
+            prev = get_latest(rec.id)
+            if isinstance(prev, Hypothesis) and prev.preregistered_at is not None:
+                locked = [f for f in _PREREG_FIELDS if getattr(prev, f) != getattr(rec, f)]
+                if locked:
+                    reasons.append(f"changes preregistered {locked} of {rec.id}")
     return ("high" if reasons else "low"), reasons
+
+
+# once preregistered, the prediction and its success criteria are frozen (handoff §6)
+_PREREG_FIELDS = ("statement", "prediction", "success_criteria", "preregistered_at", "based_on")
 
 
 def _changed_fields(a: Claim, b: Claim) -> set[str]:

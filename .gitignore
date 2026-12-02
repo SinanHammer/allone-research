@@ -11,6 +11,8 @@ data/raw/*
 # check inputs carry long passages of the papers' text (not only short quotes; see D-005) and are regenerable
 data/extract/*/check_input*.jsonl
 data/inject/*/check_input*.jsonl
+# write-back demo runs on a KB copy with its own log (mock results); the real log is data/writeback/oplog.jsonl
+data/writeback/demo_oplog.jsonl
 # run logs and per-run status files
 *.log
 data/corpus/*_status.jsonl

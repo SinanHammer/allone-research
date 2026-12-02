@@ -42,6 +42,7 @@ class ClaimView:
     contradicts: list[dict] = field(default_factory=list)
     refines: list[dict] = field(default_factory=list)  # this claim refines these (more general)
     refined_by: list[dict] = field(default_factory=list)
+    tested_by: list[dict] = field(default_factory=list)  # experiments that supported / refuted it
 
 
 class KB:
@@ -100,6 +101,13 @@ class KB:
                 year=s.published.year if s and s.published else None, locator=loc, quote=a.locator.quote,
                 check=a.check.status.value, is_citation=a.is_citation))
         for r in self.rel_by_claim.get(c.id, []):
+            if r.relation_type in (RelationType.SUPPORTS, RelationType.REFUTES) and r.object == c.id:
+                e = self.evidence.get(r.subject)
+                src = self.sources.get(e.source_id) if e else None
+                cv.tested_by.append({"relation": r.relation_type.value, "evidence": r.subject,
+                                     "source": src.title if src else "", "note": r.note,
+                                     "mock": bool(e and e.execution and e.execution.environment.get("mock") == "true")})
+                continue
             other = self.by_id.get(r.object if r.subject == c.id else r.subject)
             if other is None:
                 continue
@@ -137,4 +145,6 @@ def render(views: list[ClaimView]) -> str:
             out.append(f"   > refines: {x['statement'][:120]}")
         for x in v.refined_by:
             out.append(f"   < refined by: {x['statement'][:120]}")
+        for x in v.tested_by:
+            out.append(f"   {'✓' if x['relation'] == 'supports' else '✗'} {x['relation']} by experiment: {x['source'][:90]} — {x['note']}")
     return "\n".join(out) if out else "(no matching claims)"

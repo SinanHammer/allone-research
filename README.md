@@ -23,7 +23,10 @@
 ```powershell
 .\.venv\Scripts\python.exe scripts\query.py --method GPTQ --model Llama-2-7B --task wikitext2
 ```
-`build_kb.py` 从流水线输出重建 `data/kb/kb.sqlite`（含匹配和验证等级）；`query.py` 返回相关主张及其证据、验证等级和矛盾。
+```powershell
+.\.venv\Scripts\python.exe scripts\agent_cycle.py --demo
+```
+`build_kb.py` 从流水线输出重建 `data/kb/kb.sqlite`（含匹配、验证等级，并重放写回日志）；`query.py` 返回相关主张及其证据、验证等级、矛盾和实验检验；`agent_cycle.py --demo` 在基座副本上演示一次完整的写回闭环（模拟实验，不影响正式基座）。
 
 ## 开发
 ```powershell

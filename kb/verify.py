@@ -7,7 +7,9 @@ All rules, no model judgement:
       0  no evidence whose assertion was checked supported/partial
       1  checked evidence from one team (or only `partial` checks)
       2  `supported` evidence from >= 2 independent teams
-      3+ needs code-run / replication / proof evidence; none exists yet, so never assigned here.
+      3  a real (non-mock) code run reproduces it, plus at least one other independent source
+      4+ independent experimental replication / proof: not assigned by these rules.
+    Code-run evidence counts as its own independent, checked source; mock runs are ignored.
     Evidence whose assertion is only `partial` caps the claim at level 1 and adds PENDING_REVIEW.
   * Flags: DISPUTED (active `contradicts` relation), SOURCE_RETRACTED (a source is retracted or
     withdrawn), SUPERSEDED (claim has an active `superseded_by`).
@@ -93,7 +95,13 @@ def compute(inp: VerifyInputs) -> dict[str, Verification]:
                 src_retracted = True
                 continue
             if e.evidence_kind in REPLICATION_KINDS:
+                if e.execution is None or e.execution.environment.get("mock") == "true":
+                    continue  # mock runs exercise the write-back loop but are never evidence
+                # an actual code run is its own checked, independent source
+                sup_teams.add(team.get(e.source_id, e.source_id))
+                any_checked = True
                 replicated = True
+                continue
             a = inp.assertions.get(e.assertion_id) if e.assertion_id else None
             status = a.check.status if a else CheckStatus.UNCHECKED
             if status == CheckStatus.SUPPORTED:
@@ -108,7 +116,9 @@ def compute(inp: VerifyInputs) -> dict[str, Verification]:
             level = 1
         else:
             level = 0
-        if replicated and level >= 1:
+        # level 3 = computationally reproduced: a real code run AND at least one other independent
+        # source agreeing (a single agent run on its own is only level 1)
+        if replicated and len(sup_teams) >= 2:
             level = max(level, 3)
         flags = set()
         if partial and len(sup_teams) < 2:
