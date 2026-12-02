@@ -1,0 +1,819 @@
+{
+ "run": "semantic-p2",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.1",
+ "decisions": [
+  {
+   "pair_id": "p0002",
+   "label": "related",
+   "rationale": "Same SpQR within-1% result but for LLaMA 7B-65B at 4.71 bits versus Falcon at 4.5 bits, so different models and thresholds.",
+   "a_span": "less than 4.71 bits per parameter",
+   "b_span": "less than 4.5 bits per parameter"
+  },
+  {
+   "pair_id": "p0004",
+   "label": "related",
+   "rationale": "One compares outlier magnitude against OPT, the other reports cross-language pattern similarity.",
+   "a_span": "highest average outlier values in newer LLMs are significantly lower than those in OPT 6.7B",
+   "b_span": "newer models present very similar activation patterns across different languages"
+  },
+  {
+   "pair_id": "p0006",
+   "label": "related",
+   "rationale": "Different models singled out (widest Command-R versus narrowest Mistral); compatible but distinct claims.",
+   "a_span": "Command-R 35B model shows a wider base distribution than the rest of the models",
+   "b_span": "Mistral 7B consistently exhibits a much narrower activation distribution than all the Llama models and OPT 6.7B"
+  },
+  {
+   "pair_id": "p0008",
+   "label": "related",
+   "rationale": "A states OPT's variability plus highest outliers; B states the newer models' consistency, a different subject.",
+   "a_span": "OPT 6.7B exhibits a variety of activation patterns across languages",
+   "b_span": "newer models present very similar activation patterns across different languages"
+  },
+  {
+   "pair_id": "p0010",
+   "label": "related",
+   "rationale": "A reports ~2.0x over a quantized+PyTorch-sparse baseline, B reports 20-30% over 16-bit; different comparisons.",
+   "a_span": "almost 2.0x faster than quantized matrix multiplication + standard PyTorch sparse matrix multiplication baseline",
+   "b_span": "speedups of about 20-30%"
+  },
+  {
+   "pair_id": "p0012",
+   "label": "b_refines_a",
+   "rationale": "B contains A's first-to-scale-better-at-3-bit claim and adds a 2-bit scaling claim.",
+   "a_span": "the first PTQ method where 3-bit models scale better than 4-bit models",
+   "b_span": "first PTQ method to achieve superior scaling at 3 bits over 4 bits and similar scaling at 2 bits to higher bitrates"
+  },
+  {
+   "pair_id": "p0014",
+   "label": "related",
+   "rationale": "Opposite outcomes for different models (OPT versus newer LLMs) under the same setup, so a model contrast, not a contradiction.",
+   "a_span": "OPT 6.7B demonstrates a markedly worse perplexity in WikiText2",
+   "b_span": "the rest of the models display high robustness"
+  },
+  {
+   "pair_id": "p0016",
+   "label": "same",
+   "rationale": "Both state AWQ's derivation that scaling salient channels up lowers quantization error; wording differs only slightly.",
+   "a_span": "scaling up the salient channels can reduce their relative quantization error",
+   "b_span": "scaling up the salient channels can reduce the quantization error"
+  },
+  {
+   "pair_id": "p0018",
+   "label": "related",
+   "rationale": "A compares newer models with OPT; B singles out Mistral as having the smallest maximum outliers.",
+   "a_span": "highest average outlier values in newer LLMs are significantly lower than those in OPT 6.7B",
+   "b_span": "Mistral 7B has the smallest maximum outliers"
+  },
+  {
+   "pair_id": "p0020",
+   "label": "related",
+   "rationale": "A is about 4-bit AWQ fitting 13B, B is about FP16 failing to fit 7B; complementary, different propositions.",
+   "a_span": "AWQ also democratizes Llama-2-13B deployment on laptop GPUs (4070) with merely 8GB memory",
+   "b_span": "the FP16 implementation cannot fit 7B models"
+  },
+  {
+   "pair_id": "p0022",
+   "label": "related",
+   "rationale": "Claims about different methods (GPTQ overfits, AWQ does not), consistent with each other.",
+   "a_span": "the reconstruction process of GPTQ leads to an over-fitting issue to the calibration set",
+   "b_span": "AWQ does not over-fit the calibration set"
+  },
+  {
+   "pair_id": "p0024",
+   "label": "related",
+   "rationale": "Both say AWQ outperforms on language modeling but extend to different additional domains.",
+   "a_span": "applicable to instruction-tuned LMs and multi-modal LMs",
+   "b_span": "domain-specific benchmarks (coding and math)"
+  },
+  {
+   "pair_id": "p0026",
+   "label": "related",
+   "rationale": "Opposite size trends but for different quantization targets (KV cache versus activations).",
+   "a_span": "the larger the model size, the higher the tolerance for KV Cache Quantization",
+   "b_span": "the larger the model size, the lower the tolerance for Activation Quantization"
+  },
+  {
+   "pair_id": "p0028",
+   "label": "related",
+   "rationale": "Same direction, but B adds Command R 35B and specific GPTQ/AWQ/SmoothQuant settings while A omits Command R.",
+   "a_span": "exhibit a significantly lower sensitivity to the nature of the calibration set compared to OPT 6.7B",
+   "b_span": "significantly more robust to the choice of calibration set compared to OPT 6.7B"
+  },
+  {
+   "pair_id": "p0030",
+   "label": "b_refines_a",
+   "rationale": "B includes A's LET claim and adds LWC and the versatility conclusion.",
+   "a_span": "LET tackles activation outliers by shifting the challenge of quantization from activations to weights",
+   "b_span": "LET further shifts the challenge of quantization from activations to weights"
+  },
+  {
+   "pair_id": "p0032",
+   "label": "related",
+   "rationale": "Different model family and different comparison (QuIP# 4-bit versus theoretical lossless 4-bit).",
+   "a_span": "QuIP# 3 bit scales better than QuIP# 4 bit for Llama 1 models",
+   "b_span": "on Llama 2, QuIP# 3 bit outperforms a theoretical lossless 4 bit model"
+  },
+  {
+   "pair_id": "p0034",
+   "label": "same",
+   "rationale": "Same claim: AWQ beats RTN and GPTQ for INT3-g128 Vicuna-7B/13B under GPT-4 evaluation.",
+   "a_span": "AWQ consistently improves the quantized performance compared to RTN and GPTQ",
+   "b_span": "AWQ consistently improves the INT3-g128 quantized Vicuna models over RTN and GPTQ"
+  },
+  {
+   "pair_id": "p0036",
+   "label": "related",
+   "rationale": "A compares methods, B compares model families within GPTQ.",
+   "a_span": "GPTQ displays a higher range (0.9-1.6%) than SpQR (0.6-1.0%)",
+   "b_span": "the OPT family has a higher range for GPTQ (1.1-1.6%) than the LLaMA and Vicuna families (0.9-1.3%)"
+  },
+  {
+   "pair_id": "p0038",
+   "label": "related",
+   "rationale": "Different bit-width combinations recommended for short versus long texts.",
+   "a_span": "W8KV4 is nearly lossless for many tasks",
+   "b_span": "W8KV8 may be a better choice"
+  },
+  {
+   "pair_id": "p0040",
+   "label": "related",
+   "rationale": "A adds a causal explanation (packing density) beyond the MSE result B reports, so strength differs.",
+   "a_span": "E8-based codebooks outperform other presented codebooks due to the underlying packing density and high dimensionality of E8",
+   "b_span": "E8-based codebooks achieve lower MSEs than all other presented codebooks"
+  },
+  {
+   "pair_id": "p0042",
+   "label": "related",
+   "rationale": "Different methods (SmoothQuant versus Outlier Suppression) on the same LLMs with opposite outcomes; model/method contrast.",
+   "a_span": "SmoothQuant can quantize all existing open LLMs beyond 100B parameters",
+   "b_span": "it only succeeds on small language models such as BERT"
+  },
+  {
+   "pair_id": "p0044",
+   "label": "related",
+   "rationale": "A is about calibration set choice across three methods; B is about FLORES+ language calibration with GPTQ/AWQ and different tasks.",
+   "a_span": "significantly more robust to the choice of calibration set compared to OPT 6.7B",
+   "b_span": "exhibit significantly better resilience"
+  },
+  {
+   "pair_id": "p0046",
+   "label": "related",
+   "rationale": "Different models and tasks (OpenFlamingo captioning versus LLaVA reasoning).",
+   "a_span": "Our method significantly improves the captioning quality compared to the round-to-nearest (RTN) baseline",
+   "b_span": "AWQ improves the responses compared to round-to-nearest (RTN) for INT4-g128 quantization"
+  },
+  {
+   "pair_id": "p0048",
+   "label": "related",
+   "rationale": "One highlights Mistral's narrower distribution, the other shared core patterns across models.",
+   "a_span": "Mistral 7B consistently exhibits a much narrower activation distribution than all the Llama models and OPT 6.7B in all languages tested",
+   "b_span": "similar core activation patterns in all LLMs tested"
+  },
+  {
+   "pair_id": "p0050",
+   "label": "related",
+   "rationale": "Different abilities compared (ICL versus math reasoning in Gemma; math versus common-sense reasoning).",
+   "a_span": "with its InContext Learning ability showing a lower tolerance to quantization compared to its Mathematical Multi-Step Reasoning ability",
+   "b_span": "the mathematical task is much more sensitive than the common-sense task"
+  },
+  {
+   "pair_id": "p0052",
+   "label": "related",
+   "rationale": "Different bit-widths with different outcomes, consistent.",
+   "a_span": "most LLMs can preserve their performance with W4 or KV4 quantization",
+   "b_span": "for W2 or KV2, the majority of models experience a significant performance loss"
+  },
+  {
+   "pair_id": "p0054",
+   "label": "related",
+   "rationale": "A includes OPT and measures distribution width; B covers only Llama versions and a broader well-behavedness notion.",
+   "a_span": "progressively narrower distributions in the LLMs developed by Meta, from OPT 6.7B to LLaMa-1, LLaMa-2, and LLaMa-3 being the most well-behaved",
+   "b_span": "successive versions of Llama models demonstrate progressively better-behaved activations"
+  },
+  {
+   "pair_id": "p0056",
+   "label": "related",
+   "rationale": "A includes outperforming existing work on language modeling; B stresses excellent performance in instruction-tuned and multimodal models.",
+   "a_span": "applicable to instruction-tuned LMs and multi-modal LMs",
+   "b_span": "achieves excellent quantization performance for instruction-tuned LMs"
+  },
+  {
+   "pair_id": "p0058",
+   "label": "related",
+   "rationale": "Different papers and methods; LLM.int8 mixed-precision versus per-channel simulated quantization.",
+   "a_span": "regular quantization methods fail, while LLM.int8() maintains 16-bit accuracy",
+   "b_span": "simulated per-channel activation quantization successfully bridges the accuracy with the FP16 baseline"
+  },
+  {
+   "pair_id": "p0060",
+   "label": "related",
+   "rationale": "A is about LLaMA outlier severity, B about size and quantizability of OPT/BLOOM.",
+   "a_span": "LLaMA models generally have less severe activation outlier issues compared to models like OPT and BLOOM",
+   "b_span": "larger models generally (with the exception of OPT-66B 2 ) appear easier to quantize"
+  },
+  {
+   "pair_id": "p0062",
+   "label": "related",
+   "rationale": "Both involve rounding error but make unrelated claims (uniform distribution versus correlated compensation).",
+   "a_span": "the error is roughly uniformly distributed from [0,0.5], resulting in an average error of 0.25",
+   "b_span": "a weight wa may have a large rounding error while being strongly correlated to another weight wb"
+  },
+  {
+   "pair_id": "p0064",
+   "label": "related",
+   "rationale": "Different methods, baselines, and bit settings (W4A4 versus weight-only INT3/INT4).",
+   "a_span": "QuaRot outperforms all previous work with at most 0.63 perplexity loss",
+   "b_span": "AWQ consistently outperforms round-to-nearest (RTN) and GPTQ"
+  },
+  {
+   "pair_id": "p0066",
+   "label": "related",
+   "rationale": "GPTQ beating RTN on OPT versus RTN strong at group size 128; different settings, not incompatible.",
+   "a_span": "GPTQ clearly outperforms RTN, by significant margins",
+   "b_span": "It is actually quite strong when using a small group size like 128"
+  },
+  {
+   "pair_id": "p0068",
+   "label": "related",
+   "rationale": "Different methods and bit-widths (SpQR ~4.7 bits versus W8A8 SmoothQuant).",
+   "a_span": "SpQR reaches performances within 1% of the perplexity with less than 4.71 bits per parameter",
+   "b_span": "SmoothQuant enables W8A8 quantization at a negligible performance degradation"
+  },
+  {
+   "pair_id": "p0070",
+   "label": "related",
+   "rationale": "Both describe difficulty migration but for different methods (SmoothQuant versus OmniQuant LET), and B adds LWC.",
+   "a_span": "SmoothQuant smooths the activation outliers by offline migrating the quantization difficulty from activations to weights",
+   "b_span": "LET further shifts the challenge of quantization from activations to weights"
+  },
+  {
+   "pair_id": "p0072",
+   "label": "related",
+   "rationale": "GPTQ versus RTN at 3-4 bits on OPT versus RTN at 8 bits within QuaRot on LLAMA-2.",
+   "a_span": "GPTQ clearly outperforms RTN, by significant margins",
+   "b_span": "applying RTN weight quantization fully maintains the FP16 model accuracy in 8 bits"
+  },
+  {
+   "pair_id": "p0074",
+   "label": "related",
+   "rationale": "Both FP16 out-of-memory results, but different models, GPUs and workloads.",
+   "a_span": "VILA-13B | FP16 | 48.5 | OOM",
+   "b_span": "16 | 1024 | OOM"
+  },
+  {
+   "pair_id": "p0076",
+   "label": "related",
+   "rationale": "A reports calibration-dependent variation, B is a methodological remark about perplexity-based robustness assessment.",
+   "a_span": "variations in Llama-1 7B (Touvron et al., 2023a) downstream task performance based on calibration data used",
+   "b_span": "it can be challenging to interpret these results in the context of downstream task performance"
+  },
+  {
+   "pair_id": "p0078",
+   "label": "related",
+   "rationale": "Both state outlier emergence at 6.7B hurts quantization, but B also adds layer coverage and a 1B precision claim; A cites B's source.",
+   "a_span": "systematic outliers with large magnitude will emerge in activations",
+   "b_span": "sparse but systematic large magnitude outlier features that ruin quantization precision once they emerge in all transformer layers"
+  },
+  {
+   "pair_id": "p0080",
+   "label": "unrelated",
+   "rationale": "Cholesky kernel speed-up for GPTQ versus kernel fusion in on-device inference."
+  },
+  {
+   "pair_id": "p0082",
+   "label": "related",
+   "rationale": "Different methods, scales (20B vs 530B) and strength (enable versus lossless).",
+   "a_span": "enable INT8 quantization for up to 20B-scale models (GPT-NeoX20B)",
+   "b_span": "lossless 8-bit weight and activation quantization for LLMs up to 530B parameters"
+  },
+  {
+   "pair_id": "p0084",
+   "label": "unrelated",
+   "rationale": "KV cache size from grouped-query attention versus Mixtral quantization sensitivity."
+  },
+  {
+   "pair_id": "p0086",
+   "label": "related",
+   "rationale": "Different methods and comparisons (QuaRot versus Atom at W4A4 versus AWQ versus RTN/GPTQ).",
+   "a_span": "On the 13B model, we get the same perplexity number as Atom.",
+   "b_span": "AWQ consistently outperforms round-to-nearest (RTN) and GPTQ"
+  },
+  {
+   "pair_id": "p0088",
+   "label": "related",
+   "rationale": "Consistent findings of calibration-dependent variation, but B is broader across methods and models while A is a cited Llama-1 7B result.",
+   "a_span": "variations in Llama-1 7B (Touvron et al., 2023a) downstream task performance based on calibration data used",
+   "b_span": "we find substantial variations in downstream task performance"
+  },
+  {
+   "pair_id": "p0090",
+   "label": "related",
+   "rationale": "ZeroQuant's own claim about its schemes versus a report that it fails on OPT-175B; different propositions.",
+   "a_span": "Both quantization schemes can significantly reduce the quantization error and retain hardware acceleration properties",
+   "b_span": "it can not maintain the accuracy for the large OPT model with 175 billion parameters"
+  },
+  {
+   "pair_id": "p0092",
+   "label": "related",
+   "rationale": "A claims lossless up to 530B; B says nearly lossless without scope, so strength and scope differ.",
+   "a_span": "enable lossless 8-bit weight and activation quantization for LLMs up to 530B parameters",
+   "b_span": "SmoothQuant can nearly achieve lossless W8A8 quantized models"
+  },
+  {
+   "pair_id": "p0094",
+   "label": "related",
+   "rationale": "Different methods (AWQ+GPTQ on OPT INT2 versus SpQR on LLaMA at 4 bits).",
+   "a_span": "RTN completely fails, and AWQ brings significant perplexity improvement on top of GPTQ",
+   "b_span": "SpQR significantly improves on GPTQ with an improvement as large as the improvement from RTN to GPTQ"
+  },
+  {
+   "pair_id": "p0096",
+   "label": "related",
+   "rationale": "SmoothQuant efficiency gains versus ZeroQuant's accuracy drop at W8A8; different topics.",
+   "a_span": "significantly reduces the inference latency and memory usage compared with the mixed-precision activation quantization baseline",
+   "b_span": "the accuracy significantly decreases"
+  },
+  {
+   "pair_id": "p0098",
+   "label": "related",
+   "rationale": "Rounding error statistics versus the benefit of correlation-exploiting algorithms.",
+   "a_span": "the error is roughly uniformly distributed from [0,0.5], resulting in an average error of 0.25",
+   "b_span": "can lead to major improvements over vanilla rounding, especially a low bitwidths"
+  },
+  {
+   "pair_id": "p0100",
+   "label": "related",
+   "rationale": "Different methods, models (Falcon versus OPT) and bit-widths.",
+   "a_span": "SpQR significantly improves on GPTQ with an improvement as large as the improvement from RTN to GPTQ",
+   "b_span": "RTN completely fails, and AWQ brings significant perplexity improvement on top of GPTQ"
+  },
+  {
+   "pair_id": "p0102",
+   "label": "related",
+   "rationale": "Both mention A6000 but make unrelated claims (QuIP# throughput versus GPTQ OPT-175B fit).",
+   "a_span": "QuIP# on an A6000 achieves roughly twice the inference throughput at the same bitrate",
+   "b_span": "using only two more cost-effective NVIDIA A6000 GPUs"
+  },
+  {
+   "pair_id": "p0104",
+   "label": "related",
+   "rationale": "Weight quantization error structure versus hidden-state activation outliers; related structure, different objects.",
+   "a_span": "LLM weight quantization errors exhibit both vertical and horizontal group correlations",
+   "b_span": "outliers occur systematically for almost all sequence dimensions s but are limited to specific feature/hidden dimensions h"
+  },
+  {
+   "pair_id": "p0106",
+   "label": "related",
+   "rationale": "Both put the difficulty in activations rather than weights, but one is about identifying salient weight channels.",
+   "a_span": "To identify salient weight channels, we should refer to the activation distribution, not weights.",
+   "b_span": "The weight distribution is quite uniform and flat, which is easy to quantize."
+  },
+  {
+   "pair_id": "p0108",
+   "label": "related",
+   "rationale": "Different configurations (W8KV4 versus SmoothQuant W8A8).",
+   "a_span": "W8KV4 is nearly lossless for many tasks",
+   "b_span": "SmoothQuant can nearly achieve lossless W8A8 quantized models"
+  },
+  {
+   "pair_id": "p0110",
+   "label": "related",
+   "rationale": "Weight outliers in SpQR versus activation outliers beyond 6.7B parameters.",
+   "a_span": "outlier weights, which cause particularlylarge quantization errors",
+   "b_span": "systematic outliers with large magnitude will emerge in activations"
+  },
+  {
+   "pair_id": "p0112",
+   "label": "related",
+   "rationale": "QuaRot's rotation result versus a claim that weights are easy to quantize.",
+   "a_span": "this completely eliminates outlier features and makes the activations easy to quantize",
+   "b_span": "The weight distribution is quite uniform and flat, which is easy to quantize."
+  },
+  {
+   "pair_id": "p0114",
+   "label": "related",
+   "rationale": "AWQ perplexity superiority versus ETHICS benchmark bit-width trends.",
+   "a_span": "AWQ consistently outperforms round-to-nearest (RTN) and GPTQ",
+   "b_span": "For large models, the lower the bit-width, the lower the performance"
+  },
+  {
+   "pair_id": "p0116",
+   "label": "related",
+   "rationale": "Pushing difficulty to activations hurts versus LET shifting it to weights; different methods and not a direct conflict.",
+   "a_span": "the model performance is bad due to the activation quantization errors",
+   "b_span": "LET tackles activation outliers by shifting the challenge of quantization from activations to weights"
+  },
+  {
+   "pair_id": "p0118",
+   "label": "related",
+   "rationale": "AWQ superiority over baselines versus calibration-set robustness of newer models.",
+   "a_span": "AWQ consistently outperforms round-to-nearest (RTN) and GPTQ",
+   "b_span": "with their performance not impacted when using a random calibration set compared to RedPajama"
+  },
+  {
+   "pair_id": "p0120",
+   "label": "unrelated",
+   "rationale": "GPTQ on ResNets versus MT-bench small-model quantization sensitivity."
+  },
+  {
+   "pair_id": "p0122",
+   "label": "related",
+   "rationale": "Both address hidden-state outliers but one is QuaRot's remedy, the other a limit of vector-wise quantization.",
+   "a_span": "removes outliers from the hidden state without changing the output, making quantization easier",
+   "b_span": "vector-wise quantization, our best quantization technique, quantizes each row for the hidden state, which is ineffective for outlier features"
+  },
+  {
+   "pair_id": "p0124",
+   "label": "related",
+   "rationale": "RTN strength at group size 128 versus calibration-set robustness of newer models under GPTQ.",
+   "a_span": "It is actually quite strong when using a small group size like 128",
+   "b_span": "with their performance not impacted when using a random calibration set compared to RedPajama"
+  },
+  {
+   "pair_id": "p0126",
+   "label": "related",
+   "rationale": "Perplexity task sensitivity versus OmniQuant's superiority; shared topic only.",
+   "a_span": "perplexitybased tasks, as they are known to be particularly sensitive to model quantization",
+   "b_span": "It outperforms current methods in language generation and zero-shot tasks"
+  },
+  {
+   "pair_id": "p0128",
+   "label": "related",
+   "rationale": "Empirical tolerance of KV cache quantization versus a QuaRot method enabling it.",
+   "a_span": "The tolerance of dialogue abilities to KV Cache Quantization is higher than Weight Quantization for most LLMs.",
+   "b_span": "enabling the KV cache to be quantized"
+  },
+  {
+   "pair_id": "p0130",
+   "label": "related",
+   "rationale": "GPTQ versus RTN on OPT at 3-4 bits versus QuaRot lossless at 6-8 bits.",
+   "a_span": "GPTQ clearly outperforms RTN, by significant margins",
+   "b_span": "Quantizing all LLAMA-2 models to 6 and 8 bits is lossless"
+  },
+  {
+   "pair_id": "p0132",
+   "label": "a_refines_b",
+   "rationale": "A is a GPTQ/RTN result on OPT and BLOOM with an exception, consistent with B's general weight-only claim (cited from the same line of work; proposition judged on its own).",
+   "a_span": "larger models generally (with the exception of OPT-66B 2 ) appear easier to quantize",
+   "b_span": "larger models easier to quantized than smaller models at low precision"
+  },
+  {
+   "pair_id": "p0134",
+   "label": "related",
+   "rationale": "Per-token quantization inadequacy versus layer-wise kurtosis in LLaMA2; share the topic of activation difficulty only.",
+   "a_span": "they cannot address the difficulty of activation quantization (only slightly better than per-tensor)",
+   "b_span": "the kurtosis of the activation in down projection layers in FFN is notably higher"
+  },
+  {
+   "pair_id": "p0136",
+   "label": "related",
+   "rationale": "Empirical sensitivity of KV cache quantization versus QuaRot's method enabling it.",
+   "a_span": "most LLMs are more sensitive to KV Cache Quantization than Weight-only and Weight-Activation Quantization",
+   "b_span": "enabling the KV cache to be quantized"
+  },
+  {
+   "pair_id": "p0138",
+   "label": "related",
+   "rationale": "Both involve A100 memory limits but are different models and claims.",
+   "a_span": "compressed OPT-175B model for the first time on a single NVIDIA A100 GPU",
+   "b_span": "FP16 OPT-30B on 1 GPU (NVIDIA A100 80GB)"
+  },
+  {
+   "pair_id": "p0140",
+   "label": "related",
+   "rationale": "Both are feasibility claims for large models on single GPUs but different models, hardware and methods.",
+   "a_span": "deployment of the Llama-2-70B model on a single NVIDIA Jetson Orin with 64GB of memory",
+   "b_span": "compressed OPT-175B model for the first time on a single NVIDIA A100 GPU"
+  },
+  {
+   "pair_id": "p0142",
+   "label": "related",
+   "rationale": "Calibration-set dispersion of SparseGPT versus KV cache tolerance of Mistral.",
+   "a_span": "SparseGPT consistently demonstrates the highest levels of dispersion",
+   "b_span": "The Mistral family shows the highest tolerance to KV Cache Quantization"
+  },
+  {
+   "pair_id": "p0144",
+   "label": "related",
+   "rationale": "Different claims about inference stages (generation slowness versus prefill speedup).",
+   "a_span": "the generation phase is substantially slower than the context stage",
+   "b_span": "utilization of low-precision Tensor Cores in GPUs to mitigate the compute-bounded General Matrix Multiply (GEMM) operators in the prefill stage"
+  },
+  {
+   "pair_id": "p0146",
+   "label": "related",
+   "rationale": "Different methods, models and tasks.",
+   "a_span": "OmniQuant consistently outperforms the prior LLM weight-only quantization method",
+   "b_span": "AWQ outperforms existing methods on both datasets"
+  },
+  {
+   "pair_id": "p0148",
+   "label": "unrelated",
+   "rationale": "GQA-driven KV cache size versus Mixtral's quantization sensitivity."
+  },
+  {
+   "pair_id": "p0150",
+   "label": "related",
+   "rationale": "Token-range variance for fixed ranges versus per-channel across-token variance; different quantities.",
+   "a_span": "larger variance in the activation range makes it difficult to use a fixed quantization range",
+   "b_span": "the variance between the magnitudes of a given channel across tokens is small"
+  },
+  {
+   "pair_id": "p0152",
+   "label": "related",
+   "rationale": "GPTQ versus AdaQuant on ResNets versus OmniQuant on LLaMA W4A4.",
+   "a_span": "it significantly outperforms AdaQuant, the fastest amongst prior PTQ methods",
+   "b_span": "A similar performance advancement is also observed in the W4A4 quantization."
+  },
+  {
+   "pair_id": "p0154",
+   "label": "related",
+   "rationale": "QuaRot RTN lossless versus SparseGPT calibration data effects.",
+   "a_span": "QuaRot can provide lossless 6 and 8 bit LLAMA-2 models without any calibration data",
+   "b_span": "RefinedWeb reaches the highest level of accuracy for eight of the nine models"
+  },
+  {
+   "pair_id": "p0156",
+   "label": "related",
+   "rationale": "GPTQ speed and accuracy on huge models versus SpQR zero-point rounding ablation.",
+   "a_span": "GPTQ can quantize the largest publicly-available models, OPT-175B and BLOOM-176B, in approximately four GPU hours",
+   "b_span": "This reduces the memory footprint of SpQR, but results in a moderate increase in perplexity."
+  },
+  {
+   "pair_id": "p0158",
+   "label": "related",
+   "rationale": "Different methods each claiming superiority.",
+   "a_span": "AWQ outperforms existing work on various language modeling and domain-specific benchmarks",
+   "b_span": "QuIP# significantly outperforms existing PTQ methods"
+  },
+  {
+   "pair_id": "p0160",
+   "label": "related",
+   "rationale": "AWQ superiority versus general W3/KV3 decline in small models.",
+   "a_span": "AWQ outperforms existing work on various tasks for different model families",
+   "b_span": "there is a noticeable decline in the performance of small models across all model families"
+  },
+  {
+   "pair_id": "p0162",
+   "label": "related",
+   "rationale": "SmoothQuant INT8 W8A8 results versus GPTQ's weight quantization runtime.",
+   "a_span": "SmoothQuant can quantize all existing open LLMs beyond 100B parameters",
+   "b_span": "GPTQ can quantize the largest publicly-available models, OPT-175B and BLOOM-176B, in approximately four GPU hours"
+  },
+  {
+   "pair_id": "p0164",
+   "label": "related",
+   "rationale": "QuaRot versus Atom W4A4 versus GPTQ 2-bit group size 32 on large models.",
+   "a_span": "On the 13B model, we get the same perplexity number as Atom.",
+   "b_span": "only slightly worse than vanilla 3-bit"
+  },
+  {
+   "pair_id": "p0166",
+   "label": "related",
+   "rationale": "GPTQ grouping enabling ~2-bit quantization versus QuIP#'s remark about bit sensitivity.",
+   "a_span": "grouping also makes it possible to achieve reasonable performance for extreme quantization, to around 2-bits per component on average",
+   "b_span": "even 0.1 bits can make a significant difference in quantization quality"
+  },
+  {
+   "pair_id": "p0168",
+   "label": "related",
+   "rationale": "A is a quantization error concentration finding; B is that protecting 1% salient weights reduces error; related but different.",
+   "a_span": "1% of the weights account for over 75% of the total quantization error",
+   "b_span": "Protecting only 1% salient weights can greatly reduce quantization error"
+  },
+  {
+   "pair_id": "p0170",
+   "label": "related",
+   "rationale": "QuIP# scaling versus GPTQ 2-bit relative to 3-bit.",
+   "a_span": "QuIP# 3 bit scales better than QuIP# 4 bit for Llama 1 models",
+   "b_span": "only slightly worse than vanilla 3-bit"
+  },
+  {
+   "pair_id": "p0172",
+   "label": "related",
+   "rationale": "Weight-only speedup mechanism versus SmoothQuant memory reduction.",
+   "a_span": "accelerating the memory-bounded General Matrix-Vector Multiply (GEMV) operators in the decoding stage",
+   "b_span": "SmoothQuant halves the memory footprints for LLM inference"
+  },
+  {
+   "pair_id": "p0174",
+   "label": "related",
+   "rationale": "SpQR speed-up versus LLM.int8() accuracy.",
+   "a_span": "our specialized sparse matrix multiplication algorithm yields speedups of about 20-30%",
+   "b_span": "it is possible to perform inference in LLMs with up to 175B parameters without any performance degradation"
+  },
+  {
+   "pair_id": "p0176",
+   "label": "related",
+   "rationale": "SpQR speed-up versus GLM-130B 8-bit quantization.",
+   "a_span": "our specialized sparse matrix multiplication algorithm yields speedups of about 20-30%",
+   "b_span": "GLM-130B which uses insights from our work to achieve zero-degradation 8-bit quantization"
+  },
+  {
+   "pair_id": "p0178",
+   "label": "related",
+   "rationale": "ZeroQuant W8A8 on all GeMMs versus weight-only quantization; different settings.",
+   "a_span": "To quantize GPT-NeoX20B to W8A8 for all GeMMs, the accuracy significantly decreases.",
+   "b_span": "quantizing the weights of LLMs with INT8 or even with INT4 does not degrade accuracy"
+  },
+  {
+   "pair_id": "p0180",
+   "label": "unrelated",
+   "rationale": "LLM.int8() accuracy versus TinyChat on Raspberry Pi."
+  },
+  {
+   "pair_id": "p0182",
+   "label": "related",
+   "rationale": "SmoothQuant INT8 W8A8 versus GPTQ 3-bit weight-only.",
+   "a_span": "SmoothQuant can quantize all existing open LLMs beyond 100B parameters",
+   "b_span": "At 3-bit, RTN collapses, while GPTQ is still able to maintain good performance"
+  },
+  {
+   "pair_id": "p0184",
+   "label": "related",
+   "rationale": "Both say early 8-bit methods fall short at scale, but with different scale thresholds and methods.",
+   "a_span": "only been studied for models with less than 350M parameters",
+   "b_span": "some of the simpler Rounding To Nearest (RTN) methods fail to work with models bigger than 6.7B"
+  },
+  {
+   "pair_id": "p0186",
+   "label": "related",
+   "rationale": "Weight error importance versus protecting salient weights.",
+   "a_span": "the quantization error of weights also plays a pivotal role in the final performance",
+   "b_span": "Protecting only 1% salient weights can greatly reduce quantization error"
+  },
+  {
+   "pair_id": "p0188",
+   "label": "related",
+   "rationale": "AWQ salient-weight protection versus OmniQuant equivalent transformation.",
+   "a_span": "Protecting only 1% salient weights can greatly reduce quantization error",
+   "b_span": "the equivalent transformation in Eqn.(3) can effectively reduce quantization errors without introducing additional parameters or costs"
+  },
+  {
+   "pair_id": "p0190",
+   "label": "related",
+   "rationale": "GPTQ versus OBQ versus Mixtral sensitivity.",
+   "a_span": "At 4 bits, both methods perform similarly, and for 3 bits, GPTQ surprisingly performs slightly better.",
+   "b_span": "Mixtral-8x7B is more sensitive to Weight-only and KV Cache Quantization than LLaMA2-70B"
+  },
+  {
+   "pair_id": "p0192",
+   "label": "related",
+   "rationale": "Stage bound-ness versus SmoothQuant memory halving.",
+   "a_span": "The prefill stage is primarily compute-bound, while the decoding stage, characterized by small batch sizes, is generally memory-bound.",
+   "b_span": "SmoothQuant halves the memory footprints for LLM inference"
+  },
+  {
+   "pair_id": "p0194",
+   "label": "related",
+   "rationale": "Long-context KV sensitivity versus SmoothQuant W8A8 near-lossless.",
+   "a_span": "most LLMs are more sensitive to KV Cache Quantization than Weight-only and Weight-Activation Quantization",
+   "b_span": "SmoothQuant can nearly achieve lossless W8A8 quantized models"
+  },
+  {
+   "pair_id": "p0196",
+   "label": "related",
+   "rationale": "Different methods (SpQR versus OmniQuant LWC) and baselines.",
+   "a_span": "SpQR outperforms GPTQ (and correspondingly RTN) at similar model size by a significant margin",
+   "b_span": "our proposed learnable weight clipping method significantly outperforms previous weight-only quantization techniques"
+  },
+  {
+   "pair_id": "p0198",
+   "label": "related",
+   "rationale": "Memory-bandwidth limit of generation versus SpQR's measured speed-up.",
+   "a_span": "Unlike matrix-matrix products, these are primarily limited by memory bandwidth.",
+   "b_span": "being 20-30% faster for LLM generation compared to 16-bit inference"
+  },
+  {
+   "pair_id": "p0200",
+   "label": "related",
+   "rationale": "AWQ accuracy claims versus SpQR memory footprint reduction.",
+   "a_span": "It outperforms existing work on language modeling and is applicable to instruction-tuned LMs and multi-modal LMs.",
+   "b_span": "SpQR reduces the memory footprint of LLMs by a factor of about 3.4x or more"
+  },
+  {
+   "pair_id": "p0202",
+   "label": "related",
+   "rationale": "Different methods and comparisons; AWQ INT3-g128 on OPT versus OmniQuant across many configurations.",
+   "a_span": "AWQ consistently outperforms round-to-nearest quantization (RTN) and achieves comparable performance as mixed-precision (1% FP16)",
+   "b_span": "OmniQuant consistently outperforms the prior LLM weight-only quantization method"
+  },
+  {
+   "pair_id": "p0204",
+   "label": "related",
+   "rationale": "Cohere naive W8A8 success versus early 8-bit methods' limitations; different models and eras.",
+   "a_span": "they could naively quantize W8A8 newly trained Cohere models all the way up to 50B parameters",
+   "b_span": "they degrade performance, usually require tuning quantization further after training"
+  },
+  {
+   "pair_id": "p0206",
+   "label": "unrelated",
+   "rationale": "SpQR group-quantizer sign requirement versus AWQ group-scale invariance."
+  },
+  {
+   "pair_id": "p0208",
+   "label": "related",
+   "rationale": "ZeroQuant scale claim versus SmoothQuant efficiency claim.",
+   "a_span": "enable INT8 quantization for up to 20B-scale models (GPT-NeoX20B)",
+   "b_span": "up to 1.56× speedup and 2× memory reduction for LLMs with negligible loss in accuracy"
+  },
+  {
+   "pair_id": "p0210",
+   "label": "unrelated",
+   "rationale": "SpQR outlier criteria ablation versus RTN failure claim from another paper."
+  },
+  {
+   "pair_id": "p0212",
+   "label": "related",
+   "rationale": "OPT-66B hardness explanation versus activation outliers; different propositions.",
+   "a_span": "this trained model has a significant fraction of dead units in the early layers, which may make it harder to compress",
+   "b_span": "activations are much harder to quantize than weights due to the presence of outliers"
+  },
+  {
+   "pair_id": "p0214",
+   "label": "related",
+   "rationale": "SmoothQuant's effect on OPT-13B versus why OmniQuant skips the second FFN linear.",
+   "a_span": "the outliers in the activation are greatly smoothed while the weight is still pretty smooth and flat",
+   "b_span": "This may be because the high sparsity of features after the non-linear layer"
+  },
+  {
+   "pair_id": "p0216",
+   "label": "related",
+   "rationale": "SpQR on LLaMA versus baseline Int8 methods on fairseq models.",
+   "a_span": "SpQR outperforms GPTQ (and correspondingly RTN) at similar model size by a significant margin",
+   "b_span": "absmax, row-wise, and zeropoint quantization fail as we scale"
+  },
+  {
+   "pair_id": "p0218",
+   "label": "related",
+   "rationale": "QuaRot all-4-bit versus LLM.int8() speed.",
+   "a_span": "a quantized model where all matrix multiplications are performed in 4 bits",
+   "b_span": "LLM.int8() run times is about two times faster"
+  },
+  {
+   "pair_id": "p0220",
+   "label": "related",
+   "rationale": "Both say activations are hard to quantize but A adds a weight comparison and 4-bit emphasis and speaks of outlier elements while B says channels.",
+   "a_span": "activation quantization more difficult than weight quantization, especially for the 4-bit case",
+   "b_span": "the activation is hard to quantize due to the existence of outlier channels"
+  },
+  {
+   "pair_id": "p0222",
+   "label": "related",
+   "rationale": "Orthogonal incoherence processing versus model-size trend.",
+   "a_span": "multiplying a weight matrix on the left and right by an orthogonal matrix can reduce the incoherence",
+   "b_span": "larger models easier to quantized than smaller models at low precision"
+  },
+  {
+   "pair_id": "p0224",
+   "label": "related",
+   "rationale": "Different methods and scope (W8A8 up to 530B versus GLM-130B 8-bit weight storage).",
+   "a_span": "enable lossless 8-bit weight and activation quantization for LLMs up to 530B parameters",
+   "b_span": "GLM-130B which uses insights from our work to achieve zero-degradation 8-bit quantization"
+  },
+  {
+   "pair_id": "p0226",
+   "label": "related",
+   "rationale": "Both involve Falcon but with different claims (AWQ W2 dialogue versus SpQR near-lossless).",
+   "a_span": "certain models, such as Falcon-7B and Falcon-40B, exhibit slight improvements in W2 quantization",
+   "b_span": "SpQR reaches performances within 1% of the perplexity with less than 4.5 bits per parameter"
+  },
+  {
+   "pair_id": "p0228",
+   "label": "related",
+   "rationale": "GPTQ versus RTN at 3-bit versus Outlier Suppression at INT8.",
+   "a_span": "At 3-bit, RTN collapses, while GPTQ is still able to maintain good performance",
+   "b_span": "it only succeeds on small language models such as BERT (Devlin et al., 2019) and BART"
+  },
+  {
+   "pair_id": "p0230",
+   "label": "related",
+   "rationale": "LLM.int8() decomposition versus SpQR speed.",
+   "a_span": "allows for high-precision multiplication of outliers while using memory-efficient matrix multiplication with 8-bit weights",
+   "b_span": "being 20-30% faster for LLM generation compared to 16-bit inference"
+  },
+  {
+   "pair_id": "p0232",
+   "label": "related",
+   "rationale": "AWQ's hypothesis versus OmniQuant's chat-model result.",
+   "a_span": "We hypothesize that the input features with larger magnitudes are generally more important.",
+   "b_span": "while AWQ lags behind RTN, OmniQuant consistently improves quantization model performance"
+  },
+  {
+   "pair_id": "p0234",
+   "label": "related",
+   "rationale": "QuaRot outlier removal versus AWQ salience identification.",
+   "a_span": "The processed distribution has no outliers, leading to superior quantization.",
+   "b_span": "we should refer to the activation distribution, not weights"
+  },
+  {
+   "pair_id": "p0236",
+   "label": "related",
+   "rationale": "Mixtral sensitivity versus AWQ's results on Mistral/Mixtral.",
+   "a_span": "the sensitivity of Mixtral-8x7B to quantization is closer to that of the smaller LLaMA2-7B and Mistral-7B",
+   "b_span": "AWQ achieves superior performance on both the Mistral and Mixtral models"
+  }
+ ]
+}

@@ -13,6 +13,18 @@
 | `docs/` | `RESEARCH.md` 前期调研，`DECISIONS.md` 设计决策 |
 | `tests/` | 测试 |
 
+## 使用
+```powershell
+.\.venv\Scripts\python.exe scripts\build_kb.py
+```
+```powershell
+.\.venv\Scripts\python.exe scripts\query.py "does calibration data matter for GPTQ"
+```
+```powershell
+.\.venv\Scripts\python.exe scripts\query.py --method GPTQ --model Llama-2-7B --task wikitext2
+```
+`build_kb.py` 从流水线输出重建 `data/kb/kb.sqlite`（含匹配和验证等级）；`query.py` 返回相关主张及其证据、验证等级和矛盾。
+
 ## 开发
 ```powershell
 python -m venv .venv
