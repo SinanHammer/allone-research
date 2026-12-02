@@ -1,0 +1,1405 @@
+{
+ "paper": "arxiv-2311.09755",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.3",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0001",
+   "status": "supported",
+   "evidence": "r2: - | 64.3",
+   "rationale": "Baseline row (method \"-\") column LLaMA-7B (header r0/r1 position 1) is 64.3, equal to the stated mean zero-shot accuracy 64.3; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0002",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7",
+   "rationale": "Baseline row (method \"-\") column LLaMA-13B (header r0/r1 position 2) is 66.7, equal to the stated mean zero-shot accuracy 66.7; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0003",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1",
+   "rationale": "Baseline row (method \"-\") column LLaMA-33B (header r0/r1 position 3) is 69.1, equal to the stated mean zero-shot accuracy 69.1; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0004",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1 | 64.3",
+   "rationale": "Baseline row (method \"-\") column Vicuna-7B (header r0/r1 position 4) is 64.3, equal to the stated mean zero-shot accuracy 64.3; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0005",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1 | 64.3 | 66.5",
+   "rationale": "Baseline row (method \"-\") column Vicuna-13B (header r0/r1 position 5) is 66.5, equal to the stated mean zero-shot accuracy 66.5; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0006",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1 | 64.3 | 66.5 | 68.8",
+   "rationale": "Baseline row (method \"-\") column Vicuna-33B (header r0/r1 position 6) is 68.8, equal to the stated mean zero-shot accuracy 68.8; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0007",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1 | 64.3 | 66.5 | 68.8 | 57.4",
+   "rationale": "Baseline row (method \"-\") column OPT-6.7B (header r0/r1 position 7) is 57.4, equal to the stated mean zero-shot accuracy 57.4; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0008",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1 | 64.3 | 66.5 | 68.8 | 57.4 | 58.3",
+   "rationale": "Baseline row (method \"-\") column OPT-13B (header r0/r1 position 8) is 58.3, equal to the stated mean zero-shot accuracy 58.3; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0009",
+   "status": "supported",
+   "evidence": "r2: - | 64.3 | 66.7 | 69.1 | 64.3 | 66.5 | 68.8 | 57.4 | 58.3 | 60.4",
+   "rationale": "Baseline row (method \"-\") column OPT-30B (header r0/r1 position 9) is 60.4, equal to the stated mean zero-shot accuracy 60.4; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0010",
+   "status": "supported",
+   "evidence": "63.2 0.2 63.1 0.3 63.2 0.3 63.3 0.3 63.2 0.2",
+   "rationale": "GPTQ row, LLaMA-7B column, C4 is pair 1 of 5 in the merged cell: mean 63.2, std 0.2, matching 63.2 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0011",
+   "status": "supported",
+   "evidence": "63.2 0.2 63.1 0.3 63.2 0.3 63.3 0.3 63.2 0.2",
+   "rationale": "GPTQ row, LLaMA-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 63.1, std 0.3, matching 63.1 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0012",
+   "status": "supported",
+   "evidence": "63.2 0.2 63.1 0.3 63.2 0.3 63.3 0.3 63.2 0.2",
+   "rationale": "GPTQ row, LLaMA-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 63.2, std 0.3, matching 63.2 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0013",
+   "status": "supported",
+   "evidence": "63.2 0.2 63.1 0.3 63.2 0.3 63.3 0.3 63.2 0.2",
+   "rationale": "GPTQ row, LLaMA-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 63.3, std 0.3, matching 63.3 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0014",
+   "status": "supported",
+   "evidence": "63.2 0.2 63.1 0.3 63.2 0.3 63.3 0.3 63.2 0.2",
+   "rationale": "GPTQ row, LLaMA-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 63.2, std 0.2, matching 63.2 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0015",
+   "status": "supported",
+   "evidence": "66.2 0.2 66.1 0.2 66.2 0.2 66.1 0.2 66.0 0.2",
+   "rationale": "GPTQ row, LLaMA-13B column, C4 is pair 1 of 5 in the merged cell: mean 66.2, std 0.2, matching 66.2 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0016",
+   "status": "supported",
+   "evidence": "66.2 0.2 66.1 0.2 66.2 0.2 66.1 0.2 66.0 0.2",
+   "rationale": "GPTQ row, LLaMA-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 66.1, std 0.2, matching 66.1 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0017",
+   "status": "supported",
+   "evidence": "66.2 0.2 66.1 0.2 66.2 0.2 66.1 0.2 66.0 0.2",
+   "rationale": "GPTQ row, LLaMA-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 66.2, std 0.2, matching 66.2 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0018",
+   "status": "supported",
+   "evidence": "66.2 0.2 66.1 0.2 66.2 0.2 66.1 0.2 66.0 0.2",
+   "rationale": "GPTQ row, LLaMA-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 66.1, std 0.2, matching 66.1 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0019",
+   "status": "supported",
+   "evidence": "66.2 0.2 66.1 0.2 66.2 0.2 66.1 0.2 66.0 0.2",
+   "rationale": "GPTQ row, LLaMA-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 66.0, std 0.2, matching 66.0 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0020",
+   "status": "supported",
+   "evidence": "68.5 0.2 68.5 0.2 68.6 0.2 68.6 0.2 68.6 0.2",
+   "rationale": "GPTQ row, LLaMA-33B column, C4 is pair 1 of 5 in the merged cell: mean 68.5, std 0.2, matching 68.5 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0021",
+   "status": "supported",
+   "evidence": "68.5 0.2 68.5 0.2 68.6 0.2 68.6 0.2 68.6 0.2",
+   "rationale": "GPTQ row, LLaMA-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 68.5, std 0.2, matching 68.5 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0022",
+   "status": "supported",
+   "evidence": "68.5 0.2 68.5 0.2 68.6 0.2 68.6 0.2 68.6 0.2",
+   "rationale": "GPTQ row, LLaMA-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 68.6, std 0.2, matching 68.6 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0023",
+   "status": "supported",
+   "evidence": "68.5 0.2 68.5 0.2 68.6 0.2 68.6 0.2 68.6 0.2",
+   "rationale": "GPTQ row, LLaMA-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 68.6, std 0.2, matching 68.6 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0024",
+   "status": "supported",
+   "evidence": "68.5 0.2 68.5 0.2 68.6 0.2 68.6 0.2 68.6 0.2",
+   "rationale": "GPTQ row, LLaMA-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 68.6, std 0.2, matching 68.6 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0025",
+   "status": "supported",
+   "evidence": "62.9 0.2 62.7 0.3 63.2 0.2 63.1 0.2 62.9 0.3",
+   "rationale": "GPTQ row, Vicuna-7B column, C4 is pair 1 of 5 in the merged cell: mean 62.9, std 0.2, matching 62.9 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0026",
+   "status": "supported",
+   "evidence": "62.9 0.2 62.7 0.3 63.2 0.2 63.1 0.2 62.9 0.3",
+   "rationale": "GPTQ row, Vicuna-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 62.7, std 0.3, matching 62.7 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0027",
+   "status": "supported",
+   "evidence": "62.9 0.2 62.7 0.3 63.2 0.2 63.1 0.2 62.9 0.3",
+   "rationale": "GPTQ row, Vicuna-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 63.2, std 0.2, matching 63.2 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0028",
+   "status": "supported",
+   "evidence": "62.9 0.2 62.7 0.3 63.2 0.2 63.1 0.2 62.9 0.3",
+   "rationale": "GPTQ row, Vicuna-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 63.1, std 0.2, matching 63.1 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0029",
+   "status": "supported",
+   "evidence": "62.9 0.2 62.7 0.3 63.2 0.2 63.1 0.2 62.9 0.3",
+   "rationale": "GPTQ row, Vicuna-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 62.9, std 0.3, matching 62.9 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0030",
+   "status": "supported",
+   "evidence": "66.1 0.2 66.1 0.2 66.2 0.2 66.0 0.2 66.0 0.1",
+   "rationale": "GPTQ row, Vicuna-13B column, C4 is pair 1 of 5 in the merged cell: mean 66.1, std 0.2, matching 66.1 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0031",
+   "status": "supported",
+   "evidence": "66.1 0.2 66.1 0.2 66.2 0.2 66.0 0.2 66.0 0.1",
+   "rationale": "GPTQ row, Vicuna-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 66.1, std 0.2, matching 66.1 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0032",
+   "status": "supported",
+   "evidence": "66.1 0.2 66.1 0.2 66.2 0.2 66.0 0.2 66.0 0.1",
+   "rationale": "GPTQ row, Vicuna-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 66.2, std 0.2, matching 66.2 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0033",
+   "status": "supported",
+   "evidence": "66.1 0.2 66.1 0.2 66.2 0.2 66.0 0.2 66.0 0.1",
+   "rationale": "GPTQ row, Vicuna-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 66.0, std 0.2, matching 66.0 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0034",
+   "status": "supported",
+   "evidence": "66.1 0.2 66.1 0.2 66.2 0.2 66.0 0.2 66.0 0.1",
+   "rationale": "GPTQ row, Vicuna-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 66.0, std 0.1, matching 66.0 and 0.1; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0035",
+   "status": "supported",
+   "evidence": "68.3 0.2 68.4 0.2 68.4 0.2 68.4 0.2 68.1 0.2",
+   "rationale": "GPTQ row, Vicuna-33B column, C4 is pair 1 of 5 in the merged cell: mean 68.3, std 0.2, matching 68.3 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0036",
+   "status": "supported",
+   "evidence": "68.3 0.2 68.4 0.2 68.4 0.2 68.4 0.2 68.1 0.2",
+   "rationale": "GPTQ row, Vicuna-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 68.4, std 0.2, matching 68.4 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0037",
+   "status": "supported",
+   "evidence": "68.3 0.2 68.4 0.2 68.4 0.2 68.4 0.2 68.1 0.2",
+   "rationale": "GPTQ row, Vicuna-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 68.4, std 0.2, matching 68.4 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0038",
+   "status": "supported",
+   "evidence": "68.3 0.2 68.4 0.2 68.4 0.2 68.4 0.2 68.1 0.2",
+   "rationale": "GPTQ row, Vicuna-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 68.4, std 0.2, matching 68.4 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0039",
+   "status": "supported",
+   "evidence": "68.3 0.2 68.4 0.2 68.4 0.2 68.4 0.2 68.1 0.2",
+   "rationale": "GPTQ row, Vicuna-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 68.1, std 0.2, matching 68.1 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0040",
+   "status": "supported",
+   "evidence": "56.6 0.4 56.5 0.3 56.7 0.3 56.5 0.4 56.7 0.3",
+   "rationale": "GPTQ row, OPT-6.7B column, C4 is pair 1 of 5 in the merged cell: mean 56.6, std 0.4, matching 56.6 and 0.4; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0041",
+   "status": "supported",
+   "evidence": "56.6 0.4 56.5 0.3 56.7 0.3 56.5 0.4 56.7 0.3",
+   "rationale": "GPTQ row, OPT-6.7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 56.5, std 0.3, matching 56.5 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0042",
+   "status": "supported",
+   "evidence": "56.6 0.4 56.5 0.3 56.7 0.3 56.5 0.4 56.7 0.3",
+   "rationale": "GPTQ row, OPT-6.7B column, RedPajama is pair 3 of 5 in the merged cell: mean 56.7, std 0.3, matching 56.7 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0043",
+   "status": "supported",
+   "evidence": "56.6 0.4 56.5 0.3 56.7 0.3 56.5 0.4 56.7 0.3",
+   "rationale": "GPTQ row, OPT-6.7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 56.5, std 0.4, matching 56.5 and 0.4; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0044",
+   "status": "supported",
+   "evidence": "56.6 0.4 56.5 0.3 56.7 0.3 56.5 0.4 56.7 0.3",
+   "rationale": "GPTQ row, OPT-6.7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 56.7, std 0.3, matching 56.7 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0045",
+   "status": "supported",
+   "evidence": "57.7 0.3 57.8 0.3 57.9 0.3 57.8 0.2 57.9 0.2",
+   "rationale": "GPTQ row, OPT-13B column, C4 is pair 1 of 5 in the merged cell: mean 57.7, std 0.3, matching 57.7 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0046",
+   "status": "supported",
+   "evidence": "57.7 0.3 57.8 0.3 57.9 0.3 57.8 0.2 57.9 0.2",
+   "rationale": "GPTQ row, OPT-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 57.8, std 0.3, matching 57.8 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0047",
+   "status": "supported",
+   "evidence": "57.7 0.3 57.8 0.3 57.9 0.3 57.8 0.2 57.9 0.2",
+   "rationale": "GPTQ row, OPT-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 57.9, std 0.3, matching 57.9 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0048",
+   "status": "supported",
+   "evidence": "57.7 0.3 57.8 0.3 57.9 0.3 57.8 0.2 57.9 0.2",
+   "rationale": "GPTQ row, OPT-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 57.8, std 0.2, matching 57.8 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0049",
+   "status": "supported",
+   "evidence": "57.7 0.3 57.8 0.3 57.9 0.3 57.8 0.2 57.9 0.2",
+   "rationale": "GPTQ row, OPT-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 57.9, std 0.2, matching 57.9 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0050",
+   "status": "supported",
+   "evidence": "59.6 0.2 59.6 0.1 59.8 0.3 59.7 0.2 59.7 0.2",
+   "rationale": "GPTQ row, OPT-30B column, C4 is pair 1 of 5 in the merged cell: mean 59.6, std 0.2, matching 59.6 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0051",
+   "status": "supported",
+   "evidence": "59.6 0.2 59.6 0.1 59.8 0.3 59.7 0.2 59.7 0.2",
+   "rationale": "GPTQ row, OPT-30B column, CNN-DM is pair 2 of 5 in the merged cell: mean 59.6, std 0.1, matching 59.6 and 0.1; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0052",
+   "status": "supported",
+   "evidence": "59.6 0.2 59.6 0.1 59.8 0.3 59.7 0.2 59.7 0.2",
+   "rationale": "GPTQ row, OPT-30B column, RedPajama is pair 3 of 5 in the merged cell: mean 59.8, std 0.3, matching 59.8 and 0.3; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0053",
+   "status": "supported",
+   "evidence": "59.6 0.2 59.6 0.1 59.8 0.3 59.7 0.2 59.7 0.2",
+   "rationale": "GPTQ row, OPT-30B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 59.7, std 0.2, matching 59.7 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0054",
+   "status": "supported",
+   "evidence": "59.6 0.2 59.6 0.1 59.8 0.3 59.7 0.2 59.7 0.2",
+   "rationale": "GPTQ row, OPT-30B column, Wikipedia is pair 5 of 5 in the merged cell: mean 59.7, std 0.2, matching 59.7 and 0.2; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0055",
+   "status": "supported",
+   "evidence": "64.1 0.2 63.8 0.2 64.0 0.1 64.1 0.2 63.9 0.2",
+   "rationale": "SpQR row, LLaMA-7B column, C4 is pair 1 of 5 in the merged cell: mean 64.1, std 0.2, matching 64.1 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0056",
+   "status": "supported",
+   "evidence": "64.1 0.2 63.8 0.2 64.0 0.1 64.1 0.2 63.9 0.2",
+   "rationale": "SpQR row, LLaMA-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 63.8, std 0.2, matching 63.8 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0057",
+   "status": "supported",
+   "evidence": "64.1 0.2 63.8 0.2 64.0 0.1 64.1 0.2 63.9 0.2",
+   "rationale": "SpQR row, LLaMA-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 64.0, std 0.1, matching 64.0 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0058",
+   "status": "supported",
+   "evidence": "64.1 0.2 63.8 0.2 64.0 0.1 64.1 0.2 63.9 0.2",
+   "rationale": "SpQR row, LLaMA-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 64.1, std 0.2, matching 64.1 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0059",
+   "status": "supported",
+   "evidence": "64.1 0.2 63.8 0.2 64.0 0.1 64.1 0.2 63.9 0.2",
+   "rationale": "SpQR row, LLaMA-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 63.9, std 0.2, matching 63.9 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0060",
+   "status": "supported",
+   "evidence": "66.4 0.1 66.5 0.2 66.4 0.2 66.4 0.2 66.5 0.2",
+   "rationale": "SpQR row, LLaMA-13B column, C4 is pair 1 of 5 in the merged cell: mean 66.4, std 0.1, matching 66.4 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0061",
+   "status": "supported",
+   "evidence": "66.4 0.1 66.5 0.2 66.4 0.2 66.4 0.2 66.5 0.2",
+   "rationale": "SpQR row, LLaMA-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 66.5, std 0.2, matching 66.5 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0062",
+   "status": "supported",
+   "evidence": "66.4 0.1 66.5 0.2 66.4 0.2 66.4 0.2 66.5 0.2",
+   "rationale": "SpQR row, LLaMA-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 66.4, std 0.2, matching 66.4 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0063",
+   "status": "supported",
+   "evidence": "66.4 0.1 66.5 0.2 66.4 0.2 66.4 0.2 66.5 0.2",
+   "rationale": "SpQR row, LLaMA-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 66.4, std 0.2, matching 66.4 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0064",
+   "status": "supported",
+   "evidence": "66.4 0.1 66.5 0.2 66.4 0.2 66.4 0.2 66.5 0.2",
+   "rationale": "SpQR row, LLaMA-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 66.5, std 0.2, matching 66.5 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0065",
+   "status": "supported",
+   "evidence": "69.0 0.2 69.0 0.1 68.9 0.1 69.0 0.1 69.0 0.1",
+   "rationale": "SpQR row, LLaMA-33B column, C4 is pair 1 of 5 in the merged cell: mean 69.0, std 0.2, matching 69.0 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0066",
+   "status": "supported",
+   "evidence": "69.0 0.2 69.0 0.1 68.9 0.1 69.0 0.1 69.0 0.1",
+   "rationale": "SpQR row, LLaMA-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 69.0, std 0.1, matching 69.0 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0067",
+   "status": "supported",
+   "evidence": "69.0 0.2 69.0 0.1 68.9 0.1 69.0 0.1 69.0 0.1",
+   "rationale": "SpQR row, LLaMA-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 68.9, std 0.1, matching 68.9 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0068",
+   "status": "supported",
+   "evidence": "69.0 0.2 69.0 0.1 68.9 0.1 69.0 0.1 69.0 0.1",
+   "rationale": "SpQR row, LLaMA-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 69.0, std 0.1, matching 69.0 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0069",
+   "status": "supported",
+   "evidence": "69.0 0.2 69.0 0.1 68.9 0.1 69.0 0.1 69.0 0.1",
+   "rationale": "SpQR row, LLaMA-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 69.0, std 0.1, matching 69.0 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0070",
+   "status": "supported",
+   "evidence": "63.9 0.1 64.1 0.1 64.1 0.2 64.0 0.2 64.0 0.2",
+   "rationale": "SpQR row, Vicuna-7B column, C4 is pair 1 of 5 in the merged cell: mean 63.9, std 0.1, matching 63.9 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0071",
+   "status": "supported",
+   "evidence": "63.9 0.1 64.1 0.1 64.1 0.2 64.0 0.2 64.0 0.2",
+   "rationale": "SpQR row, Vicuna-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 64.1, std 0.1, matching 64.1 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0072",
+   "status": "supported",
+   "evidence": "63.9 0.1 64.1 0.1 64.1 0.2 64.0 0.2 64.0 0.2",
+   "rationale": "SpQR row, Vicuna-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 64.1, std 0.2, matching 64.1 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0073",
+   "status": "supported",
+   "evidence": "63.9 0.1 64.1 0.1 64.1 0.2 64.0 0.2 64.0 0.2",
+   "rationale": "SpQR row, Vicuna-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 64.0, std 0.2, matching 64.0 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0074",
+   "status": "supported",
+   "evidence": "63.9 0.1 64.1 0.1 64.1 0.2 64.0 0.2 64.0 0.2",
+   "rationale": "SpQR row, Vicuna-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 64.0, std 0.2, matching 64.0 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0075",
+   "status": "supported",
+   "evidence": "66.4 0.2 66.3 0.1 66.5 0.2 66.5 0.2 66.3 0.2",
+   "rationale": "SpQR row, Vicuna-13B column, C4 is pair 1 of 5 in the merged cell: mean 66.4, std 0.2, matching 66.4 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0076",
+   "status": "supported",
+   "evidence": "66.4 0.2 66.3 0.1 66.5 0.2 66.5 0.2 66.3 0.2",
+   "rationale": "SpQR row, Vicuna-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 66.3, std 0.1, matching 66.3 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0077",
+   "status": "supported",
+   "evidence": "66.4 0.2 66.3 0.1 66.5 0.2 66.5 0.2 66.3 0.2",
+   "rationale": "SpQR row, Vicuna-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 66.5, std 0.2, matching 66.5 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0078",
+   "status": "supported",
+   "evidence": "66.4 0.2 66.3 0.1 66.5 0.2 66.5 0.2 66.3 0.2",
+   "rationale": "SpQR row, Vicuna-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 66.5, std 0.2, matching 66.5 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0079",
+   "status": "supported",
+   "evidence": "66.4 0.2 66.3 0.1 66.5 0.2 66.5 0.2 66.3 0.2",
+   "rationale": "SpQR row, Vicuna-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 66.3, std 0.2, matching 66.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0080",
+   "status": "supported",
+   "evidence": "68.7 0.1 68.7 0.2 68.7 0.1 68.7 0.2 68.8 0.1",
+   "rationale": "SpQR row, Vicuna-33B column, C4 is pair 1 of 5 in the merged cell: mean 68.7, std 0.1, matching 68.7 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0081",
+   "status": "supported",
+   "evidence": "68.7 0.1 68.7 0.2 68.7 0.1 68.7 0.2 68.8 0.1",
+   "rationale": "SpQR row, Vicuna-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 68.7, std 0.2, matching 68.7 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0082",
+   "status": "supported",
+   "evidence": "68.7 0.1 68.7 0.2 68.7 0.1 68.7 0.2 68.8 0.1",
+   "rationale": "SpQR row, Vicuna-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 68.7, std 0.1, matching 68.7 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0083",
+   "status": "supported",
+   "evidence": "68.7 0.1 68.7 0.2 68.7 0.1 68.7 0.2 68.8 0.1",
+   "rationale": "SpQR row, Vicuna-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 68.7, std 0.2, matching 68.7 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0084",
+   "status": "supported",
+   "evidence": "68.7 0.1 68.7 0.2 68.7 0.1 68.7 0.2 68.8 0.1",
+   "rationale": "SpQR row, Vicuna-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 68.8, std 0.1, matching 68.8 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0085",
+   "status": "supported",
+   "evidence": "57.1 0.1 57.5 0.2 57.2 0.2 57.1 0.1 57.4 0.1",
+   "rationale": "SpQR row, OPT-6.7B column, C4 is pair 1 of 5 in the merged cell: mean 57.1, std 0.1, matching 57.1 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0086",
+   "status": "supported",
+   "evidence": "57.1 0.1 57.5 0.2 57.2 0.2 57.1 0.1 57.4 0.1",
+   "rationale": "SpQR row, OPT-6.7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 57.5, std 0.2, matching 57.5 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0087",
+   "status": "supported",
+   "evidence": "57.1 0.1 57.5 0.2 57.2 0.2 57.1 0.1 57.4 0.1",
+   "rationale": "SpQR row, OPT-6.7B column, RedPajama is pair 3 of 5 in the merged cell: mean 57.2, std 0.2, matching 57.2 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0088",
+   "status": "supported",
+   "evidence": "57.1 0.1 57.5 0.2 57.2 0.2 57.1 0.1 57.4 0.1",
+   "rationale": "SpQR row, OPT-6.7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 57.1, std 0.1, matching 57.1 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0089",
+   "status": "supported",
+   "evidence": "57.1 0.1 57.5 0.2 57.2 0.2 57.1 0.1 57.4 0.1",
+   "rationale": "SpQR row, OPT-6.7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 57.4, std 0.1, matching 57.4 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0090",
+   "status": "supported",
+   "evidence": "58.3 0.1 58.3 0.3 58.3 0.2 58.3 0.1 58.3 0.2",
+   "rationale": "SpQR row, OPT-13B column, C4 is pair 1 of 5 in the merged cell: mean 58.3, std 0.1, matching 58.3 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0091",
+   "status": "supported",
+   "evidence": "58.3 0.1 58.3 0.3 58.3 0.2 58.3 0.1 58.3 0.2",
+   "rationale": "SpQR row, OPT-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 58.3, std 0.3, matching 58.3 and 0.3; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0092",
+   "status": "supported",
+   "evidence": "58.3 0.1 58.3 0.3 58.3 0.2 58.3 0.1 58.3 0.2",
+   "rationale": "SpQR row, OPT-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 58.3, std 0.2, matching 58.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0093",
+   "status": "supported",
+   "evidence": "58.3 0.1 58.3 0.3 58.3 0.2 58.3 0.1 58.3 0.2",
+   "rationale": "SpQR row, OPT-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 58.3, std 0.1, matching 58.3 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0094",
+   "status": "supported",
+   "evidence": "58.3 0.1 58.3 0.3 58.3 0.2 58.3 0.1 58.3 0.2",
+   "rationale": "SpQR row, OPT-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 58.3, std 0.2, matching 58.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0095",
+   "status": "supported",
+   "evidence": "60.3 0.2 60.3 0.1 60.3 0.2 60.3 0.2 60.3 0.2",
+   "rationale": "SpQR row, OPT-30B column, C4 is pair 1 of 5 in the merged cell: mean 60.3, std 0.2, matching 60.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0096",
+   "status": "supported",
+   "evidence": "60.3 0.2 60.3 0.1 60.3 0.2 60.3 0.2 60.3 0.2",
+   "rationale": "SpQR row, OPT-30B column, CNN-DM is pair 2 of 5 in the merged cell: mean 60.3, std 0.1, matching 60.3 and 0.1; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0097",
+   "status": "supported",
+   "evidence": "60.3 0.2 60.3 0.1 60.3 0.2 60.3 0.2 60.3 0.2",
+   "rationale": "SpQR row, OPT-30B column, RedPajama is pair 3 of 5 in the merged cell: mean 60.3, std 0.2, matching 60.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0098",
+   "status": "supported",
+   "evidence": "60.3 0.2 60.3 0.1 60.3 0.2 60.3 0.2 60.3 0.2",
+   "rationale": "SpQR row, OPT-30B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 60.3, std 0.2, matching 60.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0099",
+   "status": "supported",
+   "evidence": "60.3 0.2 60.3 0.1 60.3 0.2 60.3 0.2 60.3 0.2",
+   "rationale": "SpQR row, OPT-30B column, Wikipedia is pair 5 of 5 in the merged cell: mean 60.3, std 0.2, matching 60.3 and 0.2; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0100",
+   "status": "supported",
+   "evidence": "r2: - | 5.68",
+   "rationale": "Baseline row (method \"-\") column LLaMA-7B (header r0/r1 position 1) is 5.68, equal to the stated WikiText perplexity 5.68; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0101",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09",
+   "rationale": "Baseline row (method \"-\") column LLaMA-13B (header r0/r1 position 2) is 5.09, equal to the stated WikiText perplexity 5.09; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0102",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10",
+   "rationale": "Baseline row (method \"-\") column LLaMA-33B (header r0/r1 position 3) is 4.10, equal to the stated WikiText perplexity 4.10; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0103",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10 | 6.90",
+   "rationale": "Baseline row (method \"-\") column Vicuna-7B (header r0/r1 position 4) is 6.90, equal to the stated WikiText perplexity 6.90; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0104",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10 | 6.90 | 6.09",
+   "rationale": "Baseline row (method \"-\") column Vicuna-13B (header r0/r1 position 5) is 6.09, equal to the stated WikiText perplexity 6.09; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0105",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10 | 6.90 | 6.09 | 5.22",
+   "rationale": "Baseline row (method \"-\") column Vicuna-33B (header r0/r1 position 6) is 5.22, equal to the stated WikiText perplexity 5.22; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0106",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10 | 6.90 | 6.09 | 5.22 | 10.86",
+   "rationale": "Baseline row (method \"-\") column OPT-6.7B (header r0/r1 position 7) is 10.86, equal to the stated WikiText perplexity 10.86; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0107",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10 | 6.90 | 6.09 | 5.22 | 10.86 | 10.13",
+   "rationale": "Baseline row (method \"-\") column OPT-13B (header r0/r1 position 8) is 10.13, equal to the stated WikiText perplexity 10.13; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0108",
+   "status": "supported",
+   "evidence": "r2: - | 5.68 | 5.09 | 4.10 | 6.90 | 6.09 | 5.22 | 10.86 | 10.13 | 9.56",
+   "rationale": "Baseline row (method \"-\") column OPT-30B (header r0/r1 position 9) is 9.56, equal to the stated WikiText perplexity 9.56; \"original\" models and the task/eval-harness setup are stated in b0247/b0059."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0109",
+   "status": "supported",
+   "evidence": "5.90 0.02 5.90 0.02 5.91 0.02 5.91 0.02 5.85 0.01",
+   "rationale": "GPTQ row, LLaMA-7B column, C4 is pair 1 of 5 in the merged cell: mean 5.90, std 0.02, matching 5.90 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0110",
+   "status": "supported",
+   "evidence": "5.90 0.02 5.90 0.02 5.91 0.02 5.91 0.02 5.85 0.01",
+   "rationale": "GPTQ row, LLaMA-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 5.90, std 0.02, matching 5.90 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0111",
+   "status": "supported",
+   "evidence": "5.90 0.02 5.90 0.02 5.91 0.02 5.91 0.02 5.85 0.01",
+   "rationale": "GPTQ row, LLaMA-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 5.91, std 0.02, matching 5.91 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0112",
+   "status": "supported",
+   "evidence": "5.90 0.02 5.90 0.02 5.91 0.02 5.91 0.02 5.85 0.01",
+   "rationale": "GPTQ row, LLaMA-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 5.91, std 0.02, matching 5.91 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0113",
+   "status": "supported",
+   "evidence": "5.90 0.02 5.90 0.02 5.91 0.02 5.91 0.02 5.85 0.01",
+   "rationale": "GPTQ row, LLaMA-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 5.85, std 0.01, matching 5.85 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0114",
+   "status": "supported",
+   "evidence": "5.22 0.01 5.34 0.01 5.22 0.01 5.22 0.01 5.21 0.01",
+   "rationale": "GPTQ row, LLaMA-13B column, C4 is pair 1 of 5 in the merged cell: mean 5.22, std 0.01, matching 5.22 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0115",
+   "status": "supported",
+   "evidence": "5.22 0.01 5.34 0.01 5.22 0.01 5.22 0.01 5.21 0.01",
+   "rationale": "GPTQ row, LLaMA-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 5.34, std 0.01, matching 5.34 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0116",
+   "status": "supported",
+   "evidence": "5.22 0.01 5.34 0.01 5.22 0.01 5.22 0.01 5.21 0.01",
+   "rationale": "GPTQ row, LLaMA-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 5.22, std 0.01, matching 5.22 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0117",
+   "status": "supported",
+   "evidence": "5.22 0.01 5.34 0.01 5.22 0.01 5.22 0.01 5.21 0.01",
+   "rationale": "GPTQ row, LLaMA-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 5.22, std 0.01, matching 5.22 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0118",
+   "status": "supported",
+   "evidence": "5.22 0.01 5.34 0.01 5.22 0.01 5.22 0.01 5.21 0.01",
+   "rationale": "GPTQ row, LLaMA-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 5.21, std 0.01, matching 5.21 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0119",
+   "status": "supported",
+   "evidence": "4.27 0.01 4.29 0.01 4.27 0.01 4.27 0.01 4.24 0.01",
+   "rationale": "GPTQ row, LLaMA-33B column, C4 is pair 1 of 5 in the merged cell: mean 4.27, std 0.01, matching 4.27 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0120",
+   "status": "supported",
+   "evidence": "4.27 0.01 4.29 0.01 4.27 0.01 4.27 0.01 4.24 0.01",
+   "rationale": "GPTQ row, LLaMA-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 4.29, std 0.01, matching 4.29 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0121",
+   "status": "supported",
+   "evidence": "4.27 0.01 4.29 0.01 4.27 0.01 4.27 0.01 4.24 0.01",
+   "rationale": "GPTQ row, LLaMA-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 4.27, std 0.01, matching 4.27 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0122",
+   "status": "supported",
+   "evidence": "4.27 0.01 4.29 0.01 4.27 0.01 4.27 0.01 4.24 0.01",
+   "rationale": "GPTQ row, LLaMA-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 4.27, std 0.01, matching 4.27 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0123",
+   "status": "supported",
+   "evidence": "4.27 0.01 4.29 0.01 4.27 0.01 4.27 0.01 4.24 0.01",
+   "rationale": "GPTQ row, LLaMA-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 4.24, std 0.01, matching 4.24 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0124",
+   "status": "supported",
+   "evidence": "7.10 0.02 7.12 0.02 7.10 0.04 7.05 0.03 7.07 0.03",
+   "rationale": "GPTQ row, Vicuna-7B column, C4 is pair 1 of 5 in the merged cell: mean 7.10, std 0.02, matching 7.10 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0125",
+   "status": "supported",
+   "evidence": "7.10 0.02 7.12 0.02 7.10 0.04 7.05 0.03 7.07 0.03",
+   "rationale": "GPTQ row, Vicuna-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 7.12, std 0.02, matching 7.12 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0126",
+   "status": "supported",
+   "evidence": "7.10 0.02 7.12 0.02 7.10 0.04 7.05 0.03 7.07 0.03",
+   "rationale": "GPTQ row, Vicuna-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 7.10, std 0.04, matching 7.10 and 0.04; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0127",
+   "status": "supported",
+   "evidence": "7.10 0.02 7.12 0.02 7.10 0.04 7.05 0.03 7.07 0.03",
+   "rationale": "GPTQ row, Vicuna-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 7.05, std 0.03, matching 7.05 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0128",
+   "status": "supported",
+   "evidence": "7.10 0.02 7.12 0.02 7.10 0.04 7.05 0.03 7.07 0.03",
+   "rationale": "GPTQ row, Vicuna-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 7.07, std 0.03, matching 7.07 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0129",
+   "status": "supported",
+   "evidence": "6.21 0.02 6.37 0.02 6.22 0.02 6.23 0.01 6.19 0.01",
+   "rationale": "GPTQ row, Vicuna-13B column, C4 is pair 1 of 5 in the merged cell: mean 6.21, std 0.02, matching 6.21 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0130",
+   "status": "supported",
+   "evidence": "6.21 0.02 6.37 0.02 6.22 0.02 6.23 0.01 6.19 0.01",
+   "rationale": "GPTQ row, Vicuna-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 6.37, std 0.02, matching 6.37 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0131",
+   "status": "supported",
+   "evidence": "6.21 0.02 6.37 0.02 6.22 0.02 6.23 0.01 6.19 0.01",
+   "rationale": "GPTQ row, Vicuna-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 6.22, std 0.02, matching 6.22 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0132",
+   "status": "supported",
+   "evidence": "6.21 0.02 6.37 0.02 6.22 0.02 6.23 0.01 6.19 0.01",
+   "rationale": "GPTQ row, Vicuna-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 6.23, std 0.01, matching 6.23 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0133",
+   "status": "supported",
+   "evidence": "6.21 0.02 6.37 0.02 6.22 0.02 6.23 0.01 6.19 0.01",
+   "rationale": "GPTQ row, Vicuna-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 6.19, std 0.01, matching 6.19 and 0.01; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0134",
+   "status": "supported",
+   "evidence": "5.42 0.02 5.45 0.03 5.43 0.02 5.43 0.02 5.41 0.02",
+   "rationale": "GPTQ row, Vicuna-33B column, C4 is pair 1 of 5 in the merged cell: mean 5.42, std 0.02, matching 5.42 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0135",
+   "status": "supported",
+   "evidence": "5.42 0.02 5.45 0.03 5.43 0.02 5.43 0.02 5.41 0.02",
+   "rationale": "GPTQ row, Vicuna-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 5.45, std 0.03, matching 5.45 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0136",
+   "status": "supported",
+   "evidence": "5.42 0.02 5.45 0.03 5.43 0.02 5.43 0.02 5.41 0.02",
+   "rationale": "GPTQ row, Vicuna-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 5.43, std 0.02, matching 5.43 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0137",
+   "status": "supported",
+   "evidence": "5.42 0.02 5.45 0.03 5.43 0.02 5.43 0.02 5.41 0.02",
+   "rationale": "GPTQ row, Vicuna-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 5.43, std 0.02, matching 5.43 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0138",
+   "status": "supported",
+   "evidence": "5.42 0.02 5.45 0.03 5.43 0.02 5.43 0.02 5.41 0.02",
+   "rationale": "GPTQ row, Vicuna-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 5.41, std 0.02, matching 5.41 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0139",
+   "status": "supported",
+   "evidence": "10.93 0.08 10.99 0.04 10.99 0.05 10.99 0.06 10.95 0.09",
+   "rationale": "GPTQ row, OPT-6.7B column, C4 is pair 1 of 5 in the merged cell: mean 10.93, std 0.08, matching 10.93 and 0.08; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0140",
+   "status": "supported",
+   "evidence": "10.93 0.08 10.99 0.04 10.99 0.05 10.99 0.06 10.95 0.09",
+   "rationale": "GPTQ row, OPT-6.7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 10.99, std 0.04, matching 10.99 and 0.04; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0141",
+   "status": "supported",
+   "evidence": "10.93 0.08 10.99 0.04 10.99 0.05 10.99 0.06 10.95 0.09",
+   "rationale": "GPTQ row, OPT-6.7B column, RedPajama is pair 3 of 5 in the merged cell: mean 10.99, std 0.05, matching 10.99 and 0.05; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0142",
+   "status": "supported",
+   "evidence": "10.93 0.08 10.99 0.04 10.99 0.05 10.99 0.06 10.95 0.09",
+   "rationale": "GPTQ row, OPT-6.7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 10.99, std 0.06, matching 10.99 and 0.06; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0143",
+   "status": "supported",
+   "evidence": "10.93 0.08 10.99 0.04 10.99 0.05 10.99 0.06 10.95 0.09",
+   "rationale": "GPTQ row, OPT-6.7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 10.95, std 0.09, matching 10.95 and 0.09; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0144",
+   "status": "supported",
+   "evidence": "10.27 0.03 10.27 0.03 10.27 0.03 10.25 0.04 10.26 0.04",
+   "rationale": "GPTQ row, OPT-13B column, C4 is pair 1 of 5 in the merged cell: mean 10.27, std 0.03, matching 10.27 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0145",
+   "status": "supported",
+   "evidence": "10.27 0.03 10.27 0.03 10.27 0.03 10.25 0.04 10.26 0.04",
+   "rationale": "GPTQ row, OPT-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 10.27, std 0.03, matching 10.27 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0146",
+   "status": "supported",
+   "evidence": "10.27 0.03 10.27 0.03 10.27 0.03 10.25 0.04 10.26 0.04",
+   "rationale": "GPTQ row, OPT-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 10.27, std 0.03, matching 10.27 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0147",
+   "status": "supported",
+   "evidence": "10.27 0.03 10.27 0.03 10.27 0.03 10.25 0.04 10.26 0.04",
+   "rationale": "GPTQ row, OPT-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 10.25, std 0.04, matching 10.25 and 0.04; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0148",
+   "status": "supported",
+   "evidence": "10.27 0.03 10.27 0.03 10.27 0.03 10.25 0.04 10.26 0.04",
+   "rationale": "GPTQ row, OPT-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 10.26, std 0.04, matching 10.26 and 0.04; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0149",
+   "status": "supported",
+   "evidence": "9.58 0.05 9.58 0.02 9.55 0.07 9.57 0.03 9.57 0.05",
+   "rationale": "GPTQ row, OPT-30B column, C4 is pair 1 of 5 in the merged cell: mean 9.58, std 0.05, matching 9.58 and 0.05; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0150",
+   "status": "supported",
+   "evidence": "9.58 0.05 9.58 0.02 9.55 0.07 9.57 0.03 9.57 0.05",
+   "rationale": "GPTQ row, OPT-30B column, CNN-DM is pair 2 of 5 in the merged cell: mean 9.58, std 0.02, matching 9.58 and 0.02; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0151",
+   "status": "supported",
+   "evidence": "9.58 0.05 9.58 0.02 9.55 0.07 9.57 0.03 9.57 0.05",
+   "rationale": "GPTQ row, OPT-30B column, RedPajama is pair 3 of 5 in the merged cell: mean 9.55, std 0.07, matching 9.55 and 0.07; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0152",
+   "status": "supported",
+   "evidence": "9.58 0.05 9.58 0.02 9.55 0.07 9.57 0.03 9.57 0.05",
+   "rationale": "GPTQ row, OPT-30B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 9.57, std 0.03, matching 9.57 and 0.03; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0153",
+   "status": "supported",
+   "evidence": "9.58 0.05 9.58 0.02 9.55 0.07 9.57 0.03 9.57 0.05",
+   "rationale": "GPTQ row, OPT-30B column, Wikipedia is pair 5 of 5 in the merged cell: mean 9.57, std 0.05, matching 9.57 and 0.05; 4-bit, group size 128 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0154",
+   "status": "supported",
+   "evidence": "5.74 0.01 5.74 0.01 5.73 0.00 5.74 0.01 5.73 0.01",
+   "rationale": "SpQR row, LLaMA-7B column, C4 is pair 1 of 5 in the merged cell: mean 5.74, std 0.01, matching 5.74 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0155",
+   "status": "supported",
+   "evidence": "5.74 0.01 5.74 0.01 5.73 0.00 5.74 0.01 5.73 0.01",
+   "rationale": "SpQR row, LLaMA-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 5.74, std 0.01, matching 5.74 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0156",
+   "status": "supported",
+   "evidence": "5.74 0.01 5.74 0.01 5.73 0.00 5.74 0.01 5.73 0.01",
+   "rationale": "SpQR row, LLaMA-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 5.73, std 0.00, matching 5.73 and 0.00; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0157",
+   "status": "supported",
+   "evidence": "5.74 0.01 5.74 0.01 5.73 0.00 5.74 0.01 5.73 0.01",
+   "rationale": "SpQR row, LLaMA-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 5.74, std 0.01, matching 5.74 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0158",
+   "status": "supported",
+   "evidence": "5.74 0.01 5.74 0.01 5.73 0.00 5.74 0.01 5.73 0.01",
+   "rationale": "SpQR row, LLaMA-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 5.73, std 0.01, matching 5.73 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0159",
+   "status": "supported",
+   "evidence": "5.13 0.01 5.14 0.01 5.13 0.01 5.13 0.01 5.13 0.01",
+   "rationale": "SpQR row, LLaMA-13B column, C4 is pair 1 of 5 in the merged cell: mean 5.13, std 0.01, matching 5.13 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0160",
+   "status": "supported",
+   "evidence": "5.13 0.01 5.14 0.01 5.13 0.01 5.13 0.01 5.13 0.01",
+   "rationale": "SpQR row, LLaMA-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 5.14, std 0.01, matching 5.14 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0161",
+   "status": "supported",
+   "evidence": "5.13 0.01 5.14 0.01 5.13 0.01 5.13 0.01 5.13 0.01",
+   "rationale": "SpQR row, LLaMA-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 5.13, std 0.01, matching 5.13 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0162",
+   "status": "supported",
+   "evidence": "5.13 0.01 5.14 0.01 5.13 0.01 5.13 0.01 5.13 0.01",
+   "rationale": "SpQR row, LLaMA-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 5.13, std 0.01, matching 5.13 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0163",
+   "status": "supported",
+   "evidence": "5.13 0.01 5.14 0.01 5.13 0.01 5.13 0.01 5.13 0.01",
+   "rationale": "SpQR row, LLaMA-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 5.13, std 0.01, matching 5.13 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0164",
+   "status": "supported",
+   "evidence": "4.15 0.01 4.15 0.00 4.15 0.00 4.15 0.00 4.14 0.00",
+   "rationale": "SpQR row, LLaMA-33B column, C4 is pair 1 of 5 in the merged cell: mean 4.15, std 0.01, matching 4.15 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0165",
+   "status": "supported",
+   "evidence": "4.15 0.01 4.15 0.00 4.15 0.00 4.15 0.00 4.14 0.00",
+   "rationale": "SpQR row, LLaMA-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 4.15, std 0.00, matching 4.15 and 0.00; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0166",
+   "status": "supported",
+   "evidence": "4.15 0.01 4.15 0.00 4.15 0.00 4.15 0.00 4.14 0.00",
+   "rationale": "SpQR row, LLaMA-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 4.15, std 0.00, matching 4.15 and 0.00; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0167",
+   "status": "supported",
+   "evidence": "4.15 0.01 4.15 0.00 4.15 0.00 4.15 0.00 4.14 0.00",
+   "rationale": "SpQR row, LLaMA-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 4.15, std 0.00, matching 4.15 and 0.00; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0168",
+   "status": "supported",
+   "evidence": "4.15 0.01 4.15 0.00 4.15 0.00 4.15 0.00 4.14 0.00",
+   "rationale": "SpQR row, LLaMA-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 4.14, std 0.00, matching 4.14 and 0.00; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0169",
+   "status": "supported",
+   "evidence": "6.95 0.01 6.93 0.02 6.93 0.02 6.94 0.02 6.93 0.02",
+   "rationale": "SpQR row, Vicuna-7B column, C4 is pair 1 of 5 in the merged cell: mean 6.95, std 0.01, matching 6.95 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0170",
+   "status": "supported",
+   "evidence": "6.95 0.01 6.93 0.02 6.93 0.02 6.94 0.02 6.93 0.02",
+   "rationale": "SpQR row, Vicuna-7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 6.93, std 0.02, matching 6.93 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0171",
+   "status": "supported",
+   "evidence": "6.95 0.01 6.93 0.02 6.93 0.02 6.94 0.02 6.93 0.02",
+   "rationale": "SpQR row, Vicuna-7B column, RedPajama is pair 3 of 5 in the merged cell: mean 6.93, std 0.02, matching 6.93 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0172",
+   "status": "supported",
+   "evidence": "6.95 0.01 6.93 0.02 6.93 0.02 6.94 0.02 6.93 0.02",
+   "rationale": "SpQR row, Vicuna-7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 6.94, std 0.02, matching 6.94 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0173",
+   "status": "supported",
+   "evidence": "6.95 0.01 6.93 0.02 6.93 0.02 6.94 0.02 6.93 0.02",
+   "rationale": "SpQR row, Vicuna-7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 6.93, std 0.02, matching 6.93 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0174",
+   "status": "supported",
+   "evidence": "6.12 0.01 6.12 0.01 6.12 0.01 6.11 0.01 6.11 0.01",
+   "rationale": "SpQR row, Vicuna-13B column, C4 is pair 1 of 5 in the merged cell: mean 6.12, std 0.01, matching 6.12 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0175",
+   "status": "supported",
+   "evidence": "6.12 0.01 6.12 0.01 6.12 0.01 6.11 0.01 6.11 0.01",
+   "rationale": "SpQR row, Vicuna-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 6.12, std 0.01, matching 6.12 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0176",
+   "status": "supported",
+   "evidence": "6.12 0.01 6.12 0.01 6.12 0.01 6.11 0.01 6.11 0.01",
+   "rationale": "SpQR row, Vicuna-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 6.12, std 0.01, matching 6.12 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0177",
+   "status": "supported",
+   "evidence": "6.12 0.01 6.12 0.01 6.12 0.01 6.11 0.01 6.11 0.01",
+   "rationale": "SpQR row, Vicuna-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 6.11, std 0.01, matching 6.11 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0178",
+   "status": "supported",
+   "evidence": "6.12 0.01 6.12 0.01 6.12 0.01 6.11 0.01 6.11 0.01",
+   "rationale": "SpQR row, Vicuna-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 6.11, std 0.01, matching 6.11 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0179",
+   "status": "supported",
+   "evidence": "5.28 0.01 5.29 0.01 5.28 0.01 5.29 0.01 5.28 0.01",
+   "rationale": "SpQR row, Vicuna-33B column, C4 is pair 1 of 5 in the merged cell: mean 5.28, std 0.01, matching 5.28 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0180",
+   "status": "supported",
+   "evidence": "5.28 0.01 5.29 0.01 5.28 0.01 5.29 0.01 5.28 0.01",
+   "rationale": "SpQR row, Vicuna-33B column, CNN-DM is pair 2 of 5 in the merged cell: mean 5.29, std 0.01, matching 5.29 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0181",
+   "status": "supported",
+   "evidence": "5.28 0.01 5.29 0.01 5.28 0.01 5.29 0.01 5.28 0.01",
+   "rationale": "SpQR row, Vicuna-33B column, RedPajama is pair 3 of 5 in the merged cell: mean 5.28, std 0.01, matching 5.28 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0182",
+   "status": "supported",
+   "evidence": "5.28 0.01 5.29 0.01 5.28 0.01 5.29 0.01 5.28 0.01",
+   "rationale": "SpQR row, Vicuna-33B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 5.29, std 0.01, matching 5.29 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0183",
+   "status": "supported",
+   "evidence": "5.28 0.01 5.29 0.01 5.28 0.01 5.29 0.01 5.28 0.01",
+   "rationale": "SpQR row, Vicuna-33B column, Wikipedia is pair 5 of 5 in the merged cell: mean 5.28, std 0.01, matching 5.28 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0184",
+   "status": "supported",
+   "evidence": "10.88 0.03 10.83 0.09 10.90 0.02 10.90 0.02 10.89 0.02",
+   "rationale": "SpQR row, OPT-6.7B column, C4 is pair 1 of 5 in the merged cell: mean 10.88, std 0.03, matching 10.88 and 0.03; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0185",
+   "status": "supported",
+   "evidence": "10.88 0.03 10.83 0.09 10.90 0.02 10.90 0.02 10.89 0.02",
+   "rationale": "SpQR row, OPT-6.7B column, CNN-DM is pair 2 of 5 in the merged cell: mean 10.83, std 0.09, matching 10.83 and 0.09; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0186",
+   "status": "supported",
+   "evidence": "10.88 0.03 10.83 0.09 10.90 0.02 10.90 0.02 10.89 0.02",
+   "rationale": "SpQR row, OPT-6.7B column, RedPajama is pair 3 of 5 in the merged cell: mean 10.90, std 0.02, matching 10.90 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0187",
+   "status": "supported",
+   "evidence": "10.88 0.03 10.83 0.09 10.90 0.02 10.90 0.02 10.89 0.02",
+   "rationale": "SpQR row, OPT-6.7B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 10.90, std 0.02, matching 10.90 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0188",
+   "status": "supported",
+   "evidence": "10.88 0.03 10.83 0.09 10.90 0.02 10.90 0.02 10.89 0.02",
+   "rationale": "SpQR row, OPT-6.7B column, Wikipedia is pair 5 of 5 in the merged cell: mean 10.89, std 0.02, matching 10.89 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0189",
+   "status": "supported",
+   "evidence": "10.16 0.02 10.24 0.02 10.16 0.02 10.14 0.02 10.18 0.01",
+   "rationale": "SpQR row, OPT-13B column, C4 is pair 1 of 5 in the merged cell: mean 10.16, std 0.02, matching 10.16 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0190",
+   "status": "supported",
+   "evidence": "10.16 0.02 10.24 0.02 10.16 0.02 10.14 0.02 10.18 0.01",
+   "rationale": "SpQR row, OPT-13B column, CNN-DM is pair 2 of 5 in the merged cell: mean 10.24, std 0.02, matching 10.24 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0191",
+   "status": "supported",
+   "evidence": "10.16 0.02 10.24 0.02 10.16 0.02 10.14 0.02 10.18 0.01",
+   "rationale": "SpQR row, OPT-13B column, RedPajama is pair 3 of 5 in the merged cell: mean 10.16, std 0.02, matching 10.16 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0192",
+   "status": "supported",
+   "evidence": "10.16 0.02 10.24 0.02 10.16 0.02 10.14 0.02 10.18 0.01",
+   "rationale": "SpQR row, OPT-13B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 10.14, std 0.02, matching 10.14 and 0.02; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0193",
+   "status": "supported",
+   "evidence": "10.16 0.02 10.24 0.02 10.16 0.02 10.14 0.02 10.18 0.01",
+   "rationale": "SpQR row, OPT-13B column, Wikipedia is pair 5 of 5 in the merged cell: mean 10.18, std 0.01, matching 10.18 and 0.01; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0194",
+   "status": "supported",
+   "evidence": "9.46 0.05 9.46 0.04 9.45 0.04 9.47 0.03 9.46 0.05",
+   "rationale": "SpQR row, OPT-30B column, C4 is pair 1 of 5 in the merged cell: mean 9.46, std 0.05, matching 9.46 and 0.05; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0195",
+   "status": "supported",
+   "evidence": "9.46 0.05 9.46 0.04 9.45 0.04 9.47 0.03 9.46 0.05",
+   "rationale": "SpQR row, OPT-30B column, CNN-DM is pair 2 of 5 in the merged cell: mean 9.46, std 0.04, matching 9.46 and 0.04; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0196",
+   "status": "supported",
+   "evidence": "9.46 0.05 9.46 0.04 9.45 0.04 9.47 0.03 9.46 0.05",
+   "rationale": "SpQR row, OPT-30B column, RedPajama is pair 3 of 5 in the merged cell: mean 9.45, std 0.04, matching 9.45 and 0.04; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0197",
+   "status": "supported",
+   "evidence": "9.46 0.05 9.46 0.04 9.45 0.04 9.47 0.03 9.46 0.05",
+   "rationale": "SpQR row, OPT-30B column, RefinedWeb is pair 4 of 5 in the merged cell: mean 9.47, std 0.03, matching 9.47 and 0.03; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0198",
+   "status": "supported",
+   "evidence": "9.46 0.05 9.46 0.04 9.45 0.04 9.47 0.03 9.46 0.05",
+   "rationale": "SpQR row, OPT-30B column, Wikipedia is pair 5 of 5 in the merged cell: mean 9.46, std 0.05, matching 9.46 and 0.05; 4-bit, group size 16 (b0404), 128x2048 (b0061) and ten sets (caption) are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0199",
+   "status": "supported",
+   "evidence": "Surprisingly, we find substantial variations in downstream task performance, contrasting existing work that suggests a greater level of robustness to the calibration data.",
+   "rationale": "Abstract states substantial downstream variations contrasting prior robustness claims; the four methods are named in b0040/b0041."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0200",
+   "status": "supported",
+   "evidence": "Our results suggest that calibration data can substantially influence the performance of compressed LLMs.",
+   "rationale": "Conclusion keeps the hedge \"suggest ... can\"; the three model families and four methods are given in b0056/b0040/b0041."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0201",
+   "status": "supported",
+   "evidence": "we observe that the accuracy with SparseGPT ranges from 52.7% to 61.7% for RTE, and from 66.4% to 73.0% for BoolQ.",
+   "rationale": "Both ranges, LLaMA-7B, SparseGPT and the ten C4 sets match; 2:4 sparsity and 128 examples are in b0043/b0061."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0202",
+   "status": "supported",
+   "evidence": "Across several tasks, we observe a substantial level of dispersion.",
+   "rationale": "Figure 2 text covers ten C4-sampled sets for LLaMA models; the four methods appear as panel labels (b0236-b0239)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0203",
+   "status": "partial",
+   "evidence": "For example, BoolQ and RTE present the highest levels of dispersion, with ranges up to 6.6% and 9.4%, respectively.",
+   "rationale": "Numbers and tasks match, but the statement restricts this to LLaMA models while the sentence does not say which model families the 6.6/9.4% maxima come from."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0204",
+   "status": "supported",
+   "evidence": "r8: RTE (Dagan et al., 2006) | 277",
+   "rationale": "Table 4 gives RTE 277 examples (smallest of the ten tasks) and the text hedges \"may offer a less stable estimate\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0205",
+   "status": "supported",
+   "evidence": "For SparseGPT, we observe that RefinedWeb reaches the highest level of accuracy for eight of the nine models.",
+   "rationale": "Text states eight of nine for both RefinedWeb-highest and Wikipedia-lowest; Table 1 SparseGPT row is consistent (Vicuna-7B lowest is CNN-DM 52.7)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0206",
+   "status": "supported",
+   "evidence": "Vicuna-7B demonstrates the greatest range between highest and lowest performing source dataset, with a mean zero-shot accuracy of 52.7% for CNN-DM versus 56.3% for RefinedWeb.",
+   "rationale": "Text gives 52.7 (CNN-DM) and 56.3 (RefinedWeb) for Vicuna-7B SparseGPT, also matching Table 1; 2:4 is in b0043."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0207",
+   "status": "supported",
+   "evidence": "LLaMA-7B pruned with Wanda achieves the highest mean zero-shot accuracy (52.7%) with RedPajama, yet the lowest (52.2%) with RefinedWeb (Table 1).",
+   "rationale": "Wanda LLaMA-7B row in Table 1 is 52.4/52.4/52.7/52.2/52.4, so RedPajama 52.7 highest and RefinedWeb 52.2 lowest."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0208",
+   "status": "supported",
+   "evidence": "This is especially relevant to quantization, where the difference is typically lowest. For example, this is usually around 0.2% for SpQR, across all model families and sizes.",
+   "rationale": "Statement keeps \"typically\" and \"usually around 0.2%\"; 4-bit comes from b0040 and the unclear-outperformance conclusion from the preceding sentences."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0209",
+   "status": "supported",
+   "evidence": "OPT-6.7B has a range of 1.6% for GPTQ, 0.9% for SpQR, 2.4% for SparseGPT, and 2.4% for Wanda.",
+   "rationale": "1.6% is the GPTQ OPT-6.7B range; fifty sets = ten per five sources (b0063, b0049) and 4-bit in b0040."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0210",
+   "status": "supported",
+   "evidence": "OPT-6.7B has a range of 1.6% for GPTQ, 0.9% for SpQR, 2.4% for SparseGPT, and 2.4% for Wanda.",
+   "rationale": "0.9% is the second figure in the sentence, assigned to SpQR; fifty sets per b0063 and 4-bit per b0040."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0211",
+   "status": "supported",
+   "evidence": "We observe a non-negligible performance range across a variety of models and compression methods.",
+   "rationale": "Block states non-negligible range over fifty sets for various models and methods (Figure 4 caption b0329 covers all calibration sets)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0212",
+   "status": "supported",
+   "evidence": "In the case of quantization, we note that GPTQ displays a higher range (0.9-1.6%) than SpQR (0.6-1.0%).",
+   "rationale": "Ranges 0.9-1.6 for GPTQ and 0.6-1.0 for SpQR match; fifty-set scope from b0244 and 4-bit from b0040."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0213",
+   "status": "supported",
+   "evidence": "Again, we observe that the OPT family has a higher range for GPTQ (1.1-1.6%) than the LLaMA and Vicuna families (0.9-1.3%).",
+   "rationale": "OPT 1.1-1.6 vs LLaMA/Vicuna 0.9-1.3 for GPTQ matches exactly; 4-bit from b0040."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0214",
+   "status": "supported",
+   "evidence": "For pruning, SparseGPT exhibits a greater range (2.4-4.8%) across models than Wanda (0.6-2.9%).",
+   "rationale": "Both ranges match and 2:4 sparsity is stated in b0043."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0215",
+   "status": "supported",
+   "evidence": "Interestingly, we also observe that Wanda exhibits a noticeably higher range for the OPT family (0.7-0.9%) compared to the LLaMA and Vicuna families (0.2-0.3%).",
+   "rationale": "OPT 0.7-0.9 vs LLaMA/Vicuna 0.2-0.3 for Wanda matches; 2:4 from b0043."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0216",
+   "status": "supported",
+   "evidence": "we observe that the quantization methods generally exhibit lower levels of dispersion than the pruning methods.",
+   "rationale": "Keeps \"generally\" and covers both per-task (Figures 2,5,6) and overall (Figure 4); method settings in b0040/b0043."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0217",
+   "status": "supported",
+   "evidence": "Notably, the practically lossless compression offered by SpQR appears to leave little room for sensitivity to the calibration data.",
+   "rationale": "Keeps the hedge \"appears to\"; 4-bit SpQR in b0040."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0218",
+   "status": "supported",
+   "evidence": "This suggests that while the exact distribution of calibration data may impact model performance, the compression method itself may be a more influential factor.",
+   "rationale": "Both \"may\" hedges are preserved in the statement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0219",
+   "status": "supported",
+   "evidence": "In particular, SparseGPT consistently demonstrates the highest levels of dispersion (Figure 4).",
+   "rationale": "Text says SparseGPT consistently has the highest dispersion among the methods; 2:4 sparsity from b0043."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0220",
+   "status": "supported",
+   "evidence": "We speculate that this is partly due to the destructive nature of pruning, in comparison to quantization.",
+   "rationale": "Statement keeps the speculative \"partly\" framing and the pruning-vs-quantization higher sensitivity is stated just before."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0221",
+   "status": "supported",
+   "evidence": "Table 1 shows that the quantized models offer comparable performance to the original models, whereas there is a substantial performance degradation for the pruned models.",
+   "rationale": "Direct match; Table 1 (mean zero-shot accuracy, caption b0242) shows GPTQ/SpQR near baselines and SparseGPT/Wanda far below."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0222",
+   "status": "supported",
+   "evidence": "GPTQ improves from 6.13",
+   "rationale": "Text gives GPTQ 6.13 with a single C4 example for LLaMA-7B (Figure 3 caption: std across ten C4 sets); 4-bit from b0040."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0223",
+   "status": "supported",
+   "evidence": "with a single example to 5.90",
+   "rationale": "Text gives GPTQ 5.90 with 128 examples (LLaMA-7B, C4) and the std in the text is 0.03 (Table 2 lists 0.02 for the same config)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0224",
+   "status": "supported",
+   "evidence": "SpQR remains almost constant at 5.74",
+   "rationale": "SpQR \"remains almost constant at 5.74\" with std 0.01, matching the hedged \"almost constant\"/\"about 5.74\" wording."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0225",
+   "status": "supported",
+   "evidence": "SparseGPT gradually improves from 55.26",
+   "rationale": "SparseGPT 55.26 to 11.12 and Wanda 12.50 to 11.56 for LLaMA-7B on C4 perplexity; 2:4 in b0043."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0226",
+   "status": "supported",
+   "evidence": "Additional calibration examples offer diminishing gains in language modeling performance.",
+   "rationale": "Heading plus closing sentence (only a small number needed) back the claim for the LLaMA-7B/C4 perplexity runs shown in Figure 3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0227",
+   "status": "supported",
+   "evidence": "Remarkably, GPTQ, SpQR, and Wanda demonstrate a consistent mean zero-shot accuracy with only a few examples.",
+   "rationale": "GPTQ, SpQR and Wanda consistent with few examples and plateauing for each method; LLaMA-7B/C4 per b0249."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0228",
+   "status": "supported",
+   "evidence": "However, SparseGPT performance continues to improve beyond 128 examples, with quadruple the number of examples offering a 0.4% increase in mean zero-shot accuracy.",
+   "rationale": "Quadruple of 128 is 512, correctly derived; 0.4% increase and the SparseGPT-expanded-set conclusion match."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0229",
+   "status": "supported",
+   "evidence": "the same models achieve 66.7",
+   "rationale": "SparseGPT Vicuna-7B CNN-DM perplexity 12.72 (also Table 2) and BoolQ 66.7 with range 57.0-71.6 are stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0230",
+   "status": "supported",
+   "evidence": "it can be challenging to interpret these results in the context of downstream task performance.",
+   "rationale": "Statement keeps the hedge \"can be challenging\" about perplexity-based robustness assessment."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0231",
+   "status": "supported",
+   "evidence": "we observe that the mean zero-shot accuracy achieved by SparseGPT is 2.2-2.6% higher across the OPT family, compared to 0.3-2.0% and 0.9-2.6% for LLaMA and Vicuna, respectively (Table 1).",
+   "rationale": "Ranges match the text and C4 is the cited source; Table 1 gives LLaMA 0.3-2.0 and Vicuna 0.9-2.6, while OPT computes to 2.2-2.7 (text says 2.6)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0232",
+   "status": "supported",
+   "evidence": "As calibration data can ultimately affect model performance, this serves to improve reproducibility by removing a source of randomness.",
+   "rationale": "Recommendation to release calibration data is stated with this exact reasoning."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0233",
+   "status": "supported",
+   "evidence": "This is not robust since using a seed for random sampling does not guarantee consistency across software or platform versions.",
+   "rationale": "Footnote 5 says code-only release with seeded sampling is not robust for this reason."
+  }
+ ]
+}

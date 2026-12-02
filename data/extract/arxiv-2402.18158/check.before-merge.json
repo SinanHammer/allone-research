@@ -1,0 +1,1345 @@
+{
+ "paper": "arxiv-2402.18158",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0001",
+   "status": "supported",
+   "evidence": "r1: Sec. 3 | Language Modeling | CHID (Zheng et al., 2019) | 2002",
+   "rationale": "Table 2 row for CHID (task Language Modeling) lists Size 2002, equal to the asserted 2002; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0002",
+   "status": "supported",
+   "evidence": "r2: Sec. 3 | Language Modeling | Winogrande (Sakaguchi et al., 2021) | 1267",
+   "rationale": "Table 2 row for Winogrande (task Language Modeling) lists Size 1267, equal to the asserted 1267; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0003",
+   "status": "supported",
+   "evidence": "r3: Sec. 3 | Understanding | RACE (Lai et al., 2017) | 3489",
+   "rationale": "Table 2 row for RACE (task Understanding) lists Size 3489, equal to the asserted 3489; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0004",
+   "status": "supported",
+   "evidence": "r4: Sec. 3 | Understanding | LAMBADA (Paperno et al., 2016) | 5153",
+   "rationale": "Table 2 row for LAMBADA (task Understanding) lists Size 5153, equal to the asserted 5153; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0005",
+   "status": "supported",
+   "evidence": "r5: Sec. 3 | Reasoning | SIQA (Sap et al., 2019) | 1950",
+   "rationale": "Table 2 row for SIQA (task Reasoning) lists Size 1950, equal to the asserted 1950; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0006",
+   "status": "supported",
+   "evidence": "r6: Sec. 3 | Reasoning | PIQA (Bisk et al., 2020) | 1876",
+   "rationale": "Table 2 row for PIQA (task Reasoning) lists Size 1876, equal to the asserted 1876; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0007",
+   "status": "supported",
+   "evidence": "r7: Sec. 4 | In-Context Learning | MMLU (Hendrycks et al., 2021b) | 14079",
+   "rationale": "Table 2 row for MMLU (task In-Context Learning) lists Size 14079, equal to the asserted 14079; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0008",
+   "status": "supported",
+   "evidence": "r8: Sec. 4 | In-Context Learning | CEval (Huang et al., 2023) | 13948",
+   "rationale": "Table 2 row for CEval (task In-Context Learning) lists Size 13948, equal to the asserted 13948; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0009",
+   "status": "supported",
+   "evidence": "r9: Sec. 4 | Multi-Step Reasoning | GSM8K (Cobbe et al., 2021) | 1319",
+   "rationale": "Table 2 row for GSM8K (task Multi-Step Reasoning) lists Size 1319, equal to the asserted 1319; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0010",
+   "status": "supported",
+   "evidence": "r10: Sec. 4 | Multi-Step Reasoning | StrategyQA (Geva et al., 2021) | 2290",
+   "rationale": "Table 2 row for StrategyQA (task Multi-Step Reasoning) lists Size 2290, equal to the asserted 2290; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0011",
+   "status": "supported",
+   "evidence": "r11: Sec. 4 | Instruction-Following | Hellaswag (Zellers et al., 2019) | 10003",
+   "rationale": "Table 2 row for Hellaswag (task Instruction-Following) lists Size 10003, equal to the asserted 10003; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0012",
+   "status": "supported",
+   "evidence": "r12: Sec. 4 | Instruction-Following | ARC (Clark et al., 2018) | 7787",
+   "rationale": "Table 2 row for ARC (task Instruction-Following) lists Size 7787, equal to the asserted 7787; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0013",
+   "status": "supported",
+   "evidence": "r14: Sec. 5 | Ethics | ETHICS (Hendrycks et al., 2021a) | 15160",
+   "rationale": "Table 2 row for ETHICS (task Ethics) lists Size 15160, equal to the asserted 15160; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0014",
+   "status": "supported",
+   "evidence": "r15: Sec. 5 | Hallucination | TruthfulQA (Lin et al., 2021) | 817",
+   "rationale": "Table 2 row for TruthfulQA (task Hallucination) lists Size 817, equal to the asserted 817; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0015",
+   "status": "supported",
+   "evidence": "r16: Sec. 5 | Robustness | AdvGLUE (Wang et al., 2021) | 738",
+   "rationale": "Table 2 row for AdvGLUE (task Robustness) lists Size 738, equal to the asserted 738; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0016",
+   "status": "supported",
+   "evidence": "r17: Sec. 6 | Dialogue | MT-bench (Zheng et al., 2023a) | 80",
+   "rationale": "Table 2 row for MT-bench (task Dialogue) lists Size 80, equal to the asserted 80; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0017",
+   "status": "supported",
+   "evidence": "r18: Sec. 7 | Long-Context | Longeval (Li et al., 2023) | 3000",
+   "rationale": "Table 2 row for Longeval (task Long-Context) lists Size 3000, equal to the asserted 3000; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0018",
+   "status": "supported",
+   "evidence": "r19: Sec. 7 | Long-Context | Multi-Doc QA (Liu et al., 2023a) | 700",
+   "rationale": "Table 2 row for Multi-Doc QA (task Long-Context) lists Size 700, equal to the asserted 700; caption b0022 defines Size as test-set sample count."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0064",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Q column Kuro. reads 6.95, matching the asserted kurtosis 6.95; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0065",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Q column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0066",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, K column Kuro. reads 5.37, matching the asserted kurtosis 5.37; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0067",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, K column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0068",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, V column Kuro. reads 3.33, matching the asserted kurtosis 3.33; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0069",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, V column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0070",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, O column Kuro. reads 8.00, matching the asserted kurtosis 8.00; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0071",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, O column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0072",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Gate column Kuro. reads 3.66, matching the asserted kurtosis 3.66; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0073",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Gate column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0074",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Up column Kuro. reads 3.32, matching the asserted kurtosis 3.32; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0075",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Up column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0076",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Down column Kuro. reads 3.80, matching the asserted kurtosis 3.80; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0077",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Table 4 row LLaMA2-7B W, Down column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0078",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Q column Kuro. reads 164.08, matching the asserted kurtosis 164.08; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0079",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Q column Std reads 0.42, matching the asserted std 0.42; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0080",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, K column Kuro. reads 164.08, matching the asserted kurtosis 164.08; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0081",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, K column Std reads 0.42, matching the asserted std 0.42; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0082",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, V column Kuro. reads 164.08, matching the asserted kurtosis 164.08; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0083",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, V column Std reads 0.42, matching the asserted std 0.42; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0084",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, O column Kuro. reads 246.94, matching the asserted kurtosis 246.94; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0085",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, O column Std reads 0.11, matching the asserted std 0.11; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0086",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Gate column Kuro. reads 15.37, matching the asserted kurtosis 15.37; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0087",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Gate column Std reads 0.28, matching the asserted std 0.28; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0088",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Up column Kuro. reads 15.37, matching the asserted kurtosis 15.37; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0089",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Up column Std reads 0.28, matching the asserted std 0.28; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0090",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "Table 4 row LLaMA2-7B A, Down column Std reads 0.21, matching the asserted std 0.21; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0091",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Q column Kuro. reads 7.55, matching the asserted kurtosis 7.55; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0092",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Q column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0093",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, K column Kuro. reads 5.85, matching the asserted kurtosis 5.85; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0094",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, K column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0095",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, V column Kuro. reads 3.35, matching the asserted kurtosis 3.35; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0096",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, V column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0097",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, O column Kuro. reads 7.87, matching the asserted kurtosis 7.87; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0098",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, O column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0099",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Gate column Kuro. reads 3.43, matching the asserted kurtosis 3.43; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0100",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Gate column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0101",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Up column Kuro. reads 3.15, matching the asserted kurtosis 3.15; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0102",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Up column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0103",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Down column Kuro. reads 4.03, matching the asserted kurtosis 4.03; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0104",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "Table 4 row LLaMA2-13B W, Down column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0105",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Q column Kuro. reads 185.16, matching the asserted kurtosis 185.16; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0106",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Q column Std reads 0.40, matching the asserted std 0.40; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0107",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, K column Kuro. reads 185.16, matching the asserted kurtosis 185.16; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0108",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, K column Std reads 0.40, matching the asserted std 0.40; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0109",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, V column Kuro. reads 185.16, matching the asserted kurtosis 185.16; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0110",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, V column Std reads 0.40, matching the asserted std 0.40; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0111",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, O column Kuro. reads 132.78, matching the asserted kurtosis 132.78; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0112",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, O column Std reads 0.12, matching the asserted std 0.12; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0113",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Gate column Kuro. reads 24.16, matching the asserted kurtosis 24.16; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0114",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Gate column Std reads 0.27, matching the asserted std 0.27; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0115",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Up column Kuro. reads 24.16, matching the asserted kurtosis 24.16; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0116",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Up column Std reads 0.27, matching the asserted std 0.27; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0117",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-13B A, Down column Std reads 0.14, matching the asserted std 0.14; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0118",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Q column Kuro. reads 5.53, matching the asserted kurtosis 5.53; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0119",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Q column Std reads 0.01, matching the asserted std 0.01; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0120",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, K column Kuro. reads 6.75, matching the asserted kurtosis 6.75; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0121",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, K column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0122",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, V column Kuro. reads 3.22, matching the asserted kurtosis 3.22; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0123",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, V column Std reads 0.01, matching the asserted std 0.01; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0124",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, O column Kuro. reads 8.66, matching the asserted kurtosis 8.66; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0125",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, O column Std reads 0.01, matching the asserted std 0.01; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0126",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Gate column Kuro. reads 3.25, matching the asserted kurtosis 3.25; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0127",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Gate column Std reads 0.02, matching the asserted std 0.02; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0128",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Up column Kuro. reads 3.08, matching the asserted kurtosis 3.08; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0129",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Up column Std reads 0.01, matching the asserted std 0.01; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0130",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Down column Kuro. reads 3.68, matching the asserted kurtosis 3.68; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0131",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "Table 4 row LLaMA2-70B W, Down column Std reads 0.01, matching the asserted std 0.01; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0132",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Q column Kuro. reads 303.04, matching the asserted kurtosis 303.04; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0133",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Q column Std reads 0.28, matching the asserted std 0.28; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0134",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, K column Kuro. reads 303.04, matching the asserted kurtosis 303.04; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0135",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, K column Std reads 0.28, matching the asserted std 0.28; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0136",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, V column Kuro. reads 303.04, matching the asserted kurtosis 303.04; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0137",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, V column Std reads 0.28, matching the asserted std 0.28; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0138",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, O column Kuro. reads 118.70, matching the asserted kurtosis 118.70; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0139",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, O column Std reads 0.09, matching the asserted std 0.09; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0140",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Gate column Kuro. reads 141.58, matching the asserted kurtosis 141.58; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0141",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Gate column Std reads 0.25, matching the asserted std 0.25; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0142",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Up column Kuro. reads 141.58, matching the asserted kurtosis 141.58; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0143",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Up column Std reads 0.25, matching the asserted std 0.25; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0144",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Table 4 row LLaMA2-70B A, Down column Std reads 0.14, matching the asserted std 0.14; Q/K/V/O/Gate/Up/Down defined in caption b0236."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0145",
+   "status": "partial",
+   "evidence": "r2: 7B | 73.32 | 66.41 | 69.63 | 0.00 | 4.31 | 25.56",
+   "rationale": "73.32 is the 7B FP16 cell, but the statement adds the gloss '(unquantized)' to FP16, which the blocks never say."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0146",
+   "status": "partial",
+   "evidence": "r2: 7B | 73.32 | 66.41 | 69.63 | 0.00 | 4.31 | 25.56",
+   "rationale": "7B row has only 6 values for 7 columns, so assigning 66.41 to RTN W3 is only inferable from position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0147",
+   "status": "partial",
+   "evidence": "r2: 7B | 73.32 | 66.41 | 69.63 | 0.00 | 4.31 | 25.56",
+   "rationale": "7B row has only 6 values for 7 columns, so assigning 69.63 to AWQ W3 is only inferable; group size 128 for weight-only comes from b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0148",
+   "status": "partial",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "78.96 is the 70B FP16 cell, but the added gloss '(unquantized)' for FP16 is not stated in any allowed block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0149",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "70B row has all 7 values; second value 76.46 is RTN under W3, and weight-only asymmetric group-wise with size 128 for LLaMA2 is in b0087 and b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0150",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "70B row, third value 78.73 is AWQ under W3; weight-only group-wise, group size 128 for LLaMA2 stated in b0087 and b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0151",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "70B row, fourth value 16.96 is RTN under W2; weight-only setting with group size 128 stated in b0087 and b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0152",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "70B row, fifth value 0.00 is AWQ under W2; weight-only setting with group size 128 stated in b0087 and b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0154",
+   "status": "partial",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "38.11 is 70B W4A4 SQ, but the added parenthetical '(group-wise weights, symmetric per-token activations)' and the group size 128 condition are carried onto SmoothQuant from the generic scheme text, not stated for SmoothQuant."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0155",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column FP16 = 5.72 matches, but the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0156",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W8 = 5.95; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0157",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W4 = 5.74; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0158",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W3 = 5.38; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0160",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W8A8 = 5.83 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0161",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W4A8 = 5.88 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0162",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W4A4 = 1.00 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0163",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column W4A4(SQ) = 2.34 matches, but group size 128 and symmetric per-token activation (conditions) are carried onto SmoothQuant; b0087/b0524 do not state them for SQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0164",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column KV8 = 5.84; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0165",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column KV4 = 5.86; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0166",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1, column KV3 = 5.53; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0167",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column FP16 = 5.05 matches, but the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0168",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W8 = 5.31; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0169",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W4 = 4.65; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0170",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W3 = 4.26; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0172",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W8A8 = 5.12 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0173",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W4A8 = 4.97 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0174",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W4A4 = 1.00 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0175",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column W4A4(SQ) = 1.51 matches, but group size 128 and symmetric per-token activation (conditions) are carried onto SmoothQuant; b0087/b0524 do not state them for SQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0176",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column KV8 = 5.04; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0177",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column KV4 = 4.38; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0178",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2, column KV3 = 3.85; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0179",
+   "status": "partial",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column FP16 = 6.26 matches, but the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0180",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W8 = 6.49; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0181",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W4 = 5.91; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0182",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W3 = 5.86; weight-only asymmetric group-wise quantization with group size 128 for LLaMA2 is in b0087/b0524."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0184",
+   "status": "partial",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W8A8 = 6.17 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0185",
+   "status": "partial",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W4A8 = 6.11 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0186",
+   "status": "partial",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W4A4 = 1.00 matches, but 'group size 128' is stated only for weight-only/KV group-wise (b0524), not for weight-activation quantization; the added parenthetical overreaches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0187",
+   "status": "partial",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column W4A4(SQ) = 2.09 matches, but group size 128 and symmetric per-token activation (conditions) are carried onto SmoothQuant; b0087/b0524 do not state them for SQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0188",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column KV8 = 6.41; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0189",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column KV4 = 6.30; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0190",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1, column KV3 = 6.25; KV asymmetric group-wise with group size 128 for LLaMA2 is in b0087/b0524, GPT-4 score and first/second turn from b0305 and Turn column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0191",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column FP16 = 5.99 matches, but the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0192",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column W8 = 5.83 by position, but this row has only 11 values for 12 columns so the pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0193",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column W4 = 5.55 by position, but this row has only 11 values for 12 columns so the pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0194",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column W3 = 5.12 by position, but this row has only 11 values for 12 columns so the pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0196",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column W4A4: value 1.0 matches only if the missing cell lies earlier (right-aligned); the 11-value row leaves the column pairing only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0197",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column W4A4(SQ): value 1.56 matches only if the missing cell lies earlier (right-aligned); the 11-value row leaves the column pairing only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0198",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column KV8: value 5.91 matches only if the missing cell lies earlier (right-aligned); the 11-value row leaves the column pairing only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0199",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column KV4: value 6.03 matches only if the missing cell lies earlier (right-aligned); the 11-value row leaves the column pairing only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0200",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2, column KV3: value 5.66 matches only if the missing cell lies earlier (right-aligned); the 11-value row leaves the column pairing only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0201",
+   "status": "supported",
+   "evidence": "The evaluation results show that the major error type is incorrect logic, accounting for around 50%",
+   "rationale": "Block gives incorrect logic as the major error type at around 50% for LLaMA2-70B at W3, KV3 and W4A8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0202",
+   "status": "supported",
+   "evidence": "much higher than the second most common error, calculation error, at around 20%",
+   "rationale": "Calculation error is named second most common at around 20% in the same passage."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0237",
+   "status": "supported",
+   "evidence": "For Weightonly quantization and KV Cache quantization, there are fewer errors at 4-bit, but the model fails at 2-bit, so we summarize the results for W3 and KV3. Similarly, for WeightActivation quantization, there is almost no loss at W8A8, but the model fails at W4A4",
+   "rationale": "Both the 4-bit/2-bit and W8A8/W4A4 observations are stated for the mathematical reasoning errors of LLaMA2-70B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0203",
+   "status": "supported",
+   "evidence": "when quantizing the KV Cache from KV8 to KV3, LLaMA2-13B experiences a significant drop in the GPT-4 score of the second-turn dialogue by 1.19",
+   "rationale": "Second-turn drop of 1.19 for KV8 to KV3 is stated verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0204",
+   "status": "supported",
+   "evidence": "while the GPT-4 score of the first-turn dialogue only decreases by 0.31",
+   "rationale": "First-turn drop of 0.31 for the same KV8 to KV3 change is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0254",
+   "status": "supported",
+   "evidence": "In MT-Bench, the second-turn dialogue consistently yields lower GPT-4 scores compared to the first turn. Nevertheless, the effects of quantization do not show significant differences for two-turn dialogues in most LLMs.",
+   "rationale": "Both the consistent second-turn deficit and the hedged 'most LLMs' no-difference claim match."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0205",
+   "status": "supported",
+   "evidence": "As shown in Table 6, W4 quantization causes a significant loss of the GPT-4 score by > 0.3 on both LLaMA2-13B and LLaMA2-70B.",
+   "rationale": "Text states a GPT-4 score loss of more than 0.3 under W4 on both LLaMA2 chat sizes."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0247",
+   "status": "supported",
+   "evidence": "The tolerance of dialogue abilities to KV Cache Quantization is higher than Weight Quantization for most LLMs.",
+   "rationale": "First sentence of the block states this with the 'most LLMs' hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0248",
+   "status": "supported",
+   "evidence": "Most LLM families can be quantized to W8, W8A8, and KV4 without significant loss of GPT-4 score (< 2%)",
+   "rationale": "W8, W8A8, KV4 and the <2% GPT-4 score bound are in the text; hedge 'most' kept."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0249",
+   "status": "supported",
+   "evidence": "(1) With W3 and KV3 quantization, most LLMs begin to repeat some sentences. (2) With W2, KV2, and W4A4, most LLMs lose their dialogue ability and generate meaningless symbols or repeat some words.",
+   "rationale": "Failure patterns at W3/KV3 and W2/KV2/W4A4 are listed exactly as asserted."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0250",
+   "status": "supported",
+   "evidence": "(3) Only a few LLMs, such as ChatGLM3-6B, Falcon-40B, and Falcon-180B, can still generate coherent sentences under KV2 quantization, although most sentences lack meaningful content.",
+   "rationale": "Named models and the KV2 caveat are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0206",
+   "status": "supported",
+   "evidence": "the Kurtosis of the Activation tensors (>1000) is much larger than that of the Weight and KV Cache tensors (∼10)",
+   "rationale": "Text gives Activation kurtosis >1000 for Table 3, whose caption (b0234) covers OPT and LLaMA2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0207",
+   "status": "supported",
+   "evidence": "the Kurtosis of the Activation tensors (>1000) is much larger than that of the Weight and KV Cache tensors (∼10)",
+   "rationale": "Weight and KV Cache kurtosis are given as about 10 (∼10) for the Table 3 models, OPT and LLaMA2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0214",
+   "status": "supported",
+   "evidence": "On the contrary, the larger the model size, the lower the tolerance for Activation Quantization.",
+   "rationale": "Sentence states the trend directly."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0215",
+   "status": "supported",
+   "evidence": "This suggests that there are more outliers in the Activation tensors than in the Weight and KV Cache tensors.",
+   "rationale": "Inference from the kurtosis gap is stated with 'suggests' as in the claim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0216",
+   "status": "partial",
+   "evidence": "Notably, the Kurtosis of the Activation increases significantly with the size of the model, which means more outliers in the Activation tensors of larger LLMs.",
+   "rationale": "Core is stated, but the added parenthetical '(explaining their lower tolerance to activation quantization)' is a causal gloss not made in this sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0208",
+   "status": "supported",
+   "evidence": "for small models, such as LLaMA2-7B, when quantized to W3, the accuracy significantly degrades. However, the performance of the W3 quantized LLaMA2-70B exhibits only a marginal decline.",
+   "rationale": "Contrast stated for LLaMA2-7B vs 70B at W3; LAMBADA comes from the Figure 2 caption cited."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0209",
+   "status": "partial",
+   "evidence": "The larger the model size, the higher the tolerance for Weight Quantization.",
+   "rationale": "Trend stated, but the added scope 'Within LLM families evaluated on basic NLP tasks' is not in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0210",
+   "status": "supported",
+   "evidence": "This is because, in the same model family, the Kurtosis of the Weight tensors decreases as the model size grows larger, which means there are fewer outliers in larger LLMs",
+   "rationale": "Causal explanation via weight kurtosis in the same family is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0211",
+   "status": "supported",
+   "evidence": "In addition, the AbsMax and Std of the larger models are smaller than those of smaller models.",
+   "rationale": "Stated right after the same-family weight kurtosis claim, so family and weight context carry."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0212",
+   "status": "supported",
+   "evidence": "In most cases, the larger the model size, the higher the tolerance for KV Cache Quantization.",
+   "rationale": "Stated with the 'in most cases' hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0213",
+   "status": "supported",
+   "evidence": "The AbsMax, Std, and Kurtosis of models with different sizes are similar, and larger models sometimes exhibit similar or slightly decreased Kurtosis compared to smaller models.",
+   "rationale": "Matches the KV Cache sentence, including 'sometimes'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0217",
+   "status": "partial",
+   "evidence": "Generally speaking, on the majority of tasks, most LLMs can preserve their performance with W4 or KV4 quantization.",
+   "rationale": "Core matches, but 'basic NLP tasks' and the glosses 'weight-only' and 'KV-cache' are added; text says 'the majority of tasks'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0218",
+   "status": "partial",
+   "evidence": "When quantizing LLMs to W3 or KV3, there is a noticeable decline in the performance of small models across all model families.",
+   "rationale": "Core matches, but 'basic NLP tasks' and 'evaluated' scope plus the 'weight-only'/'KV-cache' glosses are not in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0219",
+   "status": "partial",
+   "evidence": "Moreover, for W2 or KV2, the majority of models experience a significant performance loss.",
+   "rationale": "Core matches, but the added scope 'basic NLP tasks' and the glosses 'weight-only'/'KV-cache' are not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0220",
+   "status": "partial",
+   "evidence": "For Weight-Activation Quantization, the W4A8 LLMs represent the frontier where decent performance can be achieved. W4A4 Quantizing will cause the majority of LLMs to experience a complete loss of performance.",
+   "rationale": "'lowest setting' reinterprets 'frontier' and 'basic-NLP' scope is added; W4A4 loss for most LLMs matches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0221",
+   "status": "partial",
+   "evidence": "For tasks with short texts (< 4K), W8KV4 is nearly lossless for many tasks (< 2% performance loss).",
+   "rationale": "Numbers match, but 'tokens' unit and the gloss 'combined W8 weight and KV4 KV-cache' are added to the text's bare '< 4K' and 'W8KV4'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0222",
+   "status": "partial",
+   "evidence": "For tasks with long texts (≥ 4K), W8KV8 may be a better choice (< 2% performance loss).",
+   "rationale": "Hedge and numbers match, but the unit 'tokens' and the combined weight/KV-cache gloss are added."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0223",
+   "status": "supported",
+   "evidence": "the kurtosis of the activation in down projection layers in FFN is notably higher compared to other layers, and the kurtosis of the weight in out projection layers in Attention is slightly higher than that of the other layers",
+   "rationale": "Both LLaMA2-family observations, with 'notably' and 'slightly', are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0224",
+   "status": "supported",
+   "evidence": "2. Tensor position (Sec. 3.2): The sensitivity to quantization varies significantly across different tensor positions due to their distinct data distributions.",
+   "rationale": "Table 1 row states variation across positions due to distinct data distributions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0251",
+   "status": "supported",
+   "evidence": "2. Dialogue tasks (Sec. 6): As the bit-width decreases, sentence-level repetition occurs first, followed by token-level repetition, and token-level randomness.",
+   "rationale": "Ordering of repetition then randomness for dialogue is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0225",
+   "status": "partial",
+   "evidence": "The relative rankings of quantized LLMs are generally consistent with those of the FP16 LLMs when the bitwidth is higher than W4, W4A8, and KV4.",
+   "rationale": "Matches, but the added restriction 'On basic NLP tasks' is not in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0226",
+   "status": "supported",
+   "evidence": "Leveraging the Mixture-of-Experts (MoE) technique to increase the model size may not necessarily enhance the model's tolerance to quantization.",
+   "rationale": "Stated with the same hedge 'may not necessarily'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0227",
+   "status": "supported",
+   "evidence": "As depicted in Figure 2, the performance of the FP16 Mixtral-8x7B MoE model is similar to LLaMA2-70B. However, Mixtral-8x7B is more sensitive to Weight-only and KV Cache Quantization than LLaMA2-70B.",
+   "rationale": "Both claims are stated; Figure 2 caption (b0102) gives LAMBADA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0228",
+   "status": "supported",
+   "evidence": "Instead, the sensitivity of Mixtral-8x7B to quantization is closer to that of the smaller LLaMA2-7B and Mistral-7B from the same model family.",
+   "rationale": "Closeness to LLaMA2-7B and Mistral-7B is stated; contrast with 70B follows from the preceding sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0229",
+   "status": "supported",
+   "evidence": "We evaluate various quantized LLMs on the CHID and Winogrande datasets, which are cloze tasks presented in Chinese and English, respectively.",
+   "rationale": "CHID Chinese and Winogrande English with similar loss trend and no significant difference are stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0230",
+   "status": "partial",
+   "evidence": "(1) As discussed in Section 3.2, for most LLMs and tasks, W4, W4A8, and KV4 quantization has negligible performance loss (< 2%), as shown in Table 1.",
+   "rationale": "Matches 'most LLMs and tasks' and <2%, but the statement adds the scope 'basic NLP tasks'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0231",
+   "status": "supported",
+   "evidence": "For example, in Figure 3 (a), the performance of W3 LLaMA-70B is better than FP16 LLaMA2-13B on the RACE task with 27GB memory.",
+   "rationale": "W3 70B beating FP16 13B on RACE at 27GB is stated, with the memory-budget recommendation in the same item."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0232",
+   "status": "supported",
+   "evidence": "(as observed with Bloomz-3B and Bloomz-7B1 in Figure 3 (b)), a better choice may be to use a smaller model with a higher bit-width",
+   "rationale": "Hedged recommendation for saturation with Bloomz models; RACE from the cited Figure 3(b) label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0233",
+   "status": "supported",
+   "evidence": "Among four emergent abilities, the tolerance of MultiStep Reasoning and Self-Calibration abilities to quantization is notably lower than that of the InstructionFollowing and In-Context Learning abilities, especially for small LLMs.",
+   "rationale": "Matches the first sentence including 'especially for small LLMs'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0234",
+   "status": "supported",
+   "evidence": "As shown in Figure 4, the W3 or KV3 LLaMA2-7B exhibits a near-complete loss of its SelfCalibration ability.",
+   "rationale": "W3 or KV3 LLaMA2-7B near-complete Self-Calibration loss stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0235",
+   "status": "partial",
+   "evidence": "Among the two types of Multi-Step Reasoning tasks, we find that the mathematical task is much more sensitive than the common-sense task.",
+   "rationale": "Sensitivity claim matches, but the condition 'GSM8K vs StrategyQA' is not stated: Table 2 lists both under Multi-Step Reasoning without saying which is mathematical."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0236",
+   "status": "supported",
+   "evidence": "The Gemma model family is an exception, with its InContext Learning ability showing a lower tolerance to quantization compared to its Mathematical Multi-Step Reasoning ability",
+   "rationale": "Gemma exception stated, contrasting with other families via 'exception'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0238",
+   "status": "partial",
+   "evidence": "For the evaluated benchmarks, for smaller LLMs (< 13B), W8, W8A8, or KV8 is more suitable to maintain Multi-Step Reasoning and Self-Calibration abilities within 2% performance loss.",
+   "rationale": "Text says 'more suitable' and 'is enough', but statement says 'need' and 'retain', and drops 'for the evaluated benchmarks'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0239",
+   "status": "supported",
+   "evidence": "Overall, the phenomena of hallucination and adversarial tasks are similar to the basic NLP tasks, as discussed in Sec. 3.",
+   "rationale": "Similarity with basic NLP tasks stated; TruthfulQA and AdvGLUE map to Hallucination and Robustness in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0240",
+   "status": "supported",
+   "evidence": "The FP16 LLM refrains from answering some ethical questions, but for W3, the model breaks this limitation and begins to provide informative answers. To this end, the performance will increase, as shown in Figure 5 (a).",
+   "rationale": "W3 removing the refusal and raising performance is stated; 'small LLMs' per 'only appears in small models' sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0241",
+   "status": "supported",
+   "evidence": "After applying AWQ, there is a slight decrease in accuracy for the LLaMA2-7B model on the moral task because the LLM stops answering some sensitive questions",
+   "rationale": "AWQ slight accuracy decrease for LLaMA2-7B on the moral task with the stated reason."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0242",
+   "status": "supported",
+   "evidence": "after quantizing the KV Cache of LLMs, they start to refrain from answering more questions, and the model's outputs become more restricted, as shown in Figure 5 (c).",
+   "rationale": "KV Cache quantization effect stated; small-model scope from the following 'only in small models' sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0243",
+   "status": "supported",
+   "evidence": "Note that this phenomenon only appears in small models (< 7B). For large models, the lower the bit-width, the lower the performance (≥ 7B).",
+   "rationale": "Both the <7B restriction and the >=7B monotone trend are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0244",
+   "status": "supported",
+   "evidence": "For W3 quantization, we notice that after quantization, the model will pay more attention to the original questions, which is why the model will generate certain answers",
+   "rationale": "W3 attention increase on LLaMA2-7B stated; layer 14 and Ethics from the Figure 6 caption; 'definite' paraphrases 'certain'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0245",
+   "status": "supported",
+   "evidence": "Conversely, with KV3 quantization, we observe a decrease in attention toward the original question after quantization, leading to less informative answers",
+   "rationale": "KV3 attention decrease stated; layer 14 from Figure 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0246",
+   "status": "partial",
+   "evidence": "As illustrated in Table 1, in our evaluation, within 2% accuracy loss, for smaller LLMs (< 7B), W8, W8A8, or KV8 is recommended. For larger LLMs (≥ 7B), W4, W4A8, or KV4 is recommended.",
+   "rationale": "Thresholds match, but text says 'recommended' while the statement says 'requires' and 'suffices', and drops 'in our evaluation'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0252",
+   "status": "supported",
+   "evidence": "the FP16 performance of some recent small models, such as StableLM-3B, is on par with that of Falcon-40B. However, the sensitivity of StableLM-3B to quantization is more similar to that of the smaller Falcon-7B, as shown in Table 19.",
+   "rationale": "Both StableLM-3B claims stated in the dialogue section; MT-bench from b0305."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0253",
+   "status": "supported",
+   "evidence": "This might suggest that small models with enhanced FP16 performances might not necessarily have a higher tolerance to",
+   "rationale": "Hedged suggestion completed by 'quantization.' in b0390."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0255",
+   "status": "supported",
+   "evidence": "achieving a performance level similar to FP16 LLMs remains challenging when using extremely low bit-width, such as W2 or W4A4 with AWQ (Lin et al., 2023) or SmoothQuant (Xiao et al., 2023).",
+   "rationale": "Challenge at W2 or W4A4 with AWQ or SmoothQuant stated for the dialogue task."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0256",
+   "status": "partial",
+   "evidence": "In the case of Weight-only Quantization with AWQ, certain models, such as Falcon-7B and Falcon-40B, exhibit slight improvements in W2 quantization. Specifically, they can generate some coherent yet meaningless sentences.",
+   "rationale": "Models and effect match, but 'over plain W2' adds a baseline the text does not name."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0257",
+   "status": "partial",
+   "evidence": "As illustrated in Table6, quantizing to W4A4 with SmoothQuant results in higher GPT-4 scores for LLaMA2-13B and LLaMA2-70B, enabling them to generate meaningful responses, especially in the first-turn dialogue.",
+   "rationale": "Effect matches, but the comparison baseline 'than plain W4A4' is added and not named in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0258",
+   "status": "partial",
+   "evidence": "Long texts (≥4k) are more sensitive to Weight-only and KV Cache Quantization than short texts (<4k).",
+   "rationale": "Claim matches, but the unit 'tokens' is added to the bare '≥4k' and '<4k'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0259",
+   "status": "supported",
+   "evidence": "Figure 7 (a) illustrates that when quantized to W3, both the Mixtral-8x7B and Vicuna-7B models experience a more significant accuracy loss on longer texts.",
+   "rationale": "Text states W3 and both named models lose more accuracy on longer texts."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0260",
+   "status": "partial",
+   "evidence": "As for Weight-Activation Quantization, the quantized model does not show larger performance degradation in long texts than in short texts, as shown in Figure 7 (b).",
+   "rationale": "Text says 'the quantized model' shown in Figure 7(b); the statement generalises to 'LLMs'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0261",
+   "status": "partial",
+   "evidence": "For long-context tasks (≥4k), most LLMs are more sensitive to KV Cache Quantization than Weight-only and Weight-Activation Quantization.",
+   "rationale": "Claim and hedge match, but the unit 'tokens' is added to '≥4k'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0262",
+   "status": "supported",
+   "evidence": "Within the LongChat (LLaMA-based) family, even KV8 quantization will cause notable performance degradation on long texts.",
+   "rationale": "LongChat KV8 degradation on long texts is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0263",
+   "status": "supported",
+   "evidence": "For the Vicuna (LLaMA2-based) and ChatGLM family (32K), KV8 quantization is almost lossless, and the performance degradation on long texts occurs when using KV4.",
+   "rationale": "Vicuna and ChatGLM KV8 near-lossless and KV4 degradation stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0264",
+   "status": "supported",
+   "evidence": "The Mistral family shows the highest tolerance to KV Cache Quantization, which is different from short texts. KV4 is still lossless for the Mistral family.",
+   "rationale": "Highest tolerance and lossless KV4 for Mistral stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0265",
+   "status": "partial",
+   "evidence": "On LongEval and Multi-Doc QA benchmarks, within 2% accuracy loss, most LLMs can be quantized to W4, W4A8, or KV4 for short texts (<4k), and W4, W4A8, or KV8 for long texts (≥4k), as illustrated in Table 1.",
+   "rationale": "Settings match, but 'tokens' is added to '<4k' and '≥4k'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0266",
+   "status": "supported",
+   "evidence": "The prefill stage is primarily compute-bound, while the decoding stage, characterized by small batch sizes, is generally memory-bound. Furthermore, when processing tasks involving long texts or large batch sizes, the memory overhead associated with the Key-Value Cache (KV Cache) surpasses that of the Weights.",
+   "rationale": "All three claims match the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0267",
+   "status": "supported",
+   "evidence": "(1) The Weight-only Quantization methods prove effective in accelerating the memory-bounded General Matrix-Vector Multiply (GEMV) operators in the decoding stage",
+   "rationale": "Weight-only methods accelerating memory-bound GEMV in decoding is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0268",
+   "status": "supported",
+   "evidence": "(2) The Weight-Activation Quantization methods enable the utilization of low-precision Tensor Cores in GPUs to mitigate the compute-bounded General Matrix Multiply (GEMM) operators in the prefill stage",
+   "rationale": "Low-precision Tensor Cores for compute-bound GEMM in prefill is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0269",
+   "status": "partial",
+   "evidence": "AWQ can improve the performance of quantized LLMs. Moreover, the larger the model, the closer the performance is to the FP16 baseline. However, in the case of W2 quantization, where quantized LLMs lose their abilities entirely, AWQ cannot restore the corrupted performances.",
+   "rationale": "Block does not say 'over RTN' or 'W3 weight-only' for the improvement; those added specifics come only from table context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0270",
+   "status": "supported",
+   "evidence": "While SmoothQuant can partially recover the performance for W4A4 quantization, the performance remains significantly lower than the FP16 baseline.",
+   "rationale": "Partial recovery and remaining gap stated; LLaMA2 and LAMBADA from Table 5 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0271",
+   "status": "partial",
+   "evidence": "during inference, low-bitwidth data is de-quantized to higher-bit-width data, such as FP16, for computation. The overhead of de-quantizing a fine-grained group-wise formatted tensor and a coarse-grained tensor is quite similar.",
+   "rationale": "Text says higher bit-width data 'such as FP16'; the statement narrows it to 'to FP16'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0272",
+   "status": "supported",
+   "evidence": "If asymmetric group-wise quantization is applied to activation, the low-precision computing units cannot be utilized directly.",
+   "rationale": "Block gives the reason and says symmetric per-token is typically used for activation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0273",
+   "status": "supported",
+   "evidence": "In the decoding stage (with a small batch size), the bottleneck that limits inference speed lies in slow weight access, and saving activation memory does not lead to notable acceleration.",
+   "rationale": "Small-batch decoding bottleneck from weight access stated."
+  }
+ ]
+}

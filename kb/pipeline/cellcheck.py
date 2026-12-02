@@ -21,7 +21,14 @@ from typing import Optional
 
 from kb.pipeline.blocks import Block
 from kb.pipeline.extract import _norm, number_forms
-from kb.schema.domain.quantization import TOKEN_ALIASES
+from kb.schema.domain.quantization import HEADER_REWRITES, TEXT_REWRITES, TOKEN_ALIASES
+
+
+def _rewrite(s: str, header: bool = False) -> str:
+    s = s.lower()
+    for pat, rep in (HEADER_REWRITES if header else []) + TEXT_REWRITES:
+        s = re.sub(pat, rep, s)
+    return s
 
 CHECKER_ID = "code:cellcheck@0.1"
 
@@ -80,11 +87,17 @@ def _is_numeric_cell(cell: str) -> bool:
     return bool(stripped) and bool(numbers_in(cell)) and not any(ch.isalpha() for ch in stripped)
 
 
+_DECIMAL = re.compile(r"\d\.\d|\d(?:\.\d+)?e[+-]?\d", re.I)
+
+
 def header_rows(grid: list[list[str]]) -> int:
-    """Number of leading rows that are headers (fewer than half the cells numeric)."""
+    """Number of leading header rows: the first data row has at least half its cells numeric
+    and at least one decimal or scientific-notation number (so "1-7 | 1-13 | 2-70" or
+    "16 | 4 | 3" bit/size rows stay headers)."""
     for i, row in enumerate(grid):
         cells = [c for c in row if c]
-        if cells and sum(_is_numeric_cell(c) for c in cells) * 2 >= len(cells):
+        if (cells and sum(_is_numeric_cell(c) for c in cells) * 2 >= len(cells)
+                and any(_DECIMAL.search(c) for c in cells)):
             return i
     return len(grid)
 
@@ -103,6 +116,10 @@ def _row_index(quote: str, block: Block) -> Optional[int]:
     q = _norm(quote)
     hits = [i for i, line in enumerate(block.text.splitlines()) if q in _norm(line)]
     return hits[0] if len(hits) == 1 else None
+
+
+def split_ok(label_cell: str, nums: list) -> bool:
+    return len(nums) > 1 and len(label_cell.split()) == len(nums)
 
 
 def _label_for(cell_names: str, pos: int, n: int) -> str:
@@ -191,11 +208,11 @@ def check_cell(item: dict, block: Block, allowed_texts: list[str]) -> CellResult
     #    tokens (tokens not shared by every numeric column) found in the statement/conditions.
     num_cols = [ci for ci, c in enumerate(row) if _is_numeric_cell(c)]
     headers = {ci: " ".join(grid[h][ci] for h in range(nh) if ci < len(grid[h]) and grid[h][ci]) for ci in num_cols}
-    htoks = {ci: {t for t in tokens(h) if t not in _GENERIC} for ci, h in headers.items()}
+    htoks = {ci: {t for t in tokens(_rewrite(h, header=True)) if t not in _GENERIC} for ci, h in headers.items()}
     common = set.intersection(*htoks.values()) if htoks else set()
     # calibration conditions name datasets that may also be evaluation columns (C4): leave them out
     col_conds = {k: v for k, v in (item.get("conditions") or {}).items() if not k.startswith("calibration")}
-    target_toks = set(tokens(item["statement"] + " " + " ".join(f"{k} {v}" for k, v in col_conds.items())))
+    target_toks = set(tokens(_rewrite(item["statement"] + " " + " ".join(f"{k} {v}" for k, v in col_conds.items()))))
     scores = {ci: len((htoks[ci] - common) & target_toks) for ci in num_cols}
     detail["col_scores"] = {ci: (headers[ci], s) for ci, s in scores.items()}
     best = max(scores.values(), default=0)
@@ -211,13 +228,23 @@ def check_cell(item: dict, block: Block, allowed_texts: list[str]) -> CellResult
     pos = 0
     if len(nums) > 1:
         split = [c.split() for c in label_cells if len(c.split()) == len(nums)]
-        if not split:
-            return CellResult(reason="merged cell without a matching merged row label", detail=detail)
-        hits = {i for names in split for i, n in enumerate(names) if _matches(n, target)}
-        if len(hits) != 1:
-            return CellResult(reason=f"merged row: {len(hits)} names match the statement", detail=detail)
-        pos = hits.pop()
-    row_label = " ".join(_label_for(c, pos, len(nums)) for c in label_cells)
+        if split:
+            hits = {i for names in split for i, n in enumerate(names) if _matches(n, target)}
+            if len(hits) != 1:
+                return CellResult(reason=f"merged row: {len(hits)} names match the statement", detail=detail)
+            pos = hits.pop()
+        else:
+            # one cell, several numbers, one label (e.g. mean and std "52.1 0.3"): the asserted value
+            # must be exactly one of them, and every other number must be stated in the statement too
+            at = [i for i, n in enumerate(nums) if _same(n, float(value))]
+            others = [n for i, n in enumerate(nums) if i not in at]
+            stmt = item["statement"]
+            if len(at) != 1 or not all(
+                any(re.search(rf"(?<![\d.]){re.escape(f)}(?![\d])", stmt) for f in number_forms(o)) for o in others
+            ):
+                return CellResult(reason="multi-number cell: value or companion numbers not all in statement", detail=detail)
+            pos = at[0]
+    row_label = " ".join(_label_for(c, pos, len(nums)) if split_ok(c, nums) else c for c in label_cells)
     if not _matches(row_label, target):
         return CellResult(reason=f"row label {row_label!r} not in statement", detail=detail)
 
@@ -232,6 +259,15 @@ def check_cell(item: dict, block: Block, allowed_texts: list[str]) -> CellResult
     detail["missing_conditions"] = missing
     if missing:
         return CellResult(reason=f"conditions not found in allowed blocks: {missing}", detail=detail)
+    # 4. no glosses: every parenthetical in the statement must be made of words the allowed
+    #    blocks contain (e.g. "(group-wise weight and token-wise activation quantization)" is not)
+    allowed_toks = set(tokens(_rewrite(allowed_raw)))
+    for paren in re.findall(r"\(([^()]*)\)", item["statement"]):
+        words = [t for t in tokens(_rewrite(paren)) if not re.fullmatch(r"[\d.]+%?", t)]
+        unknown = [t for t in words if t not in allowed_toks and t not in allowed_sq]
+        if unknown:
+            detail["gloss"] = paren
+            return CellResult(reason=f"statement gloss not in allowed blocks: ({paren[:60]})", detail=detail)
     line = block.text.splitlines()[ri]
     return CellResult(
         verdict={

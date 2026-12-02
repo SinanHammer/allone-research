@@ -3,6 +3,7 @@
  "rejected": 0,
  "reasons": {},
  "warnings": [
+  "spec_version '0.2' != 0.3",
   "b0113: non-standard condition keys ['batch_size', 'generation_length', 'num_gpus']",
   "b0113: non-standard condition keys ['batch_size', 'generation_length', 'num_gpus']",
   "b0113: non-standard condition keys ['baseline', 'batch_size', 'generation_length']",

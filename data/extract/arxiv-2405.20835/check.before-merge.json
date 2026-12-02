@@ -1,0 +1,241 @@
+{
+ "paper": "arxiv-2405.20835",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.3",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0001",
+   "status": "supported",
+   "evidence": "OPT 6.7B demonstrates a markedly worse perplexity in WikiText2",
+   "rationale": "Block states OPT 6.7B is markedly worse on WikiText2 perplexity and ARC-C/PIQA accuracy with nonsensical set; GPTQ W4A16 g128 and ASCII-punctuation set stated in b0031/b0033."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0002",
+   "status": "supported",
+   "evidence": "the rest of the models display high robustness; with their performance not impacted when using a random calibration set compared to RedPajama",
+   "rationale": "'Rest of the models' (all but OPT among the six in b0030) are said unaffected by the random set; GPTQ setting is in the figure captions and b0031."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0003",
+   "status": "supported",
+   "evidence": "The calibration set's quality does not significantly affect quantized performance of modern Large Language Models.",
+   "rationale": "Finding 1 states the claim for modern LLMs; the listed models are the modern ones named in b0016 and the quality contrast is defined in b0033."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0004",
+   "status": "supported",
+   "evidence": "The pronounced performance drop observed in OPT 6.7B with the random calibration set can be attributed to distinct activation patterns and strong outlier activations.",
+   "rationale": "Block attributes OPT 6.7B's drop with the random set to distinct activation patterns and strong outliers; the hedge 'can be attributed' is carried over as 'is attributed'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0005",
+   "status": "supported",
+   "evidence": "we find no statistically significant difference in downstream accuracies for all models tested compared to RedPajama calibration",
+   "rationale": "Says no significant difference for all models tested with content-specific sets; GPTQ 4-bit appears in Figure 3/4 captions and the ARC-C/PiQa calibration sets in b0035."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0006",
+   "status": "supported",
+   "evidence": "Despite the downstream accuracy results of modern LLMs being within the margin of two standard errors, ARC-Challenge downstream accuracy shows more pronounced fluctuations in mean accuracy compared to PIQA.",
+   "rationale": "Both the two-standard-error margin for modern LLMs and the larger ARC-Challenge fluctuation versus PIQA are stated directly."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0007",
+   "status": "supported",
+   "evidence": "Content-specific calibration sets do not show statistically significant improvements to quantized model performance on specific downstream tasks compared to content-generic calibration sets.",
+   "rationale": "Finding 2 matches the statement; GPTQ 4-bit and ARC-C/PiQa vs RedPajama setup come from the Figure 3/4 captions and b0035."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0008",
+   "status": "supported",
+   "evidence": "OPT 6.7B is once again the most affected by the choice of the calibration set with both GPTQ and AWQ, showing severe performance degradation on most non-Latin-alphabet languages.",
+   "rationale": "OPT most affected under GPTQ and AWQ with severe degradation on most non-Latin alphabets; metric (FP16-normalized 3-task average) is in the Figure 5/6 captions and FLORES+ in b0038."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0009",
+   "status": "supported",
+   "evidence": "On the other hand, the rest of the more modern models tested exhibit significantly better resilience.",
+   "rationale": "The rest of the modern models are said significantly more resilient than OPT in the language-calibration section, whose GPTQ/AWQ results are in the prior sentence of b0054."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0010",
+   "status": "supported",
+   "evidence": "With SmoothQuant W8A8, all the calibration sets perform within the standard error of each other, including OPT 6.7B",
+   "rationale": "SmoothQuant W8A8 results within standard error for all calibration sets including OPT; FP16-normalized average metric from Figure 7 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0011",
+   "status": "supported",
+   "evidence": "likely because it uses 8 bits for weight quantization instead of 4 bits, which is not a particularly challenging quantization scheme despite also quantizing the activations",
+   "rationale": "The 8-bit-weight explanation is given with the hedge 'likely' and the statement keeps that hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0012",
+   "status": "supported",
+   "evidence": "Finding 3: Different languages from English as calibration sets do not affect quantized performance of modern Large Language Models.",
+   "rationale": "Finding 3 states no effect for modern LLMs; the GPTQ/AWQ/SmoothQuant set and FLORES+ source are in b0054 and b0038, and listed models are the modern ones in b0016."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0013",
+   "status": "supported",
+   "evidence": "OPT 6.7B is the only model of the ones tested whose extreme outliers degrade its performance, while even the bigger Command-R 35B (C4AI, 2024) shows close to no performance degradation.",
+   "rationale": "OPT only degraded under naive per-channel/per-token absmax W8A8; other models implied by 'only', Command-R explicitly near no degradation; Figure 8/9 captions cover perplexity and accuracy."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0014",
+   "status": "supported",
+   "evidence": "points to the fact that outliers are not necessarily an emergent-property at scale, but rather a by-product of training",
+   "rationale": "The text says the results point to outliers not necessarily being an emergent property at scale but a training by-product, hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0015",
+   "status": "supported",
+   "evidence": "Ahmadian et al. (2023), which showed they could naively quantize W8A8 newly trained Cohere models all the way up to 50B parameters",
+   "rationale": "Directly states Ahmadian et al. naively quantized newly trained Cohere models to W8A8 up to 50B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0016",
+   "status": "supported",
+   "evidence": "Mistral 7B consistently exhibits a much narrower activation distribution than all the Llama models and OPT 6.7B in all languages tested.",
+   "rationale": "Mistral narrower than all Llama and OPT in all languages; the layers and unquantized setup are given in b0062."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0017",
+   "status": "supported",
+   "evidence": "The larger Command-R 35B model shows a wider base distribution than the rest of the models.",
+   "rationale": "Command-R 35B has a wider base distribution than the rest, i.e. OPT, Llama and Mistral."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0018",
+   "status": "supported",
+   "evidence": "We also observe progressively narrower distributions in the LLMs developed by Meta, from OPT 6.7B to LLaMa-1, LLaMa-2, and LLaMa-3 being the most well-behaved.",
+   "rationale": "Ordering OPT to Llama-1 to Llama-2 to Llama-3 with Llama-3 most well-behaved is stated verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0019",
+   "status": "supported",
+   "evidence": "We also note a broader spread in the activation distributions for non-English languages, with OPT 6.7B and Llama-1 7B showing the widest distribution among the smaller models, Llama-2/3 models occupying intermediate positions, and Mistral 7B maintaining a consistently narrow distribution across all languages.",
+   "rationale": "Broader spread for non-English and the OPT/Llama-1 widest, Llama-2/3 intermediate, Mistral narrow ranking all match."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0020",
+   "status": "supported",
+   "evidence": "Our findings reveal similar core activation patterns in all LLMs tested, characterized by one or two primary outlier dimensions, a few minor outlier dimensions, and higher activation values in the first and last layers.",
+   "rationale": "Shared pattern of one/two primary outliers, minor outliers and higher first/last-layer activations for all LLMs tested, compared on English text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0021",
+   "status": "supported",
+   "evidence": "OPT 6.7B exhibits a variety of activation patterns across languages and the highest outlier values among all the models.",
+   "rationale": "OPT has varied patterns across languages and the highest outlier values among all models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0022",
+   "status": "supported",
+   "evidence": "In contrast, newer models present very similar activation patterns across different languages.",
+   "rationale": "Newer models have very similar patterns across languages, contrasted with OPT's variety; b0030 identifies the models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0023",
+   "status": "supported",
+   "evidence": "We observe that successive versions of Llama models demonstrate progressively better-behaved activations.",
+   "rationale": "Successive Llama versions progressively better-behaved, as stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0024",
+   "status": "supported",
+   "evidence": "Mistral 7B has the smallest maximum outliers.",
+   "rationale": "Mistral 7B has the smallest maximum outliers, matching the statement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0025",
+   "status": "supported",
+   "evidence": "Despite having a wider mean activation distribution, Command-R 35B exhibits reasonably well-behaved maximum activations, which explains its strong performance when naively quantized with W8A8.",
+   "rationale": "Text gives this explanation for Command-R 35B including the wider mean distribution caveat."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0026",
+   "status": "supported",
+   "evidence": "we found that the highest average outlier values in newer LLMs are significantly lower than those in OPT 6.7B",
+   "rationale": "Highest average outlier values in newer LLMs significantly lower than OPT 6.7B, as stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0027",
+   "status": "supported",
+   "evidence": "even the larger Command-R 35B can be quantized naively without issues, reinforcing the notion that traditional knowledge from early quantization studies on models like OPT 6.7B may not apply to modern LLMs",
+   "rationale": "Command-R quantized naively without issues and the hedged 'may not apply' notion are stated; W8A8 setting in b0060."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0028",
+   "status": "supported",
+   "evidence": "We hypothesize that the high occurrence of extreme outliers in OPT 6.7B is primarily due to its use of FP16 rather than bfloat16",
+   "rationale": "Hypothesis framing is kept and the other models being bfloat16-trained is stated in the same sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0029",
+   "status": "supported",
+   "evidence": "Ahmadian et al. (2023) demonstrated that outliers in their Cohere models could be controlled by employing higher weight decay, lower dropout, gradient clipping, and using bfloat16",
+   "rationale": "All four levers (weight decay, dropout, gradient clipping, bfloat16) are listed for Cohere models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0030",
+   "status": "supported",
+   "evidence": "exhibit a significantly lower sensitivity to the nature of the calibration set compared to OPT 6.7B",
+   "rationale": "Mistral 7B and Llama-2/3 show significantly lower calibration sensitivity than OPT, as stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0031",
+   "status": "partial",
+   "evidence": "Their findings seem to indicate variations in Llama-1 7B (Touvron et al., 2023a) downstream task performance based on calibration data used.",
+   "rationale": "Source hedges with 'seem to indicate' while the statement says they reported variation outright, dropping the hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0032",
+   "status": "supported",
+   "evidence": "the performance variations reported by Williams and Aletras (2023) with different sampled calibration sets mostly fall within two standard deviations of each other, questioning the statistical significance of their results",
+   "rationale": "Mostly within two standard deviations and the statistical-significance doubt are both stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0033",
+   "status": "supported",
+   "evidence": "Although new models like Mistral 7B are significantly better behaved than older models, they are not entirely immune to sporadic outlier activations, which could potentially impact output quality.",
+   "rationale": "Mistral significantly better behaved than older models yet not immune to sporadic outliers, hedge 'could potentially' preserved; OPT is an older model in b0069."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0034",
+   "status": "supported",
+   "evidence": "newer models like Llama-2 7B, Llama-3 8B, Command-R 35B, and Mistral 7B demonstrate strong robustness, with Mistral 7B showing near-immunity to outliers and stable activations",
+   "rationale": "Abstract names these four models as strongly robust and Mistral near-immune to outliers."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0035",
+   "status": "supported",
+   "evidence": "The older OPT model, upon which much of the quantization literature is based, shows significant performance deterioration and high susceptibility to outliers with varying calibration sets.",
+   "rationale": "Abstract states OPT's significant deterioration and outlier susceptibility under varying calibration sets."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0036",
+   "status": "supported",
+   "evidence": "when quantized both weight-only and weight-and-activations are significantly more robust to the choice of calibration set compared to OPT 6.7B",
+   "rationale": "Contribution claim covers weight-only and weight-and-activation quantization; b0031 maps these to GPTQ/AWQ W4A16 and SmoothQuant W8A8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0037",
+   "status": "partial",
+   "evidence": "some of the simpler Rounding To Nearest (RTN) methods fail to work with models bigger than 6.7B",
+   "rationale": "Source says only 'some of' the simpler RTN methods fail; the statement drops that qualifier and generalises to RTN overall."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0038",
+   "status": "supported",
+   "evidence": "These outliers damage the weight-and-activation quantization performance of simple rounding to nearest methods, by skewing the value range before quantization, leading to inefficient use of the quantized range.",
+   "rationale": "Mechanism of outliers skewing the range for RTN W+A quantization is stated, tied to OPT models bigger than 6.7B in the preceding sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0039",
+   "status": "supported",
+   "evidence": "weigh-only quantization finds larger models easier to quantized than smaller models at low precision (Frantar et al., 2022)",
+   "rationale": "Weight-only quantization finding larger models easier at low precision, attributed to Frantar et al."
+  }
+ ]
+}

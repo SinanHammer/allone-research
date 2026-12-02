@@ -1,0 +1,488 @@
+{
+ "paper": "arxiv-2211.10438",
+ "checker": "code:cellcheck@0.1",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0001",
+   "status": "supported",
+   "evidence": "r1: FP16 | 64.9% | 65.6% | 67.9% | 69.5% | 71.6%",
+   "rationale": "code: row r1 ('FP16'), column 1 ('6.7B') holds 64.9; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0002",
+   "status": "supported",
+   "evidence": "r1: FP16 | 64.9% | 65.6% | 67.9% | 69.5% | 71.6%",
+   "rationale": "code: row r1 ('FP16'), column 2 ('13B') holds 65.6; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0003",
+   "status": "supported",
+   "evidence": "r1: FP16 | 64.9% | 65.6% | 67.9% | 69.5% | 71.6%",
+   "rationale": "code: row r1 ('FP16'), column 3 ('30B') holds 67.9; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0004",
+   "status": "supported",
+   "evidence": "r1: FP16 | 64.9% | 65.6% | 67.9% | 69.5% | 71.6%",
+   "rationale": "code: row r1 ('FP16'), column 4 ('66B') holds 69.5; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0005",
+   "status": "supported",
+   "evidence": "r1: FP16 | 64.9% | 65.6% | 67.9% | 69.5% | 71.6%",
+   "rationale": "code: row r1 ('FP16'), column 5 ('175B') holds 71.6; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0006",
+   "status": "supported",
+   "evidence": "r2: INT8 per-tensor | 39.9% | 33.0% | 32.8% | 33.1% | 32.3%",
+   "rationale": "code: row r2 ('INT8 per-tensor'), column 1 ('6.7B') holds 39.9; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0007",
+   "status": "supported",
+   "evidence": "r2: INT8 per-tensor | 39.9% | 33.0% | 32.8% | 33.1% | 32.3%",
+   "rationale": "code: row r2 ('INT8 per-tensor'), column 2 ('13B') holds 33.0; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0008",
+   "status": "supported",
+   "evidence": "r2: INT8 per-tensor | 39.9% | 33.0% | 32.8% | 33.1% | 32.3%",
+   "rationale": "code: row r2 ('INT8 per-tensor'), column 3 ('30B') holds 32.8; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0009",
+   "status": "supported",
+   "evidence": "r2: INT8 per-tensor | 39.9% | 33.0% | 32.8% | 33.1% | 32.3%",
+   "rationale": "code: row r2 ('INT8 per-tensor'), column 4 ('66B') holds 33.1; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0010",
+   "status": "supported",
+   "evidence": "r2: INT8 per-tensor | 39.9% | 33.0% | 32.8% | 33.1% | 32.3%",
+   "rationale": "code: row r2 ('INT8 per-tensor'), column 5 ('175B') holds 32.3; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0011",
+   "status": "supported",
+   "evidence": "r3: INT8 per-token | 42.5% | 33.0% | 33.1% | 32.9% | 31.7%",
+   "rationale": "code: row r3 ('INT8 per-token'), column 1 ('6.7B') holds 42.5; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0012",
+   "status": "supported",
+   "evidence": "r3: INT8 per-token | 42.5% | 33.0% | 33.1% | 32.9% | 31.7%",
+   "rationale": "code: row r3 ('INT8 per-token'), column 2 ('13B') holds 33.0; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0013",
+   "status": "supported",
+   "evidence": "r3: INT8 per-token | 42.5% | 33.0% | 33.1% | 32.9% | 31.7%",
+   "rationale": "code: row r3 ('INT8 per-token'), column 3 ('30B') holds 33.1; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0014",
+   "status": "supported",
+   "evidence": "r3: INT8 per-token | 42.5% | 33.0% | 33.1% | 32.9% | 31.7%",
+   "rationale": "code: row r3 ('INT8 per-token'), column 4 ('66B') holds 32.9; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0015",
+   "status": "supported",
+   "evidence": "r3: INT8 per-token | 42.5% | 33.0% | 33.1% | 32.9% | 31.7%",
+   "rationale": "code: row r3 ('INT8 per-token'), column 5 ('175B') holds 31.7; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0016",
+   "status": "supported",
+   "evidence": "r4: INT8 per-channel | 64.8% | 65.6% | 68.0% | 69.4% | 71.4%",
+   "rationale": "code: row r4 ('INT8 per-channel'), column 1 ('6.7B') holds 64.8; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model', 'simulated'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0017",
+   "status": "supported",
+   "evidence": "r4: INT8 per-channel | 64.8% | 65.6% | 68.0% | 69.4% | 71.4%",
+   "rationale": "code: row r4 ('INT8 per-channel'), column 2 ('13B') holds 65.6; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model', 'simulated'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0018",
+   "status": "supported",
+   "evidence": "r4: INT8 per-channel | 64.8% | 65.6% | 68.0% | 69.4% | 71.4%",
+   "rationale": "code: row r4 ('INT8 per-channel'), column 3 ('30B') holds 68.0; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model', 'simulated'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0019",
+   "status": "supported",
+   "evidence": "r4: INT8 per-channel | 64.8% | 65.6% | 68.0% | 69.4% | 71.4%",
+   "rationale": "code: row r4 ('INT8 per-channel'), column 4 ('66B') holds 69.4; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model', 'simulated'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0020",
+   "status": "supported",
+   "evidence": "r4: INT8 per-channel | 64.8% | 65.6% | 68.0% | 69.4% | 71.4%",
+   "rationale": "code: row r4 ('INT8 per-channel'), column 5 ('175B') holds 71.4; conditions ['activation_bits', 'activation_quant', 'eval_task', 'method', 'model', 'simulated'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0021",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 1 ('LAMBADA') holds 74.7; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0022",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 2 ('HellaSwag') holds 59.3; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0023",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 3 ('PIQA') holds 79.7; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0024",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 4 ('WinoGrande') holds 72.6; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0025",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 5 ('OpenBookQA') holds 34.0; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0026",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 6 ('RTE') holds 59.9; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0027",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "code: row r1 ('FP16'), column 7 ('COPA') holds 88.0; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0030",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 1 ('LAMBADA') holds 0.0; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0031",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 2 ('HellaSwag') holds 25.6; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0032",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 3 ('PIQA') holds 53.4; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0033",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 4 ('WinoGrande') holds 50.3; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0034",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 5 ('OpenBookQA') holds 14.0; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0035",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 6 ('RTE') holds 49.5; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0036",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "code: row r2 ('W8A8'), column 7 ('COPA') holds 56.0; conditions ['activation_bits', 'activation_quant', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits', 'weight_quant'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0117",
+   "status": "supported",
+   "evidence": "r1: FP16 | 69.12% | 14.26",
+   "rationale": "code: row r1 ('FP16'), column 1 ('LAMBADA ↑') holds 69.12; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0118",
+   "status": "supported",
+   "evidence": "r1: FP16 | 69.12% | 14.26",
+   "rationale": "code: row r1 ('FP16'), column 2 ('WikiText ↓') holds 14.26; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0129",
+   "status": "supported",
+   "evidence": "r1: FP16 | 11.51 | 10.05 | 7.53 | 6.17",
+   "rationale": "code: row r1 ('FP16'), column 1 ('7B') holds 11.51; conditions ['activation_bits', 'eval_task', 'method', 'model', 'seq_len', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0130",
+   "status": "supported",
+   "evidence": "r1: FP16 | 11.51 | 10.05 | 7.53 | 6.17",
+   "rationale": "code: row r1 ('FP16'), column 2 ('13B') holds 10.05; conditions ['activation_bits', 'eval_task', 'method', 'model', 'seq_len', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0131",
+   "status": "supported",
+   "evidence": "r1: FP16 | 11.51 | 10.05 | 7.53 | 6.17",
+   "rationale": "code: row r1 ('FP16'), column 3 ('30B') holds 7.53; conditions ['activation_bits', 'eval_task', 'method', 'model', 'seq_len', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0132",
+   "status": "supported",
+   "evidence": "r1: FP16 | 11.51 | 10.05 | 7.53 | 6.17",
+   "rationale": "code: row r1 ('FP16'), column 4 ('65B') holds 6.17; conditions ['activation_bits', 'eval_task', 'method', 'model', 'seq_len', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0196",
+   "status": "supported",
+   "evidence": "r1: FP16 | 76.6% | 62.1% | 81.0% | 72.9% | 73.1%",
+   "rationale": "code: row r1 ('FP16'), column 1 ('LAMBADA') holds 76.6; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0197",
+   "status": "supported",
+   "evidence": "r1: FP16 | 76.6% | 62.1% | 81.0% | 72.9% | 73.1%",
+   "rationale": "code: row r1 ('FP16'), column 2 ('HellaSwag') holds 62.1; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0198",
+   "status": "supported",
+   "evidence": "r1: FP16 | 76.6% | 62.1% | 81.0% | 72.9% | 73.1%",
+   "rationale": "code: row r1 ('FP16'), column 3 ('PIQA') holds 81.0; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0199",
+   "status": "supported",
+   "evidence": "r1: FP16 | 76.6% | 62.1% | 81.0% | 72.9% | 73.1%",
+   "rationale": "code: row r1 ('FP16'), column 4 ('WinoGrande') holds 72.9; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0201",
+   "status": "supported",
+   "evidence": "r2: INT8 | 77.2% | 60.4% | 80.7% | 74.1% | 73.1%",
+   "rationale": "code: row r2 ('INT8'), column 1 ('LAMBADA') holds 77.2; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0202",
+   "status": "supported",
+   "evidence": "r2: INT8 | 77.2% | 60.4% | 80.7% | 74.1% | 73.1%",
+   "rationale": "code: row r2 ('INT8'), column 2 ('HellaSwag') holds 60.4; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0203",
+   "status": "supported",
+   "evidence": "r2: INT8 | 77.2% | 60.4% | 80.7% | 74.1% | 73.1%",
+   "rationale": "code: row r2 ('INT8'), column 3 ('PIQA') holds 80.7; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0204",
+   "status": "supported",
+   "evidence": "r2: INT8 | 77.2% | 60.4% | 80.7% | 74.1% | 73.1%",
+   "rationale": "code: row r2 ('INT8'), column 4 ('WinoGrande') holds 74.1; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  }
+ ],
+ "deferred": {
+  "assertion:arxiv-2211.10438-0028": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0029": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0037": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0038": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0039": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0040": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0041": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0042": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0043": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0044": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0045": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0046": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0047": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0048": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0049": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0050": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0051": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0052": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0053": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0054": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0055": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0056": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0057": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0058": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0059": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0060": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0061": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0062": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0063": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0064": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0065": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0066": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0067": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0068": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0069": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0070": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0071": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0072": "statement gloss not in allowed blocks: (per-tensor weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0073": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0074": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0075": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0076": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0077": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0078": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0079": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0080": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0081": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0082": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0083": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0084": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0085": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0086": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0087": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0088": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0089": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0090": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0091": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2211.10438-0092": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2211.10438-0093": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0094": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0095": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0096": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0097": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0098": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0099": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0100": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0101": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0102": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0103": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0104": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0105": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0106": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0107": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0108": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0109": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0110": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0111": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0112": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0113": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0114": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0115": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0116": "column not identified from statement (3 tied at score 0)",
+  "assertion:arxiv-2211.10438-0119": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0120": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor dynamic activations)",
+  "assertion:arxiv-2211.10438-0121": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0122": "statement gloss not in allowed blocks: (group-wise weights, per-token dynamic activations)",
+  "assertion:arxiv-2211.10438-0123": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0124": "statement gloss not in allowed blocks: (per-channel weights, per-token dynamic+FP16 activations)",
+  "assertion:arxiv-2211.10438-0125": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0126": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0127": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0128": "statement gloss not in allowed blocks: (per-tensor weights, per-tensor static activations)",
+  "assertion:arxiv-2211.10438-0133": "statement gloss not in allowed blocks: (per-token activation quantization, alpha=0.8)",
+  "assertion:arxiv-2211.10438-0134": "statement gloss not in allowed blocks: (per-token activation quantization, alpha=0.8)",
+  "assertion:arxiv-2211.10438-0135": "statement gloss not in allowed blocks: (per-token activation quantization, alpha=0.8)",
+  "assertion:arxiv-2211.10438-0136": "statement gloss not in allowed blocks: (per-token activation quantization, alpha=0.8)",
+  "assertion:arxiv-2211.10438-0137": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0138": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0139": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0140": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0141": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0142": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0143": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0144": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0145": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0146": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0147": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0148": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0149": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0150": "column not identified from statement (2 tied at score 0)",
+  "assertion:arxiv-2211.10438-0151": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0152": "column not identified from statement (3 tied at score 6)",
+  "assertion:arxiv-2211.10438-0153": "column not identified from statement (3 tied at score 5)",
+  "assertion:arxiv-2211.10438-0154": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0155": "column not identified from statement (3 tied at score 6)",
+  "assertion:arxiv-2211.10438-0156": "column not identified from statement (2 tied at score 6)",
+  "assertion:arxiv-2211.10438-0157": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0158": "column not identified from statement (3 tied at score 6)",
+  "assertion:arxiv-2211.10438-0159": "column not identified from statement (3 tied at score 5)",
+  "assertion:arxiv-2211.10438-0160": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0161": "column not identified from statement (3 tied at score 6)",
+  "assertion:arxiv-2211.10438-0162": "column not identified from statement (2 tied at score 6)",
+  "assertion:arxiv-2211.10438-0163": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0164": "column not identified from statement (3 tied at score 6)",
+  "assertion:arxiv-2211.10438-0165": "column not identified from statement (3 tied at score 5)",
+  "assertion:arxiv-2211.10438-0166": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0167": "column not identified from statement (3 tied at score 6)",
+  "assertion:arxiv-2211.10438-0168": "column not identified from statement (2 tied at score 6)",
+  "assertion:arxiv-2211.10438-0170": "row label 'OOM - OOM -' not in statement",
+  "assertion:arxiv-2211.10438-0171": "row label 'OOM - OOM -' not in statement",
+  "assertion:arxiv-2211.10438-0172": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0173": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0174": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2211.10438-0175": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0176": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0177": "column not identified from statement (2 tied at score 3)",
+  "assertion:arxiv-2211.10438-0178": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0179": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0180": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2211.10438-0181": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0182": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0183": "column not identified from statement (2 tied at score 3)",
+  "assertion:arxiv-2211.10438-0184": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0185": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0186": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2211.10438-0187": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0188": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0189": "column not identified from statement (2 tied at score 3)",
+  "assertion:arxiv-2211.10438-0190": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0191": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0192": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2211.10438-0193": "row label '' not in statement",
+  "assertion:arxiv-2211.10438-0194": "column not identified from statement (3 tied at score 3)",
+  "assertion:arxiv-2211.10438-0195": "column not identified from statement (2 tied at score 3)",
+  "assertion:arxiv-2211.10438-0200": "column not identified from statement (4 tied at score 1)",
+  "assertion:arxiv-2211.10438-0205": "column not identified from statement (4 tied at score 1)",
+  "assertion:arxiv-2211.10438-0206": "value is in a header row",
+  "assertion:arxiv-2211.10438-0207": "value is in a header row",
+  "assertion:arxiv-2211.10438-0208": "value is in a header row",
+  "assertion:arxiv-2211.10438-0209": "value is in a header row",
+  "assertion:arxiv-2211.10438-0210": "value is in a header row",
+  "assertion:arxiv-2211.10438-0211": "value is in a header row",
+  "assertion:arxiv-2211.10438-0212": "value is in a header row",
+  "assertion:arxiv-2211.10438-0213": "value is in a header row",
+  "assertion:arxiv-2211.10438-0214": "value is in a header row",
+  "assertion:arxiv-2211.10438-0215": "value is in a header row",
+  "assertion:arxiv-2211.10438-0216": "value is in a header row",
+  "assertion:arxiv-2211.10438-0217": "value is in a header row",
+  "assertion:arxiv-2211.10438-0218": "value is in a header row",
+  "assertion:arxiv-2211.10438-0219": "value is in a header row",
+  "assertion:arxiv-2211.10438-0220": "value is in a header row",
+  "assertion:arxiv-2211.10438-0221": "value is in a header row",
+  "assertion:arxiv-2211.10438-0222": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0223": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0224": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0225": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0226": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0227": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0228": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0229": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0230": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0231": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0232": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0233": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0234": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0235": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0236": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0237": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0238": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0239": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0240": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2211.10438-0241": "column not identified from statement (2 tied at score 1)"
+ }
+}

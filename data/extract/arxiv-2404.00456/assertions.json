@@ -1,0 +1,5792 @@
+{
+ "paper": "arxiv-2404.00456",
+ "extractor": "claude-opus-5-5",
+ "spec_version": "0.2",
+ "assertions": [
+  {
+   "block_id": "b0122",
+   "quote": "r1: Baseline | - | 5.47 | 4.88 | 3.32",
+   "statement": "The FP16 (unquantized) baseline LLAMA2-7B has WikiText-2 perplexity 5.47 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.47,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0170"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r1: Baseline | - | 5.47 | 4.88 | 3.32",
+   "statement": "The FP16 baseline LLAMA2-13B has WikiText-2 perplexity 4.88 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.88,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0170"
+   ],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "The FP16 (unquantized) baseline LLAMA2-13B has WikiText-2 perplexity 4.88 at 2048 sequence length",
+     "removed": [
+      "unquantized"
+     ],
+     "flagged_by": "assertion:arxiv-2404.00456-0002"
+    }
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r1: Baseline | - | 5.47 | 4.88 | 3.32",
+   "statement": "The FP16 (unquantized) baseline LLAMA2-70B has WikiText-2 perplexity 3.32 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.32,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0170"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r2: SmoothQuant | RTN | 0 | 83.12 | 35.88 | -",
+   "statement": "SmoothQuant with 4-bit quantization (RTN weight quantization, 0 outlier features) of LLAMA2-7B gives WikiText-2 perplexity 83.12 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": true,
+   "cited_reference": "Shao et al., 2023",
+   "quantity": {
+    "property": "perplexity",
+    "value": 83.12,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "SmoothQuant",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "RTN",
+    "outlier_features": 0
+   },
+   "entities": [
+    "SmoothQuant",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity",
+    "RTN"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r2: SmoothQuant | RTN | 0 | 83.12 | 35.88 | -",
+   "statement": "SmoothQuant with 4-bit quantization (RTN weight quantization, 0 outlier features) of LLAMA2-13B gives WikiText-2 perplexity 35.88 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": true,
+   "cited_reference": "Shao et al., 2023",
+   "quantity": {
+    "property": "perplexity",
+    "value": 35.88,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "SmoothQuant",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "RTN",
+    "outlier_features": 0
+   },
+   "entities": [
+    "SmoothQuant",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity",
+    "RTN"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r3: OmniQuant | RTN | 0 | 14.26 | 12.30 | -",
+   "statement": "OmniQuant with 4-bit quantization (RTN weight quantization, 0 outlier features) of LLAMA2-7B gives WikiText-2 perplexity 14.26 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": true,
+   "cited_reference": "Shao et al., 2023",
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.26,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "OmniQuant",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "RTN",
+    "outlier_features": 0
+   },
+   "entities": [
+    "OmniQuant",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity",
+    "RTN"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r3: OmniQuant | RTN | 0 | 14.26 | 12.30 | -",
+   "statement": "OmniQuant with 4-bit quantization (RTN weight quantization, 0 outlier features) of LLAMA2-13B gives WikiText-2 perplexity 12.30 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": true,
+   "cited_reference": "Shao et al., 2023",
+   "quantity": {
+    "property": "perplexity",
+    "value": 12.3,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "OmniQuant",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "RTN",
+    "outlier_features": 0
+   },
+   "entities": [
+    "OmniQuant",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity",
+    "RTN"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r4: QUIK-4B | GPTQ | 256 | 8.87 | 7.78 | 6.91",
+   "statement": "QUIK-4B with all layers including down-projection in 4 bits (GPTQ weights, 256 outlier features) on LLAMA2-7B gives WikiText-2 perplexity 8.87 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.87,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QUIK-4B",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "outlier_features": 256
+   },
+   "entities": [
+    "QUIK",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0117"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r4: QUIK-4B | GPTQ | 256 | 8.87 | 7.78 | 6.91",
+   "statement": "QUIK-4B with all layers including down-projection in 4 bits (GPTQ weights, 256 outlier features) on LLAMA2-13B gives WikiText-2 perplexity 7.78 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.78,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QUIK-4B",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "outlier_features": 256
+   },
+   "entities": [
+    "QUIK",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0117"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r4: QUIK-4B | GPTQ | 256 | 8.87 | 7.78 | 6.91",
+   "statement": "QUIK-4B with all layers including down-projection in 4 bits (GPTQ weights, 256 outlier features) on LLAMA2-70B gives WikiText-2 perplexity 6.91 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.91,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QUIK-4B",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "outlier_features": 256
+   },
+   "entities": [
+    "QUIK",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0117"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r5: QuaRot | GPTQ | 0 | 6.10 | 5.40 | 3.79",
+   "statement": "QuaRot with 4-bit weights (GPTQ, per-channel), activations and KV cache on LLAMA2-7B gives WikiText-2 perplexity 6.10 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.1,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "outlier_features": 0,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r5: QuaRot | GPTQ | 0 | 6.10 | 5.40 | 3.79",
+   "statement": "QuaRot with 4-bit weights (GPTQ, per-channel), activations and KV cache on LLAMA2-13B gives WikiText-2 perplexity 5.40 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.4,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "outlier_features": 0,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r5: QuaRot | GPTQ | 0 | 6.10 | 5.40 | 3.79",
+   "statement": "QuaRot with 4-bit weights (GPTQ, per-channel), activations and KV cache on LLAMA2-70B gives WikiText-2 perplexity 3.79 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.79,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "outlier_features": 0,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r6: Atom-128G | GPTQ-128G | 128 | 6.03 | 5.26 | -",
+   "statement": "Atom with 4-bit group-wise (group size 128) quantization (GPTQ-128G weights, 128 outlier features) on LLAMA2-7B gives WikiText-2 perplexity 6.03 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.03,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "Atom",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "outlier_features": 128
+   },
+   "entities": [
+    "Atom",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r6: Atom-128G | GPTQ-128G | 128 | 6.03 | 5.26 | -",
+   "statement": "Atom with 4-bit group-wise (group size 128) quantization (GPTQ-128G weights, 128 outlier features) on LLAMA2-13B gives WikiText-2 perplexity 5.26 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.26,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "Atom",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "outlier_features": 128
+   },
+   "entities": [
+    "Atom",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r7: QuaRot-128G |  | 0 | 5.93 | 5.26 | 3.61",
+   "statement": "QuaRot with 4-bit group-wise (group size 128) quantization of weights (GPTQ), activations and KV cache on LLAMA2-7B gives WikiText-2 perplexity 5.93 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "outlier_features": 0,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0171",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r7: QuaRot-128G |  | 0 | 5.93 | 5.26 | 3.61",
+   "statement": "QuaRot with 4-bit group-wise (group size 128) quantization of weights (GPTQ), activations and KV cache on LLAMA2-13B gives WikiText-2 perplexity 5.26 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.26,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "outlier_features": 0,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0171",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0122",
+   "quote": "r7: QuaRot-128G |  | 0 | 5.93 | 5.26 | 3.61",
+   "statement": "QuaRot with 4-bit group-wise (group size 128) quantization of weights (GPTQ), activations and KV cache on LLAMA2-70B gives WikiText-2 perplexity 3.61 at 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.61,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "seq_len": 2048,
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "outlier_features": 0,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121",
+    "b0171",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B zero-shot PIQA accuracy is 79.11% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.11,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "PIQA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B zero-shot WinoGrande accuracy is 69.06% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 69.06,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "WinoGrande",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B zero-shot HellaSwag accuracy is 75.99% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 75.99,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "HellaSwag",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B zero-shot Arc-Easy accuracy is 74.58% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 74.58,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "Arc-Easy",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B zero-shot Arc-Challenge accuracy is 46.25% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 46.25,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "Arc-Challenge",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B zero-shot LAMBADA accuracy is 73.90% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 73.9,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "LAMBADA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 69.82% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 69.82,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "average of six zero-shot tasks",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r1: LLAMA2-7B | FP16 QuaRot | 79.11 76.77 | 69.06 | 75.99 | 74.58 | 46.25 | 73.90 | 69.82",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B zero-shot PIQA accuracy is 76.77% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 76.77,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "PIQA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r2:  | 63.77 | 72.16 | 69.87 | 40.87 | 70.39 | 65.64",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B zero-shot WinoGrande accuracy is 63.77% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 63.77,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WinoGrande",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r2:  | 63.77 | 72.16 | 69.87 | 40.87 | 70.39 | 65.64",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B zero-shot HellaSwag accuracy is 72.16% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 72.16,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "HellaSwag",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r2:  | 63.77 | 72.16 | 69.87 | 40.87 | 70.39 | 65.64",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B zero-shot Arc-Easy accuracy is 69.87% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 69.87,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "Arc-Easy",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r2:  | 63.77 | 72.16 | 69.87 | 40.87 | 70.39 | 65.64",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B zero-shot Arc-Challenge accuracy is 40.87% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 40.87,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "Arc-Challenge",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r2:  | 63.77 | 72.16 | 69.87 | 40.87 | 70.39 | 65.64",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B zero-shot LAMBADA accuracy is 70.39% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 70.39,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "LAMBADA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r2:  | 63.77 | 72.16 | 69.87 | 40.87 | 70.39 | 65.64",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-7B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 65.64% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 65.64,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "average of six zero-shot tasks",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B zero-shot PIQA accuracy is 80.47% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 80.47,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "PIQA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B zero-shot WinoGrande accuracy is 72.22% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 72.22,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "WinoGrande",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B zero-shot HellaSwag accuracy is 79.39% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.39,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "HellaSwag",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B zero-shot Arc-Easy accuracy is 77.48% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 77.48,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "Arc-Easy",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B zero-shot Arc-Challenge accuracy is 49.23% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 49.23,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "Arc-Challenge",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B zero-shot LAMBADA accuracy is 76.75% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 76.75,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "LAMBADA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r3: LLAMA2-13B | FP16 | 80.47 | 72.22 | 79.39 | 77.48 | 49.23 | 76.75 | 72.59",
+   "statement": "FP16 (unquantized) LLAMA2-13B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 72.59% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 72.59,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "average of six zero-shot tasks",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B zero-shot PIQA accuracy is 78.89% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 78.89,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "PIQA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B zero-shot WinoGrande accuracy is 70.24% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 70.24,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WinoGrande",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B zero-shot HellaSwag accuracy is 76.37% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 76.37,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "HellaSwag",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B zero-shot Arc-Easy accuracy is 72.98% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 72.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "Arc-Easy",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B zero-shot Arc-Challenge accuracy is 46.59% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 46.59,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "Arc-Challenge",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B zero-shot LAMBADA accuracy is 73.67% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 73.67,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "LAMBADA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 69.79% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 69.79,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "average of six zero-shot tasks",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B zero-shot PIQA accuracy is 82.70% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 82.7,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "PIQA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B zero-shot WinoGrande accuracy is 77.98% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 77.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "WinoGrande",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B zero-shot HellaSwag accuracy is 83.84% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 83.84,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "HellaSwag",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B zero-shot Arc-Easy accuracy is 80.98% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 80.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "Arc-Easy",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B zero-shot Arc-Challenge accuracy is 57.34% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 57.34,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "Arc-Challenge",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B zero-shot LAMBADA accuracy is 79.58% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.58,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "LAMBADA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r5: LLAMA2-70B | FP16 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 77.07% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 77.07,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "average of six zero-shot tasks",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B zero-shot PIQA accuracy is 82.43% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 82.43,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "PIQA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B zero-shot WinoGrande accuracy is 76.24% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 76.24,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WinoGrande",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B zero-shot HellaSwag accuracy is 81.82% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 81.82,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "HellaSwag",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B zero-shot Arc-Easy accuracy is 80.43% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 80.43,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "Arc-Easy",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B zero-shot Arc-Challenge accuracy is 56.23% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 56.23,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "Arc-Challenge",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B zero-shot LAMBADA accuracy is 78.73% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 78.73,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "LAMBADA",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0124",
+   "quote": "r6: LLAMA2-70B | QuaRot | 82.43 | 76.24 | 81.82 | 80.43 | 56.23 | 78.73 | 75.98",
+   "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-70B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 75.98% (LM Evaluation Harness)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 75.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "average of six zero-shot tasks",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123",
+    "b0118",
+    "b0069",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives WikiText-2 perplexity 5.47",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.47,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives zero-shot PIQA accuracy of 79.11%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.11,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "PIQA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives zero-shot WinoGrande accuracy of 69.06%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 69.06,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "WinoGrande",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives zero-shot HellaSwag accuracy of 75.99%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 75.99,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "HellaSwag",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives zero-shot Arc-Easy accuracy of 74.58%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 74.58,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "Arc-Easy",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives zero-shot Arc-Challenge accuracy of 46.25%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 46.25,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "Arc-Challenge",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives zero-shot LAMBADA accuracy of 73.90%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 73.9,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "LAMBADA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r1:  | Baseline | FP16 | 5.47 | 79.11 | 69.06 | 75.99 | 74.58 | 46.25 |  | 73.90 | 69.82",
+   "statement": "FP16 (unquantized) LLAMA2-7B gives average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA of 69.82%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 69.82,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "average of six zero-shot tasks",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives WikiText-2 perplexity 8.37",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.37,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot PIQA accuracy of 72.09%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 72.09,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "PIQA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot WinoGrande accuracy of 60.69%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 60.69,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "WinoGrande",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot HellaSwag accuracy of 65.40%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 65.4,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "HellaSwag",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot Arc-Easy accuracy of 58.88%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 58.88,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "Arc-Easy",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot Arc-Challenge accuracy of 35.24%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 35.24,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "Arc-Challenge",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot LAMBADA accuracy of 57.27%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 57.27,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "LAMBADA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA of 58.26%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 58.26,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "average of six zero-shot tasks",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives WikiText-2 perplexity 5.50",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.5,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot PIQA accuracy of 78.94%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 78.94,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "PIQA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot WinoGrande accuracy of 68.67%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 68.67,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "WinoGrande",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r3:  | 75.80 |",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot HellaSwag accuracy of 75.80%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 75.8,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "HellaSwag",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot Arc-Easy accuracy of 74.79%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 74.79,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "Arc-Easy",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot Arc-Challenge accuracy of 45.39%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 45.39,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "Arc-Challenge",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives zero-shot LAMBADA accuracy of 74.33%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 74.33,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "LAMBADA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r2:  | 7B QuaRot-RTN | INT4 INT8 | 8.37 5.50 | 72.09 78.94 | 60.69 68.67 | 65.40 | 58.88 74.79 | 35.24 45.39 |  | 57.27 74.33 | 58.26 69.65",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-7B gives average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA of 69.65%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 69.65,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-7B",
+    "average of six zero-shot tasks",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives WikiText-2 perplexity 3.32",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.32,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives zero-shot PIQA accuracy of 82.70%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 82.7,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "PIQA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives zero-shot WinoGrande accuracy of 77.98%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 77.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "WinoGrande",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives zero-shot HellaSwag accuracy of 83.84%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 83.84,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "HellaSwag",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives zero-shot Arc-Easy accuracy of 80.98%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 80.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "Arc-Easy",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives zero-shot Arc-Challenge accuracy of 57.34%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 57.34,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "Arc-Challenge",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives zero-shot LAMBADA accuracy of 79.58%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.58,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "LAMBADA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r4: 70B | Baseline | FP16 | 3.32 | 82.70 | 77.98 | 83.84 | 80.98 | 57.34 |  | 79.58 | 77.07",
+   "statement": "FP16 (unquantized) LLAMA2-70B gives average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA of 77.07%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 77.07,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "average of six zero-shot tasks",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives WikiText-2 perplexity 4.14",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.14,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot PIQA accuracy of 80.69%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 80.69,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "PIQA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot WinoGrande accuracy of 75.14%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 75.14,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "WinoGrande",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot HellaSwag accuracy of 79.63%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.63,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "HellaSwag",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot Arc-Easy accuracy of 77.57%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 77.57,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "Arc-Easy",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot Arc-Challenge accuracy of 51.71%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 51.71,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "Arc-Challenge",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot LAMBADA accuracy of 77.02%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 77.02,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "LAMBADA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r5: 70B | QuaRot-RTN | INT4 | 4.14 | 80.69 | 75.14 | 79.63 | 77.57 |  | 51.71 | 77.02 | 73.63",
+   "statement": "QuaRot-RTN with INT4 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA of 73.63%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 73.63,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "average of six zero-shot tasks",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives WikiText-2 perplexity 3.33",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.33,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot PIQA accuracy of 82.97%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 82.97,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "piqa",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "PIQA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot WinoGrande accuracy of 77.98%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 77.98,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "winogrande",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "WinoGrande",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot HellaSwag accuracy of 83.67%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 83.67,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "hellaswag",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "HellaSwag",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot Arc-Easy accuracy of 80.77%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 80.77,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_easy",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "Arc-Easy",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot Arc-Challenge accuracy of 58.11%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 58.11,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "arc_challenge",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "Arc-Challenge",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives zero-shot LAMBADA accuracy of 79.53%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "accuracy",
+    "value": 79.53,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "lambada_openai",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "LAMBADA",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0170",
+   "quote": "r6: 70B |  | INT8 | 3.33 | 82.97 | 77.98 | 83.67 | 80.77 |  | 58.11 | 79.53 | 77.17",
+   "statement": "QuaRot-RTN with INT8 round-to-nearest quantization of all weights (per-channel), activations and KV cache on LLAMA2-70B gives average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA of 77.17%",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy",
+    "value": 77.17,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "zero_shot_avg",
+    "few_shot": 0,
+    "eval_framework": "LM Evaluation Harness",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8,
+    "weight_quantizer": "RTN",
+    "group_size": -1
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA2-70B",
+    "average of six zero-shot tasks",
+    "accuracy"
+   ],
+   "condition_blocks": [
+    "b0169",
+    "b0118",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r2: Baseline | 5.47 | 4.88 | 3.32",
+   "statement": "The FP16 baseline LLAMA2-7B has WikiText-2 perplexity 5.47",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.47,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-7B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0170"
+   ],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "The FP16 (unquantized) baseline LLAMA2-7B has WikiText-2 perplexity 5.47",
+     "removed": [
+      "unquantized"
+     ],
+     "flagged_by": "assertion:arxiv-2404.00456-0109"
+    }
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r2: Baseline | 5.47 | 4.88 | 3.32",
+   "statement": "The FP16 baseline LLAMA2-13B has WikiText-2 perplexity 4.88",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.88,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-13B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0170"
+   ],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "The FP16 (unquantized) baseline LLAMA2-13B has WikiText-2 perplexity 4.88",
+     "removed": [
+      "unquantized"
+     ],
+     "flagged_by": "assertion:arxiv-2404.00456-0110"
+    }
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r2: Baseline | 5.47 | 4.88 | 3.32",
+   "statement": "The FP16 baseline LLAMA2-70B has WikiText-2 perplexity 3.32",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.32,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "FP16 baseline",
+    "weight_bits": 16,
+    "activation_bits": 16
+   },
+   "entities": [
+    "LLAMA2-70B",
+    "FP16",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0170"
+   ],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "The FP16 (unquantized) baseline LLAMA2-70B has WikiText-2 perplexity 3.32",
+     "removed": [
+      "unquantized"
+     ],
+     "flagged_by": "assertion:arxiv-2404.00456-0111"
+    }
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r3: QuaRot | 6.10 | 5.40 | 3.79",
+   "statement": "4-bit QuaRot with per-channel GPTQ weights, per-token activations and 4-bit KV cache (KV group size 128) on LLAMA2-7B gives WikiText-2 perplexity 6.10",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.1,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r3: QuaRot | 6.10 | 5.40 | 3.79",
+   "statement": "4-bit QuaRot with per-channel GPTQ weights, per-token activations and 4-bit KV cache (KV group size 128) on LLAMA2-13B gives WikiText-2 perplexity 5.40",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.4,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r3: QuaRot | 6.10 | 5.40 | 3.79",
+   "statement": "4-bit QuaRot with per-channel GPTQ weights, per-token activations and 4-bit KV cache (KV group size 128) on LLAMA2-70B gives WikiText-2 perplexity 3.79",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.79,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": -1,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r4: QuaRot-256G | 5.98 | 5.28 | 3.63",
+   "statement": "4-bit QuaRot with group size 256 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-7B gives WikiText-2 perplexity 5.98",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.98,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 256,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r4: QuaRot-256G | 5.98 | 5.28 | 3.63",
+   "statement": "4-bit QuaRot with group size 256 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-13B gives WikiText-2 perplexity 5.28",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.28,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 256,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r4: QuaRot-256G | 5.98 | 5.28 | 3.63",
+   "statement": "4-bit QuaRot with group size 256 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-70B gives WikiText-2 perplexity 3.63",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.63,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 256,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r5: QuaRot-128G | 5.93 | 5.26 | 3.61",
+   "statement": "4-bit QuaRot with group size 128 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-7B gives WikiText-2 perplexity 5.93",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r5: QuaRot-128G | 5.93 | 5.26 | 3.61",
+   "statement": "4-bit QuaRot with group size 128 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-13B gives WikiText-2 perplexity 5.26",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.26,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r5: QuaRot-128G | 5.93 | 5.26 | 3.61",
+   "statement": "4-bit QuaRot with group size 128 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-70B gives WikiText-2 perplexity 3.61",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.61,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 128,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r6: QuaRot-64G | 5.88 | 5.25 | 3.58",
+   "statement": "4-bit QuaRot with group size 64 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-7B gives WikiText-2 perplexity 5.88",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.88,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 64,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r6: QuaRot-64G | 5.88 | 5.25 | 3.58",
+   "statement": "4-bit QuaRot with group size 64 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-13B gives WikiText-2 perplexity 5.25",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.25,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 64,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "r6: QuaRot-64G | 5.88 | 5.25 | 3.58",
+   "statement": "4-bit QuaRot with group size 64 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-70B gives WikiText-2 perplexity 3.58",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.58,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "eval_task": "wikitext2",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "group_size": 64,
+    "kv_cache_group_size": 128,
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0171",
+    "b0114",
+    "b0176"
+   ]
+  },
+  {
+   "block_id": "b0015",
+   "quote": "Our 4-bit quantized LLAMA2-70B model has losses of at most 0.47 WikiText-2 perplexity and retains 99% of the zero-shot performance.",
+   "statement": "QuaRot 4-bit quantization of weights, activations and KV cache of LLAMA2-70B loses at most 0.47 WikiText-2 perplexity",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity increase",
+    "value": 0.47,
+    "unit": "",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "eval_task": "wikitext2"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0015",
+   "quote": "Our 4-bit quantized LLAMA2-70B model has losses of at most 0.47 WikiText-2 perplexity and retains 99% of the zero-shot performance.",
+   "statement": "QuaRot 4-bit quantization of weights, activations and KV cache of LLAMA2-70B retains 99% of the FP16 zero-shot performance",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "fraction of zero-shot performance retained",
+    "value": 99,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "eval_task": "zero-shot tasks"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "zero-shot accuracy"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0035",
+   "quote": "We provide efficient kernel support for QuaRot: on a LLAMA2-70B model, QuaRot achieves up to 3.33× prefill speedups (on a batch size 64 with 2048 sequence length), and 3.89× memory saving during the decoding stage, with at most 0.47 WikiText-2 perplexity loss.",
+   "statement": "4-bit QuaRot kernels achieve up to 3.33x prefill speedup over FP16 on LLAMA2-70B at batch size 64 and 2048 sequence length",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "prefill speedup",
+    "value": 3.33,
+    "unit": "x",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "seq_len": 2048,
+    "batch_size": 64,
+    "stage": "prefill"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B"
+   ],
+   "condition_blocks": [
+    "b0167"
+   ]
+  },
+  {
+   "block_id": "b0035",
+   "quote": "We provide efficient kernel support for QuaRot: on a LLAMA2-70B model, QuaRot achieves up to 3.33× prefill speedups (on a batch size 64 with 2048 sequence length), and 3.89× memory saving during the decoding stage, with at most 0.47 WikiText-2 perplexity loss.",
+   "statement": "4-bit QuaRot achieves 3.89x memory saving over FP16 during the decoding stage on LLAMA2-70B",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "memory saving",
+    "value": 3.89,
+    "unit": "x",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "stage": "decoding"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B"
+   ],
+   "condition_blocks": [
+    "b0168"
+   ]
+  },
+  {
+   "block_id": "b0167",
+   "quote": "On LLAMA2-7B model, we get 1.97x-2.16x speedup over the FP16 implementation using our QuaRot kernel.",
+   "statement": "The 4-bit QuaRot kernel gives 1.97x-2.16x prefill speedup over FP16 on a single LLAMA2-7B transformer block at 2048 sequence length on an NVIDIA RTX 3090 GPU, across batch sizes",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "prefill speedup",
+    "value": [
+     1.97,
+     2.16
+    ],
+    "unit": "x",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "method": "QuaRot",
+    "seq_len": 2048,
+    "hardware": "NVIDIA RTX 3090",
+    "stage": "prefill",
+    "scope": "single transformer block"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-7B",
+    "NVIDIA RTX 3090"
+   ],
+   "condition_blocks": [
+    "b0125"
+   ]
+  },
+  {
+   "block_id": "b0167",
+   "quote": "on LLAMA2-70B model, we get up to 3.33x speedup.",
+   "statement": "The 4-bit QuaRot kernel gives up to 3.33x prefill speedup over FP16 on a single LLAMA2-70B transformer block at 2048 sequence length on an NVIDIA RTX 3090 GPU",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "prefill speedup",
+    "value": 3.33,
+    "unit": "x",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "seq_len": 2048,
+    "hardware": "NVIDIA RTX 3090",
+    "stage": "prefill",
+    "scope": "single transformer block"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "NVIDIA RTX 3090"
+   ],
+   "condition_blocks": [
+    "b0125"
+   ]
+  },
+  {
+   "block_id": "b0168",
+   "quote": "In both models, we get at least 3.63x peak memory saving compared to FP16 case during the decoding stage.",
+   "statement": "QuaRot gives at least 3.63x peak memory saving over FP16 during decoding on single transformer blocks of both LLAMA2-7B and LLAMA2-70B (batch size 16, RTX 3090)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "peak memory saving",
+    "value": 3.63,
+    "unit": "x",
+    "comparator": ">="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B, LLAMA2-70B",
+    "method": "QuaRot",
+    "hardware": "NVIDIA RTX 3090",
+    "batch_size": 16,
+    "stage": "decoding",
+    "scope": "single transformer block"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-7B",
+    "LLAMA2-70B",
+    "NVIDIA RTX 3090"
+   ],
+   "condition_blocks": [
+    "b0125"
+   ]
+  },
+  {
+   "block_id": "b0168",
+   "quote": "In the LLAMA2-7B model, the memory saving increases with the sequence length, resulting in up to 3.75x memory saving.",
+   "statement": "On a single LLAMA2-7B transformer block, QuaRot's decoding peak memory saving over FP16 increases with prefill sequence length, reaching up to 3.75x (batch size 16, RTX 3090)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "peak memory saving",
+    "value": 3.75,
+    "unit": "x",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "method": "QuaRot",
+    "hardware": "NVIDIA RTX 3090",
+    "batch_size": 16,
+    "stage": "decoding",
+    "scope": "single transformer block"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-7B",
+    "NVIDIA RTX 3090"
+   ],
+   "condition_blocks": [
+    "b0125"
+   ]
+  },
+  {
+   "block_id": "b0168",
+   "quote": "on LLAMA2-70B model, we get 3.89x savings in almost all the cases.",
+   "statement": "On a single LLAMA2-70B transformer block, QuaRot gives 3.89x decoding peak memory saving over FP16 in almost all tested prefill sequence lengths (batch size 16, RTX 3090)",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "peak memory saving",
+    "value": 3.89,
+    "unit": "x",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "hardware": "NVIDIA RTX 3090",
+    "batch_size": 16,
+    "stage": "decoding",
+    "scope": "single transformer block"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "NVIDIA RTX 3090"
+   ],
+   "condition_blocks": [
+    "b0125"
+   ]
+  },
+  {
+   "block_id": "b0117",
+   "quote": "QuaRot outperforms all previous work with at most 0.63 perplexity loss (0.47 on LLAMA2-70B model) without any re-training (as in OmniQuant) nor higher precision outlier features and asymmetric quantization (as in QUIK).",
+   "statement": "4-bit QuaRot (GPTQ weights) loses at most 0.63 WikiText-2 perplexity relative to FP16 across LLAMA-2 models",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity increase",
+    "value": 0.63,
+    "unit": "",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "eval_task": "wikitext2",
+    "seq_len": 2048
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA-2",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0117",
+   "quote": "QuaRot outperforms all previous work with at most 0.63 perplexity loss (0.47 on LLAMA2-70B model) without any re-training (as in OmniQuant) nor higher precision outlier features and asymmetric quantization (as in QUIK).",
+   "statement": "4-bit QuaRot (GPTQ weights) loses 0.47 WikiText-2 perplexity relative to FP16 on LLAMA2-70B",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity increase",
+    "value": 0.47,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "weight_quantizer": "GPTQ",
+    "eval_task": "wikitext2",
+    "seq_len": 2048
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0117",
+   "quote": "QuaRot outperforms Atom with 0.1 perplexity points in the 7B model.",
+   "statement": "With group-wise quantization (group size 128) at 4 bits, QuaRot has 0.1 lower WikiText-2 perplexity than Atom on LLAMA2-7B",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity difference",
+    "value": 0.1,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "method": "QuaRot-128G vs Atom-128G",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "group_size": 128,
+    "eval_task": "wikitext2"
+   },
+   "entities": [
+    "QuaRot",
+    "Atom",
+    "LLAMA2-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0118",
+   "quote": "On LLAMA-2 family, QuaRot preserves the accuracy with at most 4.18% average score loss (1.09% for 70B model).",
+   "statement": "4-bit QuaRot (A4W4KV4) loses at most 4.18% average zero-shot accuracy relative to FP16 across LLAMA-2 models",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy loss",
+    "value": 4.18,
+    "unit": "%",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "eval_task": "zero_shot_avg",
+    "eval_framework": "LM Evaluation Harness"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA-2",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123"
+   ]
+  },
+  {
+   "block_id": "b0118",
+   "quote": "On LLAMA-2 family, QuaRot preserves the accuracy with at most 4.18% average score loss (1.09% for 70B model).",
+   "statement": "4-bit QuaRot (A4W4KV4) loses 1.09% average zero-shot accuracy relative to FP16 on LLAMA2-70B",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average accuracy loss",
+    "value": 1.09,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4,
+    "eval_task": "zero_shot_avg",
+    "eval_framework": "LM Evaluation Harness"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "accuracy",
+    "LM Evaluation Harness"
+   ],
+   "condition_blocks": [
+    "b0123"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "Comparing Table 3 and 2, we conclude that in 4 bits, the gap between QuaRot-RTN and QuaRotGPTQ decreases when the model size is increased (2.27 on LLAMA2-7B and 0.34 on LLAMA2-70B ) showing that GPTQ is a better option in smaller models.",
+   "statement": "At 4 bits, the gap between QuaRot-RTN and QuaRot-GPTQ on LLAMA2-7B is 2.27",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity gap",
+    "value": 2.27,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "method": "QuaRot-RTN vs QuaRot-GPTQ",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "GPTQ",
+    "LLAMA2-7B"
+   ],
+   "condition_blocks": [],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "At 4 bits, the gap between QuaRot-RTN and QuaRot-GPTQ on LLAMA2-7B is 2.27 (WikiText-2 perplexity)",
+     "removed": [
+      "WikiText-2 perplexity"
+     ],
+     "flagged_by": "assertion:arxiv-2404.00456-0138"
+    }
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "Comparing Table 3 and 2, we conclude that in 4 bits, the gap between QuaRot-RTN and QuaRotGPTQ decreases when the model size is increased (2.27 on LLAMA2-7B and 0.34 on LLAMA2-70B ) showing that GPTQ is a better option in smaller models.",
+   "statement": "At 4 bits, the gap between QuaRot-RTN and QuaRot-GPTQ on LLAMA2-70B is 0.34",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity gap",
+    "value": 0.34,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot-RTN vs QuaRot-GPTQ",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "GPTQ",
+    "LLAMA2-70B"
+   ],
+   "condition_blocks": [],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "At 4 bits, the gap between QuaRot-RTN and QuaRot-GPTQ on LLAMA2-70B is 0.34 (WikiText-2 perplexity)",
+     "removed": [
+      "WikiText-2 perplexity"
+     ],
+     "flagged_by": "assertion:arxiv-2404.00456-0139"
+    }
+   ]
+  },
+  {
+   "block_id": "b0114",
+   "quote": "On a single NVIDIA A100 GPU, modifying LLAMA2-70B with QuaRot takes 5 minutes and quantizing the model with GPTQ takes a further 2 hours.",
+   "statement": "Applying the QuaRot rotation modifications to LLAMA2-70B takes 5 minutes on a single NVIDIA A100 GPU",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "processing time",
+    "value": 5,
+    "unit": "minutes",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "hardware": "NVIDIA A100"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "NVIDIA A100"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0114",
+   "quote": "On a single NVIDIA A100 GPU, modifying LLAMA2-70B with QuaRot takes 5 minutes and quantizing the model with GPTQ takes a further 2 hours.",
+   "statement": "GPTQ quantization of the QuaRot-modified LLAMA2-70B takes 2 hours on a single NVIDIA A100 GPU",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "processing time",
+    "value": 2,
+    "unit": "hours",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot + GPTQ",
+    "hardware": "NVIDIA A100",
+    "calibration_data": "WikiText-2 train",
+    "calibration_samples": 128
+   },
+   "entities": [
+    "QuaRot",
+    "GPTQ",
+    "LLAMA2-70B",
+    "NVIDIA A100"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0178",
+   "quote": "Quantizing LLAMA2-70B to 4 bits with QuaRot maintains 99% of the downstream task performance of the FP16 baseline, with a 2.16× speedup on RTX 3090 GPUs during the prefill stage (and up to 3.39× memory saving during the decoding stage).",
+   "statement": "Quantizing LLAMA2-70B to 4 bits with QuaRot maintains 99% of the FP16 baseline downstream task performance",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "fraction of downstream performance retained",
+    "value": 99,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLAMA2-70B",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-70B",
+    "FP16"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0015",
+   "quote": "We also show that QuaRot can provide lossless 6 and 8 bit LLAMA-2 models without any calibration data using round-to-nearest quantization.",
+   "statement": "QuaRot with round-to-nearest quantization gives lossless 6-bit and 8-bit LLAMA-2 models without any calibration data",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot-RTN",
+    "weight_bits": "6, 8"
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA-2"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0015",
+   "quote": "The result is a quantized model where all matrix multiplications are performed in 4 bits, without any channels identified for retention in higher precision.",
+   "statement": "QuaRot yields LLMs in which all matrix multiplications are performed in 4 bits without retaining any channels in higher precision",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4
+   },
+   "entities": [
+    "QuaRot"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0117",
+   "quote": "QuaRot outperforms all previous work with at most 0.63 perplexity loss (0.47 on LLAMA2-70B model) without any re-training (as in OmniQuant) nor higher precision outlier features and asymmetric quantization (as in QUIK).",
+   "statement": "In 4-bit weight-activation quantization of LLAMA-2 models, QuaRot achieves lower WikiText-2 perplexity than SmoothQuant, OmniQuant and QUIK-4B without re-training or higher-precision outlier features",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "eval_task": "wikitext2"
+   },
+   "entities": [
+    "QuaRot",
+    "SmoothQuant",
+    "OmniQuant",
+    "QUIK",
+    "LLAMA-2",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0122"
+   ]
+  },
+  {
+   "block_id": "b0117",
+   "quote": "On the 13B model, we get the same perplexity number as Atom.",
+   "statement": "With 4-bit group-wise quantization (group size 128), QuaRot matches Atom's WikiText-2 perplexity on LLAMA2-13B while keeping no higher-precision features",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA2-13B",
+    "method": "QuaRot-128G vs Atom-128G",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "group_size": 128,
+    "eval_task": "wikitext2"
+   },
+   "entities": [
+    "QuaRot",
+    "Atom",
+    "LLAMA2-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0121"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "Table 3 shows that applying RTN weight quantization fully maintains the FP16 model accuracy in 8 bits.",
+   "statement": "QuaRot with 8-bit round-to-nearest (RTN) weight quantization fully maintains FP16 accuracy on LLAMA-2 models",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot-RTN",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "kv_cache_bits": 8
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "LLAMA-2",
+    "FP16"
+   ],
+   "condition_blocks": [
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "Comparing Table 3 and 2, we conclude that in 4 bits, the gap between QuaRot-RTN and QuaRotGPTQ decreases when the model size is increased (2.27 on LLAMA2-7B and 0.34 on LLAMA2-70B ) showing that GPTQ is a better option in smaller models.",
+   "statement": "At 4 bits, the gap between QuaRot with RTN weights and QuaRot with GPTQ weights decreases as LLAMA-2 model size increases, so GPTQ is a better option for smaller models",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot-RTN vs QuaRot-GPTQ",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "kv_cache_bits": 4
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "GPTQ",
+    "LLAMA-2"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0176",
+   "quote": "The results show a clear trade-off between the accuracy and the group-sizes: smaller group-sizes give better accuracy (but require more bits to store scales for each group and more complex matrix-multiplication kernels).",
+   "statement": "For 4-bit QuaRot on LLAMA-2 models, smaller weight/activation group sizes give better WikiText-2 perplexity but require more bits to store scales and more complex matmul kernels",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot",
+    "weight_bits": 4,
+    "activation_bits": 4,
+    "eval_task": "wikitext2"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA-2",
+    "WikiText-2"
+   ],
+   "condition_blocks": [
+    "b0171"
+   ]
+  },
+  {
+   "block_id": "b0178",
+   "quote": "Quantizing all LLAMA-2 models to 6 and 8 bits is lossless.",
+   "statement": "Quantizing all LLAMA-2 models to 6 and 8 bits with QuaRot is lossless",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA-2 family",
+    "method": "QuaRot",
+    "weight_bits": "6, 8"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA-2"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0167",
+   "quote": "The speedup increases with batch sizes as the computation will become a bottleneck in larger batch sizes.",
+   "statement": "QuaRot's 4-bit prefill speedup over FP16 on LLAMA-2 transformer blocks increases with batch size because computation becomes the bottleneck at larger batch sizes",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot",
+    "stage": "prefill",
+    "seq_len": 2048
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA-2"
+   ],
+   "condition_blocks": [
+    "b0125"
+   ]
+  },
+  {
+   "block_id": "b0110",
+   "quote": "In subsequent sections, we show that a simple round-to-nearest (RTN) scheme can be applied instead of GPTQ, at the cost of some accuracy.",
+   "statement": "After QuaRot's Hadamard rotations, simple round-to-nearest (RTN) weight quantization can replace GPTQ at the cost of some accuracy",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot",
+    "RTN",
+    "GPTQ"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0018",
+   "quote": "However, quantizing the activations is hard as they have large outlier elements (see Figure 1 for an illustrative example) with much larger values, making activation quantization more difficult than weight quantization, especially for the 4-bit case.",
+   "statement": "LLM activations contain large outlier elements, making activation quantization more difficult than weight quantization, especially at 4 bits",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "activation outliers"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0015",
+   "quote": "QuaRot rotates LLMs in a way that removes outliers from the hidden state without changing the output, making quantization easier.",
+   "statement": "QuaRot's rotations remove outliers from the LLM hidden state without changing the model output, making quantization easier",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0033",
+   "quote": "In turn, this completely eliminates outlier features and makes the activations easy to quantize, without changing the output of the model.",
+   "statement": "Applying randomized Hadamard transformations to LLM weight matrices (QuaRot) completely eliminates outlier features and makes activations easy to quantize without changing the model output",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot",
+    "Hadamard transformation"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0034",
+   "quote": "We extend this approach to apply online Hadamard transformations to the attention module to remove outlier features in keys and values, enabling the KV cache to be quantized.",
+   "statement": "In QuaRot, online Hadamard transformations in the attention module remove outlier features in keys and values, enabling KV cache quantization",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot",
+    "Hadamard transformation",
+    "KV cache"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0032",
+   "quote": "The processed distribution has no outliers, leading to superior quantization.",
+   "statement": "After QuaRot processing, the activation distribution at the FFN input of LLAMA2-7B (tenth layer) has no outliers, leading to superior quantization",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLAMA2-7B",
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA2-7B"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0096",
+   "quote": "Figure 1 shows the result of this processing: we see that the processed activations no longer contain any outliers.",
+   "statement": "After QuaRot's Hadamard weight modification, the incoherence-processed activations passed between transformer blocks (X <- XQ) no longer contain any outliers",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0050",
+   "quote": "A weight matrix that has high incoherence is hard to quantize: the largest element is an outlier relative to the magnitude of the average element.",
+   "statement": "A weight matrix with high incoherence is hard to quantize because its largest element is an outlier relative to the magnitude of the average element",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "incoherence processing"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0050",
+   "quote": "Chee et al. [2024] showed that multiplying a weight matrix on the left and right by an orthogonal matrix can reduce the incoherence, making matrices easier to quantize.",
+   "statement": "Multiplying a weight matrix on the left and right by an orthogonal matrix can reduce its incoherence, making it easier to quantize",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": true,
+   "cited_reference": "Chee et al. [2024]",
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "incoherence processing"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0066",
+   "quote": "Conceptually, this is because RMSNorm divides the activations by their norm, and applying a rotation Q to the activations does not affect the norm.",
+   "statement": "Transformer weights and between-block activations can be rotated by an orthogonal matrix without changing the output despite RMSNorm, because RMSNorm divides activations by their norm and a rotation does not change the norm",
+   "claim_type": "theoretical",
+   "granularity": "mechanism",
+   "is_citation": true,
+   "cited_reference": "Ashkboos et al., 2024",
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "RMSNorm",
+    "computational invariance"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0105",
+   "quote": "However, key vectors in the attention module are also known to suffer from outliers [Hooper et al., 2024, Liu et al., 2024].",
+   "statement": "Key vectors in the LLM attention module suffer from outliers",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": true,
+   "cited_reference": "Hooper et al., 2024, Liu et al., 2024",
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "KV cache"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0108",
+   "quote": "Given that at the time of decoding there is a single query vector and many cached key vectors, we use Post-RoPE caching.",
+   "statement": "QuaRot uses Post-RoPE key caching because during decoding there is a single query vector and many cached key vectors, so only one token needs a Hadamard transform per decoding step",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot"
+   },
+   "entities": [
+    "QuaRot",
+    "RoPE",
+    "KV cache"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0112",
+   "quote": "Attention is significantly memory bound for longer sequences and larger batch sizes.",
+   "statement": "Attention is significantly memory bound for longer sequences and larger batch sizes, so quantizing the rotated KV cache to low bit-width reduces IO operations",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "attention",
+    "KV cache"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0168",
+   "quote": "Note that the KV cache is larger in LLAMA2-7B model as the LLAMA2-70B uses grouped-query attention [Ainslie et al., 2023].",
+   "statement": "The KV cache is relatively larger in LLAMA2-7B than in LLAMA2-70B because LLAMA2-70B uses grouped-query attention",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "LLAMA2-7B",
+    "LLAMA2-70B",
+    "grouped-query attention",
+    "KV cache"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0168",
+   "quote": "We expect these values to be larger for the whole model (instead of just the single layer here) since as the number of layers increases the effect of constant size objects in memory becomes much less significant.",
+   "statement": "QuaRot's decoding peak memory savings over FP16 are expected to be larger for whole LLAMA-2 models than for a single layer, since constant-size objects in memory matter less as the number of layers increases",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot",
+    "stage": "decoding"
+   },
+   "entities": [
+    "QuaRot",
+    "LLAMA-2"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0175",
+   "quote": "We note that RTN does not need any calibration set or hyper-parameter during the quantization.",
+   "statement": "Round-to-nearest (RTN) weight quantization in QuaRot does not need any calibration set or hyper-parameter",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "QuaRot-RTN"
+   },
+   "entities": [
+    "QuaRot",
+    "RTN"
+   ],
+   "condition_blocks": []
+  }
+ ]
+}

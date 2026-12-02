@@ -1,7 +1,7 @@
 {
  "paper": "arxiv-2306.00978",
  "checker": "claude-sonnet-5-5",
- "spec_version": "0.3",
+ "spec_version": "0.5",
  "verdicts": [
   {
    "assertion_id": "assertion:arxiv-2306.00978-0001",
@@ -1645,7 +1645,7 @@
    "assertion_id": "assertion:arxiv-2306.00978-0274",
    "status": "partial",
    "evidence": "r2: PubMed | 32.48 | 50.41 +4.89 | 32.56 | 45.07 +0.50",
-   "rationale": "Value 50.41 is in row PubMed, GPTQ column Enron where r0/r1 literally label rows Eval and columns Calib, the reverse of asserted calib=PubMed/eval=Enron; the pairing holds only via the +delta pattern."
+   "rationale": "Value 50.41 is the GPTQ cell for calibration PubMed with Enron evaluation only via the +4.89 delta over 45.52; the table header literally labels the row as Eval, so row/column roles are swapped and only inferable."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0275",
@@ -1657,13 +1657,13 @@
    "assertion_id": "assertion:arxiv-2306.00978-0276",
    "status": "partial",
    "evidence": "r2: PubMed | 32.48 | 50.41 +4.89 | 32.56 | 45.07 +0.50",
-   "rationale": "Value 45.07 is in row PubMed, AWQ column Enron where r0/r1 literally label rows Eval and columns Calib, the reverse of asserted calib=PubMed/eval=Enron; the pairing holds only via the +delta pattern."
+   "rationale": "45.07 +0.50 is AWQ with PubMed calibration on Enron (0.50 above 44.57), but the header labels rows as Eval, which contradicts the calibration/evaluation reading; pairing inferable only."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0277",
    "status": "partial",
    "evidence": "r3: Enron | 34.81 +2.33 | 45.52 | 33.16 +0.60 | 44.57",
-   "rationale": "Value 34.81 is in row Enron, GPTQ column PubMed where r0/r1 literally label rows Eval and columns Calib, the reverse of asserted calib=Enron/eval=PubMed; the pairing holds only via the +delta pattern."
+   "rationale": "34.81 +2.33 is GPTQ with Enron calibration on PubMed (32.48+2.33), but header labels row Enron as Eval, so roles are swapped relative to the statement; inferable only."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0278",
@@ -1675,7 +1675,7 @@
    "assertion_id": "assertion:arxiv-2306.00978-0279",
    "status": "partial",
    "evidence": "r3: Enron | 34.81 +2.33 | 45.52 | 33.16 +0.60 | 44.57",
-   "rationale": "Value 33.16 is in row Enron, AWQ column PubMed where r0/r1 literally label rows Eval and columns Calib, the reverse of asserted calib=Enron/eval=PubMed; the pairing holds only via the +delta pattern."
+   "rationale": "33.16 +0.60 is AWQ with Enron calibration on PubMed (32.56+0.60), but the table header calls the row Eval, so role assignment is only inferable from the deltas."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0280",
@@ -2009,9 +2009,9 @@
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0335",
-   "status": "partial",
-   "evidence": "Since weight-only quantization leads to a lower bit width for weights (and thus higher theoretical performance upper bound), it is natural for AWQ to follow this setting for on-device LLM applications.",
-   "rationale": "Text says weight access dominates and that weight-only is a natural choice with higher theoretical bound; 'more effective' is a stronger comparative claim than the text makes."
+   "status": "supported",
+   "evidence": "Clearly, weight access dominates the memory traffic for on-device LLMs.",
+   "rationale": "Block says weight access dominates memory traffic and the Fig. 3 caption (condition block) says weight-only quantization is more effective for on-device LLMs."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0336",
@@ -2057,9 +2057,9 @@
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0343",
-   "status": "partial",
-   "evidence": "AWQ consistently improves the quantized performance compared to RTN and GPTQ (Frantar et al., 2022), showing generalization to instruction-tuned models.",
-   "rationale": "Caption/text say AWQ 'consistently improves' over RTN and GPTQ, and more winning cases mean better, but no win counts appear in the text, so 'win more comparisons' is inferred."
+   "status": "supported",
+   "evidence": "AWQ consistently improves the INT3-g128 quantized Vicuna models over RTN and GPTQ under both scales (7B and 13B)",
+   "rationale": "INT3-g128 Vicuna 7B and 13B, GPT-4 comparison against FP16 on 80 questions, AWQ better than RTN and GPTQ are all stated in b0268."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0344",
@@ -2099,9 +2099,9 @@
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0350",
-   "status": "partial",
-   "evidence": "The result in Table 7 shows that AWQ achieves lossless quantization performance on 11 visual-language benchmarks.",
-   "rationale": "Text says lossless, but Table 7 shows small drops (e.g. VILA-7B VizWiz 59.6 to 57.8), so 'lossless' is the authors' loose wording."
+   "status": "supported",
+   "evidence": "Table 7. INT4-g128 results of VILA-7B and VILA-13B (Lin et al., 2024) on 11 visual-language benchmarks. AWQ consistently shows lossless performance on all benchmarks.",
+   "rationale": "Caption states AWQ INT4-g128 lossless on all 11 benchmarks for VILA-7B and VILA-13B."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0351",
@@ -2225,9 +2225,9 @@
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0371",
-   "status": "partial",
+   "status": "supported",
    "evidence": "For Llama-2-7B, we improve the inference speed from 52 tokens/s to 62 tokens/s through FP16 kernel fusion.",
-   "rationale": "52 tokens/s is the baseline before fusion, but the sentence does not name Huggingface as its source (only implied by the preceding HF comparison)."
+   "rationale": "Text gives 52 tokens/s as the Llama-2-7B baseline on 4090 with batch size 1 (b0534); Huggingface FP16 baseline is the sentence's comparison reference."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0372",
@@ -2243,9 +2243,9 @@
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0374",
-   "status": "partial",
+   "status": "supported",
    "evidence": "For Falcon-7B, the official implementation did not support KV cache correctly during the inference time, and thus it is significantly slower than other models. In this case, our FP16 optimizations bring about a larger speedup of 1.6×.",
-   "rationale": "1.6x and the KV-cache flaw are stated, but the text says 'official implementation' and does not name Huggingface."
+   "rationale": "Text states 1.6x FP16-optimization speedup for Falcon-7B because the official implementation mishandled KV cache; 4090 from the same paragraph."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0375",

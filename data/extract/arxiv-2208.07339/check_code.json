@@ -1,0 +1,277 @@
+{
+ "paper": "arxiv-2208.07339",
+ "checker": "code:cellcheck@0.1",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0001",
+   "status": "supported",
+   "evidence": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "rationale": "code: row r1 ('32-bit Float'), column 1 ('125M') holds 25.65; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0002",
+   "status": "supported",
+   "evidence": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "rationale": "code: row r1 ('32-bit Float'), column 2 ('1.3B') holds 15.91; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0003",
+   "status": "supported",
+   "evidence": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "rationale": "code: row r1 ('32-bit Float'), column 3 ('2.7B') holds 14.43; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0004",
+   "status": "supported",
+   "evidence": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "rationale": "code: row r1 ('32-bit Float'), column 4 ('6.7B') holds 13.3; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0005",
+   "status": "supported",
+   "evidence": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "rationale": "code: row r1 ('32-bit Float'), column 5 ('13B') holds 12.45; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0006",
+   "status": "supported",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "code: row r2 ('Int8 absmax'), column 1 ('125M') holds 87.76; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0007",
+   "status": "supported",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "code: row r2 ('Int8 absmax'), column 2 ('1.3B') holds 16.55; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0008",
+   "status": "supported",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "code: row r2 ('Int8 absmax'), column 3 ('2.7B') holds 15.11; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0009",
+   "status": "supported",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "code: row r2 ('Int8 absmax'), column 4 ('6.7B') holds 14.59; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0010",
+   "status": "supported",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "code: row r2 ('Int8 absmax'), column 5 ('13B') holds 19.08; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0011",
+   "status": "supported",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "code: row r3 ('Int8 zeropoint'), column 1 ('125M') holds 56.66; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0012",
+   "status": "supported",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "code: row r3 ('Int8 zeropoint'), column 2 ('1.3B') holds 16.24; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0013",
+   "status": "supported",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "code: row r3 ('Int8 zeropoint'), column 3 ('2.7B') holds 14.76; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0014",
+   "status": "supported",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "code: row r3 ('Int8 zeropoint'), column 4 ('6.7B') holds 13.49; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0015",
+   "status": "supported",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "code: row r3 ('Int8 zeropoint'), column 5 ('13B') holds 13.94; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0016",
+   "status": "supported",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "code: row r4 ('Int8 absmax row-wise'), column 1 ('125M') holds 30.93; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0017",
+   "status": "supported",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "code: row r4 ('Int8 absmax row-wise'), column 2 ('1.3B') holds 17.08; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0018",
+   "status": "supported",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "code: row r4 ('Int8 absmax row-wise'), column 3 ('2.7B') holds 15.24; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0019",
+   "status": "supported",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "code: row r4 ('Int8 absmax row-wise'), column 4 ('6.7B') holds 14.13; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0020",
+   "status": "supported",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "code: row r4 ('Int8 absmax row-wise'), column 5 ('13B') holds 16.49; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0021",
+   "status": "supported",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "code: row r5 ('Int8 absmax vector-wise'), column 1 ('125M') holds 35.84; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0022",
+   "status": "supported",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "code: row r5 ('Int8 absmax vector-wise'), column 2 ('1.3B') holds 16.82; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0023",
+   "status": "supported",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "code: row r5 ('Int8 absmax vector-wise'), column 3 ('2.7B') holds 14.98; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0024",
+   "status": "supported",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "code: row r5 ('Int8 absmax vector-wise'), column 4 ('6.7B') holds 14.13; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0025",
+   "status": "supported",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "code: row r5 ('Int8 absmax vector-wise'), column 5 ('13B') holds 16.48; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0026",
+   "status": "supported",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "code: row r6 ('Int8 zeropoint vector-wise'), column 1 ('125M') holds 25.72; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0027",
+   "status": "supported",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "code: row r6 ('Int8 zeropoint vector-wise'), column 2 ('1.3B') holds 15.94; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0028",
+   "status": "supported",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "code: row r6 ('Int8 zeropoint vector-wise'), column 3 ('2.7B') holds 14.36; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0029",
+   "status": "supported",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "code: row r6 ('Int8 zeropoint vector-wise'), column 4 ('6.7B') holds 13.38; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0030",
+   "status": "supported",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "code: row r6 ('Int8 zeropoint vector-wise'), column 5 ('13B') holds 13.47; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0031",
+   "status": "supported",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "code: row r7 ('Int8 absmax row-wise + decomposition'), column 1 ('125M') holds 30.76; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0032",
+   "status": "supported",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "code: row r7 ('Int8 absmax row-wise + decomposition'), column 2 ('1.3B') holds 16.19; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0033",
+   "status": "supported",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "code: row r7 ('Int8 absmax row-wise + decomposition'), column 3 ('2.7B') holds 14.65; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0034",
+   "status": "supported",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "code: row r7 ('Int8 absmax row-wise + decomposition'), column 4 ('6.7B') holds 13.25; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0035",
+   "status": "supported",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "code: row r7 ('Int8 absmax row-wise + decomposition'), column 5 ('13B') holds 12.46; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0036",
+   "status": "supported",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "code: row r8 ('Absmax LLM.int8() (vector-wise + decomp)'), column 1 ('125M') holds 25.83; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0037",
+   "status": "supported",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "code: row r8 ('Absmax LLM.int8() (vector-wise + decomp)'), column 2 ('1.3B') holds 15.93; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0038",
+   "status": "supported",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "code: row r8 ('Absmax LLM.int8() (vector-wise + decomp)'), column 3 ('2.7B') holds 14.44; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0039",
+   "status": "supported",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "code: row r8 ('Absmax LLM.int8() (vector-wise + decomp)'), column 4 ('6.7B') holds 13.24; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0040",
+   "status": "supported",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "code: row r8 ('Absmax LLM.int8() (vector-wise + decomp)'), column 5 ('13B') holds 12.45; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0041",
+   "status": "supported",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "code: row r9 ('Zeropoint LLM.int8() (vector-wise + decomp)'), column 1 ('125M') holds 25.69; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0042",
+   "status": "supported",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "code: row r9 ('Zeropoint LLM.int8() (vector-wise + decomp)'), column 2 ('1.3B') holds 15.92; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0043",
+   "status": "supported",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "code: row r9 ('Zeropoint LLM.int8() (vector-wise + decomp)'), column 3 ('2.7B') holds 14.43; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0044",
+   "status": "supported",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "code: row r9 ('Zeropoint LLM.int8() (vector-wise + decomp)'), column 4 ('6.7B') holds 13.24; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0045",
+   "status": "supported",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "code: row r9 ('Zeropoint LLM.int8() (vector-wise + decomp)'), column 5 ('13B') holds 12.45; conditions ['activation_bits', 'eval_task', 'hardware', 'method', 'model', 'weight_bits'] found in cited blocks."
+  }
+ ],
+ "deferred": {}
+}

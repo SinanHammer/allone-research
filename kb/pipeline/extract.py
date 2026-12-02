@@ -17,7 +17,7 @@ from kb.pipeline.blocks import Block
 from kb.schema import Assertion, ClaimType, Granularity, Locator, Provenance
 from kb.schema.domain.quantization import CONDITION_KEYS
 
-SPEC_VERSION = "0.2"
+SPEC_VERSION = "0.3"
 _WS = re.compile(r"\s+")
 _ROW_PREFIX = re.compile(r"^r\d+:\s*")
 
@@ -33,14 +33,32 @@ def number_forms(x: float) -> set[str]:
         forms.add(str(int(x)))
     for d in (1, 2, 3, 4):
         forms.add(f"{x:.{d}f}")
-    forms |= {f"{x:.1e}".replace("e+0", "e").replace("e+", "e"), f"{x:.0e}".replace("e+0", "e").replace("e+", "e")}
+    for d in (0, 1, 2, 3):  # 1e5, 1.8e5, 1.76e5, 1.765e5 (also 1.76e+05 / 1.76E5 via _norm_num)
+        forms.add(f"{x:.{d}e}".replace("e+0", "e").replace("e+", "e").replace("e-0", "e-"))
+    if float(x).is_integer() and abs(x) >= 1000:
+        forms.add(f"{int(x):,}")  # 150,000
     forms |= {f.lstrip("0") for f in list(forms) if f.startswith("0.")}
     return {f for f in forms if f}
+
+
+def numbers_in_text(text: str) -> list[float]:
+    """All standalone numbers printed in text (after normalising exponent spellings)."""
+    text = re.sub(r"(\d)[eE]\+?0*(\d)", r"\1e\2", text)
+    out = []
+    for m in re.finditer(r"(?<![\w.])-?\d+(?:,\d{3})*(?:\.\d+)?(?:e-?\d+)?(?![\d])", text):
+        try:
+            out.append(float(m.group(0).replace(",", "")))
+        except ValueError:
+            pass
+    return out
 
 
 def value_in_text(value, text: str) -> bool:
     """True if (each end of) the value is printed in text as a standalone number."""
     vals = value if isinstance(value, list) else [value]
+    # normalise exponent spellings in the text: 1.76e+05 / 1.76E5 / 1.76×10^5 -> 1.76e5
+    text = re.sub(r"(\d)[eE]\+?0*(\d)", r"\1e\2", text)
+    text = re.sub(r"(\d)\s*[×x]\s*10\^?\{?(\d+)\}?", r"\1e\2", text)
     for v in vals:
         if not any(re.search(rf"(?<![\d.]){re.escape(f)}(?![\d])", text) for f in number_forms(float(v))):
             return False
@@ -130,13 +148,14 @@ def validate(payload: dict, blocks: dict[str, Block]) -> ValidationReport:
 
 def to_assertions(key: str, items: list[dict], blocks: dict[str, Block], extractor: str, run_id: str) -> list[Assertion]:
     prov = Provenance(actor=f"model:{extractor}", method="extract", run_id=run_id, inputs=(f"data/raw/{key}/blocks.jsonl",))
+    prov_repaired = prov.model_copy(update={"method": "extract+strip-gloss"})
     out = []
     for i, item in enumerate(items, 1):
         b = blocks[item["block_id"]]
         out.append(
             Assertion(
                 id=f"assertion:{key}-{i:04d}",
-                provenance=prov,
+                provenance=prov_repaired if item.get("repairs") else prov,
                 source_id=f"source:{key}",
                 locator=Locator(
                     page=b.page,

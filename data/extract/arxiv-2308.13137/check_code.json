@@ -1,0 +1,1461 @@
+{
+ "paper": "arxiv-2308.13137",
+ "checker": "code:cellcheck@0.1",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0001",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 2 ('1-7B') holds 5.68; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0002",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 3 ('1-13B') holds 5.09; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0003",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 4 ('1-30B') holds 4.1; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0004",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 5 ('1-65B') holds 3.53; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0005",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 6 ('2-7B') holds 5.47; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0006",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 7 ('2-13B') holds 4.88; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0007",
+   "status": "supported",
+   "evidence": "r1: FP16 | - | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.31",
+   "rationale": "code: row r1 ('FP16 -'), column 8 ('2-70B') holds 3.31; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0008",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 2 ('1-7B') holds 110000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0009",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 3 ('1-13B') holds 68000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0010",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 4 ('1-30B') holds 24000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0011",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 5 ('1-65B') holds 22000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0012",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 6 ('2-7B') holds 38000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0013",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 7 ('2-13B') holds 56000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0014",
+   "status": "supported",
+   "evidence": "r2: W2A16 | RTN | 1.1e5 | 6.8e4 | 2.4e4 | 2.2e4 | 3.8e4 | 5.6e4 | 2.0e4",
+   "rationale": "code: row r2 ('W2A16 RTN'), column 8 ('2-70B') holds 20000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0015",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 2 ('1-7B') holds 2100.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0016",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 3 ('1-13B') holds 5500.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0017",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 4 ('1-30B') holds 499.75; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0018",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 5 ('1-65B') holds 55.91; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0019",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 6 ('2-7B') holds 7700.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0020",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 7 ('2-13B') holds 2100.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0021",
+   "status": "supported",
+   "evidence": "r3:  | GPTQ | 2.1e3 | 5.5e3 | 499.75 | 55.91 | 7.7e3 | 2.1e3 | 77.95",
+   "rationale": "code: row r3 ('GPTQ'), column 8 ('2-70B') holds 77.95; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0022",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 2 ('1-7B') holds 15.47; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0023",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 3 ('1-13B') holds 13.21; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0024",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 4 ('1-30B') holds 8.71; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0025",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 5 ('1-65B') holds 7.58; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0026",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 6 ('2-7B') holds 37.37; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0027",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 7 ('2-13B') holds 17.21; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0028",
+   "status": "supported",
+   "evidence": "r4:  | OmniQuant | 15.47 | 13.21 | 8.71 | 7.58 | 37.37 | 17.21 | 7.81",
+   "rationale": "code: row r4 ('OmniQuant'), column 8 ('2-70B') holds 7.81; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0081",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 2 ('1-7B') holds 25.73; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0082",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 3 ('1-13B') holds 11.39; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0083",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 4 ('1-30B') holds 14.95; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0084",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 5 ('1-65B') holds 10.68; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0085",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 6 ('2-7B') holds 539.48; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0086",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 7 ('2-13B') holds 10.68; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0087",
+   "status": "supported",
+   "evidence": "r13: W3A16 | RTN | 25.73 | 11.39 | 14.95 | 10.68 | 539.48 | 10.68 | 7.52",
+   "rationale": "code: row r13 ('W3A16 RTN'), column 8 ('2-70B') holds 7.52; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0088",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 2 ('1-7B') holds 8.06; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0089",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 3 ('1-13B') holds 6.76; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0090",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 4 ('1-30B') holds 5.84; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0091",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 5 ('1-65B') holds 5.06; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0092",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 6 ('2-7B') holds 8.37; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0093",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 7 ('2-13B') holds 6.44; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0094",
+   "status": "supported",
+   "evidence": "r14: W3A16 | GPTQ | 8.06 | 6.76 | 5.84 | 5.06 | 8.37 | 6.44 | 4.82",
+   "rationale": "code: row r14 ('W3A16 GPTQ'), column 8 ('2-70B') holds 4.82; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0095",
+   "status": "supported",
+   "evidence": "r15: W3A16 | AWQ | 11.88 | 7.45 | 10.07 | 5.21 | 24.00 | 10.45 | -",
+   "rationale": "code: row r15 ('W3A16 AWQ -'), column 2 ('1-7B') holds 11.88; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0096",
+   "status": "supported",
+   "evidence": "r15: W3A16 | AWQ | 11.88 | 7.45 | 10.07 | 5.21 | 24.00 | 10.45 | -",
+   "rationale": "code: row r15 ('W3A16 AWQ -'), column 3 ('1-13B') holds 7.45; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0097",
+   "status": "supported",
+   "evidence": "r15: W3A16 | AWQ | 11.88 | 7.45 | 10.07 | 5.21 | 24.00 | 10.45 | -",
+   "rationale": "code: row r15 ('W3A16 AWQ -'), column 4 ('1-30B') holds 10.07; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0098",
+   "status": "supported",
+   "evidence": "r15: W3A16 | AWQ | 11.88 | 7.45 | 10.07 | 5.21 | 24.00 | 10.45 | -",
+   "rationale": "code: row r15 ('W3A16 AWQ -'), column 5 ('1-65B') holds 5.21; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0099",
+   "status": "supported",
+   "evidence": "r15: W3A16 | AWQ | 11.88 | 7.45 | 10.07 | 5.21 | 24.00 | 10.45 | -",
+   "rationale": "code: row r15 ('W3A16 AWQ -'), column 6 ('2-7B') holds 24.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0100",
+   "status": "supported",
+   "evidence": "r15: W3A16 | AWQ | 11.88 | 7.45 | 10.07 | 5.21 | 24.00 | 10.45 | -",
+   "rationale": "code: row r15 ('W3A16 AWQ -'), column 7 ('2-13B') holds 10.45; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0101",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 2 ('1-7B') holds 6.49; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0102",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 3 ('1-13B') holds 5.68; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0103",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 4 ('1-30B') holds 4.74; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0104",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 5 ('1-65B') holds 4.04; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0105",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 6 ('2-7B') holds 6.58; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0106",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 7 ('2-13B') holds 5.58; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0107",
+   "status": "supported",
+   "evidence": "r16: W3A16 | OmniQuant | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92",
+   "rationale": "code: row r16 ('W3A16 OmniQuant'), column 8 ('2-70B') holds 3.92; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0135",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 2 ('1-7B') holds 6.43; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0136",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 3 ('1-13B') holds 5.55; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0137",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 4 ('1-30B') holds 4.57; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0138",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 5 ('1-65B') holds 3.87; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0139",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 6 ('2-7B') holds 6.11; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0140",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 7 ('2-13B') holds 5.2; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0141",
+   "status": "supported",
+   "evidence": "r21: W4A16 | RTN | 6.43 | 5.55 | 4.57 | 3.87 | 6.11 | 5.20 | 3.67",
+   "rationale": "code: row r21 ('W4A16 RTN'), column 8 ('2-70B') holds 3.67; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0142",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 2 ('1-7B') holds 6.13; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0143",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 3 ('1-13B') holds 5.4; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0144",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 4 ('1-30B') holds 4.48; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0145",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 5 ('1-65B') holds 3.83; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0146",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 6 ('2-7B') holds 5.83; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0147",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 7 ('2-13B') holds 5.13; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0148",
+   "status": "supported",
+   "evidence": "r22: W4A16 | GPTQ | 6.13 | 5.40 | 4.48 | 3.83 | 5.83 | 5.13 | 3.58",
+   "rationale": "code: row r22 ('W4A16 GPTQ'), column 8 ('2-70B') holds 3.58; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0149",
+   "status": "supported",
+   "evidence": "r23: W4A16 | AWQ | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | -",
+   "rationale": "code: row r23 ('W4A16 AWQ -'), column 2 ('1-7B') holds 6.08; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0150",
+   "status": "supported",
+   "evidence": "r23: W4A16 | AWQ | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | -",
+   "rationale": "code: row r23 ('W4A16 AWQ -'), column 3 ('1-13B') holds 5.34; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0151",
+   "status": "supported",
+   "evidence": "r23: W4A16 | AWQ | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | -",
+   "rationale": "code: row r23 ('W4A16 AWQ -'), column 4 ('1-30B') holds 4.39; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0152",
+   "status": "supported",
+   "evidence": "r23: W4A16 | AWQ | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | -",
+   "rationale": "code: row r23 ('W4A16 AWQ -'), column 5 ('1-65B') holds 3.76; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0153",
+   "status": "supported",
+   "evidence": "r23: W4A16 | AWQ | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | -",
+   "rationale": "code: row r23 ('W4A16 AWQ -'), column 6 ('2-7B') holds 6.15; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0154",
+   "status": "supported",
+   "evidence": "r23: W4A16 | AWQ | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | -",
+   "rationale": "code: row r23 ('W4A16 AWQ -'), column 7 ('2-13B') holds 5.12; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0155",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 2 ('1-7B') holds 5.86; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0156",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 3 ('1-13B') holds 5.21; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0157",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 4 ('1-30B') holds 4.25; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0158",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 5 ('1-65B') holds 3.71; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0159",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 6 ('2-7B') holds 5.74; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0160",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 7 ('2-13B') holds 5.02; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0161",
+   "status": "supported",
+   "evidence": "r24: W4A16 | OmniQuant | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47",
+   "rationale": "code: row r24 ('W4A16 OmniQuant'), column 8 ('2-70B') holds 3.47; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0189",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "code: row r1 ('FP16 -'), column 3 ('PIQA') holds 77.47; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0192",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "code: row r1 ('FP16 -'), column 6 ('BoolQ') holds 73.08; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0193",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "code: row r1 ('FP16 -'), column 7 ('HellaSwag') holds 73.0; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0194",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "code: row r1 ('FP16 -'), column 8 ('Winogrande') holds 67.07; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0196",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "code: row r2 ('W6A6 SmoothQuant'), column 3 ('PIQA') holds 76.75; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0199",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "code: row r2 ('W6A6 SmoothQuant'), column 6 ('BoolQ') holds 71.75; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0200",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "code: row r2 ('W6A6 SmoothQuant'), column 7 ('HellaSwag') holds 71.67; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0201",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "code: row r2 ('W6A6 SmoothQuant'), column 8 ('Winogrande') holds 65.03; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0203",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "code: row r3 ('W6A6 OS+'), column 3 ('PIQA') holds 76.82; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0206",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "code: row r3 ('W6A6 OS+'), column 6 ('BoolQ') holds 72.08; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0207",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "code: row r3 ('W6A6 OS+'), column 7 ('HellaSwag') holds 71.42; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0208",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "code: row r3 ('W6A6 OS+'), column 8 ('Winogrande') holds 65.98; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0210",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "code: row r4 ('LLaMA-1-7B W6A6 OmniQuant'), column 3 ('PIQA') holds 77.09; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0213",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "code: row r4 ('LLaMA-1-7B W6A6 OmniQuant'), column 6 ('BoolQ') holds 72.53; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0214",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "code: row r4 ('LLaMA-1-7B W6A6 OmniQuant'), column 7 ('HellaSwag') holds 71.61; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0215",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "code: row r4 ('LLaMA-1-7B W6A6 OmniQuant'), column 8 ('Winogrande') holds 65.03; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0217",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "code: row r5 ('W4A4 SmoothQuant'), column 3 ('PIQA') holds 49.8; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0220",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "code: row r5 ('W4A4 SmoothQuant'), column 6 ('BoolQ') holds 49.1; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0221",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "code: row r5 ('W4A4 SmoothQuant'), column 7 ('HellaSwag') holds 27.4; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0222",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "code: row r5 ('W4A4 SmoothQuant'), column 8 ('Winogrande') holds 48.0; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0224",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "code: row r6 ('W4A4 LLM-QAT'), column 3 ('PIQA') holds 51.5; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0227",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "code: row r6 ('W4A4 LLM-QAT'), column 6 ('BoolQ') holds 61.3; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0228",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "code: row r6 ('W4A4 LLM-QAT'), column 7 ('HellaSwag') holds 31.1; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0229",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "code: row r6 ('W4A4 LLM-QAT'), column 8 ('Winogrande') holds 51.9; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0231",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "code: row r7 ('W4A4 LLM-QAT+SQ'), column 3 ('PIQA') holds 55.9; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0234",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "code: row r7 ('W4A4 LLM-QAT+SQ'), column 6 ('BoolQ') holds 62.4; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0235",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "code: row r7 ('W4A4 LLM-QAT+SQ'), column 7 ('HellaSwag') holds 47.8; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0236",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "code: row r7 ('W4A4 LLM-QAT+SQ'), column 8 ('Winogrande') holds 50.6; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0238",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "code: row r8 ('W4A4 OS+'), column 3 ('PIQA') holds 62.73; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0241",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "code: row r8 ('W4A4 OS+'), column 6 ('BoolQ') holds 60.21; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0242",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "code: row r8 ('W4A4 OS+'), column 7 ('HellaSwag') holds 44.39; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0243",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "code: row r8 ('W4A4 OS+'), column 8 ('Winogrande') holds 52.96; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0245",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "code: row r9 ('W4A4 OmniQuant'), column 3 ('PIQA') holds 66.15; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0248",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "code: row r9 ('W4A4 OmniQuant'), column 6 ('BoolQ') holds 63.51; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0249",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "code: row r9 ('W4A4 OmniQuant'), column 7 ('HellaSwag') holds 56.44; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0250",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "code: row r9 ('W4A4 OmniQuant'), column 8 ('Winogrande') holds 53.43; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0252",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "code: row r10 ('FP16 -'), column 3 ('PIQA') holds 79.1; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0255",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "code: row r10 ('FP16 -'), column 6 ('BoolQ') holds 68.01; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0256",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "code: row r10 ('FP16 -'), column 7 ('HellaSwag') holds 76.21; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0257",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "code: row r10 ('FP16 -'), column 8 ('Winogrande') holds 70.31; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0259",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "code: row r11 ('W6A6 SmoothQuant'), column 3 ('PIQA') holds 77.91; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0262",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "code: row r11 ('W6A6 SmoothQuant'), column 6 ('BoolQ') holds 64.95; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0263",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "code: row r11 ('W6A6 SmoothQuant'), column 7 ('HellaSwag') holds 75.36; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0264",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "code: row r11 ('W6A6 SmoothQuant'), column 8 ('Winogrande') holds 69.36; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0266",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "code: row r12 ('LLaMA-1-13B W6A6 OS+'), column 3 ('PIQA') holds 78.29; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0269",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "code: row r12 ('LLaMA-1-13B W6A6 OS+'), column 6 ('BoolQ') holds 66.98; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0270",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "code: row r12 ('LLaMA-1-13B W6A6 OS+'), column 7 ('HellaSwag') holds 75.09; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0271",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "code: row r12 ('LLaMA-1-13B W6A6 OS+'), column 8 ('Winogrande') holds 69.22; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0273",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "code: row r13 ('W6A6 OmniQuant'), column 3 ('PIQA') holds 78.4; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0276",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "code: row r13 ('W6A6 OmniQuant'), column 6 ('BoolQ') holds 67.0; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0277",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "code: row r13 ('W6A6 OmniQuant'), column 7 ('HellaSwag') holds 75.82; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0278",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "code: row r13 ('W6A6 OmniQuant'), column 8 ('Winogrande') holds 68.27; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0280",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "code: row r14 ('W4A4 SmoothQuant'), column 3 ('PIQA') holds 61.04; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0283",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "code: row r14 ('W4A4 SmoothQuant'), column 6 ('BoolQ') holds 61.8; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0284",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "code: row r14 ('W4A4 SmoothQuant'), column 7 ('HellaSwag') holds 52.29; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0285",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "code: row r14 ('W4A4 SmoothQuant'), column 8 ('Winogrande') holds 51.06; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0287",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "code: row r15 ('W4A4 OS+'), column 3 ('PIQA') holds 63.0; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0290",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "code: row r15 ('W4A4 OS+'), column 6 ('BoolQ') holds 60.34; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0291",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "code: row r15 ('W4A4 OS+'), column 7 ('HellaSwag') holds 53.61; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0292",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "code: row r15 ('W4A4 OS+'), column 8 ('Winogrande') holds 51.54; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0294",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "code: row r16 ('W4A4 OmniQuant'), column 3 ('PIQA') holds 69.69; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0297",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "code: row r16 ('W4A4 OmniQuant'), column 6 ('BoolQ') holds 62.84; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0298",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "code: row r16 ('W4A4 OmniQuant'), column 7 ('HellaSwag') holds 58.96; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0299",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "code: row r16 ('W4A4 OmniQuant'), column 8 ('Winogrande') holds 55.8; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0301",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "code: row r17 ('FP16 -'), column 3 ('PIQA') holds 80.08; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0304",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "code: row r17 ('FP16 -'), column 6 ('BoolQ') holds 68.44; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0305",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "code: row r17 ('FP16 -'), column 7 ('HellaSwag') holds 79.21; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0306",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "code: row r17 ('FP16 -'), column 8 ('Winogrande') holds 72.53; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0308",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "code: row r18 ('W6A6 SmoothQuant'), column 3 ('PIQA') holds 77.14; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0311",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "code: row r18 ('W6A6 SmoothQuant'), column 6 ('BoolQ') holds 65.56; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0312",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "code: row r18 ('W6A6 SmoothQuant'), column 7 ('HellaSwag') holds 78.07; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0313",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "code: row r18 ('W6A6 SmoothQuant'), column 8 ('Winogrande') holds 69.92; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0315",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "code: row r19 ('LLaMA-1-30B W6A6 OS+'), column 3 ('PIQA') holds 80.14; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0318",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "code: row r19 ('LLaMA-1-30B W6A6 OS+'), column 6 ('BoolQ') holds 68.02; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0319",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "code: row r19 ('LLaMA-1-30B W6A6 OS+'), column 7 ('HellaSwag') holds 77.96; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0320",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "code: row r19 ('LLaMA-1-30B W6A6 OS+'), column 8 ('Winogrande') holds 71.98; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0322",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "code: row r20 ('W6A6 OmniQuant'), column 3 ('PIQA') holds 79.81; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0325",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "code: row r20 ('W6A6 OmniQuant'), column 6 ('BoolQ') holds 68.38; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0326",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "code: row r20 ('W6A6 OmniQuant'), column 7 ('HellaSwag') holds 78.95; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0327",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "code: row r20 ('W6A6 OmniQuant'), column 8 ('Winogrande') holds 72.21; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0329",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "code: row r21 ('W4A4 SmoothQuant'), column 3 ('PIQA') holds 58.65; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0332",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "code: row r21 ('W4A4 SmoothQuant'), column 6 ('BoolQ') holds 60.42; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0333",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "code: row r21 ('W4A4 SmoothQuant'), column 7 ('HellaSwag') holds 35.56; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0334",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "code: row r21 ('W4A4 SmoothQuant'), column 8 ('Winogrande') holds 48.06; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0336",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "code: row r22 ('W4A4 OS+'), column 3 ('PIQA') holds 67.63; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0339",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "code: row r22 ('W4A4 OS+'), column 6 ('BoolQ') holds 60.7; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0340",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "code: row r22 ('W4A4 OS+'), column 7 ('HellaSwag') holds 54.32; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0341",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "code: row r22 ('W4A4 OS+'), column 8 ('Winogrande') holds 52.64; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0343",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "code: row r23 ('W4A4 OmniQuant'), column 3 ('PIQA') holds 71.21; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0346",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "code: row r23 ('W4A4 OmniQuant'), column 6 ('BoolQ') holds 65.33; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0347",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "code: row r23 ('W4A4 OmniQuant'), column 7 ('HellaSwag') holds 64.65; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0348",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "code: row r23 ('W4A4 OmniQuant'), column 8 ('Winogrande') holds 59.19; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0350",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "code: row r24 ('FP16 -'), column 3 ('PIQA') holds 80.79; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0353",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "code: row r24 ('FP16 -'), column 6 ('BoolQ') holds 82.29; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0354",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "code: row r24 ('FP16 -'), column 7 ('HellaSwag') holds 80.72; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0355",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "code: row r24 ('FP16 -'), column 8 ('Winogrande') holds 77.5; conditions ['activation_bits', 'eval_framework', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0357",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "code: row r25 ('W6A6 SmoothQuant'), column 3 ('PIQA') holds 80.25; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0360",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "code: row r25 ('W6A6 SmoothQuant'), column 6 ('BoolQ') holds 80.22; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0361",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "code: row r25 ('W6A6 SmoothQuant'), column 7 ('HellaSwag') holds 80.18; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0362",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "code: row r25 ('W6A6 SmoothQuant'), column 8 ('Winogrande') holds 74.76; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0364",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "code: row r26 ('LLaMA-1-65B W6A6 OS+'), column 3 ('PIQA') holds 79.67; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0367",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "code: row r26 ('LLaMA-1-65B W6A6 OS+'), column 6 ('BoolQ') holds 80.02; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0368",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "code: row r26 ('LLaMA-1-65B W6A6 OS+'), column 7 ('HellaSwag') holds 78.03; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0369",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "code: row r26 ('LLaMA-1-65B W6A6 OS+'), column 8 ('Winogrande') holds 73.95; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0371",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "code: row r27 ('W6A6 OmniQuant'), column 3 ('PIQA') holds 81.01; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0374",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "code: row r27 ('W6A6 OmniQuant'), column 6 ('BoolQ') holds 80.64; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0375",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "code: row r27 ('W6A6 OmniQuant'), column 7 ('HellaSwag') holds 79.91; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0376",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "code: row r27 ('W6A6 OmniQuant'), column 8 ('Winogrande') holds 75.69; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0378",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "code: row r28 ('W4A4 SmoothQuant'), column 3 ('PIQA') holds 64.47; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0381",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "code: row r28 ('W4A4 SmoothQuant'), column 6 ('BoolQ') holds 59.38; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0382",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "code: row r28 ('W4A4 SmoothQuant'), column 7 ('HellaSwag') holds 39.9; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0383",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "code: row r28 ('W4A4 SmoothQuant'), column 8 ('Winogrande') holds 52.24; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0385",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "code: row r29 ('W4A4 OS+'), column 3 ('PIQA') holds 68.06; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0388",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "code: row r29 ('W4A4 OS+'), column 6 ('BoolQ') holds 62.75; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0389",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "code: row r29 ('W4A4 OS+'), column 7 ('HellaSwag') holds 50.73; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0390",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "code: row r29 ('W4A4 OS+'), column 8 ('Winogrande') holds 54.3; conditions ['activation_bits', 'activation_granularity', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0392",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "code: row r30 ('W4A4 OmniQuant'), column 3 ('PIQA') holds 71.81; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0395",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "code: row r30 ('W4A4 OmniQuant'), column 6 ('BoolQ') holds 73.27; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0396",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "code: row r30 ('W4A4 OmniQuant'), column 7 ('HellaSwag') holds 66.81; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0397",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "code: row r30 ('W4A4 OmniQuant'), column 8 ('Winogrande') holds 59.51; conditions ['activation_bits', 'activation_granularity', 'calibration_data', 'calibration_samples', 'eval_framework', 'eval_task', 'few_shot', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  }
+ ],
+ "deferred": {
+  "assertion:arxiv-2308.13137-0029": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0030": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0031": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0032": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0033": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0034": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0035": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0036": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0037": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0038": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0039": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0040": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0041": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0042": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0043": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0044": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0045": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0046": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0047": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0048": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0049": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0050": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0051": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0052": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0053": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0054": "statement gloss not in allowed blocks: (W2A16, group size 128)",
+  "assertion:arxiv-2308.13137-0055": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0056": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0057": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0058": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0059": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0060": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0061": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0062": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0063": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0064": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0065": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0066": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0067": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0068": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0069": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0070": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0071": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0072": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0073": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0074": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0075": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0076": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0077": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0078": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0079": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0080": "statement gloss not in allowed blocks: (W2A16, group size 64)",
+  "assertion:arxiv-2308.13137-0108": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0109": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0110": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0111": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0112": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0113": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0114": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0115": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0116": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0117": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0118": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0119": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0120": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0121": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0122": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0123": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0124": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0125": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0126": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0127": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0128": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0129": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0130": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0131": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0132": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0133": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0134": "statement gloss not in allowed blocks: (W3A16, group size 128)",
+  "assertion:arxiv-2308.13137-0162": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0163": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0164": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0165": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0166": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0167": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0168": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0169": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0170": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0171": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0172": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0173": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0174": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0175": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0176": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0177": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0178": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0179": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0180": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0181": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0182": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0183": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0184": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0185": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0186": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0187": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0188": "statement gloss not in allowed blocks: (W4A16, group size 128)",
+  "assertion:arxiv-2308.13137-0190": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0191": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0195": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0197": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0198": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0202": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0204": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0205": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0209": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0211": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0212": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0216": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0218": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0219": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0223": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0225": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0226": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0230": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0232": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0233": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0237": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0239": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0240": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0244": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0246": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0247": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0251": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0253": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0254": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0258": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0260": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0261": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0265": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0267": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0268": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0272": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0274": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0275": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0279": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0281": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0282": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0286": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0288": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0289": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0293": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0295": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0296": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0300": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0302": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0303": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0307": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0309": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0310": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0314": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0316": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0317": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0321": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0323": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0324": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0328": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0330": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0331": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0335": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0337": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0338": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0342": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0344": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0345": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0349": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0351": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0352": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0356": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0358": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0359": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0363": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0365": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0366": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0370": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0372": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0373": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0377": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0379": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0380": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0384": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0386": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0387": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0391": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0393": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0394": "conditions not found in allowed blocks: ['eval_task']",
+  "assertion:arxiv-2308.13137-0398": "column not identified from statement (7 tied at score 0)",
+  "assertion:arxiv-2308.13137-0399": "value is in a header row",
+  "assertion:arxiv-2308.13137-0400": "value is in a header row",
+  "assertion:arxiv-2308.13137-0401": "value is in a header row",
+  "assertion:arxiv-2308.13137-0402": "value is in a header row",
+  "assertion:arxiv-2308.13137-0403": "value is in a header row",
+  "assertion:arxiv-2308.13137-0404": "value is in a header row",
+  "assertion:arxiv-2308.13137-0405": "value is in a header row",
+  "assertion:arxiv-2308.13137-0406": "value is in a header row",
+  "assertion:arxiv-2308.13137-0407": "value is in a header row",
+  "assertion:arxiv-2308.13137-0408": "value is in a header row",
+  "assertion:arxiv-2308.13137-0409": "value is in a header row",
+  "assertion:arxiv-2308.13137-0410": "value is in a header row",
+  "assertion:arxiv-2308.13137-0411": "value is in a header row",
+  "assertion:arxiv-2308.13137-0412": "value is in a header row",
+  "assertion:arxiv-2308.13137-0413": "value is in a header row",
+  "assertion:arxiv-2308.13137-0414": "value is in a header row",
+  "assertion:arxiv-2308.13137-0415": "value is in a header row",
+  "assertion:arxiv-2308.13137-0416": "value is in a header row",
+  "assertion:arxiv-2308.13137-0417": "value is in a header row",
+  "assertion:arxiv-2308.13137-0418": "value is in a header row",
+  "assertion:arxiv-2308.13137-0419": "value is in a header row",
+  "assertion:arxiv-2308.13137-0420": "value is in a header row",
+  "assertion:arxiv-2308.13137-0421": "value is in a header row",
+  "assertion:arxiv-2308.13137-0422": "value is in a header row",
+  "assertion:arxiv-2308.13137-0423": "value is in a header row",
+  "assertion:arxiv-2308.13137-0424": "value is in a header row",
+  "assertion:arxiv-2308.13137-0425": "value is in a header row",
+  "assertion:arxiv-2308.13137-0426": "value is in a header row",
+  "assertion:arxiv-2308.13137-0427": "value is in a header row",
+  "assertion:arxiv-2308.13137-0428": "value is in a header row",
+  "assertion:arxiv-2308.13137-0429": "value is in a header row",
+  "assertion:arxiv-2308.13137-0430": "value is in a header row",
+  "assertion:arxiv-2308.13137-0431": "value is in a header row",
+  "assertion:arxiv-2308.13137-0432": "value is in a header row",
+  "assertion:arxiv-2308.13137-0433": "value is in a header row",
+  "assertion:arxiv-2308.13137-0434": "value is in a header row",
+  "assertion:arxiv-2308.13137-0435": "value is in a header row",
+  "assertion:arxiv-2308.13137-0436": "value is in a header row",
+  "assertion:arxiv-2308.13137-0437": "value is in a header row",
+  "assertion:arxiv-2308.13137-0438": "value is in a header row",
+  "assertion:arxiv-2308.13137-0439": "value is in a header row",
+  "assertion:arxiv-2308.13137-0440": "value is in a header row",
+  "assertion:arxiv-2308.13137-0441": "value is in a header row",
+  "assertion:arxiv-2308.13137-0442": "value is in a header row",
+  "assertion:arxiv-2308.13137-0443": "value is in a header row"
+ }
+}

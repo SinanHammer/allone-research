@@ -1,0 +1,883 @@
+{
+ "paper": "v05_recheck_p1",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.5",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0002",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 MNLI-m cell 84.94 matches 84.94, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0004",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 MRPC cell 86.27/90.57 matches 86.27, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0005",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 MRPC cell 86.27/90.57 matches 90.57, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0007",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 QQP cell 91.51/88.56 matches 91.51, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0008",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 QQP cell 91.51/88.56 matches 88.56, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0010",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 SST-2 cell 93.23 matches 93.23, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0011",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 STS-B cell 90.06/89.59 matches 90.06, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0012",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 STS-B cell 90.06/89.59 matches 89.59, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0013",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Row r1 GLUE average cell 83.95 matches 83.95, but 'unquantized FP16' is added wording; the block labels this row only 'W16A16 (Baseline)'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0029",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) MNLI-m cell 79.99 gives 79.99; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0031",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) MRPC cell 75.49/79.67 gives 75.49; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0032",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) MRPC cell 75.49/79.67 gives 79.67; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0034",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) QQP cell 89.92/86.82 gives 89.92; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0035",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) QQP cell 89.92/86.82 gives 86.82; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0037",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) SST-2 cell 91.40 gives 91.4; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0038",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) STS-B cell 86.58/86.44 gives 86.58; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0039",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) STS-B cell 86.58/86.44 gives 86.44; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0040",
+   "status": "supported",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Row r5 (W8A8 (PTQ)) GLUE average cell 77.41 gives 77.41; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0043",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) MNLI-m cell 84.83 gives 84.83; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0045",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) MRPC cell 86.03/90.39 gives 86.03; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0046",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) MRPC cell 86.03/90.39 gives 90.39; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0048",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) QQP cell 91.45/88.46 gives 91.45; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0049",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) QQP cell 91.45/88.46 gives 88.46; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0051",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) SST-2 cell 93.12 gives 93.12; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0052",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) STS-B cell 90.09/89.62 gives 90.09; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0053",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) STS-B cell 90.09/89.62 gives 89.62; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0054",
+   "status": "supported",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Row r7 (W8A8 (ZeroQuant)) GLUE average cell 83.75 gives 83.75; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0056",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) CoLA cell 0.00 gives 0.0; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0057",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) MNLI-m cell 16.74 gives 16.74; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0058",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) MNLI-mm cell 16.95 gives 16.95; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0059",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) MRPC cell 31.62/0.00 gives 31.62; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0060",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) MRPC cell 31.62/0.00 gives 0.0; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0061",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) QNLI cell 50.74 gives 50.74; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0062",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) QQP cell 63.18/0.00 gives 63.18; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0063",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) QQP cell 63.18/0.00 gives 0.0; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0064",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) RTE cell 47.29 gives 47.29; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0065",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) SST-2 cell 70.64 gives 70.64; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0066",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) STS-B cell 16.48/15.91 gives 16.48; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0067",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) STS-B cell 16.48/15.91 gives 15.91; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0068",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) GLUE average cell 33.11 gives 33.11; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0069",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Row r8 (W4/8A16 (PTQ)) quantization time cell 6 gives 6.0; method/precision and 48-group setting stated in b0090/b0244. Time column read as per-task cost (b0093/b0094 give 0s and 31s per task)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0070",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) CoLA cell 57.29 gives 57.29; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0071",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) MNLI-m cell 82.69 gives 82.69; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0072",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) MNLI-mm cell 83.27 gives 83.27; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0073",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) MRPC cell 84.56/88.40 gives 84.56; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0074",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) MRPC cell 84.56/88.40 gives 88.4; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0075",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) QNLI cell 90.04 gives 90.04; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0076",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) QQP cell 86.52/79.49 gives 86.52; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0077",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) QQP cell 86.52/79.49 gives 79.49; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0078",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) RTE cell 70.76 gives 70.76; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0079",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) SST-2 cell 92.78 gives 92.78; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0080",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) STS-B cell 88.46/88.61 gives 88.46; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0081",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) STS-B cell 88.46/88.61 gives 88.61; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0082",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) GLUE average cell 81.65 gives 81.65; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0083",
+   "status": "supported",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Row r9 (W4/8A16 (ZeroQuant)) quantization time cell 0 gives 0.0; method/precision and 48-group setting stated in b0090/b0244. Time column read as per-task cost (b0093/b0094 give 0s and 31s per task)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0084",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) CoLA cell 58.50 gives 58.5; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0085",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) MNLI-m cell 83.16 gives 83.16; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0086",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) MNLI-mm cell 83.69 gives 83.69; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0087",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) MRPC cell 84.80/89.31 gives 84.8; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0088",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) MRPC cell 84.80/89.31 gives 89.31; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0089",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) QNLI cell 90.83 gives 90.83; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0090",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) QQP cell 88.94/84.12 gives 88.94; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0091",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) QQP cell 88.94/84.12 gives 84.12; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0092",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) RTE cell 70.04 gives 70.04; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0093",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) SST-2 cell 92.78 gives 92.78; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0094",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) STS-B cell 88.49/88.67 gives 88.49; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0095",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) STS-B cell 88.49/88.67 gives 88.67; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0096",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) GLUE average cell 82.35 gives 82.35; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0097",
+   "status": "supported",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Row r10 (W4/8A16 (ZeroQuant-LKD)) quantization time cell 31 gives 31.0; method/precision and 48-group setting stated in b0090/b0244. Time column read as per-task cost (b0093/b0094 give 0s and 31s per task)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0098",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) CoLA cell 56.69 gives 56.69; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0099",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) MNLI-m cell 82.46 gives 82.46; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0100",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) MNLI-mm cell 83.06 gives 83.06; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0101",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) MRPC cell 84.07/88.03 gives 84.07; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0102",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) MRPC cell 84.07/88.03 gives 88.03; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0103",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) QNLI cell 90.13 gives 90.13; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0104",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) QQP cell 87.04/80.50 gives 87.04; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0105",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) QQP cell 87.04/80.50 gives 80.5; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0106",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) RTE cell 70.76 gives 70.76; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0107",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) SST-2 cell 92.78 gives 92.78; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0108",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) STS-B cell 88.07/88.44 gives 88.07; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0109",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) STS-B cell 88.07/88.44 gives 88.44; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0110",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) GLUE average cell 81.55 gives 81.55; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0111",
+   "status": "supported",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Row r11 (W4/8A8 (ZeroQuant)) quantization time cell 0 gives 0.0; method/precision and 48-group setting stated in b0090/b0244. Time column read as per-task cost (b0093/b0094 give 0s and 31s per task)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0112",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) CoLA cell 58.80 gives 58.8; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0113",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) MNLI-m cell 83.09 gives 83.09; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0114",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) MNLI-mm cell 83.65 gives 83.65; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0115",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) MRPC cell 85.78/89.90 gives 85.78; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0116",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) MRPC cell 85.78/89.90 gives 89.9; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0117",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) QNLI cell 90.76 gives 90.76; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0118",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) QQP cell 89.16/84.85 gives 89.16; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0119",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) QQP cell 89.16/84.85 gives 84.85; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0120",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) RTE cell 71.84 gives 71.84; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0121",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) SST-2 cell 93.00 gives 93.0; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0122",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) STS-B cell 88.16/88.55 gives 88.16; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0123",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) STS-B cell 88.16/88.55 gives 88.55; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0124",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) GLUE average cell 82.71 gives 82.71; method/precision and 48-group setting stated in b0090/b0244."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0125",
+   "status": "supported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Row r12 (W4/8A8 (ZeroQuant-LKD)) quantization time cell 31 gives 31.0; method/precision and 48-group setting stated in b0090/b0244. Time column read as per-task cost (b0093/b0094 give 0s and 31s per task)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0251",
+   "status": "supported",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 (W8A8 [76] QAT) first cell CoLA = 58.48; caption makes this BERT-base GLUE dev."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0252",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 has fewer cells than columns (merged/missing), so MRPC = -/89.56 is only inferable by value pattern; value 89.56 matches that cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0253",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 has fewer cells than columns (merged/missing), so QNLI = 90.62 is only inferable by value pattern; value 90.62 matches that cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0254",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 has fewer cells than columns (merged/missing), so QQP = -/87.96 is only inferable by value pattern; value 87.96 matches that cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0255",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 has fewer cells than columns (merged/missing), so RTE = 68.78 is only inferable by value pattern; value 68.78 matches that cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0256",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 has fewer cells than columns (merged/missing), so SST-2 = 92.24 is only inferable by value pattern; value 92.24 matches that cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0257",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Row r3 has fewer cells than columns (merged/missing), so STS-B = 89.04/- is only inferable by value pattern; value 89.04 matches that cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0258",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) CoLA cell 58.63 = 58.63; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0259",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) GLUE MNLI (dev) cell 82.67 = 82.67; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0260",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) MRPC cell 88.74 = 88.74; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0261",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) QNLI cell 90.41 = 90.41; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0262",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) QQP cell 89.40 = 89.4; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0263",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) RTE cell 68.95 = 68.95; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0264",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) SST-2 cell 92.66 = 92.66; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0265",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) STS-B cell 88.00 = 88.0; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0266",
+   "status": "supported",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Row r6 ([6] PTQ*) GLUE average cell 82.46 = 82.46; caption says [6]* uses mixed INT8/FP16 activations and reports averaged MNLI/MRPC/QQP/STS-B metrics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0483",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "Seq-256 speedup 2.57 at batch 1 is the 1th value of the 256 group (matches latency ratio), but row r4 has 15 values for 16 columns so pairing is inferable only, and the label 'ZeroQuant' is not stated for Table 6 (caption says 'our W8A8')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0484",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "Seq-256 speedup 2.81 at batch 2 is the 2th value of the 256 group (matches latency ratio), but row r4 has 15 values for 16 columns so pairing is inferable only, and the label 'ZeroQuant' is not stated for Table 6 (caption says 'our W8A8')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0485",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "Seq-256 speedup 2.74 at batch 4 is the 3th value of the 256 group (matches latency ratio), but row r4 has 15 values for 16 columns so pairing is inferable only, and the label 'ZeroQuant' is not stated for Table 6 (caption says 'our W8A8')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0486",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "Seq-256 speedup 3.66 at batch 8 is the 4th value of the 256 group (matches latency ratio), but row r4 has 15 values for 16 columns so pairing is inferable only, and the label 'ZeroQuant' is not stated for Table 6 (caption says 'our W8A8')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0487",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "Seq-256 speedup 4.70 at batch 16 is the 5th value of the 256 group (matches latency ratio), but row r4 has 15 values for 16 columns so pairing is inferable only, and the label 'ZeroQuant' is not stated for Table 6 (caption says 'our W8A8')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0274",
+   "status": "partial",
+   "evidence": "r2: PubMed | 32.48 | 50.41 +4.89 | 32.56 | 45.07 +0.50",
+   "rationale": "Value 50.41 is the GPTQ cell for calibration PubMed with Enron evaluation only via the +4.89 delta over 45.52; the table header literally labels the row as Eval, so row/column roles are swapped and only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0276",
+   "status": "partial",
+   "evidence": "r2: PubMed | 32.48 | 50.41 +4.89 | 32.56 | 45.07 +0.50",
+   "rationale": "45.07 +0.50 is AWQ with PubMed calibration on Enron (0.50 above 44.57), but the header labels rows as Eval, which contradicts the calibration/evaluation reading; pairing inferable only."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0277",
+   "status": "partial",
+   "evidence": "r3: Enron | 34.81 +2.33 | 45.52 | 33.16 +0.60 | 44.57",
+   "rationale": "34.81 +2.33 is GPTQ with Enron calibration on PubMed (32.48+2.33), but header labels row Enron as Eval, so roles are swapped relative to the statement; inferable only."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0279",
+   "status": "partial",
+   "evidence": "r3: Enron | 34.81 +2.33 | 45.52 | 33.16 +0.60 | 44.57",
+   "rationale": "33.16 +0.60 is AWQ with Enron calibration on PubMed (32.56+0.60), but the table header calls the row Eval, so role assignment is only inferable from the deltas."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0530",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "W16A16 LAMBADA 71.7 matches row r1, but 'unquantized FP16' is added wording not in the Table 8 label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0531",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "W16A16 PIQA 77.7 matches row r1, but 'unquantized FP16' is added wording not stated for W16A16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0532",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "W16A16 19-task average 50.5 matches r1, but 'unquantized FP16' is not stated in the table."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0533",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "2x65ms in r1 and b0115 (2 A100 GPUs, 65ms) match 2 GPUs/65 ms, but 'unquantized FP16' is added wording."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0371",
+   "status": "supported",
+   "evidence": "For Llama-2-7B, we improve the inference speed from 52 tokens/s to 62 tokens/s through FP16 kernel fusion.",
+   "rationale": "Text gives 52 tokens/s as the Llama-2-7B baseline on 4090 with batch size 1 (b0534); Huggingface FP16 baseline is the sentence's comparison reference."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0374",
+   "status": "supported",
+   "evidence": "For Falcon-7B, the official implementation did not support KV cache correctly during the inference time, and thus it is significantly slower than other models. In this case, our FP16 optimizations bring about a larger speedup of 1.6×.",
+   "rationale": "Text states 1.6x FP16-optimization speedup for Falcon-7B because the official implementation mishandled KV cache; 4090 from the same paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0603",
+   "status": "supported",
+   "evidence": "As can be seen, the INT8 activation quantization (i.e., the row of W16A8) causes the primary accuracy loss.",
+   "rationale": "Text says INT8 activation quantization (W16A8 row) causes the primary accuracy loss, while W8A8 weight addition does not change zero-shot accuracy."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0605",
+   "status": "supported",
+   "evidence": "Particularly, for Wikitext-2, GPT-3350M with W4/8A16 cannot generate any meaningful text anymore.",
+   "rationale": "Text says GPT-3350M with W4/8A16 cannot generate meaningful text on Wikitext-2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0639",
+   "status": "partial",
+   "evidence": "Note that ZeroQuant-LKD increases the accuracy from 33.5 to 37.0 and decreases the PPL from 88.6 to 30.6 compared to ZeroQuant, and the entire cost of this is just 3.1 hours on a single A100 GPU.",
+   "rationale": "33.5 to 37.0 accuracy is in the text, but 'average zero-shot' and the 350M model are not stated in this block; text says only 'the accuracy'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0643",
+   "status": "supported",
+   "evidence": "Similar to W4/8A16, ZeroQuant-LKD achieves much better performance than ZeroQuant on W4/8A8 by using the lightweight LKD.",
+   "rationale": "Text states ZeroQuant-LKD is much better than ZeroQuant on W4/8A8; ZeroQuant defined without LKD in b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0138",
+   "status": "partial",
+   "evidence": "Comparing Table 3 and 2, we conclude that in 4 bits, the gap between QuaRot-RTN and QuaRotGPTQ decreases when the model size is increased (2.27 on LLAMA2-7B and 0.34 on LLAMA2-70B ) showing that GPTQ is a better option in smaller models.",
+   "rationale": "2.27 gap on LLAMA2-7B is in the text, but the text does not say the gap is perplexity (Tables 2/3 hold perplexity and accuracy) nor on which dataset."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0139",
+   "status": "partial",
+   "evidence": "Comparing Table 3 and 2, we conclude that in 4 bits, the gap between QuaRot-RTN and QuaRotGPTQ decreases when the model size is increased (2.27 on LLAMA2-7B and 0.34 on LLAMA2-70B ) showing that GPTQ is a better option in smaller models.",
+   "rationale": "0.34 gap on LLAMA2-70B is in the text, but metric (perplexity) and dataset are not stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0258",
+   "status": "supported",
+   "evidence": "Long texts (≥4k) are more sensitive to Weight-only and KV Cache Quantization than short texts (<4k). For Weight-only Quantization, the performance loss in long texts is significantly larger than that in short texts.",
+   "rationale": "Text says long texts (>=4k) are more sensitive to weight-only and KV cache quantization than short texts (<4k)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0260",
+   "status": "supported",
+   "evidence": "As for Weight-Activation Quantization, the quantized model does not show larger performance degradation in long texts than in short texts, as shown in Figure 7 (b).",
+   "rationale": "Text says weight-activation quantized models show no larger degradation on long texts."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0226",
+   "status": "partial",
+   "evidence": "2 Upon closer inspection of the OPT-66B model, it appears that this is correlated with the fact that this trained model has a significant fraction of dead units in the early layers, which may make it harder to compress.",
+   "rationale": "Footnote says it 'appears' correlated with dead units and 'may' make it harder to compress; statement drops the hedges and adds 'than its size suggests', which is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0297",
+   "status": "partial",
+   "evidence": "This is challenging since FasterTransformer is already more than 3× faster compared to the PyTorch implementation for OPT-30B.",
+   "rationale": "3x claim for OPT-30B is stated, but the '(FP16)' qualifier is carried over: the block says only FasterTransformer vs PyTorch implementation for that comparison."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0095",
+   "status": "partial",
+   "evidence": "Zeropoint quantization shows an advantage due to asymmetric quantization but is no longer advantageous when used with mixed-precision decomposition.",
+   "rationale": "Block says zeropoint shows an advantage due to asymmetric quantization and not with mixed-precision decomposition, but does not say advantage 'over absmax'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0594",
+   "status": "supported",
+   "evidence": "Both quantization schemes can significantly reduce the quantization error and retain hardware acceleration properties.",
+   "rationale": "Block says both group-wise weight and token-wise activation schemes significantly reduce quantization error and retain hardware acceleration; ZeroQuant from b0013."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0630",
+   "status": "supported",
+   "evidence": "Similar to BERTbase, ZeroQuant achieves much better accuracy than PTQ methods. As compared to QAT methods, ZeroQuant has comparable results on larger datasets (like MNLI/QQP) and has better performance on small tasks (e.e., CoLA/MRPC/RTE).",
+   "rationale": "Text says ZeroQuant is much better than PTQ, comparable to QAT on MNLI/QQP and better on CoLA/MRPC/RTE for BERTlarge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0457",
+   "status": "partial",
+   "evidence": "A similar performance advancement is also observed in the W4A4 quantization.",
+   "rationale": "Text says W4A4 shows similar advancement, but the named comparison is only GPTQ at W2A16; 'prior PTQ methods' and 'large' generalize beyond the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0433",
+   "status": "supported",
+   "evidence": "In LLMs, incoherent weight and Hessian matrices mean that both the thing being rounded (weights) and important rounding directions (Hessians) are not too large in any coordinate. This enables quantization with provably bounded error.",
+   "rationale": "Block says incoherent weights and Hessians are not too large in any coordinate, enabling provably bounded error, per QuIP."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0225",
+   "status": "partial",
+   "evidence": "The relative rankings of quantized LLMs are generally consistent with those of the FP16 LLMs when the bitwidth is higher than W4, W4A8, and KV4.",
+   "rationale": "Ranking consistency above W4/W4A8/KV4 is stated, but 'on basic NLP tasks' is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0246",
+   "status": "partial",
+   "evidence": "As illustrated in Table 1, in our evaluation, within 2% accuracy loss, for smaller LLMs (< 7B), W8, W8A8, or KV8 is recommended. For larger LLMs (≥ 7B), W4, W4A8, or KV4 is recommended.",
+   "rationale": "Table 1 recommendations by 7B size are stated, but 'on trustworthiness tasks' is not in the block/context and 'recommended' is rendered as 'suffices'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0271",
+   "status": "supported",
+   "evidence": "The overhead of de-quantizing a fine-grained group-wise formatted tensor and a coarse-grained tensor is quite similar. Therefore, using a fine-grained group-wise format for weight and KV cache is appropriate.",
+   "rationale": "Block says de-quantization overhead is similar for fine-grained and coarse tensors, hence group-wise format for weight and KV cache; low bits de-quantized to FP16."
+  }
+ ]
+}

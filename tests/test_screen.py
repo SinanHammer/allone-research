@@ -10,6 +10,9 @@ def test_value_in_text():
     assert value_in_text(1300, "| 1.3e3 |") and value_in_text(4, "4-bit") and value_in_text(0.5, "a .5 gap")
     assert value_in_text([2, 4], "2–4 mS/cm") and not value_in_text([2, 5], "2–4")
     assert not value_in_text(1.2, "x12 and 112")
+    assert value_in_text(176000, "RTN | 1.76e5 |") and value_in_text(154000, "1.54E+05")
+    assert value_in_text(150000, "about 150,000 outliers") and value_in_text(35000, "3.5×10^4")
+    assert not value_in_text(176000, "1.75e5")
 
 
 def groups():

@@ -7567,7 +7567,7 @@
   {
    "block_id": "b0083",
    "quote": "The main issue appears to be the repeated applications of Equation (5), which accumulate various numerical errors, especially through the additional matrix inversion.",
-   "statement": "Numerical failures (indefinite inverse Hessian) in large-model OBQ/GPTQ-style quantization appear to stem from repeated block inverse-Hessian updates that accumulate numerical errors, especially through the extra matrix inversion.",
+   "statement": "Numerical failures in large-model OBQ/GPTQ-style quantization appear to stem from repeated block inverse-Hessian updates that accumulate numerical errors, especially through the extra matrix inversion.",
    "claim_type": "explanation",
    "granularity": "mechanism",
    "is_citation": false,
@@ -7579,6 +7579,16 @@
    ],
    "condition_blocks": [
     "b0067"
+   ],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "Numerical failures (indefinite inverse Hessian) in large-model OBQ/GPTQ-style quantization appear to stem from repeated block inverse-Hessian updates that accumulate numerical errors, especially through the extra matrix inversion.",
+     "removed": [
+      "indefinite inverse Hessian"
+     ],
+     "flagged_by": "assertion:arxiv-2210.17323-0249"
+    }
    ]
   },
   {

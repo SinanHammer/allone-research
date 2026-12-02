@@ -1,0 +1,5410 @@
+{
+ "paper": "arxiv-2306.03078",
+ "extractor": "claude-opus-5-5",
+ "spec_version": "0.2",
+ "assertions": [
+  {
+   "block_id": "b0221",
+   "quote": "r1: LLaMa - | 16.00 | 5.68 | 7.08 | 8.80 | 30B 65B | - | 16.00 | 4.10 | 5.98 | 7.30",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-7B WikiText-2 perplexity is 5.68",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.68,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r1: LLaMa - | 16.00 | 5.68 | 7.08 | 8.80 | 30B 65B | - | 16.00 | 4.10 | 5.98 | 7.30",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-7B C4 perplexity is 7.08",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.08,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r1: LLaMa - | 16.00 | 5.68 | 7.08 | 8.80 | 30B 65B | - | 16.00 | 4.10 | 5.98 | 7.30",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-7B Penn Treebank perplexity is 8.8",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.8,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r1: LLaMa - | 16.00 | 5.68 | 7.08 | 8.80 | 30B 65B | - | 16.00 | 4.10 | 5.98 | 7.30",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-30B WikiText-2 perplexity is 4.1",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.1,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-30B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r1: LLaMa - | 16.00 | 5.68 | 7.08 | 8.80 | 30B 65B | - | 16.00 | 4.10 | 5.98 | 7.30",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-30B C4 perplexity is 5.98",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.98,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-30B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r1: LLaMa - | 16.00 | 5.68 | 7.08 | 8.80 | 30B 65B | - | 16.00 | 4.10 | 5.98 | 7.30",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-30B Penn Treebank perplexity is 7.3",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.3,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-30B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r2: SpQR | 4.63 | 5.73 | 7.13 | 8.88 | 30B 65B | SpQR | 4.69 | 4.14 | 6.01 | 7.33",
+   "statement": "SpQR (near-lossless configuration, 4.63 average bits per parameter) LLaMA-7B WikiText-2 perplexity is 5.73",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.73,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "avg_bits": 4.63,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r2: SpQR | 4.63 | 5.73 | 7.13 | 8.88 | 30B 65B | SpQR | 4.69 | 4.14 | 6.01 | 7.33",
+   "statement": "SpQR (near-lossless configuration, 4.63 average bits per parameter) LLaMA-7B C4 perplexity is 7.13",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.13,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "avg_bits": 4.63,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r2: SpQR | 4.63 | 5.73 | 7.13 | 8.88 | 30B 65B | SpQR | 4.69 | 4.14 | 6.01 | 7.33",
+   "statement": "SpQR (near-lossless configuration, 4.63 average bits per parameter) LLaMA-7B Penn Treebank perplexity is 8.88",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.88,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "avg_bits": 4.63,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r2: SpQR | 4.63 | 5.73 | 7.13 | 8.88 | 30B 65B | SpQR | 4.69 | 4.14 | 6.01 | 7.33",
+   "statement": "SpQR (near-lossless configuration, 4.69 average bits per parameter) LLaMA-30B WikiText-2 perplexity is 4.14",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.14,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "avg_bits": 4.69,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r2: SpQR | 4.63 | 5.73 | 7.13 | 8.88 | 30B 65B | SpQR | 4.69 | 4.14 | 6.01 | 7.33",
+   "statement": "SpQR (near-lossless configuration, 4.69 average bits per parameter) LLaMA-30B C4 perplexity is 6.01",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.01,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "avg_bits": 4.69,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r2: SpQR | 4.63 | 5.73 | 7.13 | 8.88 | 30B 65B | SpQR | 4.69 | 4.14 | 6.01 | 7.33",
+   "statement": "SpQR (near-lossless configuration, 4.69 average bits per parameter) LLaMA-30B Penn Treebank perplexity is 7.33",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.33,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "avg_bits": 4.69,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "statement": "RTN 4-bit LLaMA-7B WikiText-2 perplexity is 6.43",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.43,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "RTN",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "statement": "RTN 4-bit LLaMA-7B C4 perplexity is 7.93",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "RTN",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "statement": "RTN 4-bit LLaMA-7B Penn Treebank perplexity is 10.3",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 10.3,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "RTN",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "statement": "RTN 4-bit LLaMA-30B WikiText-2 perplexity is 4.57",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.57,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "RTN",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-30B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "statement": "RTN 4-bit LLaMA-30B C4 perplexity is 6.34",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.34,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "RTN",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-30B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "statement": "RTN 4-bit LLaMA-30B Penn Treebank perplexity is 7.75",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.75,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "RTN",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-30B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r4: GPTQ | 4 | 6.13 | 7.43 | 9.27 | 30B 65B | GPTQ | 4 | 4.48 | 6.20 | 7.54",
+   "statement": "GPTQ 4-bit LLaMA-7B WikiText-2 perplexity is 6.13",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.13,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r4: GPTQ | 4 | 6.13 | 7.43 | 9.27 | 30B 65B | GPTQ | 4 | 4.48 | 6.20 | 7.54",
+   "statement": "GPTQ 4-bit LLaMA-7B C4 perplexity is 7.43",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.43,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r4: GPTQ | 4 | 6.13 | 7.43 | 9.27 | 30B 65B | GPTQ | 4 | 4.48 | 6.20 | 7.54",
+   "statement": "GPTQ 4-bit LLaMA-7B Penn Treebank perplexity is 9.27",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.27,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r4: GPTQ | 4 | 6.13 | 7.43 | 9.27 | 30B 65B | GPTQ | 4 | 4.48 | 6.20 | 7.54",
+   "statement": "GPTQ 4-bit LLaMA-30B WikiText-2 perplexity is 4.48",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.48,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-30B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r4: GPTQ | 4 | 6.13 | 7.43 | 9.27 | 30B 65B | GPTQ | 4 | 4.48 | 6.20 | 7.54",
+   "statement": "GPTQ 4-bit LLaMA-30B C4 perplexity is 6.2",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.2,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-30B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r4: GPTQ | 4 | 6.13 | 7.43 | 9.27 | 30B 65B | GPTQ | 4 | 4.48 | 6.20 | 7.54",
+   "statement": "GPTQ 4-bit LLaMA-30B Penn Treebank perplexity is 7.54",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.54,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-30B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r5: SpQR | 3.94 | 5.87 | 7.28 | 9.07 | 30B 65B | SpQR | 3.89 | 4.25 | 6.08 | 7.38",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.94 average bits per parameter) LLaMA-7B WikiText-2 perplexity is 5.87",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.87,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "avg_bits": 3.94,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r5: SpQR | 3.94 | 5.87 | 7.28 | 9.07 | 30B 65B | SpQR | 3.89 | 4.25 | 6.08 | 7.38",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.94 average bits per parameter) LLaMA-7B C4 perplexity is 7.28",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.28,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "avg_bits": 3.94,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r5: SpQR | 3.94 | 5.87 | 7.28 | 9.07 | 30B 65B | SpQR | 3.89 | 4.25 | 6.08 | 7.38",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.94 average bits per parameter) LLaMA-7B Penn Treebank perplexity is 9.07",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.07,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "avg_bits": 3.94,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r5: SpQR | 3.94 | 5.87 | 7.28 | 9.07 | 30B 65B | SpQR | 3.89 | 4.25 | 6.08 | 7.38",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.89 average bits per parameter) LLaMA-30B WikiText-2 perplexity is 4.25",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 4.25,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "avg_bits": 3.89,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r5: SpQR | 3.94 | 5.87 | 7.28 | 9.07 | 30B 65B | SpQR | 3.89 | 4.25 | 6.08 | 7.38",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.89 average bits per parameter) LLaMA-30B C4 perplexity is 6.08",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.08,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "avg_bits": 3.89,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r5: SpQR | 3.94 | 5.87 | 7.28 | 9.07 | 30B 65B | SpQR | 3.89 | 4.25 | 6.08 | 7.38",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.89 average bits per parameter) LLaMA-30B Penn Treebank perplexity is 7.38",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.38,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "avg_bits": 3.89,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r6: - | 16.00 | 5.09 | 6.61 | 8.07 | 30B 65B | - | 16.00 | 3.53 | 5.62 | 6.91",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-13B WikiText-2 perplexity is 5.09",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.09,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r6: - | 16.00 | 5.09 | 6.61 | 8.07 | 30B 65B | - | 16.00 | 3.53 | 5.62 | 6.91",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-13B C4 perplexity is 6.61",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.61,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r6: - | 16.00 | 5.09 | 6.61 | 8.07 | 30B 65B | - | 16.00 | 3.53 | 5.62 | 6.91",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-13B Penn Treebank perplexity is 8.07",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.07,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-13B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r6: - | 16.00 | 5.09 | 6.61 | 8.07 | 30B 65B | - | 16.00 | 3.53 | 5.62 | 6.91",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-65B WikiText-2 perplexity is 3.53",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.53,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r6: - | 16.00 | 5.09 | 6.61 | 8.07 | 30B 65B | - | 16.00 | 3.53 | 5.62 | 6.91",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-65B C4 perplexity is 5.62",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.62,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r6: - | 16.00 | 5.09 | 6.61 | 8.07 | 30B 65B | - | 16.00 | 3.53 | 5.62 | 6.91",
+   "statement": "16-bit uncompressed (FP16 baseline) LLaMA-65B Penn Treebank perplexity is 6.91",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.91,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r7: SpQR | 4.63 | 5.13 | 6.64 | 8.13 | 30B 65B | SpQR | 4.71 | 3.57 | 5.64 | 6.93",
+   "statement": "SpQR (near-lossless configuration, 4.63 average bits per parameter) LLaMA-13B WikiText-2 perplexity is 5.13",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.13,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "avg_bits": 4.63,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r7: SpQR | 4.63 | 5.13 | 6.64 | 8.13 | 30B 65B | SpQR | 4.71 | 3.57 | 5.64 | 6.93",
+   "statement": "SpQR (near-lossless configuration, 4.63 average bits per parameter) LLaMA-13B C4 perplexity is 6.64",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.64,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "avg_bits": 4.63,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r7: SpQR | 4.63 | 5.13 | 6.64 | 8.13 | 30B 65B | SpQR | 4.71 | 3.57 | 5.64 | 6.93",
+   "statement": "SpQR (near-lossless configuration, 4.63 average bits per parameter) LLaMA-13B Penn Treebank perplexity is 8.13",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.13,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "avg_bits": 4.63,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r7: SpQR | 4.63 | 5.13 | 6.64 | 8.13 | 30B 65B | SpQR | 4.71 | 3.57 | 5.64 | 6.93",
+   "statement": "SpQR (near-lossless configuration, 4.71 average bits per parameter) LLaMA-65B WikiText-2 perplexity is 3.57",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.57,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "avg_bits": 4.71,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r7: SpQR | 4.63 | 5.13 | 6.64 | 8.13 | 30B 65B | SpQR | 4.71 | 3.57 | 5.64 | 6.93",
+   "statement": "SpQR (near-lossless configuration, 4.71 average bits per parameter) LLaMA-65B C4 perplexity is 5.64",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.64,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "avg_bits": 4.71,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r7: SpQR | 4.63 | 5.13 | 6.64 | 8.13 | 30B 65B | SpQR | 4.71 | 3.57 | 5.64 | 6.93",
+   "statement": "SpQR (near-lossless configuration, 4.71 average bits per parameter) LLaMA-65B Penn Treebank perplexity is 6.93",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "avg_bits": 4.71,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r8: 13B RTN | 4 | 5.55 | 6.98 | 8.65 | 30B 65B | RTN | 4 | 3.87 | 5.85 | 7.17",
+   "statement": "RTN 4-bit LLaMA-13B WikiText-2 perplexity is 5.55",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.55,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "RTN",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r8: 13B RTN | 4 | 5.55 | 6.98 | 8.65 | 30B 65B | RTN | 4 | 3.87 | 5.85 | 7.17",
+   "statement": "RTN 4-bit LLaMA-13B C4 perplexity is 6.98",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.98,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "RTN",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r8: 13B RTN | 4 | 5.55 | 6.98 | 8.65 | 30B 65B | RTN | 4 | 3.87 | 5.85 | 7.17",
+   "statement": "RTN 4-bit LLaMA-13B Penn Treebank perplexity is 8.65",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.65,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "RTN",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-13B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r8: 13B RTN | 4 | 5.55 | 6.98 | 8.65 | 30B 65B | RTN | 4 | 3.87 | 5.85 | 7.17",
+   "statement": "RTN 4-bit LLaMA-65B WikiText-2 perplexity is 3.87",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.87,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "RTN",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r8: 13B RTN | 4 | 5.55 | 6.98 | 8.65 | 30B 65B | RTN | 4 | 3.87 | 5.85 | 7.17",
+   "statement": "RTN 4-bit LLaMA-65B C4 perplexity is 5.85",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.85,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "RTN",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r8: 13B RTN | 4 | 5.55 | 6.98 | 8.65 | 30B 65B | RTN | 4 | 3.87 | 5.85 | 7.17",
+   "statement": "RTN 4-bit LLaMA-65B Penn Treebank perplexity is 7.17",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.17,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "RTN",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "statement": "GPTQ 4-bit LLaMA-13B WikiText-2 perplexity is 5.4",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.4,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "statement": "GPTQ 4-bit LLaMA-13B C4 perplexity is 6.84",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.84,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "statement": "GPTQ 4-bit LLaMA-13B Penn Treebank perplexity is 8.44",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.44,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-13B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "statement": "GPTQ 4-bit LLaMA-65B WikiText-2 perplexity is 3.83",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.83,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "statement": "GPTQ 4-bit LLaMA-65B C4 perplexity is 5.8",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.8,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "statement": "GPTQ 4-bit LLaMA-65B Penn Treebank perplexity is 7.07",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.07,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r10: SpQR | 3.96 | 5.22 | 6.72 | 8.22 | 30B 65B | SpQR | 3.90 | 3.68 | 5.70 | 6.99",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.96 average bits per parameter) LLaMA-13B WikiText-2 perplexity is 5.22",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.22,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "avg_bits": 3.96,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r10: SpQR | 3.96 | 5.22 | 6.72 | 8.22 | 30B 65B | SpQR | 3.90 | 3.68 | 5.70 | 6.99",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.96 average bits per parameter) LLaMA-13B C4 perplexity is 6.72",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.72,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "avg_bits": 3.96,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r10: SpQR | 3.96 | 5.22 | 6.72 | 8.22 | 30B 65B | SpQR | 3.90 | 3.68 | 5.70 | 6.99",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.96 average bits per parameter) LLaMA-13B Penn Treebank perplexity is 8.22",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.22,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "avg_bits": 3.96,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r10: SpQR | 3.96 | 5.22 | 6.72 | 8.22 | 30B 65B | SpQR | 3.90 | 3.68 | 5.70 | 6.99",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.90 average bits per parameter) LLaMA-65B WikiText-2 perplexity is 3.68",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.68,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "avg_bits": 3.9,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r10: SpQR | 3.96 | 5.22 | 6.72 | 8.22 | 30B 65B | SpQR | 3.90 | 3.68 | 5.70 | 6.99",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.90 average bits per parameter) LLaMA-65B C4 perplexity is 5.7",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.7,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "avg_bits": 3.9,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0221",
+   "quote": "r10: SpQR | 3.96 | 5.22 | 6.72 | 8.22 | 30B 65B | SpQR | 3.90 | 3.68 | 5.70 | 6.99",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.90 average bits per parameter) LLaMA-65B Penn Treebank perplexity is 6.99",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.99,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "avg_bits": 3.9,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RedPajama"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0220",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r1: 7B | - | 16.00 | 6.59 | 9.50 | 9.90 | 40B | - | 16.00 | 5.23 | 7.76 | 7.83",
+   "statement": "16-bit uncompressed (FP16 baseline) Falcon-7B WikiText-2 perplexity is 6.59",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.59,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "Falcon-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r1: 7B | - | 16.00 | 6.59 | 9.50 | 9.90 | 40B | - | 16.00 | 5.23 | 7.76 | 7.83",
+   "statement": "16-bit uncompressed (FP16 baseline) Falcon-7B C4 perplexity is 9.5",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.5,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "Falcon-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r1: 7B | - | 16.00 | 6.59 | 9.50 | 9.90 | 40B | - | 16.00 | 5.23 | 7.76 | 7.83",
+   "statement": "16-bit uncompressed (FP16 baseline) Falcon-7B Penn Treebank perplexity is 9.9",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.9,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "Falcon-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r1: 7B | - | 16.00 | 6.59 | 9.50 | 9.90 | 40B | - | 16.00 | 5.23 | 7.76 | 7.83",
+   "statement": "16-bit uncompressed (FP16 baseline) Falcon-40B WikiText-2 perplexity is 5.23",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.23,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "Falcon-40B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r1: 7B | - | 16.00 | 6.59 | 9.50 | 9.90 | 40B | - | 16.00 | 5.23 | 7.76 | 7.83",
+   "statement": "16-bit uncompressed (FP16 baseline) Falcon-40B C4 perplexity is 7.76",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "Falcon-40B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r1: 7B | - | 16.00 | 6.59 | 9.50 | 9.90 | 40B | - | 16.00 | 5.23 | 7.76 | 7.83",
+   "statement": "16-bit uncompressed (FP16 baseline) Falcon-40B Penn Treebank perplexity is 7.83",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.83,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16.0
+   },
+   "entities": [
+    "FP16",
+    "Falcon-40B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "statement": "SpQR (near-lossless configuration, 4.44 average bits per parameter) Falcon-7B WikiText-2 perplexity is 6.64",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.64,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "avg_bits": 4.44,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "statement": "SpQR (near-lossless configuration, 4.44 average bits per parameter) Falcon-7B C4 perplexity is 9.58",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.58,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "avg_bits": 4.44,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "statement": "SpQR (near-lossless configuration, 4.44 average bits per parameter) Falcon-7B Penn Treebank perplexity is 9.97",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.97,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "avg_bits": 4.44,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "statement": "SpQR (near-lossless configuration, 4.46 average bits per parameter) Falcon-40B WikiText-2 perplexity is 5.26",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.26,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "avg_bits": 4.46,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-40B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "statement": "SpQR (near-lossless configuration, 4.46 average bits per parameter) Falcon-40B C4 perplexity is 7.79",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.79,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "avg_bits": 4.46,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-40B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "statement": "SpQR (near-lossless configuration, 4.46 average bits per parameter) Falcon-40B Penn Treebank perplexity is 7.86",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.86,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "avg_bits": 4.46,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-40B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r3: 7B | RTN | 4 | 8.73 | 12.56 | 13.76 | 40B | RTN | 4 | 6.52 | 9.76 | 10.63",
+   "statement": "RTN 4-bit Falcon-7B WikiText-2 perplexity is 8.73",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.73,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "RTN",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "Falcon-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r3: 7B | RTN | 4 | 8.73 | 12.56 | 13.76 | 40B | RTN | 4 | 6.52 | 9.76 | 10.63",
+   "statement": "RTN 4-bit Falcon-7B C4 perplexity is 12.56",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 12.56,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "RTN",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "Falcon-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r3: 7B | RTN | 4 | 8.73 | 12.56 | 13.76 | 40B | RTN | 4 | 6.52 | 9.76 | 10.63",
+   "statement": "RTN 4-bit Falcon-7B Penn Treebank perplexity is 13.76",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "RTN",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "Falcon-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r3: 7B | RTN | 4 | 8.73 | 12.56 | 13.76 | 40B | RTN | 4 | 6.52 | 9.76 | 10.63",
+   "statement": "RTN 4-bit Falcon-40B WikiText-2 perplexity is 6.52",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.52,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "RTN",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "Falcon-40B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r3: 7B | RTN | 4 | 8.73 | 12.56 | 13.76 | 40B | RTN | 4 | 6.52 | 9.76 | 10.63",
+   "statement": "RTN 4-bit Falcon-40B C4 perplexity is 9.76",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "RTN",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "Falcon-40B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r3: 7B | RTN | 4 | 8.73 | 12.56 | 13.76 | 40B | RTN | 4 | 6.52 | 9.76 | 10.63",
+   "statement": "RTN 4-bit Falcon-40B Penn Treebank perplexity is 10.63",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 10.63,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "RTN",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "Falcon-40B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "statement": "GPTQ 4-bit Falcon-7B WikiText-2 perplexity is 6.91",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.91,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "GPTQ",
+    "Falcon-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "statement": "GPTQ 4-bit Falcon-7B C4 perplexity is 9.93",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "GPTQ",
+    "Falcon-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "statement": "GPTQ 4-bit Falcon-7B Penn Treebank perplexity is 10.33",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 10.33,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "GPTQ",
+    "Falcon-7B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "statement": "GPTQ 4-bit Falcon-40B WikiText-2 perplexity is 5.36",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.36,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "GPTQ",
+    "Falcon-40B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "statement": "GPTQ 4-bit Falcon-40B C4 perplexity is 7.95",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.95,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "GPTQ",
+    "Falcon-40B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "statement": "GPTQ 4-bit Falcon-40B Penn Treebank perplexity is 8.01",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 8.01,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4,
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "GPTQ",
+    "Falcon-40B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0218",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r5: 7B | SpQR | 3.92 | 6.74 | 9.70 | 19.114 | 40B | SpQR | 3.90 | 5.29 | 7.85 | 7.91",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.92 average bits per parameter) Falcon-7B WikiText-2 perplexity is 6.74",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.74,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "avg_bits": 3.92,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-7B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r5: 7B | SpQR | 3.92 | 6.74 | 9.70 | 19.114 | 40B | SpQR | 3.90 | 5.29 | 7.85 | 7.91",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.92 average bits per parameter) Falcon-7B C4 perplexity is 9.7",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 9.7,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-7B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "avg_bits": 3.92,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r5: 7B | SpQR | 3.92 | 6.74 | 9.70 | 19.114 | 40B | SpQR | 3.90 | 5.29 | 7.85 | 7.91",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.90 average bits per parameter) Falcon-40B WikiText-2 perplexity is 5.29",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.29,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "avg_bits": 3.9,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-40B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r5: 7B | SpQR | 3.92 | 6.74 | 9.70 | 19.114 | 40B | SpQR | 3.90 | 5.29 | 7.85 | 7.91",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.90 average bits per parameter) Falcon-40B C4 perplexity is 7.85",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.85,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "avg_bits": 3.9,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-40B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0228",
+   "quote": "r5: 7B | SpQR | 3.92 | 6.74 | 9.70 | 19.114 | 40B | SpQR | 3.90 | 5.29 | 7.85 | 7.91",
+   "statement": "SpQR with 3-bit base quantization, first-level group size 8 with 3-bit statistics, second-level group size 64 and under 1% outliers (3.90 average bits per parameter) Falcon-40B Penn Treebank perplexity is 7.91",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.91,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "Falcon-40B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "avg_bits": 3.9,
+    "group_size": 8,
+    "statistics_bits": 3,
+    "second_level_group_size": 64,
+    "outlier_fraction": "<1%",
+    "calibration_data": "RefinedWeb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon-40B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0227",
+    "b0222",
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r1: Uncompressed | 3.53 | 5.62 | 6.91 | 16",
+   "statement": "16-bit uncompressed LLaMA-65B WikiText-2 perplexity is 3.53",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.53,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "FP16 baseline",
+    "eval_task": "wikitext2",
+    "weight_bits": 16,
+    "avg_bits": 16
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r1: Uncompressed | 3.53 | 5.62 | 6.91 | 16",
+   "statement": "16-bit uncompressed LLaMA-65B C4 perplexity is 5.62",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.62,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "FP16 baseline",
+    "eval_task": "c4",
+    "weight_bits": 16,
+    "avg_bits": 16
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r1: Uncompressed | 3.53 | 5.62 | 6.91 | 16",
+   "statement": "16-bit uncompressed LLaMA-65B Penn Treebank perplexity is 6.91",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 6.91,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "FP16 baseline",
+    "eval_task": "ptb",
+    "weight_bits": 16,
+    "avg_bits": 16
+   },
+   "entities": [
+    "FP16",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r2: GPTQ (4 bit) | 3.83 | 5.80 | 7.07 | 4",
+   "statement": "GPTQ 4-bit LLaMA-65B WikiText-2 perplexity is 3.83",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.83,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "eval_task": "wikitext2",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r2: GPTQ (4 bit) | 3.83 | 5.80 | 7.07 | 4",
+   "statement": "GPTQ 4-bit LLaMA-65B C4 perplexity is 5.8",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.8,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "eval_task": "c4",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r2: GPTQ (4 bit) | 3.83 | 5.80 | 7.07 | 4",
+   "statement": "GPTQ 4-bit LLaMA-65B Penn Treebank perplexity is 7.07",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.07,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "eval_task": "ptb",
+    "weight_bits": 4,
+    "avg_bits": 4
+   },
+   "entities": [
+    "GPTQ",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r3: 3-bit statistics | 3.74 | 5.73 | 7.02 | 3.63",
+   "statement": "SpQR 3-bit with group size 16, 3-bit bilevel-quantized statistics and no outliers (3.63 average bits) LLaMA-65B WikiText-2 perplexity is 3.74",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.74,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "group_size": 16,
+    "statistics_bits": 3,
+    "outliers": "none",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0225"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r3: 3-bit statistics | 3.74 | 5.73 | 7.02 | 3.63",
+   "statement": "SpQR 3-bit with group size 16, 3-bit bilevel-quantized statistics and no outliers (3.63 average bits) LLaMA-65B C4 perplexity is 5.73",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.73,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "group_size": 16,
+    "statistics_bits": 3,
+    "outliers": "none",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0225"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r3: 3-bit statistics | 3.74 | 5.73 | 7.02 | 3.63",
+   "statement": "SpQR 3-bit with group size 16, 3-bit bilevel-quantized statistics and no outliers (3.63 average bits) LLaMA-65B Penn Treebank perplexity is 7.02",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.02,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "group_size": 16,
+    "statistics_bits": 3,
+    "outliers": "none",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0225"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r4: 16-bit statistics | 3.84 | 5.83 | 7.12 | 3.67",
+   "statement": "SpQR 3-bit with 16-bit (unquantized) statistics and no outliers (3.67 average bits) LLaMA-65B WikiText-2 perplexity is 3.84",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.84,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "weight_bits": 3,
+    "statistics_bits": 16,
+    "outliers": "none",
+    "avg_bits": 3.67
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0225"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r4: 16-bit statistics | 3.84 | 5.83 | 7.12 | 3.67",
+   "statement": "SpQR 3-bit with 16-bit (unquantized) statistics and no outliers (3.67 average bits) LLaMA-65B C4 perplexity is 5.83",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.83,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "weight_bits": 3,
+    "statistics_bits": 16,
+    "outliers": "none",
+    "avg_bits": 3.67
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0225"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r4: 16-bit statistics | 3.84 | 5.83 | 7.12 | 3.67",
+   "statement": "SpQR 3-bit with 16-bit (unquantized) statistics and no outliers (3.67 average bits) LLaMA-65B Penn Treebank perplexity is 7.12",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.12,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "weight_bits": 3,
+    "statistics_bits": 16,
+    "outliers": "none",
+    "avg_bits": 3.67
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0225"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r5: Round zero | 3.75 | 5.76 | 7.01 | 3.63",
+   "statement": "SpQR ablation with the zero-point rounded to a 3-bit integer ('Round zero', 3.63 average bits) LLaMA-65B WikiText-2 perplexity is 3.75",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.75,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "ablation": "round zero (3-bit integer zero-point)",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0249"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r5: Round zero | 3.75 | 5.76 | 7.01 | 3.63",
+   "statement": "SpQR ablation with the zero-point rounded to a 3-bit integer ('Round zero', 3.63 average bits) LLaMA-65B C4 perplexity is 5.76",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "ablation": "round zero (3-bit integer zero-point)",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0249"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r5: Round zero | 3.75 | 5.76 | 7.01 | 3.63",
+   "statement": "SpQR ablation with the zero-point rounded to a 3-bit integer ('Round zero', 3.63 average bits) LLaMA-65B Penn Treebank perplexity is 7.01",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.01,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "ablation": "round zero (3-bit integer zero-point)",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0249"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r6: w/o act order | 3.74 | 5.76 | 7.05 | 3.63",
+   "statement": "SpQR ablation without the GPTQ act-order heuristic (3.63 average bits) LLaMA-65B WikiText-2 perplexity is 3.74",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 3.74,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "wikitext2",
+    "ablation": "without act order",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0249"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r6: w/o act order | 3.74 | 5.76 | 7.05 | 3.63",
+   "statement": "SpQR ablation without the GPTQ act-order heuristic (3.63 average bits) LLaMA-65B C4 perplexity is 5.76",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 5.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "c4",
+    "ablation": "without act order",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0249"
+   ]
+  },
+  {
+   "block_id": "b0230",
+   "quote": "r6: w/o act order | 3.74 | 5.76 | 7.05 | 3.63",
+   "statement": "SpQR ablation without the GPTQ act-order heuristic (3.63 average bits) LLaMA-65B Penn Treebank perplexity is 7.05",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 7.05,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "eval_task": "ptb",
+    "ablation": "without act order",
+    "avg_bits": 3.63
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229",
+    "b0220",
+    "b0249"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "fp16 baseline runs LLaMA-7B at 47 ± 2.3 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 47,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "fp16 baseline",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "fp16",
+    "LLaMA-7B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "fp16 baseline runs LLaMA-13B at 37 ± 0.8 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 37,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "fp16 baseline",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "fp16",
+    "LLaMA-13B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "fp16 baseline runs LLaMA-30B at 19 ± 1.1 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 19,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "fp16 baseline",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "fp16",
+    "LLaMA-30B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "fp16 baseline runs LLaMA-7B at 46 ± 2.4 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 46,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "fp16 baseline",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "fp16",
+    "LLaMA-7B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "fp16 baseline runs LLaMA-13B at 31 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 31,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "fp16 baseline",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "fp16",
+    "LLaMA-13B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "fp16 baseline runs LLaMA-30B at 17 ± 0.8 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 17,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "fp16 baseline",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "fp16",
+    "LLaMA-30B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication runs LLaMA-7B at 30 ± 2.2 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 30,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "A100",
+    "PyTorch"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication runs LLaMA-13B at 24 ± 1.2 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 24,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "A100",
+    "PyTorch"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication runs LLaMA-30B at 8.8 ± 0.4 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 8.8,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "A100",
+    "PyTorch"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication runs LLaMA-30B at 6.5 ± 0.7 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 6.5,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR with PyTorch (cuSPARSE) sparse matrix multiplication",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "A100",
+    "PyTorch"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-7B at 57 ± 2.4 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 57,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-7B at 55 ± 2.1 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 55,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-7B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-7B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-13B at 44 ± 0.5 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 44,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-13B at 37 ± 0.8 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 37,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-13B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-13B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-30B at 22 ± 0.9 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 22,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-30B at 22 ± 1.3 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 22,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-30B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-30B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-65B at 12 ± 0.6 tokens/s on a single NVIDIA A100 GPU with batch size 1 when generating 100 tokens from scratch",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 12,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "generating 100 tokens from scratch"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "statement": "SpQR with the optimized SpQR kernel runs LLaMA-65B at 11 ± 0.6 tokens/s on a single NVIDIA A100 GPU with batch size 1 when adding 100 tokens on top of a 1024-token prefix",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "inference speed",
+    "value": 11,
+    "unit": "tokens/s",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR with the optimized SpQR kernel",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "generation_setup": "adding 100 tokens on top of a 1024-token prefix"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "A100",
+    "SpQR"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0254",
+   "quote": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "statement": "LLaMA-65B in fp16 and SpQR with PyTorch sparse matrix multiplication do not fit in a single A100 GPU (OOM) in the token-generation speed benchmark, while optimized SpQR runs LLaMA-65B",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "hardware": "NVIDIA A100"
+   },
+   "entities": [
+    "LLaMA-65B",
+    "SpQR",
+    "A100",
+    "PyTorch"
+   ],
+   "condition_blocks": [
+    "b0253",
+    "b0251"
+   ]
+  },
+  {
+   "block_id": "b0006",
+   "quote": "However, quantization down to 3-4 bits per parameter usually leads to moderate-to-high accuracy losses, especially for smaller models in the 1-10B parameter range, which are well-suited for edge deployments.",
+   "statement": "Existing LLM quantization down to 3-4 bits per parameter usually leads to moderate-to-high accuracy losses, especially for smaller models in the 1-10B parameter range.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "weight_bits": "3-4"
+   },
+   "entities": [
+    "LLM quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0006",
+   "quote": "SpQR works by identifying and isolating outlier weights, which cause particularlylarge quantization errors, and storing them in higher precision, while compressing all other weights to 3-4 bits, and achieves relative accuracy losses of less than 1% in perplexity for highly-accurate LLaMA and Falcon LLMs.",
+   "statement": "SpQR, which stores outlier weights in higher precision and compresses all other weights to 3-4 bits, achieves relative perplexity losses of less than 1% for LLaMA and Falcon LLMs.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "relative perplexity loss",
+    "value": 1,
+    "unit": "%",
+    "comparator": "<"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "weight_bits": "3-4",
+    "model": "LLaMA and Falcon"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA",
+    "Falcon",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0006",
+   "quote": "SpQR works by identifying and isolating outlier weights, which cause particularlylarge quantization errors, and storing them in higher precision, while compressing all other weights to 3-4 bits, and achieves relative accuracy losses of less than 1% in perplexity for highly-accurate LLaMA and Falcon LLMs.",
+   "statement": "Outlier weights in LLMs cause particularly large quantization errors, which motivates SpQR to store them in higher precision.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "outlier weights"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0006",
+   "quote": "This makes it possible to run 33B parameter LLM on a single 24 GB consumer GPU without any performance degradation at 15% speedup thus making powerful LLMs available to consumer without any downsides.",
+   "statement": "SpQR makes it possible to run a 33B-parameter LLM on a single 24 GB consumer GPU without performance degradation at a 15% speedup.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "speedup",
+    "value": 15,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "method": "SpQR",
+    "hardware": "single 24 GB consumer GPU",
+    "model_size": "33B"
+   },
+   "entities": [
+    "SpQR",
+    "GPU"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0006",
+   "quote": "Specifically, we provide an efficient GPU inference algorithm for SpQR which yields faster inference than 16-bit baselines at similar accuracy, while enabling memory compression gains of more than 4x.",
+   "statement": "The SpQR GPU inference algorithm yields faster inference than 16-bit baselines at similar accuracy while enabling memory compression gains of more than 4x.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "memory compression",
+    "value": 4,
+    "unit": "x",
+    "comparator": ">"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "hardware": "GPU"
+   },
+   "entities": [
+    "SpQR",
+    "GPU"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0059",
+   "quote": "Since LLM generation is sequential, depending on previously-generated tokens, small relative errors can accumulate and lead to severely corrupted outputs.",
+   "statement": "Because LLM generation is sequential and depends on previously generated tokens, small relative quantization errors can accumulate and lead to severely corrupted outputs.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "LLM generation"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0059",
+   "quote": "Specifically, studies show that, although accurate, existing techniques for 3 to 4-bit quantization still lead to significant accuracy degradation [DZ22, FAHA22].",
+   "statement": "Prior studies show that existing 3- to 4-bit LLM quantization techniques still lead to significant accuracy degradation.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": true,
+   "cited_reference": "[DZ22, FAHA22]",
+   "quantity": null,
+   "conditions": {
+    "weight_bits": "3-4"
+   },
+   "entities": [
+    "LLM quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0060",
+   "quote": "specifically, SpQR is the first weight quantization method which is able to reach such compression ratios while inducing end-to-end accuracy error as measured in perplexity of less than 1% relative to the dense baseline.",
+   "statement": "SpQR is the first weight quantization method to compress accurate pretrained LLMs to 3-4 bits per parameter with end-to-end perplexity error of less than 1% relative to the dense baseline.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "relative perplexity error",
+    "value": 1,
+    "unit": "%",
+    "comparator": "<"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "weight_bits": "3-4"
+   },
+   "entities": [
+    "SpQR",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0062",
+   "quote": "Our method is motivated by a new analysis showing that LLM weight quantization errors exhibit both vertical and horizontal group correlations, corresponding to systematic large errors corresponding to input feature dimensions and output hidden dimensions.",
+   "statement": "LLM weight quantization errors exhibit both vertical and horizontal group correlations, corresponding to systematic large errors along input feature dimensions and output hidden dimensions.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "weight quantization error"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0062",
+   "quote": "Unlike input feature outliers, the output hidden dimension outliers occur only in small segments for a particular output hidden dimension.",
+   "statement": "Unlike input feature outliers, weight outliers for particular output hidden dimensions of LLMs occur only in small segments of that output hidden dimension.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier weights"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0063",
+   "quote": "With this, SpQR reduces the memory footprint of LLMs by a factor of about 3.4x or more without degradation in accuracy, measured as language modeling loss or perplexity, while also being 20-30% faster for LLM generation compared to 16-bit inference.",
+   "statement": "SpQR reduces the memory footprint of LLMs by a factor of about 3.4x or more without degradation in language modeling loss or perplexity.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "memory footprint reduction",
+    "value": 3.4,
+    "unit": "x",
+    "comparator": ">="
+   },
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0063",
+   "quote": "With this, SpQR reduces the memory footprint of LLMs by a factor of about 3.4x or more without degradation in accuracy, measured as language modeling loss or perplexity, while also being 20-30% faster for LLM generation compared to 16-bit inference.",
+   "statement": "SpQR with its sparse plus dense-quantized matrix multiplication is 20-30% faster for LLM token-by-token generation than 16-bit inference.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "generation speedup vs 16-bit",
+    "value": [
+     20,
+     30
+    ],
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0067",
+   "quote": "Dettmers et al. [DZ22] provided an in-depth overview of the accuracy-compression trade-offs underlying these methods, establishing that 4-bit quantization is an optimal point for round-to-nearest-based methods, whereas higher compression can be achieved via data-aware methods such as GPTQ.",
+   "statement": "Dettmers et al. established that 4-bit quantization is an optimal point for round-to-nearest-based LLM quantization, whereas higher compression can be achieved via data-aware methods such as GPTQ.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": true,
+   "cited_reference": "Dettmers et al. [DZ22]",
+   "quantity": null,
+   "conditions": {
+    "weight_bits": 4
+   },
+   "entities": [
+    "RTN",
+    "GPTQ"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0067",
+   "quote": "This is especially relevant to relatively small but easily deployable models, e.g. in the 7-13B parameter range, where existing methods show drastic accuracy drops.",
+   "statement": "Existing LLM post-training quantization methods show drastic accuracy drops for relatively small models in the 7-13B parameter range.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "post-training quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0069",
+   "quote": "While we find that input feature outliers of the current layer are correlated to hidden unit outliers weight in the previous layer there is not a strict correspondence.",
+   "statement": "In LLMs, input feature outliers of a layer are correlated with hidden-unit weight outliers in the previous layer, but there is not a strict correspondence.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "outlier weights"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0069",
+   "quote": "Such partially-structured outlier patterns necessitate a fine-grained hybrid compression format that goes beyond algorithms that exploit the column structure of outlier features found in previous work.",
+   "statement": "Because LLM weight outlier patterns are only partially structured, a fine-grained hybrid compression format is needed beyond algorithms exploiting the column structure of outlier features.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier weights"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0073",
+   "quote": "These simple notions of sensitivity however disregard the fact that LLMs operate on very large vectors with significant correlations: a weight wa may have a large rounding error while being strongly correlated to another weight wb, meaning that the error of rounding up wa can be well compensated by rounding down wb.",
+   "statement": "In LLMs a weight with a large rounding error may be strongly correlated with another weight, so its rounding error can be well compensated by rounding the other weight in the opposite direction.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "quantization sensitivity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0073",
+   "quote": "This idea is exploited by modern quantization algorithms [FAHA22, YAZ+22] and can lead to major improvements over vanilla rounding, especially a low bitwidths.",
+   "statement": "Exploiting correlations between weights to compensate rounding error can lead to major improvements over vanilla rounding in quantization, especially at low bit-widths.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "round-to-nearest"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0079",
+   "quote": "Using this visualization, we observe that the quantization error patterns vary both by layer type, for example attention vs multilayer perceptron (MLP), and layer depth. In particular, we find that more sensitive outliers are present for deeper layers.",
+   "statement": "For LLaMA-65B quantized with 3-bit GPTQ without grouping (C4 calibration), weight quantization error patterns vary by layer type (attention vs MLP) and layer depth, with more sensitive outliers present in deeper layers.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3,
+    "group_size": -1,
+    "calibration_data": "C4",
+    "calibration_samples": 128,
+    "seq_len": 2048
+   },
+   "entities": [
+    "LLaMA-65B",
+    "GPTQ",
+    "C4"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0165",
+   "quote": "In attention layers, some of the partial row outliers correspond to some subset of attention heads.",
+   "statement": "In LLaMA-65B attention layers quantized with 3-bit GPTQ, some partial row (output unit) sensitivity outliers correspond to a subset of attention heads.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3,
+    "group_size": -1,
+    "calibration_data": "C4",
+    "calibration_samples": 128,
+    "seq_len": 2048
+   },
+   "entities": [
+    "LLaMA-65B",
+    "GPTQ"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0165",
+   "quote": "Column outliers appear in Figure 2, bottom-right, showing high sensitivity in select input dimensions (columns) across all rows. The latter are correlated to the \"outlier feature\" phenomenon reported in Dettmers et al. [DLBZ22].",
+   "statement": "In LLaMA-65B weights quantized with 3-bit GPTQ, column outliers show high sensitivity in select input dimensions across all rows and are correlated to the outlier feature phenomenon reported by Dettmers et al.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3,
+    "group_size": -1,
+    "calibration_data": "C4",
+    "calibration_samples": 128,
+    "seq_len": 2048
+   },
+   "entities": [
+    "LLaMA-65B",
+    "GPTQ",
+    "outlier features"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0166",
+   "quote": "Sensitive attention heads. (Figure 2, top-center) - regular stripes of width 128 highlight all weights corresponding to one attention head. This could be related to some attention heads having more important functions [VTM+19, Vig19, OEN+22].",
+   "statement": "In LLaMA-65B attention weights under 3-bit GPTQ, sensitivity appears in regular stripes of width 128 covering one attention head, which could be related to some attention heads having more important functions.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3,
+    "group_size": -1,
+    "calibration_data": "C4",
+    "calibration_samples": 128,
+    "seq_len": 2048
+   },
+   "entities": [
+    "LLaMA-65B",
+    "GPTQ",
+    "attention heads"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0166",
+   "quote": "The corresponding \"stripes\" are horizontal for attention Q & K projections, vertical in output projection, and absent from value projections and any MLP weights.",
+   "statement": "In LLaMA-65B under 3-bit GPTQ, sensitive-attention-head stripes are horizontal in attention Q and K projections, vertical in the output projection, and absent from value projections and MLP weights.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3,
+    "group_size": -1,
+    "calibration_data": "C4",
+    "calibration_samples": 128,
+    "seq_len": 2048
+   },
+   "entities": [
+    "LLaMA-65B",
+    "GPTQ",
+    "attention heads"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0167",
+   "quote": "The Rotary embedding pattern, a repeating vertical pattern of sensitivity with a period of 64 units. We attribute this to the use of rotary embeddings [SLP+21]: each attention head (dim = 128) is split into two halves: the first 64 are \"rotated\" with cosine, and the other 64 use sine.",
+   "statement": "LLaMA-65B attention weights show a repeating vertical quantization-sensitivity pattern with a period of 64 units, attributed to rotary embeddings splitting each 128-dimensional head into cosine-rotated and sine-rotated halves of 64.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3
+   },
+   "entities": [
+    "LLaMA-65B",
+    "rotary embeddings"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0167",
+   "quote": "Typically, the weights that correspond to low-frequency sines and cosines are more sensitive than their high-frequency counterparts, as shown in Figure 2 (top-right). As expected, this pattern is absent from any layer not using rotary embeddings.",
+   "statement": "In LLaMA-65B, weights corresponding to low-frequency rotary sines and cosines are typically more quantization-sensitive than high-frequency ones, and the periodic pattern is absent from layers not using rotary embeddings.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B"
+   },
+   "entities": [
+    "LLaMA-65B",
+    "rotary embeddings"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0168",
+   "quote": "These unstructured outliers occur more frequently for columns with largest input index (i.e. on the right side of the images).",
+   "statement": "In LLaMA-65B under 3-bit GPTQ, unstructured sensitivity outliers occur more frequently for columns with the largest input index.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "GPTQ",
+    "weight_bits": 3,
+    "group_size": -1,
+    "calibration_data": "C4",
+    "calibration_samples": 128,
+    "seq_len": 2048
+   },
+   "entities": [
+    "LLaMA-65B",
+    "GPTQ"
+   ],
+   "condition_blocks": [
+    "b0078"
+   ]
+  },
+  {
+   "block_id": "b0168",
+   "quote": "We believe is probably an artefact of the GPTQ algorithm, which compresses one by one, using yet-uncompressed weights to compensate the error. Thus, the rightmost batch of weights accumulates the most error.",
+   "statement": "The higher frequency of unstructured sensitivity outliers in the largest-index columns is probably an artefact of GPTQ, which compresses columns one by one using yet-uncompressed weights to compensate error, so the rightmost weights accumulate the most error.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "GPTQ"
+   },
+   "entities": [
+    "GPTQ"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0172",
+   "quote": "Existing LLM quantization algorithms treat low- and high-sensitivity weights equally; however, our above discussion suggests that this may lead to sub-optimal quantization.",
+   "statement": "LLM quantization algorithms that treat low- and high-sensitivity weights equally may lead to sub-optimal quantization.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "LLM quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0175",
+   "quote": "In some cases, 1% of the weights account for over 75% of the total quantization error.",
+   "statement": "In some cases in LLM weight quantization, 1% of the weights account for over 75% of the total quantization error.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "share of total quantization error from top 1% of weights",
+    "value": 75,
+    "unit": "%",
+    "comparator": ">"
+   },
+   "conditions": {},
+   "entities": [
+    "quantization error"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0177",
+   "quote": "As such, the quantization statistics (e.g. scales) are computed by excluding outliers. This results in significant improvements in terms of error, since e.g. the min-max scales will be significantly reduced.",
+   "statement": "In SpQR, computing quantization statistics while excluding outlier weights significantly improves quantization error because the min-max scales are significantly reduced.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "min-max quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0177",
+   "quote": "Interestingly, unlike [DLBZ22], a weight can be chosen to be an outlier not only if it causes error by itself, but also if the GPTQ algorithm can employ this weight to compensate errors from many other weights.",
+   "statement": "In SpQR outlier detection, unlike LLM.int8(), a weight can be chosen as an outlier not only if it causes error by itself but also if GPTQ can use it to compensate errors from many other weights.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "LLM.int8()"
+   ],
+   "condition_blocks": [
+    "b0066"
+   ]
+  },
+  {
+   "block_id": "b0178",
+   "quote": "For small group sizes, removing this requirement results in slightly better quality.",
+   "statement": "For small quantization group sizes in SpQR, removing the standard quantizer requirement that the group maximum be positive and minimum be negative results in slightly better quality.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0211",
+   "quote": "This results in an average storage cost of 32.03 to 32.1 bits per sensitive weight.",
+   "statement": "SpQR's CSR-like outlier storage (16-bit value, 16-bit column index and a 32-bit per-row count) has an average storage cost of 32.03 to 32.1 bits per sensitive (outlier) weight.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "storage cost per outlier weight",
+    "value": [
+     32.03,
+     32.1
+    ],
+    "unit": "bits",
+    "comparator": "="
+   },
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "CSR"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0213",
+   "quote": "We leverage the fact that autoregressive inference on GPUs is memory-bound, so high compression rates can hide decoding overheads, to a significant extent.",
+   "statement": "Because autoregressive LLM inference on GPUs is memory-bound, high compression rates can hide weight-decoding overheads to a significant extent.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "hardware": "GPU"
+   },
+   "entities": [
+    "GPU",
+    "autoregressive inference"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0219",
+   "quote": "Our implementation takes around 4.5 hours on the largest model size (65B) on an NVIDIA A100 and about 6 on an A6000.",
+   "statement": "SpQR quantization of LLaMA-65B takes around 4.5 hours on an NVIDIA A100.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "quantization time",
+    "value": 4.5,
+    "unit": "hours",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "model": "LLaMA-65B",
+    "hardware": "NVIDIA A100"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "A100"
+   ],
+   "condition_blocks": [
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0219",
+   "quote": "Our implementation takes around 4.5 hours on the largest model size (65B) on an NVIDIA A100 and about 6 on an A6000.",
+   "statement": "SpQR quantization of LLaMA-65B takes about 6 hours on an NVIDIA A6000.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "quantization time",
+    "value": 6,
+    "unit": "hours",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "model": "LLaMA-65B",
+    "hardware": "NVIDIA A6000"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "A6000"
+   ],
+   "condition_blocks": [
+    "b0217"
+   ]
+  },
+  {
+   "block_id": "b0220",
+   "quote": "We can see that SpQR reaches performances within 1% of the perplexity with less than 4.71 bits per parameter.",
+   "statement": "On LLaMA models (7B-65B), SpQR reaches WikiText-2, C4 and Penn Treebank perplexity within 1% of the 16-bit baseline with less than 4.71 bits per parameter.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average bits per parameter for within-1% perplexity",
+    "value": 4.71,
+    "unit": "bits",
+    "comparator": "<"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "model": "LLaMA 7B-65B",
+    "eval_task": "wikitext2, c4, ptb"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA",
+    "WikiText-2",
+    "C4",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0221"
+   ]
+  },
+  {
+   "block_id": "b0220",
+   "quote": "We also see that for 4-bits per parameter SpQR significantly improves on GPTQ with an improvement as large as the improvement from RTN to GPTQ.",
+   "statement": "On LLaMA models at about 4 bits per parameter, SpQR significantly improves perplexity over GPTQ, by as much as GPTQ improves over RTN.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA",
+    "weight_bits": 4
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "RTN",
+    "LLaMA",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0227",
+   "quote": "We can see that SpQR reaches performances within 1% of the perplexity with less than 4.5 bits per parameter.",
+   "statement": "On Falcon-7B and Falcon-40B, SpQR reaches WikiText-2, C4 and Penn Treebank perplexity within 1% of the 16-bit baseline with less than 4.5 bits per parameter.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average bits per parameter for within-1% perplexity",
+    "value": 4.5,
+    "unit": "bits",
+    "comparator": "<"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "model": "Falcon-7B, Falcon-40B",
+    "eval_task": "wikitext2, c4, ptb"
+   },
+   "entities": [
+    "SpQR",
+    "Falcon",
+    "WikiText-2",
+    "C4",
+    "Penn Treebank",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0228"
+   ]
+  },
+  {
+   "block_id": "b0227",
+   "quote": "We also see that for 4-bits per parameter SpQR significantly improves on GPTQ with an improvement as large as the improvement from RTN to GPTQ.",
+   "statement": "On Falcon models at about 4 bits per parameter, SpQR significantly improves perplexity over GPTQ, by as much as GPTQ improves over RTN.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "Falcon",
+    "weight_bits": 4
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "RTN",
+    "Falcon",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0223",
+   "quote": "We observe that SpQR outperforms GPTQ (and correspondingly RTN) at similar model size by a significant margin, especially on smaller models. This improvement comes from both SpQR achieving more compression, while also reducing loss degradation.",
+   "statement": "On LLaMA models, SpQR outperforms GPTQ and RTN at similar model size by a significant margin in WikiText-2 perplexity and zero-shot accuracy, especially on smaller models.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA",
+    "eval_task": "wikitext2, zero-shot"
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "RTN",
+    "LLaMA",
+    "WikiText-2"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0223",
+   "quote": "We observe that SpQR outperforms GPTQ (and correspondingly RTN) at similar model size by a significant margin, especially on smaller models. This improvement comes from both SpQR achieving more compression, while also reducing loss degradation.",
+   "statement": "SpQR's advantage over GPTQ at similar LLaMA model size comes from both achieving more compression and reducing loss degradation.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA"
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "LLaMA"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0223",
+   "quote": "In addition, if we measure the bits per parameter needed to come within 1% of the 16-bit performance in terms of perplexity, Figure 1 shows that SpQR with 4.6 to 4.71 bits per parameter approaches the non-quantized models with at most 1% margin of error for all models (see Table 1 and Table 2 for exact values).",
+   "statement": "SpQR with 4.6 to 4.71 bits per parameter comes within 1% of 16-bit perplexity for all evaluated LLaMA models.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average bits per parameter for within-1% perplexity",
+    "value": [
+     4.6,
+     4.71
+    ],
+    "unit": "bits",
+    "comparator": "="
+   },
+   "conditions": {
+    "method": "SpQR",
+    "model": "LLaMA"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0224",
+   "quote": "These results show that SpQR improves over previous methods, with the gap between SpQR and the next best method GPTQ being as large as the improvement of GPTQ over naive RTN. For 4-bit, SpQR halves the error relative to the 16-bit baseline compared to GPTQ.",
+   "statement": "At about 4 bits per parameter on LLaMA and Falcon models, SpQR halves the perplexity error relative to the 16-bit baseline compared to GPTQ.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA and Falcon",
+    "weight_bits": 4
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "RTN",
+    "LLaMA",
+    "Falcon"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0225",
+   "quote": "Given the same (slightly smaller) memory footprint, using quantized statistics significantly improves language modeling loss.",
+   "statement": "On LLaMA-65B, 3-bit SpQR (no outliers) with group size 16 and 3-bit bilevel-quantized statistics significantly improves language modeling loss over a configuration with 16-bit statistics at the same (slightly smaller) memory footprint of about 3.6 bits per parameter.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "weight_bits": 3,
+    "avg_bits": "~3.6"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B"
+   ],
+   "condition_blocks": [
+    "b0229"
+   ]
+  },
+  {
+   "block_id": "b0248",
+   "quote": "Overall, unstructured outliers reduce perplexity significantly faster than their row counterpart and the criterion of [DZ22], even after accounting for the different memory footprint.",
+   "statement": "On LLaMA-65B with 3-bit SpQR, unstructured outliers reduce WikiText-2 perplexity significantly faster than treating entire rows as outliers or using the column-outlier criterion of Dettmers et al., even accounting for memory footprint.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR",
+    "weight_bits": 3,
+    "eval_task": "wikitext2"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "WikiText-2",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0231",
+    "b0244"
+   ],
+   "repairs": [
+    {
+     "op": "strip-gloss",
+     "before": "On LLaMA-65B with 3-bit SpQR, unstructured outliers reduce WikiText-2 perplexity significantly faster (as outlier rate grows) than treating entire rows as outliers or using the column-outlier criterion of Dettmers et al., even accounting for memory footprint.",
+     "removed": [
+      "as outlier rate grows"
+     ],
+     "flagged_by": "assertion:arxiv-2306.03078-0172"
+    }
+   ]
+  },
+  {
+   "block_id": "b0249",
+   "quote": "The \"Round zero\" entry corresponds to a version of SpQR where the zero-point is a 3-bit integer. This reduces the memory footprint of SpQR, but results in a moderate increase in perplexity.",
+   "statement": "On LLaMA-65B, rounding SpQR's zero-point to a 3-bit integer reduces memory footprint but results in a moderate increase in perplexity.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229"
+   ]
+  },
+  {
+   "block_id": "b0249",
+   "quote": "Using this heuristic slightly improves loss, though not as much as from quantized groups.",
+   "statement": "On LLaMA-65B, using the GPTQ act-order heuristic (reordering input dimensions by the inverse Hessian diagonal) in SpQR slightly improves loss, though less than quantized groups do.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "GPTQ",
+    "LLaMA-65B"
+   ],
+   "condition_blocks": [
+    "b0229"
+   ]
+  },
+  {
+   "block_id": "b0250",
+   "quote": "To summarize, both small quantized groups and unstructured outliers independently improve perplexity and perform better than alternative strategies.",
+   "statement": "In SpQR ablations on LLaMA-65B, both small quantized groups and unstructured outliers independently improve perplexity and perform better than alternative strategies.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "LLaMA-65B",
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR",
+    "LLaMA-65B",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0229"
+   ]
+  },
+  {
+   "block_id": "b0252",
+   "quote": "We can see that while standard sparse matrix multiplication in PyTorch is not faster than 16-bit inference, our specialized sparse matrix multiplication algorithm yields speedups of about 20-30%.",
+   "statement": "For batch-size-1 LLaMA token generation on an A100 GPU, SpQR's specialized sparse matrix multiplication yields speedups of about 20-30% over 16-bit inference, while standard PyTorch sparse matrix multiplication is not faster than 16-bit inference.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "speedup vs 16-bit inference",
+    "value": [
+     20,
+     30
+    ],
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "hardware": "NVIDIA A100",
+    "batch_size": 1,
+    "model": "LLaMA"
+   },
+   "entities": [
+    "SpQR",
+    "PyTorch",
+    "A100",
+    "LLaMA"
+   ],
+   "condition_blocks": [
+    "b0251",
+    "b0254"
+   ]
+  },
+  {
+   "block_id": "b0253",
+   "quote": "We see that our optimized SpQR algorithm is faster than the 16-bit baseline and almost 2.0x faster than quantized matrix multiplication + standard PyTorch sparse matrix multiplication baseline.",
+   "statement": "For LLaMA token generation on an A100 GPU, the optimized SpQR kernel is faster than the 16-bit baseline and almost 2.0x faster than quantized matrix multiplication plus standard PyTorch sparse matrix multiplication.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "speedup vs PyTorch sparse SpQR",
+    "value": 2.0,
+    "unit": "x",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "SpQR",
+    "hardware": "NVIDIA A100",
+    "model": "LLaMA"
+   },
+   "entities": [
+    "SpQR",
+    "PyTorch",
+    "A100",
+    "LLaMA"
+   ],
+   "condition_blocks": [
+    "b0254"
+   ]
+  },
+  {
+   "block_id": "b0256",
+   "quote": "We have presented SpQR, an quantization approach which quantizes sensitive outliers in higher precision, to achieve near-lossless 16-bit accuracy with less than 4.75 bits per parameter on average.",
+   "statement": "SpQR, which keeps sensitive outlier weights in higher precision, achieves near-lossless 16-bit accuracy with less than 4.75 bits per parameter on average.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average bits per parameter for near-lossless accuracy",
+    "value": 4.75,
+    "unit": "bits",
+    "comparator": "<"
+   },
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0256",
+   "quote": "We achieve even better quality-size-tradeoff when compressing to as little as 3.36 bits which makes SpQR an ideal method for compressing models for memory-limited devices.",
+   "statement": "SpQR achieves an even better quality-size trade-off when compressing LLMs to as little as 3.36 bits per parameter.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "average bits per parameter",
+    "value": 3.36,
+    "unit": "bits",
+    "comparator": "="
+   },
+   "conditions": {
+    "method": "SpQR"
+   },
+   "entities": [
+    "SpQR"
+   ],
+   "condition_blocks": []
+  }
+ ]
+}

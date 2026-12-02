@@ -16,6 +16,19 @@ TOKEN_ALIASES: dict[str, str] = {
     "bf16": "bf16",
 }
 
+# text rewrites applied (lower-cased) to both table headers and statements before tokenizing
+TEXT_REWRITES: list[tuple[str, str]] = [
+    (r"\barc[- ]?(easy|e)\b", "arce"),
+    (r"\barc[- ]?(challenge|c)\b", "arcc"),
+    (r"\bwino(grande)?\b", "winogrande"),
+    (r"\bhella[- ]?swag\b", "hellaswag"),
+    (r"\bopenbook ?qa\b|\bobqa\b", "openbookqa"),
+]
+# rewrites applied to table headers only: LLaMA shorthand "1-7", "2-70B" -> "llama1 7b"
+HEADER_REWRITES: list[tuple[str, str]] = [
+    (r"(?<![\w.])([12])-(\d+)b?(?![\w.])", r"llama\1 \2b"),
+]
+
 CONDITION_KEYS: dict[str, str] = {
     "model": "entity id or HF id of the base model, incl. size/version (e.g. Llama-2-7B)",
     "method": "quantization method (e.g. GPTQ, AWQ, RTN)",

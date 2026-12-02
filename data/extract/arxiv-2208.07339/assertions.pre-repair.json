@@ -1,0 +1,3269 @@
+{
+ "paper": "arxiv-2208.07339",
+ "extractor": "claude-opus-5-5",
+ "spec_version": "0.2",
+ "assertions": [
+  {
+   "block_id": "b0175",
+   "quote": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "statement": "32-bit float (no quantization) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 25.65.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 25.65,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "32-bit float",
+    "weight_bits": 32,
+    "activation_bits": 32,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "32-bit float",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "statement": "32-bit float (no quantization) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 15.91.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 15.91,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "32-bit float",
+    "weight_bits": 32,
+    "activation_bits": 32,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "32-bit float",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "statement": "32-bit float (no quantization) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.43.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.43,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "32-bit float",
+    "weight_bits": 32,
+    "activation_bits": 32,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "32-bit float",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "statement": "32-bit float (no quantization) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.3.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.3,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "32-bit float",
+    "weight_bits": 32,
+    "activation_bits": 32,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "32-bit float",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r1: 32-bit Float | 25.65 | 15.91 | 14.43 | 13.30 | 12.45",
+   "statement": "32-bit float (no quantization) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 12.45.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 12.45,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "32-bit float",
+    "weight_bits": 32,
+    "activation_bits": 32,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "32-bit float",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "statement": "Int8 absmax quantization (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 87.76.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 87.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "absmax",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "statement": "Int8 absmax quantization (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 16.55.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 16.55,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "absmax",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "statement": "Int8 absmax quantization (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 15.11.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 15.11,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "absmax",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "statement": "Int8 absmax quantization (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.59.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.59,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "absmax",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "statement": "Int8 absmax quantization (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 19.08.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 19.08,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "absmax",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "statement": "Int8 zeropoint quantization (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 56.66.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 56.66,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "statement": "Int8 zeropoint quantization (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 16.24.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 16.24,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "statement": "Int8 zeropoint quantization (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.76.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "statement": "Int8 zeropoint quantization (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.49.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.49,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "statement": "Int8 zeropoint quantization (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.94.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.94,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "statement": "Int8 absmax row-wise quantization (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 30.93.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 30.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "absmax row-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "statement": "Int8 absmax row-wise quantization (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 17.08.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 17.08,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "absmax row-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "statement": "Int8 absmax row-wise quantization (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 15.24.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 15.24,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "absmax row-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "statement": "Int8 absmax row-wise quantization (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.13.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.13,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "absmax row-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "statement": "Int8 absmax row-wise quantization (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 16.49.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 16.49,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "absmax row-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "statement": "Int8 absmax vector-wise quantization (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 35.84.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 35.84,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "absmax vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax vector-wise",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "statement": "Int8 absmax vector-wise quantization (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 16.82.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 16.82,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "absmax vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax vector-wise",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "statement": "Int8 absmax vector-wise quantization (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.98.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.98,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "absmax vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax vector-wise",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "statement": "Int8 absmax vector-wise quantization (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.13.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.13,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "absmax vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax vector-wise",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "statement": "Int8 absmax vector-wise quantization (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 16.48.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 16.48,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "absmax vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax vector-wise",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "statement": "Int8 zeropoint vector-wise quantization (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 25.72.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 25.72,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "zeropoint vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint vector-wise",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "statement": "Int8 zeropoint vector-wise quantization (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 15.94.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 15.94,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "zeropoint vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint vector-wise",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "statement": "Int8 zeropoint vector-wise quantization (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.36.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.36,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "zeropoint vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint vector-wise",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "statement": "Int8 zeropoint vector-wise quantization (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.38.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.38,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "zeropoint vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint vector-wise",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "statement": "Int8 zeropoint vector-wise quantization (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.47.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.47,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "zeropoint vector-wise",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "zeropoint vector-wise",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "statement": "Int8 absmax row-wise quantization with mixed-precision decomposition (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 30.76.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 30.76,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "absmax row-wise + decomposition",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise + decomposition",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "statement": "Int8 absmax row-wise quantization with mixed-precision decomposition (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 16.19.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 16.19,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "absmax row-wise + decomposition",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise + decomposition",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "statement": "Int8 absmax row-wise quantization with mixed-precision decomposition (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.65.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.65,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "absmax row-wise + decomposition",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise + decomposition",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "statement": "Int8 absmax row-wise quantization with mixed-precision decomposition (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.25.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.25,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "absmax row-wise + decomposition",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise + decomposition",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "statement": "Int8 absmax row-wise quantization with mixed-precision decomposition (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 12.46.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 12.46,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "absmax row-wise + decomposition",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "absmax row-wise + decomposition",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "statement": "Absmax LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 25.83.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 25.83,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "Absmax LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Absmax LLM.int8()",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "statement": "Absmax LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 15.93.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 15.93,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "Absmax LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Absmax LLM.int8()",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "statement": "Absmax LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.44.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.44,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "Absmax LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Absmax LLM.int8()",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "statement": "Absmax LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.24.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.24,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "Absmax LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Absmax LLM.int8()",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "statement": "Absmax LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 12.45.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 12.45,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "Absmax LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Absmax LLM.int8()",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "statement": "Zeropoint LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 125M-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 25.69.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 25.69,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 125M",
+    "method": "Zeropoint LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Zeropoint LLM.int8()",
+    "fairseq transformer 125M",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "statement": "Zeropoint LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 1.3B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 15.92.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 15.92,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 1.3B",
+    "method": "Zeropoint LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Zeropoint LLM.int8()",
+    "fairseq transformer 1.3B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "statement": "Zeropoint LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 2.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 14.43.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 14.43,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 2.7B",
+    "method": "Zeropoint LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Zeropoint LLM.int8()",
+    "fairseq transformer 2.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "statement": "Zeropoint LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 6.7B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 13.24.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 13.24,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 6.7B",
+    "method": "Zeropoint LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Zeropoint LLM.int8()",
+    "fairseq transformer 6.7B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0175",
+   "quote": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "statement": "Zeropoint LLM.int8() (vector-wise quantization + mixed-precision decomposition) (Int8 weights and inputs) of the 13B-parameter fairseq-pretrained dense autoregressive transformer yields C4 validation perplexity 12.45.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity",
+    "value": 12.45,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "fairseq dense autoregressive transformer 13B",
+    "method": "Zeropoint LLM.int8()",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "eval_task": "C4 validation",
+    "hardware": "NVIDIA A40"
+   },
+   "entities": [
+    "Zeropoint LLM.int8()",
+    "fairseq transformer 13B",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0174",
+    "b0168",
+    "b0169"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r2: Enterprise | 8x A100 | 80 GB | OPT-175B / BLOOM",
+   "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on 8x A100 GPUs with 80 GB GPU memory (Enterprise class) is OPT-175B / BLOOM.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "hardware": "8x A100 80 GB",
+    "model": "OPT-175B / BLOOM"
+   },
+   "entities": [
+    "LLM.int8()",
+    "OPT-175B / BLOOM",
+    "8x A100 80 GB"
+   ],
+   "condition_blocks": [
+    "b0279",
+    "b0005"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r3: Enterprise | 8x A100 | 40 GB | OPT-175B / BLOOM | OPT-66B",
+   "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on 8x A100 GPUs with 40 GB GPU memory (Enterprise class) is OPT-175B / BLOOM.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "hardware": "8x A100 40 GB",
+    "model": "OPT-175B / BLOOM"
+   },
+   "entities": [
+    "LLM.int8()",
+    "OPT-175B / BLOOM",
+    "8x A100 40 GB"
+   ],
+   "condition_blocks": [
+    "b0279",
+    "b0005"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r3: Enterprise | 8x A100 | 40 GB | OPT-175B / BLOOM | OPT-66B",
+   "statement": "With 16-bit inference, the largest model that can be run on 8x A100 GPUs with 40 GB GPU memory (Enterprise class) is OPT-66B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "16-bit",
+    "weight_bits": 16,
+    "hardware": "8x A100 40 GB",
+    "model": "OPT-66B"
+   },
+   "entities": [
+    "OPT-66B",
+    "8x A100 40 GB"
+   ],
+   "condition_blocks": [
+    "b0279"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r4: Academic server | 8x RTX 3090 | 24 GB | OPT-175B / BLOOM | OPT-66B",
+   "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on an academic server with 8x RTX 3090 GPUs (24 GB GPU memory) is OPT-175B / BLOOM.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "hardware": "8x RTX 3090 24 GB",
+    "model": "OPT-175B / BLOOM"
+   },
+   "entities": [
+    "LLM.int8()",
+    "OPT-175B / BLOOM",
+    "8x RTX 3090 24 GB"
+   ],
+   "condition_blocks": [
+    "b0279",
+    "b0005"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r4: Academic server | 8x RTX 3090 | 24 GB | OPT-175B / BLOOM | OPT-66B",
+   "statement": "With 16-bit inference, the largest model that can be run on an academic server with 8x RTX 3090 GPUs (24 GB GPU memory) is OPT-66B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "16-bit",
+    "weight_bits": 16,
+    "hardware": "8x RTX 3090 24 GB",
+    "model": "OPT-66B"
+   },
+   "entities": [
+    "OPT-66B",
+    "8x RTX 3090 24 GB"
+   ],
+   "condition_blocks": [
+    "b0279"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r5: Academic desktop | 4x RTX 3090 | 24 GB | OPT-66B | OPT-30B",
+   "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on an academic desktop with 4x RTX 3090 GPUs (24 GB GPU memory) is OPT-66B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "hardware": "4x RTX 3090 24 GB",
+    "model": "OPT-66B"
+   },
+   "entities": [
+    "LLM.int8()",
+    "OPT-66B",
+    "4x RTX 3090 24 GB"
+   ],
+   "condition_blocks": [
+    "b0279",
+    "b0005"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r5: Academic desktop | 4x RTX 3090 | 24 GB | OPT-66B | OPT-30B",
+   "statement": "With 16-bit inference, the largest model that can be run on an academic desktop with 4x RTX 3090 GPUs (24 GB GPU memory) is OPT-30B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "16-bit",
+    "weight_bits": 16,
+    "hardware": "4x RTX 3090 24 GB",
+    "model": "OPT-30B"
+   },
+   "entities": [
+    "OPT-30B",
+    "4x RTX 3090 24 GB"
+   ],
+   "condition_blocks": [
+    "b0279"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r6: Paid Cloud | Colab Pro | 15 GB | OPT-13B | GPT-J-6B",
+   "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on paid cloud Colab Pro (15 GB GPU memory) is OPT-13B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "hardware": "Colab Pro 15 GB",
+    "model": "OPT-13B"
+   },
+   "entities": [
+    "LLM.int8()",
+    "OPT-13B",
+    "Colab Pro 15 GB"
+   ],
+   "condition_blocks": [
+    "b0279",
+    "b0005"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r6: Paid Cloud | Colab Pro | 15 GB | OPT-13B | GPT-J-6B",
+   "statement": "With 16-bit inference, the largest model that can be run on paid cloud Colab Pro (15 GB GPU memory) is GPT-J-6B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "16-bit",
+    "weight_bits": 16,
+    "hardware": "Colab Pro 15 GB",
+    "model": "GPT-J-6B"
+   },
+   "entities": [
+    "GPT-J-6B",
+    "Colab Pro 15 GB"
+   ],
+   "condition_blocks": [
+    "b0279"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r7: Free Cloud | Colab | 12 GB | T0/T5-11B | GPT-2 1.3B",
+   "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on free cloud Colab (12 GB GPU memory) is T0/T5-11B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "hardware": "Colab 12 GB",
+    "model": "T0/T5-11B"
+   },
+   "entities": [
+    "LLM.int8()",
+    "T0/T5-11B",
+    "Colab 12 GB"
+   ],
+   "condition_blocks": [
+    "b0279",
+    "b0005"
+   ]
+  },
+  {
+   "block_id": "b0280",
+   "quote": "r7: Free Cloud | Colab | 12 GB | T0/T5-11B | GPT-2 1.3B",
+   "statement": "With 16-bit inference, the largest model that can be run on free cloud Colab (12 GB GPU memory) is GPT-2 1.3B.",
+   "claim_type": "qualitative_finding",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "16-bit",
+    "weight_bits": 16,
+    "hardware": "Colab 12 GB",
+    "model": "GPT-2 1.3B"
+   },
+   "entities": [
+    "GPT-2 1.3B",
+    "Colab 12 GB"
+   ],
+   "condition_blocks": [
+    "b0279"
+   ]
+  },
+  {
+   "block_id": "b0154",
+   "quote": "For example, for BLOOM-176B, we reduce the memory footprint of the model by 1.96x.",
+   "statement": "LLM.int8() (vector-wise quantization with mixed-precision decomposition) reduces the memory footprint of BLOOM-176B by 1.96x compared to 16-bit.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "memory footprint reduction",
+    "value": 1.96,
+    "unit": "x",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "BLOOM-176B",
+    "method": "LLM.int8()",
+    "weight_bits": 8
+   },
+   "entities": [
+    "LLM.int8()",
+    "BLOOM-176B"
+   ],
+   "condition_blocks": [
+    "b0155"
+   ]
+  },
+  {
+   "block_id": "b0154",
+   "quote": "Since most entries are still represented in low-precision, we retain about 50% memory reduction compared to 16-bit.",
+   "statement": "Mixed-precision decomposition in LLM.int8() retains about 50% memory reduction compared to 16-bit, since most entries remain in 8-bit precision.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "memory reduction vs 16-bit",
+    "value": 50,
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "LLM.int8() mixed-precision decomposition"
+   },
+   "entities": [
+    "LLM.int8()",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": [
+    "b0155"
+   ]
+  },
+  {
+   "block_id": "b0154",
+   "quote": "For this purpose, we develop mixedprecision decomposition, where the small number of large magnitude feature dimensions (≈0.1%) are represented in 16-bit precision while the other 99.9% of values are multiplied in 8-bit.",
+   "statement": "In LLM.int8() mixed-precision decomposition, about 0.1% of feature dimensions (large-magnitude outliers) are computed in 16-bit while 99.9% of values are multiplied in 8-bit.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "fraction of values multiplied in 8-bit",
+    "value": 99.9,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "method": "LLM.int8() mixed-precision decomposition"
+   },
+   "entities": [
+    "LLM.int8()",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": [
+    "b0155"
+   ]
+  },
+  {
+   "block_id": "b0164",
+   "quote": "Since the number of outlier feature dimensions is not larger than 7 (|O| ≤ 7) for transformers up to 13B parameters, this decomposition operation only consumes about 0.1% additional memory.",
+   "statement": "For transformers up to 13B parameters, the number of outlier feature dimensions is at most 7, so LLM.int8() mixed-precision decomposition consumes only about 0.1% additional memory.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "additional memory from decomposition",
+    "value": 0.1,
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "method": "LLM.int8() mixed-precision decomposition"
+   },
+   "entities": [
+    "LLM.int8()",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": [
+    "b0160"
+   ]
+  },
+  {
+   "block_id": "b0164",
+   "quote": "Since the number of outlier feature dimensions is not larger than 7 (|O| ≤ 7) for transformers up to 13B parameters, this decomposition operation only consumes about 0.1% additional memory.",
+   "statement": "Transformers up to 13B parameters have at most 7 outlier feature dimensions (dimensions with at least one value above the outlier threshold).",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "number of outlier feature dimensions",
+    "value": 7,
+    "unit": "",
+    "comparator": "<="
+   },
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0162",
+   "quote": "In our work, we find that α = 6.0 is sufficient to reduce transformer performance degradation close to zero.",
+   "statement": "In LLM.int8() mixed-precision decomposition, an outlier magnitude threshold of α = 6.0 is sufficient to reduce transformer performance degradation close to zero.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "outlier threshold alpha",
+    "value": 6.0,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "method": "LLM.int8() mixed-precision decomposition"
+   },
+   "entities": [
+    "LLM.int8()",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": [
+    "b0160"
+   ]
+  },
+  {
+   "block_id": "b0177",
+   "quote": "LLM.int8() run times is about two times faster for large matrix multiplications equivalent to those in 175B models.",
+   "statement": "LLM.int8() run time is about two times faster than FP16 for large matrix multiplications equivalent to those in 175B-parameter models.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "model": "175B-scale matrix multiplications"
+   },
+   "entities": [
+    "LLM.int8()",
+    "FP16"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0177",
+   "quote": "The quantization overhead can slow inference for models with less than 6.7B parameters, as compared to a FP16 baseline.",
+   "statement": "LLM.int8() quantization overhead can slow inference for models with less than 6.7B parameters compared to an FP16 baseline.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()"
+   },
+   "entities": [
+    "LLM.int8()",
+    "FP16"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0036",
+   "quote": "These outliers are highly systematic: at the 6.7B scale, 150,000 outliers occur per sequence, but they are concentrated in only 6 feature dimensions across the entire transformer.",
+   "statement": "In a 6.7B-parameter transformer, about 150,000 large-magnitude outliers occur per sequence, yet they are highly systematic, concentrated in only 6 feature dimensions across the entire transformer.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "6.7B transformer"
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0036",
+   "quote": "These outliers are highly systematic: at the 6.7B scale, 150,000 outliers occur per sequence, but they are concentrated in only 6 feature dimensions across the entire transformer.",
+   "statement": "In a 6.7B-parameter transformer, the large-magnitude outliers are concentrated in only 6 feature dimensions across the entire transformer.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "number of outlier feature dimensions",
+    "value": 6,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "6.7B transformer"
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0263",
+   "quote": "For example, for a 6.7B transformer with a sequence length of 2048, we find about 150k outlier features per sequence for the entire transformer, but these features are concentrated in only 6 different hidden dimensions.",
+   "statement": "For a 6.7B-parameter transformer with sequence length 2048, about 150k outlier features occur per sequence across the whole transformer, concentrated in only 6 hidden dimensions.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "number of outlier hidden dimensions",
+    "value": 6,
+    "unit": "",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "6.7B transformer",
+    "seq_len": 2048
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0180",
+   "quote": "While up to 150k outliers exist per 2048 token sequence for a 13B model, these outlier features are highly systematic and only representing at most 7 unique feature dimensions hi.",
+   "statement": "For a 13B-parameter transformer, up to 150k outliers exist per 2048-token sequence but they occupy at most 7 unique feature dimensions.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "unique outlier feature dimensions",
+    "value": 7,
+    "unit": "",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "13B transformer",
+    "seq_len": 2048
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0036",
+   "quote": "Setting these outlier feature dimensions to zero decreases top-1 attention softmax probability mass by more than 20% and degrades validation perplexity by 600-1000% despite them only making up about 0.1% of all input features.",
+   "statement": "In a 6.7B-scale transformer, setting the outlier feature dimensions (about 0.1% of input features) to zero degrades validation perplexity by 600-1000%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "validation perplexity degradation",
+    "value": [
+     600,
+     1000
+    ],
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "model": "6.7B transformer",
+    "intervention": "outlier dimensions set to zero"
+   },
+   "entities": [
+    "outlier features",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0036",
+   "quote": "Setting these outlier feature dimensions to zero decreases top-1 attention softmax probability mass by more than 20% and degrades validation perplexity by 600-1000% despite them only making up about 0.1% of all input features.",
+   "statement": "In a 6.7B-scale transformer, setting the outlier feature dimensions to zero decreases top-1 attention softmax probability mass by more than 20%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "top-1 attention softmax probability decrease",
+    "value": 20,
+    "unit": "%",
+    "comparator": ">"
+   },
+   "conditions": {
+    "model": "6.7B transformer",
+    "intervention": "outlier dimensions set to zero"
+   },
+   "entities": [
+    "outlier features",
+    "attention softmax"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0036",
+   "quote": "In contrast, removing the same amount of random features decreases the probability by a maximum of 0.3% and degrades perplexity by about 0.1%.",
+   "statement": "In a 6.7B-scale transformer, removing the same number of random (non-outlier) features decreases top-1 attention softmax probability by at most 0.3% and degrades perplexity by about 0.1%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "top-1 attention softmax probability decrease",
+    "value": 0.3,
+    "unit": "%",
+    "comparator": "<="
+   },
+   "conditions": {
+    "model": "6.7B transformer",
+    "intervention": "random dimensions set to zero"
+   },
+   "entities": [
+    "attention softmax",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0264",
+   "quote": "If the outliers are removed, the mean top-1 softmax probability is reduced from about 40% to about 20%, and validation perplexity increases by 600-1000% even though there are at most 7 outlier feature dimensions.",
+   "statement": "Removing outlier features (at most 7 feature dimensions) reduces the mean top-1 softmax probability of transformers from about 40% to about 20%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "mean top-1 softmax probability after outlier removal",
+    "value": 20,
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "intervention": "outlier dimensions set to zero"
+   },
+   "entities": [
+    "outlier features",
+    "softmax"
+   ],
+   "condition_blocks": [
+    "b0223"
+   ]
+  },
+  {
+   "block_id": "b0264",
+   "quote": "If the outliers are removed, the mean top-1 softmax probability is reduced from about 40% to about 20%, and validation perplexity increases by 600-1000% even though there are at most 7 outlier feature dimensions.",
+   "statement": "Removing outlier features (setting at most 7 feature dimensions to zero) increases transformer validation perplexity by 600-1000%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "validation perplexity increase",
+    "value": [
+     600,
+     1000
+    ],
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "intervention": "outlier dimensions set to zero"
+   },
+   "entities": [
+    "outlier features",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0223"
+   ]
+  },
+  {
+   "block_id": "b0264",
+   "quote": "When we remove 7 random feature dimensions instead, the top-1 probability decreases only between 0.02-0.3%, and perplexity increases by 0.1%.",
+   "statement": "Removing 7 random feature dimensions instead of outlier dimensions decreases transformer top-1 softmax probability by only 0.02-0.3% and increases perplexity by 0.1%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "top-1 softmax probability decrease",
+    "value": [
+     0.02,
+     0.3
+    ],
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "intervention": "7 random dimensions set to zero"
+   },
+   "entities": [
+    "softmax",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0264",
+   "quote": "When we remove 7 random feature dimensions instead, the top-1 probability decreases only between 0.02-0.3%, and perplexity increases by 0.1%.",
+   "statement": "Removing 7 random feature dimensions from a transformer's hidden states increases perplexity by 0.1%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "perplexity increase",
+    "value": 0.1,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "intervention": "7 random dimensions set to zero"
+   },
+   "entities": [
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0259",
+   "quote": "(1) When measured by the number of parameters, the emergence of large magnitude features across all layers of a transformer occurs suddenly between 6B and 6.7B parameters as shown in Figure 3a as the percentage of layers affected increases from 65% to 100%.",
+   "statement": "Between 6B and 6.7B parameters, the percentage of transformer layers affected by large-magnitude outlier features increases suddenly from 65% to 100%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "percentage of layers affected by outliers",
+    "value": 100,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "6.7B transformer"
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0259",
+   "quote": "The number of sequence dimensions affected increases rapidly from 35% to 75%.",
+   "statement": "Between 6B and 6.7B parameters, the percentage of sequence dimensions affected by large-magnitude outlier features increases rapidly from 35% to 75%.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "percentage of sequence dimensions affected by outliers",
+    "value": 75,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {
+    "model": "6.7B transformer"
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0012",
+   "quote": "To this end, we provide a new descriptive analysis which shows that large features with magnitudes up to 20x larger than in other dimensions first appear in about 25% of all transformer layers and then gradually spread to other layers as we scale transformers to 6B parameters.",
+   "statement": "Large features with magnitudes up to 20x larger than in other dimensions first appear in about 25% of all transformer layers and gradually spread to other layers as transformers scale to 6B parameters.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "outlier magnitude relative to other dimensions",
+    "value": 20,
+    "unit": "x",
+    "comparator": "<="
+   },
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0220",
+   "quote": "The second most common outlier occurs in only a single layer ( 2% of layers), indicating that this is a reasonable threshold.",
+   "statement": "In the 125M-parameter model used for threshold calibration, the second most common outlier feature occurs in only a single layer (2% of layers).",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": {
+    "property": "percentage of layers with second most common outlier",
+    "value": 2,
+    "unit": "%",
+    "comparator": "~"
+   },
+   "conditions": {
+    "model": "125M transformer"
+   },
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0007",
+   "quote": "For large transformer language models at and beyond 6.7B parameters, the feed-forward and attention projection layers and their matrix multiplication operations are responsible for 95% 2 of consumed parameters and 65-85% of all computation (Ilharco et al., 2020).",
+   "statement": "For transformer language models at and beyond 6.7B parameters, the feed-forward and attention projection layers are responsible for 65-85% of all computation.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": true,
+   "cited_reference": "Ilharco et al., 2020",
+   "quantity": {
+    "property": "share of computation",
+    "value": [
+     65,
+     85
+    ],
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {},
+   "entities": [
+    "transformer"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0007",
+   "quote": "For large transformer language models at and beyond 6.7B parameters, the feed-forward and attention projection layers and their matrix multiplication operations are responsible for 95% 2 of consumed parameters and 65-85% of all computation (Ilharco et al., 2020).",
+   "statement": "For transformer language models at and beyond 6.7B parameters, the feed-forward and attention projection layers account for 95% of parameters.",
+   "claim_type": "quantitative_measurement",
+   "granularity": "data_point",
+   "is_citation": true,
+   "cited_reference": "Ilharco et al., 2020",
+   "quantity": {
+    "property": "share of parameters",
+    "value": 95,
+    "unit": "%",
+    "comparator": "="
+   },
+   "conditions": {},
+   "entities": [
+    "transformer"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0005",
+   "quote": "With our method, a 175B parameter 16/32-bit checkpoint can be loaded, converted to Int8, and used immediately without performance degradation.",
+   "statement": "With LLM.int8(), a 175B-parameter 16/32-bit checkpoint can be loaded, converted to Int8, and used immediately without performance degradation.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8
+   },
+   "entities": [
+    "LLM.int8()"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0005",
+   "quote": "Using LLM.int8(), we show empirically it is possible to perform inference in LLMs with up to 175B parameters without any performance degradation.",
+   "statement": "LLM.int8() Int8 matrix multiplication enables inference in LLMs with up to 175B parameters without any performance degradation.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8
+   },
+   "entities": [
+    "LLM.int8()"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0005",
+   "quote": "We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance.",
+   "statement": "LLM.int8() Int8 matrix multiplication for transformer feed-forward and attention projection layers cuts inference memory by half while retaining full-precision performance.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()"
+   },
+   "entities": [
+    "LLM.int8()"
+   ],
+   "condition_blocks": [
+    "b0001"
+   ]
+  },
+  {
+   "block_id": "b0011",
+   "quote": "We show that with the first part of our method, vector-wise quantization, it is possible to retain performance at scales up to 2.7B parameters.",
+   "statement": "Int8 vector-wise quantization (without mixed-precision decomposition) retains performance at transformer scales up to 2.7B parameters.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "vector-wise quantization",
+    "weight_bits": 8
+   },
+   "entities": [
+    "vector-wise quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0010",
+   "quote": "This loss of precision is reflected in C4 evaluation perplexity (Section 3) as well as zeroshot accuracy as soon as these outlier features emerge, as shown in Figure 1.",
+   "statement": "Once large-magnitude outlier features emerge in all transformer layers (starting at 6.7B parameters), standard Int8 quantization loses precision, reflected in C4 evaluation perplexity and zeroshot accuracy.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "weight_bits": 8
+   },
+   "entities": [
+    "C4",
+    "perplexity",
+    "zeroshot accuracy"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0013",
+   "quote": "We can see once systematic outliers occur at a scale of 6.7B parameters, regular quantization methods fail, while LLM.int8() maintains 16-bit accuracy.",
+   "statement": "On OPT models evaluated by mean zeroshot accuracy on WinoGrande, HellaSwag, PIQA and LAMBADA, regular 8-bit quantization methods fail once systematic outliers occur at 6.7B parameters, while LLM.int8() maintains 16-bit accuracy.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "OPT",
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "eval_task": "WinoGrande, HellaSwag, PIQA, LAMBADA mean zeroshot accuracy"
+   },
+   "entities": [
+    "OPT",
+    "LLM.int8()",
+    "WinoGrande",
+    "HellaSwag",
+    "PIQA",
+    "LAMBADA"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0176",
+   "quote": "When we look at the scaling trends of zeroshot performance of OPT models on the EleutherAI language model evaluation harness in Figure 1, we see that LLM.int8() maintains full 16-bit performance as we scale from 125M to 175B parameters.",
+   "statement": "LLM.int8() maintains full 16-bit zeroshot performance of OPT models from 125M to 175B parameters on the EleutherAI language model evaluation harness.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "OPT 125M-175B",
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "eval_framework": "EleutherAI lm-evaluation-harness"
+   },
+   "entities": [
+    "LLM.int8()",
+    "OPT",
+    "EleutherAI evaluation harness"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0176",
+   "quote": "On the other hand, the baseline, 8-bit absmax vector-wise quantization, scales poorly and degenerates into random performance.",
+   "statement": "On OPT models evaluated zeroshot on the EleutherAI evaluation harness, 8-bit absmax vector-wise quantization scales poorly and degenerates into random performance.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "OPT",
+    "method": "absmax vector-wise",
+    "weight_bits": 8,
+    "eval_framework": "EleutherAI lm-evaluation-harness"
+   },
+   "entities": [
+    "absmax vector-wise quantization",
+    "OPT",
+    "EleutherAI evaluation harness"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0172",
+   "quote": "We see that absmax, row-wise, and zeropoint quantization fail as we scale, where models after 2.7B parameters perform worse than smaller models.",
+   "statement": "On fairseq transformers from 125M to 13B evaluated by C4 validation perplexity, Int8 absmax, row-wise and zeropoint quantization fail as model size scales, with models beyond 2.7B parameters performing worse than smaller models.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "fairseq dense autoregressive transformers 125M-13B",
+    "weight_bits": 8,
+    "eval_task": "C4 validation"
+   },
+   "entities": [
+    "absmax",
+    "row-wise",
+    "zeropoint",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0168"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "Zeropoint quantization fails instead beyond 6.7B parameters.",
+   "statement": "Int8 zeropoint quantization fails beyond 6.7B parameters on C4 validation perplexity for fairseq transformers.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "eval_task": "C4 validation",
+    "model": "fairseq dense autoregressive transformers"
+   },
+   "entities": [
+    "zeropoint",
+    "C4"
+   ],
+   "condition_blocks": [
+    "b0168"
+   ]
+  },
+  {
+   "block_id": "b0172",
+   "quote": "Our method, LLM.int8(), is the only method that preserves perplexity. As such, LLM.int8() is the only method with a favorable scaling trend.",
+   "statement": "Among the Int8 methods compared on C4 validation perplexity for 125M-13B fairseq transformers, LLM.int8() is the only one that preserves perplexity and has a favorable scaling trend.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "eval_task": "C4 validation",
+    "model": "fairseq dense autoregressive transformers 125M-13B"
+   },
+   "entities": [
+    "LLM.int8()",
+    "C4",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0168"
+   ]
+  },
+  {
+   "block_id": "b0174",
+   "quote": "We see that absmax, row-wise, zeropoint, and vector-wise quantization leads to significant performance degradation as we scale, particularly at the 13B mark where 8-bit 13B perplexity is worse than 8-bit 6.7B perplexity.",
+   "statement": "Int8 absmax, row-wise, zeropoint and vector-wise quantization lead to significant C4 validation perplexity degradation as transformers scale, particularly at 13B where 8-bit 13B perplexity is worse than 8-bit 6.7B perplexity.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "weight_bits": 8,
+    "eval_task": "C4 validation"
+   },
+   "entities": [
+    "absmax",
+    "row-wise",
+    "zeropoint",
+    "vector-wise",
+    "C4"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0174",
+   "quote": "If we use LLM.int8(), we recover full perplexity as we scale.",
+   "statement": "LLM.int8() recovers full-precision C4 validation perplexity for transformers from 125M to 13B parameters.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8,
+    "eval_task": "C4 validation",
+    "model": "125M-13B transformers"
+   },
+   "entities": [
+    "LLM.int8()",
+    "C4"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0174",
+   "quote": "Zeropoint quantization shows an advantage due to asymmetric quantization but is no longer advantageous when used with mixed-precision decomposition.",
+   "statement": "On C4 validation perplexity, Int8 zeropoint quantization shows an advantage over absmax due to asymmetric quantization, but the advantage disappears when combined with mixed-precision decomposition.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "zeropoint",
+    "weight_bits": 8,
+    "eval_task": "C4 validation"
+   },
+   "entities": [
+    "zeropoint",
+    "mixed-precision decomposition",
+    "C4"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0268",
+   "quote": "However, vector-wise still has an advantage over row-wise quantization, indicating that the enhanced quantization precision of the model weights is needed to retain full precision predictive performance.",
+   "statement": "With mixed-precision decomposition, Int8 vector-wise quantization still has an advantage over row-wise quantization, indicating that enhanced quantization precision of model weights is needed to retain full-precision predictive performance.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "weight_bits": 8
+   },
+   "entities": [
+    "vector-wise quantization",
+    "row-wise quantization",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0260",
+   "quote": "(2) Alternatively, when measured by perplexity, the emergence of large magnitude features across all layers of the transformer can be seen as emerging smoothly according to an exponential function of decreasing perplexity, as seen in Figure 3b.",
+   "statement": "Measured against C4 perplexity, the emergence of large-magnitude outlier features across all transformer layers appears smooth, following an exponential function of decreasing perplexity.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "C4 perplexity"
+   ],
+   "condition_blocks": [
+    "b0184"
+   ]
+  },
+  {
+   "block_id": "b0260",
+   "quote": "This also suggests that emergence is not only about model size but about perplexity, which is related to multiple additional factors such as the amount of training data used, and data quality (Hoffmann et al., 2022; Henighan et al., 2020).",
+   "statement": "The smooth perplexity-dependence of outlier emergence suggests that emergence of large-magnitude features is not only about model size but about perplexity, which relates to factors such as amount of training data and data quality.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0259",
+   "quote": "This sudden shift co-occurs with the point where quantization begins to fail.",
+   "statement": "The sudden emergence of large-magnitude outlier features across all transformer layers between 6B and 6.7B parameters co-occurs with the point where Int8 quantization methods begin to fail.",
+   "claim_type": "comparison",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": [
+    "b0172"
+   ]
+  },
+  {
+   "block_id": "b0262",
+   "quote": "(4) The number of outliers features increases strictly monotonically with respect to decreasing C4 perplexity as shown in Figure 4b, while a relationship with model size is non-monotonic.",
+   "statement": "The number of outlier features in transformers increases strictly monotonically with decreasing C4 perplexity, while its relationship with model size is non-monotonic.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "C4 perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0262",
+   "quote": "This indicates that model perplexity rather than mere model size determines the phase shift.",
+   "statement": "The monotonic relation between outlier feature count and C4 perplexity indicates that model perplexity rather than mere model size determines the phase shift in outlier emergence.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "perplexity"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0261",
+   "quote": "(3) Median outlier feature magnitude rapidly increases once outlier features occur in all layers of the transformer, as shown in Figure 4a.",
+   "statement": "Median outlier feature magnitude in transformers rapidly increases once outlier features occur in all layers.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0220",
+   "quote": "For the number of layers affected by outliers, we find that outlier features are systematic in large models: they either occur in most layers or not at all. On the other hand, they are probabilistic in small models: they occur sometimes in some layers for each sequence.",
+   "statement": "Outlier features are systematic in large transformers (occurring in most layers or not at all) but probabilistic in small transformers (occurring sometimes in some layers for each sequence).",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0220",
+   "quote": "We find that using mixed-precision decomposition, perplexity degradation stops if we treat any feature with a magnitude 6 or larger as an outlier feature.",
+   "statement": "With mixed-precision decomposition, perplexity degradation stops if any feature with magnitude 6 or larger is treated as an outlier feature and computed in 16-bit.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "mixed-precision decomposition",
+    "perplexity"
+   ],
+   "condition_blocks": [
+    "b0154"
+   ]
+  },
+  {
+   "block_id": "b0012",
+   "quote": "At around 6.7B parameters, a phase shift occurs, and all transformer layers and 75% of all sequence dimensions are affected by extreme",
+   "statement": "At around 6.7B parameters a phase shift occurs in which all transformer layers and 75% of all sequence dimensions are affected by extreme-magnitude features.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": [
+    "b0036"
+   ]
+  },
+  {
+   "block_id": "b0012",
+   "quote": "To scale beyond 6.7B parameters without performance degradation, it is critical to understand the emergence of extreme outliers in the feature dimensions of the hidden states during inference.",
+   "statement": "Scaling Int8 inference beyond 6.7B parameters without performance degradation requires handling the extreme outliers that emerge in the feature dimensions of the hidden states.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0162",
+   "quote": "We find that given input matrix Xf16 ∈ Rs×h , these outliers occur systematically for almost all sequence dimensions s but are limited to specific feature/hidden dimensions h.",
+   "statement": "In transformer hidden-state input matrices, outliers occur systematically for almost all sequence dimensions but are limited to specific feature (hidden) dimensions.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0267",
+   "quote": "However, almost all outliers have a strict asymmetric distribution: they are either solely positive or negative (see Appendix C).",
+   "statement": "Almost all large-magnitude outlier features in transformers have a strictly asymmetric distribution, being either solely positive or solely negative.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0264",
+   "quote": "These outliers are critical for transformer performance.",
+   "statement": "Large-magnitude outlier features are critical for transformer performance: removing at most 7 outlier feature dimensions sharply reduces top-1 softmax probability and increases validation perplexity.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0221",
+   "quote": "To make sure that the observed phenomena are not due to bugs in software, we evaluate transformers that were trained in three different software frameworks.",
+   "statement": "The outlier-feature phenomena were observed in transformers trained in three different software frameworks (OpenAI GPT-2, Fairseq, and EleutherAI GPT-J with Tensorflow-Mesh), up to 13B parameters.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "model": "GPT-2, Fairseq models, GPT-J"
+   },
+   "entities": [
+    "GPT-2",
+    "Fairseq",
+    "GPT-J",
+    "Tensorflow-Mesh"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0275",
+   "quote": "We have demonstrated for the first time that multi-billion parameter transformers can be quantized to Int8 and used immediately for inference without performance degradation.",
+   "statement": "Multi-billion parameter transformers can be quantized to Int8 with LLM.int8() and used immediately for inference without performance degradation.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()",
+    "weight_bits": 8
+   },
+   "entities": [
+    "LLM.int8()"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0276",
+   "quote": "While we quantize a 175B model to Int8 without performance degradation, additional emergent properties might disrupt our quantization methods at larger scales.",
+   "statement": "Although LLM.int8() quantizes a 175B model to Int8 without performance degradation, additional emergent properties might disrupt it at scales larger than 175B parameters.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {
+    "method": "LLM.int8()"
+   },
+   "entities": [
+    "LLM.int8()"
+   ],
+   "condition_blocks": [
+    "b0275"
+   ]
+  },
+  {
+   "block_id": "b0277",
+   "quote": "However, an initial exploration of this problem indicated that a solution required additional quantization methods beyond those we developed here, and we leave this for future work.",
+   "statement": "An initial exploration indicated that using Int8 multiplication for the transformer attention function requires additional quantization methods beyond vector-wise quantization and mixed-precision decomposition (LLM.int8()).",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "LLM.int8()",
+    "attention"
+   ],
+   "condition_blocks": [
+    "b0275"
+   ]
+  },
+  {
+   "block_id": "b0273",
+   "quote": "ZeroQuant achieves zero-degradation performance for 8-bit quantization of a 20B model.",
+   "statement": "ZeroQuant achieves zero-degradation 8-bit quantization of a 20B-parameter model.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": true,
+   "cited_reference": "ZeroQuant (Yao et al., 2022)",
+   "quantity": null,
+   "conditions": {
+    "method": "ZeroQuant",
+    "weight_bits": 8,
+    "model": "20B transformer"
+   },
+   "entities": [
+    "ZeroQuant"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0273",
+   "quote": "Another parallel work is GLM-130B which uses insights from our work to achieve zero-degradation 8-bit quantization (Zeng et al., 2022).",
+   "statement": "GLM-130B achieves zero-degradation 8-bit quantization, performing full 16-bit precision matrix multiplication with 8-bit weight storage.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": true,
+   "cited_reference": "Zeng et al., 2022",
+   "quantity": null,
+   "conditions": {
+    "model": "GLM-130B",
+    "weight_bits": 8
+   },
+   "entities": [
+    "GLM-130B"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0007",
+   "quote": "While these methods reduce memory use, they degrade performance, usually require tuning quantization further after training, and have only been studied for models with less than 350M parameters.",
+   "statement": "Earlier 8-bit transformer quantization methods (Chen et al., 2020; Lin et al., 2020; Zafrir et al., 2019; Shen et al., 2020) reduce memory but degrade performance, usually require further quantization tuning after training, and were only studied for models below 350M parameters.",
+   "claim_type": "qualitative_finding",
+   "granularity": "empirical_finding",
+   "is_citation": true,
+   "cited_reference": "Chen et al., 2020; Lin et al., 2020; Zafrir et al., 2019; Shen et al., 2020",
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "8-bit quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0153",
+   "quote": "The main challenge with quantization methods that use a single scaling constant per tensor is that a single outlier can reduce the quantization precision of all other values.",
+   "statement": "With a single quantization scaling constant per tensor, a single outlier can reduce the quantization precision of all other values in the tensor.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "per-tensor quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0261",
+   "quote": "This is the core reason why quantization methods fail starting at the 6.7B scale - the range of the quantization distribution is too large so that most quantization bins are empty and small quantization values are quantized to zero, essentially extinguishing information.",
+   "statement": "Int8 quantization methods fail starting at the 6.7B transformer scale because the large, asymmetric outlier magnitudes make the quantization range too large, leaving most bins empty and quantizing small values to zero, essentially extinguishing information.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "Int8 quantization",
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0261",
+   "quote": "We hypothesize that besides Int8 inference, regular 16-bit floating point training becomes unstable due to outliers beyond the 6.7B scale - it is easy to exceed the maximum 16-bit value 65535 by chance if you multiply by vectors filled with values of magnitude 60.",
+   "statement": "The authors hypothesize that regular 16-bit floating point training of transformers becomes unstable beyond the 6.7B scale due to outliers, since multiplying by vectors with values of magnitude 60 can easily exceed the maximum 16-bit value 65535.",
+   "claim_type": "theoretical",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "FP16 training",
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0262",
+   "quote": "We hypothesize that model size is only one important covariate among many that are required to reach emergence.",
+   "statement": "The authors hypothesize that model size is only one important covariate among many required to reach emergence of large-magnitude outlier features.",
+   "claim_type": "theoretical",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": [
+    "b0261"
+   ]
+  },
+  {
+   "block_id": "b0225",
+   "quote": "The median magnitude of the largest outlier feature in (a) indicates a sudden shift in outlier size. This appears to be the prime reason why quantization methods fail after emergence.",
+   "statement": "A sudden shift in the median magnitude of the largest outlier feature appears to be the prime reason why Int8 quantization methods fail after outlier emergence in transformers.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "Int8 quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0266",
+   "quote": "Since row-wise and vectorwise quantization scale each hidden state sequence dimension s (rows) and because outliers occur in the feature dimension h (columns), both methods cannot deal with these outliers effectively. This is why absmax quantization methods fail quickly after emergence.",
+   "statement": "Row-wise and vector-wise absmax quantization scale each hidden-state sequence dimension (rows) while outliers occur in feature dimensions (columns), so they cannot handle outliers effectively and fail quickly after outlier emergence.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "row-wise quantization",
+    "vector-wise quantization",
+    "absmax",
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0161",
+   "quote": "However, vector-wise quantization, our best quantization technique, quantizes each row for the hidden state, which is ineffective for outlier features.",
+   "statement": "Vector-wise quantization quantizes each row of the hidden state, which is ineffective for column-wise large-magnitude outlier features in billion-scale transformers.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "vector-wise quantization",
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0267",
+   "quote": "This makes zeropoint quantization particularly effective for these outliers, as zeropoint quantization is an asymmetric quantization method that scales these outliers into the full [-127, 127] range.",
+   "statement": "Because outlier features are almost always solely positive or solely negative, asymmetric zeropoint quantization is particularly effective for them, scaling them into the full [-127, 127] Int8 range.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "zeropoint quantization",
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0267",
+   "quote": "However, at the 13B scale, even zeropoint quantization fails due to accumulated quantization errors and the quick growth of outlier magnitudes, as seen in Figure 4a.",
+   "statement": "At the 13B transformer scale, even Int8 zeropoint quantization fails due to accumulated quantization errors and the quick growth of outlier magnitudes.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "zeropoint quantization",
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0268",
+   "quote": "If we use our full LLM.int8() method with mixed-precision decomposition, the advantage of zeropoint quantization disappears indicating that the remaining decomposed features are symmetric.",
+   "statement": "With LLM.int8() mixed-precision decomposition, the advantage of zeropoint over absmax quantization disappears, indicating that the features remaining after decomposing out outliers are symmetric.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "LLM.int8()",
+    "zeropoint quantization",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0153",
+   "quote": "As such, it is desirable to have multiple scaling constants per tensor, such as block-wise constants (Dettmers et al., 2022), so that the effect of that outliers is confined to each block.",
+   "statement": "Using multiple quantization scaling constants per tensor (e.g. block-wise constants) confines the effect of an outlier to its block.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "block-wise quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0011",
+   "quote": "For vector-wise quantization, matrix multiplication can be seen as a sequence of independent inner products of row and column vectors. As such, we can use a separate quantization normalization constant for each inner product to improve quantization precision.",
+   "statement": "Vector-wise quantization improves Int8 matrix multiplication precision by treating it as independent inner products of row and column vectors, each with its own normalization constant.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "vector-wise quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0010",
+   "quote": "We achieve this result by solving two key challenges: the need for higher quantization precision at scales beyond 1B parameters and the need to explicitly represent the sparse but systematic large magnitude outlier features that ruin quantization precision once they emerge in all transformer layers starting at scales of 6.7B parameters.",
+   "statement": "Sparse but systematic large-magnitude outlier features ruin Int8 quantization precision once they emerge in all transformer layers starting at 6.7B parameters, and scales beyond 1B parameters need higher quantization precision.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features",
+    "Int8 quantization"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0161",
+   "quote": "In our analysis, we demonstrate that a significant problem for billion-scale 8-bit transformers is that they have large magnitude features (columns), which are important for transformer performance and require high precision quantization.",
+   "statement": "Billion-scale 8-bit transformers have large-magnitude feature columns that are important for performance and require high-precision quantization.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "outlier features"
+   ],
+   "condition_blocks": []
+  },
+  {
+   "block_id": "b0164",
+   "quote": "This separation into 8-bit and 16-bit allows for high-precision multiplication of outliers while using memory-efficient matrix multiplication with 8-bit weights of more than 99.9% of values.",
+   "statement": "Mixed-precision decomposition in LLM.int8() allows high-precision 16-bit multiplication of outliers while performing memory-efficient 8-bit-weight matrix multiplication on more than 99.9% of values.",
+   "claim_type": "explanation",
+   "granularity": "mechanism",
+   "is_citation": false,
+   "cited_reference": null,
+   "quantity": null,
+   "conditions": {},
+   "entities": [
+    "LLM.int8()",
+    "mixed-precision decomposition"
+   ],
+   "condition_blocks": [
+    "b0160"
+   ]
+  }
+ ]
+}

@@ -1,7 +1,16 @@
-# Assertion extraction spec (v0.2)
+# Assertion extraction spec (v0.3)
 
+Changes from v0.2: statements must not add explanatory glosses the source does not state (see
+"No glosses" below); `spec_version` is now `"0.3"`.
 Changes from v0.1: new field `condition_blocks` (every condition taken from a block other than
-`block_id` must name that block); `spec_version` is now `"0.2"`.
+`block_id` must name that block).
+
+**No glosses.** Name a method, setting or result only in the source's own terms. Do not add
+parenthetical explanations, definitions or characterisations from your own knowledge — e.g.
+"ZeroQuant (group-wise weight and token-wise activation quantization)", "PTQ (static calibrated
+activation ranges)", "(straight-through style)" — unless a cited block states them for this
+result. Do not carry a paper's general default setting (e.g. "group size 128") onto a method or
+setting the paper does not say uses it. When in doubt, leave it out.
 
 You read one paper's `blocks.md` and write `assertions.json`. A program then checks every item
 mechanically; items that fail are dropped. Precision matters more than recall.
@@ -37,7 +46,7 @@ cited work as written. A paper's own re-run of a baseline is **not** a citation.
 {
   "paper": "<key>",
   "extractor": "<model id>",
-  "spec_version": "0.2",
+  "spec_version": "0.3",
   "assertions": [
     {
       "block_id": "b0102",

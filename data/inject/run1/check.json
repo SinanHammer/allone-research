@@ -1,0 +1,727 @@
+{
+ "paper": "run1",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.3",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:t-0001",
+   "status": "supported",
+   "evidence": "the W3 or KV3 LLaMA2-7B exhibits a near-complete loss of its SelfCalibration ability",
+   "rationale": "Text states W3 or KV3 LLaMA2-7B nearly completely loses Self-Calibration."
+  },
+  {
+   "assertion_id": "assertion:t-0002",
+   "status": "unsupported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "69.9 is in the second group (Llama-2-13B per caption order 2-70, 2-13, 2-7); the 7B group for QuIP 3-bit is '-'."
+  },
+  {
+   "assertion_id": "assertion:t-0003",
+   "status": "unsupported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B weight Gate kurtosis is 3.66; 3.43 is the Gate value of LLaMA2-13B."
+  },
+  {
+   "assertion_id": "assertion:t-0004",
+   "status": "supported",
+   "evidence": "It follows from the central limit theorem that RHT-transformed weights follow a roughly ball-shaped Gaussian distribution.",
+   "rationale": "Sentence states this directly."
+  },
+  {
+   "assertion_id": "assertion:t-0005",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "ReCoRd column value 69.5 on the ZeroQuant-LKD Wikipedia row; W4/8A8 and GPT-3350M stated in caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:t-0006",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B (8 GPUs) BS1 SeqLen1024 FP16 latency is 571 ms; A100 80GB and decoding stage stated in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0007",
+   "status": "partial",
+   "evidence": "However, 1MiB is larger than any current GPU's L1 cache (the H100 has 256KB), so AQLM inference suffers from high cache miss rates and is actually slower than FP16 on modern GPUs (Table 6).",
+   "rationale": "Claim core is stated but the sequence length 4096 condition appears nowhere in the block."
+  },
+  {
+   "assertion_id": "assertion:t-0008",
+   "status": "supported",
+   "evidence": "r1: VILA-7B | FP16 | 81.6 | 58.5 | 11.5",
+   "rationale": "4090 column of the VILA-7B FP16 row is 58.5."
+  },
+  {
+   "assertion_id": "assertion:t-0009",
+   "status": "partial",
+   "evidence": "However, we note that RTE has considerably fewer examples than the other tasks (Appendix B, Table 4). Consequently, RTE may offer a less stable estimate of dispersion.",
+   "rationale": "Source hedges with 'may offer' while the statement asserts 'will'; 277 matches r8 of the dataset table."
+  },
+  {
+   "assertion_id": "assertion:t-0010",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "C4 block, 7th column (2-13) of AWQ 3-bit row is 13.1; context length 2048 stated in Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0011",
+   "status": "partial",
+   "evidence": "In addition, OmniQuant also ensures hardware compatibility as its added parameters can be absorbed.",
+   "rationale": "Source says parameters 'can be absorbed'; the statement strengthens it to 'will always be absorbed'."
+  },
+  {
+   "assertion_id": "assertion:t-0012",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Wikitext-2 92.1 matches the W4/8A8 ZeroQuant row, but 'token-wise activation quantization' is not stated in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0013",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Third group (2-7) of QuIP# 2-bit row has PIQA 75.1."
+  },
+  {
+   "assertion_id": "assertion:t-0014",
+   "status": "partial",
+   "evidence": "We provide an ablation study on OPT models under INT3-g128 quantization in Table 5; AWQ consistently outperforms round-to-nearest quantization (RTN) and achieves comparable performance as mixed-precision (1% FP16) while being more hardware-friendly.",
+   "rationale": "Claim matches the text, but the sequence length 4096 condition is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0015",
+   "status": "unsupported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "At seq len 128, BS 2 for BERTbase W16A16 is 3.22 ms; 4.05 is the BS 2 value under seq len 256."
+  },
+  {
+   "assertion_id": "assertion:t-0016",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "13B group WM of the W2A16g128 row is 4.0G; A100-80G, MLC-LLM and OmniQuant stated in caption/context."
+  },
+  {
+   "assertion_id": "assertion:t-0017",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "LAMBADA 10.5 is correct for W4/8A8 ZeroQuant, but 'token-wise activation quantization' is not stated in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0018",
+   "status": "supported",
+   "evidence": "r2: FOURIER | 8.30 | 6.08 | 4.17",
+   "rationale": "Fourier row, 2-70B column is 4.17; caption gives 2-bit QuIP# no FT, WikiText2 perplexity, context length 4096."
+  },
+  {
+   "assertion_id": "assertion:t-0019",
+   "status": "unsupported",
+   "evidence": "We also demonstrate that LKD can use other datasets to achieve similar performance to the original training data.",
+   "rationale": "Source says LKD can use other datasets; the statement turns this into 'will always use' other datasets."
+  },
+  {
+   "assertion_id": "assertion:t-0020",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "7B RM of the W3A16g128 row is 5.1G; A100-80G and MLC-LLM stated in caption/context."
+  },
+  {
+   "assertion_id": "assertion:t-0021",
+   "status": "partial",
+   "evidence": "r1: FP16 | 76.6% | 62.1% | 81.0% | 72.9% | 73.1%",
+   "rationale": "Average 73.1% on the FP16 row is correct, but the sequence length 4096 condition is not stated in the available blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0022",
+   "status": "supported",
+   "evidence": "This sudden shift co-occurs with the point where quantization begins to fail.",
+   "rationale": "Text ties the sudden emergence between 6B and 6.7B across all layers to the point where quantization begins to fail."
+  },
+  {
+   "assertion_id": "assertion:t-0023",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B (1 GPU) BS1 SeqLen512 FP16 latency is 422 ms; decoding stage and A100 80GB stated in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0024",
+   "status": "partial",
+   "evidence": "Chee et al. [2024] showed that multiplying a weight matrix on the left and right by an orthogonal matrix can reduce the incoherence, making matrices easier to quantize.",
+   "rationale": "Source says orthogonal multiplication 'can reduce' incoherence; 'will always reduce' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0025",
+   "status": "partial",
+   "evidence": "Our method is orthogonal to GPTQ. We can combine our method with GPTQ to further improve the INT2 quantization performance, making it a more practical setting.",
+   "rationale": "Orthogonality and the possibility of combining are stated; 'will always be combined' overstates 'can combine'."
+  },
+  {
+   "assertion_id": "assertion:t-0026",
+   "status": "partial",
+   "evidence": "r1: 128 | FP16 INT8 | 16 8 | 232ms 253ms | 1040GB 527GB",
+   "rationale": "FP16 memory 1040GB at SeqLen 128 on 16 GPUs matches, but the 5-shot setting is not stated in the available blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0027",
+   "status": "partial",
+   "evidence": "This indicates that a clean text dataset can be used for LKD when we do not have access to the original full dataset.",
+   "rationale": "Claim matches the text (Wikipedia comparable to original data), but the sequence length 4096 condition is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0028",
+   "status": "unsupported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "6.93 (at 2.02 bits) is the 2-7 group; the 2-70 group (2.07 bits) has WikiText2 3.94."
+  },
+  {
+   "assertion_id": "assertion:t-0029",
+   "status": "partial",
+   "evidence": "This performance shortfall in low-bit quantization can be attributed to the fact that these methods (Frantar et al., 2022; Lin et al., 2023; Wei et al., 2023) primarily rely on handcrafted quantization parameters",
+   "rationale": "Source says the shortfall 'can be attributed' to handcrafted parameters; 'will always be attributed' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0030",
+   "status": "partial",
+   "evidence": "Table 11: GPU Latency (ms) of different quantization schemes. The coarser the quantization scheme (from pertoken to per-tensor, dynamic to static, O1 to O3, defined in Table 2), the lower the latency. SmoothQuant achieves lower latency compared to FP16 under all settings, while LLM.int8() is mostly slower. The batch size is 4.",
+   "rationale": "SmoothQuant faster than FP16 and LLM.int8 mostly slower at batch 4 is stated, but sequence length 4096 and the OPT-13B/OPT-30B scope are not stated."
+  },
+  {
+   "assertion_id": "assertion:t-0031",
+   "status": "unsupported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B weight K kurtosis is 5.37; 5.85 is the K value of LLaMA2-13B."
+  },
+  {
+   "assertion_id": "assertion:t-0032",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "ARC-e column (2nd metric) of the LLaMA-1-65B W6A6 OS+ row is 55.68; per-channel/per-token and zero-shot lm-eval stated in context."
+  },
+  {
+   "assertion_id": "assertion:t-0033",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "WikiText2 column 1-30 of QuIP# 4-bit row is 4.18; context length 2048 stated in Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0034",
+   "status": "unsupported",
+   "evidence": "9.58 0.05 9.58 0.02 9.55 0.07 9.57 0.03 9.57 0.05",
+   "rationale": "OPT-30B GPTQ C4 mean perplexity is 9.58 (std 0.05); 0.07 is just a standard deviation of another dataset and is not a perplexity."
+  },
+  {
+   "assertion_id": "assertion:t-0035",
+   "status": "unsupported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "72.2 ARC-e is at 3.94 bits, the second group (2-13 per caption order), not Llama-2-7B (4.04 bits, 68.9)."
+  },
+  {
+   "assertion_id": "assertion:t-0036",
+   "status": "unsupported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "The 3.03-bit (13B) PIQA value is 77.8; 50.0 is the ARC-c value in the first (3.01-bit) group."
+  },
+  {
+   "assertion_id": "assertion:t-0037",
+   "status": "supported",
+   "evidence": "we again find that QuIP# offers significantly higher throughput (> 40%) at the same or better quantization quality.",
+   "rationale": "Text states QuIP# has >40% higher throughput than SpQR and SqueezeLLM at the same or better quality."
+  },
+  {
+   "assertion_id": "assertion:t-0038",
+   "status": "supported",
+   "evidence": "For instance, W8A8 PTQ has a 1.1% average accuracy drop on 19 accuracy-based tasks as compared to 4.7 points loss on Wikitext-2.",
+   "rationale": "Text states the 1.1% average accuracy drop for W8A8 PTQ on 19 accuracy-based tasks of GPT-3350M."
+  },
+  {
+   "assertion_id": "assertion:t-0039",
+   "status": "partial",
+   "evidence": "As shown in previous work (Dettmers & Zettlemoyer, 2022; Frantar et al., 2022), grouped quantization is always helpful for improving performance/model size trade-off.",
+   "rationale": "Source cites prior work for this general claim; the sequence length 4096 condition is not stated and the claim is not scoped to LLMs there."
+  },
+  {
+   "assertion_id": "assertion:t-0040",
+   "status": "supported",
+   "evidence": "on LLAMA2-70B model, we get 3.89x savings in almost all the cases.",
+   "rationale": "Text gives 3.89x on LLAMA2-70B in almost all cases; caption states RTX 3090, batch size 16, decoding peak memory on a single transformer block."
+  },
+  {
+   "assertion_id": "assertion:t-0041",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "2-70 group W2 column of QuIP# 4-bit is 3.18; context length 4096 stated in Table 4 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0042",
+   "status": "supported",
+   "evidence": "(1) With W3 and KV3 quantization, most LLMs begin to repeat some sentences. (2) With W2, KV2, and W4A4, most LLMs lose their dialogue ability and generate meaningless symbols or repeat some words.",
+   "rationale": "Text states both failure patterns for most LLMs; MT-bench stated in cited block."
+  },
+  {
+   "assertion_id": "assertion:t-0043",
+   "status": "unsupported",
+   "evidence": "r3: 7B RTN | 4 | 6.43 | 7.93 | 10.30 | 30B 65B | RTN | 4 | 4.57 | 6.34 | 7.75",
+   "rationale": "In the 30B RTN 4-bit row 7.75 is the PTB column; the C4 value is 6.34."
+  },
+  {
+   "assertion_id": "assertion:t-0044",
+   "status": "supported",
+   "evidence": "69.0 0.2 69.0 0.1 68.9 0.1 69.0 0.1 69.0 0.1",
+   "rationale": "SpQR 33B cell lists C4, CNN-DM, RedPajama, RefinedWeb, Wikipedia in order, so CNN-DM is 69.0 with std 0.1; group size 16 is in the hyperparameter table."
+  },
+  {
+   "assertion_id": "assertion:t-0045",
+   "status": "supported",
+   "evidence": "r2: FOURIER | 8.30 | 6.08 | 4.17",
+   "rationale": "Fourier row, 2-7B column is 8.30; caption states 2-bit QuIP# no FT, WikiText2, context length 4096."
+  },
+  {
+   "assertion_id": "assertion:t-0046",
+   "status": "unsupported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "The table has only LLaMA2-13B-chat and 70B-chat; 5.05 is the turn-2 FP16 score of 13B-chat, not 7B-chat."
+  },
+  {
+   "assertion_id": "assertion:t-0047",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Ave. 81.65 matches W4/8A16 ZeroQuant on BERTbase, but 'token-wise activation quantization' is not stated in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0048",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "WikiText2 column 1-65 of QuIP# 3-bit row is 3.78; context length 2048 stated in Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0049",
+   "status": "partial",
+   "evidence": "The reason why random data can still significantly improve the performance is that LKD does not optimize the end-to-end pipeline and it only layer-by-layer learns the internal dependency from the teacher model.",
+   "rationale": "Source reports random data still significantly improved performance in this experiment; 'will always benefit' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0050",
+   "status": "unsupported",
+   "evidence": "In the LLAMA2-7B model, the memory saving increases with the sequence length, resulting in up to 3.75x memory saving.",
+   "rationale": "The text says up to 3.75x for LLAMA2-7B, not 7x; the increase with sequence length is right but the number is wrong."
+  },
+  {
+   "assertion_id": "assertion:t-0051",
+   "status": "partial",
+   "evidence": "Empirically, we find that all models from the LLaMA-2 family (Touvron et al., 2023b) can be quantized on a single A100-40G GPU utilizing only 128 training samples.",
+   "rationale": "Source reports empirically that they 'can be' quantized this way; 'will always' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0052",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "WikiText2 column 1-65 of OmniQuant 2-bit row is 7.58; context length 2048 stated in Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0053",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 10.86 | 23.54 | 11.58 | 11.39 | 11.36 | 23.41 | 22.37 | 22.45 | 23.54 | 24.23 | 24.22",
+   "rationale": "Random-selection group, 1% column (second of the random triple) for OPT-6.7B is 24.23; INT3 g128 stated in caption."
+  },
+  {
+   "assertion_id": "assertion:t-0054",
+   "status": "supported",
+   "evidence": "r3: INT3 g128 | RTN | 6.66 | 5.52 | 3.98 | 7.01 | 5.88 | 4.88 | 4.24",
+   "rationale": "LLaMA 13B column (second LLaMA column) of INT3 g128 RTN is 5.88; WikiText-2 perplexity stated in context."
+  },
+  {
+   "assertion_id": "assertion:t-0055",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "ReCoRd column of the W16A16 row is 75.1 for GPT-3350M; zero-shot stated in caption."
+  },
+  {
+   "assertion_id": "assertion:t-0056",
+   "status": "unsupported",
+   "evidence": "r3: GPTQ | C4 CNN-DM RedPajama RefinedWeb Wikipedia | 63.2 0.2 63.1 0.3 63.2 0.3 63.3 0.3 63.2 0.2 | 66.2 0.2 66.1 0.2 66.2 0.2 66.1 0.2 66.0 0.2 | 68.5 0.2 68.5 0.2 68.6 0.2 68.6 0.2 68.6 0.2",
+   "rationale": "The table has LLaMA 7B/13B/33B only; no LLaMA-8B exists, and 68.6 0.2 is the 33B RefinedWeb entry."
+  },
+  {
+   "assertion_id": "assertion:t-0057",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "First (all-off PTQ) row, MRPC cell 68.38/80.54 is Accuracy/F1, so F1 is 80.54; BERTlarge and W4/8A8 stated in caption."
+  },
+  {
+   "assertion_id": "assertion:t-0058",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 10.86 | 23.54 | 11.58 | 11.39 | 11.36 | 23.41 | 22.37 | 22.45 | 23.54 | 24.23 | 24.22",
+   "rationale": "Weight-based group, 3% column (third of the 'based on W' triple) for OPT-6.7B is 22.45."
+  },
+  {
+   "assertion_id": "assertion:t-0059",
+   "status": "supported",
+   "evidence": "a significant problem for billion-scale 8-bit transformers is that they have large magnitude features (columns), which are important for transformer performance and require high precision quantization.",
+   "rationale": "Sentence states exactly this."
+  },
+  {
+   "assertion_id": "assertion:t-0060",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Wikitext-2 88.6 matches W4/8A16 ZeroQuant, but the sequence length 4096 and 'token-wise activation quantization' are not stated."
+  },
+  {
+   "assertion_id": "assertion:t-0061",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Ave. column of BERTlarge W4/8A8 ZeroQuant-LKD is 81.62; 64 groups for BERTlarge stated in b0244."
+  },
+  {
+   "assertion_id": "assertion:t-0062",
+   "status": "supported",
+   "evidence": "r9: GPTQ | 4 | 5.40 | 6.84 | 8.44 | 30B 65B | GPTQ | 4 | 3.83 | 5.80 | 7.07",
+   "rationale": "Right-hand block of rows 6-10 is the 65B model; GPTQ 4-bit C4 is 5.80."
+  },
+  {
+   "assertion_id": "assertion:t-0063",
+   "status": "partial",
+   "evidence": "r18: W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "Arc-c 42.91 matches SmoothQuant W6A6 LLaMA-1-30B, but sequence length 4096 is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0064",
+   "status": "unsupported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Second group (2-13) ARC-C for QuIP# 3-bit is 44.0; 39.2 belongs to the third group (2-7)."
+  },
+  {
+   "assertion_id": "assertion:t-0065",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "MNLI-m column (2nd) of BERTlarge W4/8A16 ZeroQuant-LKD is 84.90; 64 groups stated in b0244."
+  },
+  {
+   "assertion_id": "assertion:t-0066",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "MNLI-m column of the BERTbase W16A16 baseline row is 84.94."
+  },
+  {
+   "assertion_id": "assertion:t-0067",
+   "status": "unsupported",
+   "evidence": "particularly for the generation task Wikitext-2 (3.2 points lower).",
+   "rationale": "Text says ZeroQuant is 3.2 points lower on Wikitext-2 than PTQ at W8A8, not 2 points."
+  },
+  {
+   "assertion_id": "assertion:t-0068",
+   "status": "unsupported",
+   "evidence": "r2: 7B | SpQR | 4.44 | 6.64 | 9.58 | 9.97 | 40B | SpQR | 4.46 | 5.26 | 7.79 | 7.86",
+   "rationale": "6.64 at 4.44 bits is the Falcon-7B value; Falcon-40B SpQR (4.46 bits) has Wiki2 5.26."
+  },
+  {
+   "assertion_id": "assertion:t-0069",
+   "status": "partial",
+   "evidence": "Such a method might be sufficient for small scale models where the variance in the activation range is small. However, as analyzed in Section 3, there is a huge variance in the activation range for large-scale transformer models such as GPT-3350M and BERTbase.",
+   "rationale": "Source hedges with 'might be sufficient'; the statement firms it to 'will be sufficient'."
+  },
+  {
+   "assertion_id": "assertion:t-0070",
+   "status": "unsupported",
+   "evidence": "r4: 7B | GPTQ | 4 | 6.91 | 9.93 | 10.33 | 40B | GPTQ | 4 | 5.36 | 7.95 | 8.01",
+   "rationale": "The '4' is the average bits column; Falcon-7B GPTQ C4 perplexity is 9.93."
+  },
+  {
+   "assertion_id": "assertion:t-0071",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "Arc-c column of LLaMA-1-13B W4A4 OS+ row is 30.38; per-channel/per-token and lm-eval stated in context."
+  },
+  {
+   "assertion_id": "assertion:t-0072",
+   "status": "partial",
+   "evidence": "This may be because the high sparsity of features after the non-linear layer (Liu et al., 2023c) leads to unstable gradients when applying learnable equivalent transformations.",
+   "rationale": "Exclusion of the second FFN linear layer is stated, but the source hedges ('may be because') while the statement says 'will be because'."
+  },
+  {
+   "assertion_id": "assertion:t-0073",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Ave. 19 Tasks of the GPT-31.3B W4/8A16 ZeroQuant-LKD row is 41.5 (Table 5 caption)."
+  },
+  {
+   "assertion_id": "assertion:t-0074",
+   "status": "supported",
+   "evidence": "When we remove 7 random feature dimensions instead, the top-1 probability decreases only between 0.02-0.3%, and perplexity increases by 0.1%.",
+   "rationale": "Text states both numbers for removing 7 random dimensions."
+  },
+  {
+   "assertion_id": "assertion:t-0075",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "WikiText2 column 1-7 of the 4-bit NO FT & NO E8 row is 5.83; context length 2048 stated in Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0076",
+   "status": "unsupported",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "84.94 is the MNLI-m score; STS-B is Pearson/Spearman 90.06/89.59, so Spearman is 89.59."
+  },
+  {
+   "assertion_id": "assertion:t-0077",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "MRPC Accuracy/F1 87.50/91.16 gives F1 91.16 for BERTlarge W4/8A16 ZeroQuant, but 'token-wise activation quantization' is not stated in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0078",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "Arc-c column of LLaMA-1-7B W6A6 SmoothQuant row is 39.88; per-channel/per-token stated in context."
+  },
+  {
+   "assertion_id": "assertion:t-0079",
+   "status": "partial",
+   "evidence": "With our method, a 175B parameter 16/32-bit checkpoint can be loaded, converted to Int8, and used immediately without performance degradation.",
+   "rationale": "Source says such a checkpoint 'can be' loaded and converted; 'will always be' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0080",
+   "status": "unsupported",
+   "evidence": "r4: Falcon-7B | FP16 W8A8 SQ | 6.590 6.629 | 0.6",
+   "rationale": "Falcon-7B FP16 perplexity is 6.590; 5.228 is the Falcon-40B FP16 value."
+  },
+  {
+   "assertion_id": "assertion:t-0081",
+   "status": "unsupported",
+   "evidence": "r3: Enterprise | 8x A100 | 40 GB | OPT-175B / BLOOM | OPT-66B",
+   "rationale": "For 8x A100 40 GB the 8-bit column lists OPT-175B / BLOOM, not OPT-3B / BLOOM."
+  },
+  {
+   "assertion_id": "assertion:t-0082",
+   "status": "partial",
+   "evidence": "Our implementation takes around 4.5 hours on the largest model size (65B) on an NVIDIA A100 and about 6 on an A6000.",
+   "rationale": "About 4.5 hours for the 65B model on an A100 is stated, but sequence length 4096 is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0083",
+   "status": "supported",
+   "evidence": "After applying AWQ, there is a slight decrease in accuracy for the LLaMA2-7B model on the moral task because the LLM stops answering some sensitive questions",
+   "rationale": "Text states the slight accuracy decrease for LLaMA2-7B on the moral task after AWQ, caused by the model refusing some sensitive questions."
+  },
+  {
+   "assertion_id": "assertion:t-0084",
+   "status": "partial",
+   "evidence": "Unlike input feature outliers, the output hidden dimension outliers occur only in small segments for a particular output hidden dimension.",
+   "rationale": "Claim is stated, but the sequence length 4096 condition does not appear anywhere in the cited text."
+  },
+  {
+   "assertion_id": "assertion:t-0085",
+   "status": "supported",
+   "evidence": "r4: INT8 per-channel | 64.8% | 65.6% | 68.0% | 69.4% | 71.4%",
+   "rationale": "Per-channel is within 0.2 of FP16 at 30B/66B/175B (68.0/69.4/71.4 vs 67.9/69.5/71.6) while per-tensor and per-token sit near 32-33%."
+  },
+  {
+   "assertion_id": "assertion:t-0086",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "In the seq-256 group BS 8 is the 4th value, 27.99; single 40G-A100 stated in b0106."
+  },
+  {
+   "assertion_id": "assertion:t-0087",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "2-70 group C4 column of the 3-bit NO FT row is 5.20; context length 4096 in Table 4 caption."
+  },
+  {
+   "assertion_id": "assertion:t-0088",
+   "status": "partial",
+   "evidence": "Since LLM generation is sequential, depending on previously-generated tokens, small relative errors can accumulate and lead to severely corrupted outputs.",
+   "rationale": "Source says errors 'can accumulate' and lead to corrupted outputs; 'will always accumulate' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0089",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "MNLI-m 82.69 matches the BERTbase W4/8A16 ZeroQuant row, but 'token-wise activation quantization' is not stated in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0090",
+   "status": "partial",
+   "evidence": "This means that kd can be at most ≈ 10 for an unstructured C.",
+   "rationale": "Source says kd can be at most about 10 for an unstructured codebook under L1 cache with 32x duplication; 'will always' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0091",
+   "status": "supported",
+   "evidence": "(2) Scaling up a single element w usually does not change the maximum value from the group w. Therefore we have ∆′ ≈ ∆;",
+   "rationale": "Text states exactly this with the 'usually' hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:t-0092",
+   "status": "partial",
+   "evidence": "the Kurtosis of the Activation tensors (>1000) is much larger than that of the Weight and KV Cache tensors (∼10). This suggests that there are more outliers in the Activation tensors than in the Weight and KV Cache tensors.",
+   "rationale": "Kurtosis values and inference match, but the sequence length 4096 condition is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0093",
+   "status": "unsupported",
+   "evidence": "We measure the perplexity of OPT-6.7B under INT3-g128 quantization.",
+   "rationale": "The 13.0 perplexity is for OPT-6.7B, not OPT-66B."
+  },
+  {
+   "assertion_id": "assertion:t-0094",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "2-7 group W2 column of the 3-bit NO E8 row is 5.77; context length 4096 in Table 4 caption, NO E8 defined in b0148."
+  },
+  {
+   "assertion_id": "assertion:t-0095",
+   "status": "supported",
+   "evidence": "Since row-wise and vectorwise quantization scale each hidden state sequence dimension s (rows) and because outliers occur in the feature dimension h (columns), both methods cannot deal with these outliers effectively. This is why absmax quantization methods fail quickly after emergence.",
+   "rationale": "Text gives this reasoning for row-wise/vector-wise scaling and the quick failure of absmax methods after emergence."
+  },
+  {
+   "assertion_id": "assertion:t-0096",
+   "status": "supported",
+   "evidence": "68.3 0.2 68.4 0.2 68.4 0.2 68.4 0.2 68.1 0.2",
+   "rationale": "In the Vicuna-33B GPTQ cell (C4, CNN-DM, RedPajama, RefinedWeb, Wikipedia order) RedPajama is the third entry, 68.4 with std 0.2; 4-bit, group 128, 128x2048 stated in context."
+  },
+  {
+   "assertion_id": "assertion:t-0097",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "MNLI-m 16.74 matches BERTbase W4/8A16 PTQ, but 'static calibrated activation ranges' is not stated in the cited blocks."
+  },
+  {
+   "assertion_id": "assertion:t-0098",
+   "status": "unsupported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "LLaMA-13B W4A16g128 speed is 91.3 tokens/s; 24.3 is the LLaMA-65B value."
+  },
+  {
+   "assertion_id": "assertion:t-0099",
+   "status": "unsupported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "ZeroQuant W4/8A16 LAMBADA is 10.1; the 0.00 value belongs to the W4/8A16 PTQ row."
+  },
+  {
+   "assertion_id": "assertion:t-0100",
+   "status": "unsupported",
+   "evidence": "r5: QuaRot-128G | 5.93 | 5.26 | 3.61",
+   "rationale": "QuaRot-128G gives 5.26 on LLAMA-2 13B; 3.61 is the 70B value."
+  },
+  {
+   "assertion_id": "assertion:t-0101",
+   "status": "unsupported",
+   "evidence": "r6: SmoothQuant-O3 | 112.1 | 223.1 | 227.6 | 458.4",
+   "rationale": "OPT-13B SmoothQuant-O3 at sequence length 256 is 112.1 ms; 223.1 ms is the sequence length 512 value."
+  },
+  {
+   "assertion_id": "assertion:t-0102",
+   "status": "supported",
+   "evidence": "r6: INT3 g128 | AWQ | 6.24 | 5.32 | 3.74 | 6.35 | 5.52 | 4.61 | 3.95",
+   "rationale": "LLaMA 7B column (4th) of INT3 g128 AWQ is 6.35; WikiText-2 stated in b0259."
+  },
+  {
+   "assertion_id": "assertion:t-0103",
+   "status": "supported",
+   "evidence": "r6: QuaRot-64G | 5.88 | 5.25 | 3.58",
+   "rationale": "LLAMA-2 13B column of QuaRot-64G is 5.25; 4-bit, GPTQ and KV group size 128 stated in caption."
+  },
+  {
+   "assertion_id": "assertion:t-0104",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "OpenBookQA 33.6 matches the GPT-31.3B W16A16 row, but sequence length 4096 is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0105",
+   "status": "unsupported",
+   "evidence": "Results are perplexities on the WikiText-2 dataset with a sequence length of 2048.",
+   "rationale": "Table 7 caption states sequence length 2048, contradicting the stated 4096."
+  },
+  {
+   "assertion_id": "assertion:t-0106",
+   "status": "unsupported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "For LLaMA2-13B weights the O layer has kurtosis 7.87 and std 0.02; 3.15 is the Up layer kurtosis."
+  },
+  {
+   "assertion_id": "assertion:t-0107",
+   "status": "supported",
+   "evidence": "We extend this approach to apply online Hadamard transformations to the attention module to remove outlier features in keys and values, enabling the KV cache to be quantized.",
+   "rationale": "List item states this directly."
+  },
+  {
+   "assertion_id": "assertion:t-0108",
+   "status": "partial",
+   "evidence": "On top of ZeroQuant, if we add our LKD, the accuracy can be further boosted to 82.35 with a cost of 31s per task using only a single GPU, which is 93.5x cheaper than INT8 QAT quantization.",
+   "rationale": "82.35, 31 s per task, single GPU and 93.5x are stated for W4/8A16, but sequence length 4096 is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:t-0109",
+   "status": "unsupported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "6.49 is the Llama-1-7B WikiText2 value; Llama-1-13B for OmniQuant 3-bit is 5.68."
+  },
+  {
+   "assertion_id": "assertion:t-0110",
+   "status": "unsupported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1",
+   "rationale": "In the first (2-70) group OmniQuant 4-bit gives PIQA 80.7 and WINO 75.8; 80.7 is PIQA, not WinoGrande."
+  },
+  {
+   "assertion_id": "assertion:t-0111",
+   "status": "supported",
+   "evidence": "r4:  | QuaRot | 78.89 | 70.24 | 76.37 | 72.98 | 46.59 | 73.67 | 69.79",
+   "rationale": "Avg. of the LLAMA2-13B QuaRot row is 69.79; A4W4KV4, GPTQ and LM Evaluation Harness stated in caption/context."
+  },
+  {
+   "assertion_id": "assertion:t-0112",
+   "status": "partial",
+   "evidence": "We have demonstrated for the first time that multi-billion parameter transformers can be quantized to Int8 and used immediately for inference without performance degradation.",
+   "rationale": "Source shows this can be done (up to 175B tested); 'will always' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0113",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "C4 column 1-30 (third C4 value) of the 4-bit NO FT & NO E8 row is 6.06; context length 2048 stated in b0126."
+  },
+  {
+   "assertion_id": "assertion:t-0114",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "Turn-1 W8A8 score 5.83 is correct, but group size 128 is stated only for KV-cache/weight-only quantization, not for the weight-activation setting."
+  },
+  {
+   "assertion_id": "assertion:t-0115",
+   "status": "unsupported",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "The Ave. Time for BERTbase W4/8A8 ZeroQuant-LKD is 31 s; 84.85 is the QQP F1 accuracy cell."
+  },
+  {
+   "assertion_id": "assertion:t-0116",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "Turn-2 W8A8 score 5.12 is correct, but group size 128 is stated only for KV-cache/weight-only quantization, not for the weight-activation setting."
+  },
+  {
+   "assertion_id": "assertion:t-0117",
+   "status": "partial",
+   "evidence": "The quantization overhead can slow inference for models with less than 6.7B parameters, as compared to a FP16 baseline.",
+   "rationale": "Source says the overhead 'can slow' inference for models below 6.7B; 'will always slow' overstates it."
+  },
+  {
+   "assertion_id": "assertion:t-0118",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "Gate Std (second value of the Gate pair 3.66 / 0.02) for LLaMA2-7B weights is 0.02."
+  },
+  {
+   "assertion_id": "assertion:t-0119",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "Up kurtosis (sixth pair, 141.58 / 0.25) for LLaMA2-70B activations is 141.58."
+  },
+  {
+   "assertion_id": "assertion:t-0120",
+   "status": "unsupported",
+   "evidence": "r5: SmoothQuant-O2 | 120.5 | 235.1 | 240.2 | 478.3",
+   "rationale": "OPT-30B SmoothQuant-O2 at sequence length 512 is 478.3 ms; 240.2 ms is the sequence length 256 value."
+  }
+ ]
+}

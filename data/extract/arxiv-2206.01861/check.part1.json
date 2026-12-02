@@ -1,0 +1,2071 @@
+{
+ "paper": "arxiv-2206.01861",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0002",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "MNLI-m value 84.94 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0004",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "MRPC/acc/Pearson value 86.27 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0005",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "MRPC/F1/Spearman value 90.57 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0007",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "QQP/acc/Pearson value 91.51 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0008",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "QQP/F1/Spearman value 88.56 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0010",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "SST-2 value 93.23 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0011",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "STS-B/acc/Pearson value 90.06 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0012",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "STS-B/F1/Spearman value 89.59 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0013",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 59.72 | 84.94 | 85.06 | 86.27/90.57 | 92.15 | 91.51/88.56 | 72.20 | 93.23 | 90.06/89.59 | 83.95 | N/A",
+   "rationale": "Ave. value 83.95 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0015",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "MNLI-m = 84.8 read from row r4 (W8A8 (QAT)) under header MNLI-m; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0017",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "MRPC/acc/Pearson = 83.82 read from row r4 (W8A8 (QAT)) under header MRPC; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0018",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "MRPC/F1/Spearman = 88.85 read from row r4 (W8A8 (QAT)) under header MRPC; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0020",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "QQP/acc/Pearson = 91.29 read from row r4 (W8A8 (QAT)) under header QQP; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0021",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "QQP/F1/Spearman = 88.28 read from row r4 (W8A8 (QAT)) under header QQP; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0023",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "SST-2 = 92.89 read from row r4 (W8A8 (QAT)) under header SST-2; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0024",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "STS-B/acc/Pearson = 88.39 read from row r4 (W8A8 (QAT)) under header STS-B; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0025",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "STS-B/F1/Spearman = 88.18 read from row r4 (W8A8 (QAT)) under header STS-B; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0026",
+   "status": "supported",
+   "evidence": "r4: W8A8 (QAT) | 61.21 | 84.80 | 84.64 | 83.82/88.85 | 91.29 | 91.29/88.28 | 71.12 | 92.89 | 88.39/88.18 | 83.37 | 2900",
+   "rationale": "Ave. = 83.37 read from row r4 (W8A8 (QAT)) under header Ave.; BERT-base INT8 settings per W8A8 notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0028",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "CoLA value 56.06 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0029",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "MNLI-m value 79.99 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0030",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "MNLI-mm value 81.06 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0031",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "MRPC/acc/Pearson value 75.49 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0032",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "MRPC/F1/Spearman value 79.67 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0033",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "QNLI value 87.35 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0034",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "QQP/acc/Pearson value 89.92 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0035",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "QQP/F1/Spearman value 86.82 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0036",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "RTE value 48.38 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0037",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "SST-2 value 91.4 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0038",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "STS-B/acc/Pearson value 86.58 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0039",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "STS-B/F1/Spearman value 86.44 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0040",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Ave. value 77.41 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0041",
+   "status": "partial",
+   "evidence": "r5: W8A8 (PTQ) | 56.06 | 79.99 | 81.06 | 75.49/79.67 | 87.35 | 89.92/86.82 | 48.38 | 91.40 | 86.58/86.44 | 77.41 | 6",
+   "rationale": "Time value 6.0 in row r5 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0042",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "CoLA value 59.59 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0043",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "MNLI-m value 84.83 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0044",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "MNLI-mm value 85.13 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0045",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "MRPC/acc/Pearson value 86.03 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0046",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "MRPC/F1/Spearman value 90.39 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0047",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "QNLI value 91.98 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0048",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "QQP/acc/Pearson value 91.45 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0049",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "QQP/F1/Spearman value 88.46 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0050",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "RTE value 71.12 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0051",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "SST-2 value 93.12 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0052",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "STS-B/acc/Pearson value 90.09 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0053",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "STS-B/F1/Spearman value 89.62 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0054",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Ave. value 83.75 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0055",
+   "status": "partial",
+   "evidence": "r7: W8A8 (ZeroQuant) | 59.59 | 84.83 | 85.13 | 86.03/90.39 | 91.98 | 91.45/88.46 | 71.12 | 93.12 | 90.09/89.62 | 83.75 | 0",
+   "rationale": "Time value 0.0 in row r7 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0056",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "CoLA value 0.0 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0057",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "MNLI-m value 16.74 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0058",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "MNLI-mm value 16.95 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0059",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "MRPC/acc/Pearson value 31.62 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0060",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "MRPC/F1/Spearman value 0.0 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0061",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "QNLI value 50.74 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0062",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "QQP/acc/Pearson value 63.18 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0063",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "QQP/F1/Spearman value 0.0 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0064",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "RTE value 47.29 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0065",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "SST-2 value 70.64 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0066",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "STS-B/acc/Pearson value 16.48 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0067",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "STS-B/F1/Spearman value 15.91 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0068",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Ave. value 33.11 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0069",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (PTQ) | 0.00 | 16.74 | 16.95 | 31.62/0.00 | 50.74 | 63.18/0.00 | 47.29 | 70.64 | 16.48/15.91 | 33.11 | 6",
+   "rationale": "Time value 6.0 in row r8 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0070",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "CoLA value 57.29 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0071",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "MNLI-m value 82.69 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0072",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "MNLI-mm value 83.27 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0073",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "MRPC/acc/Pearson value 84.56 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0074",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "MRPC/F1/Spearman value 88.4 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0075",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "QNLI value 90.04 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0076",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "QQP/acc/Pearson value 86.52 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0077",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "QQP/F1/Spearman value 79.49 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0078",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "RTE value 70.76 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0079",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "SST-2 value 92.78 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0080",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "STS-B/acc/Pearson value 88.46 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0081",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "STS-B/F1/Spearman value 88.61 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0082",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Ave. value 81.65 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0083",
+   "status": "partial",
+   "evidence": "r9: W4/8A16 (ZeroQuant) | 57.29 | 82.69 | 83.27 | 84.56/88.40 | 90.04 | 86.52/79.49 | 70.76 | 92.78 | 88.46/88.61 | 81.65 | 0",
+   "rationale": "Time value 0.0 in row r9 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0084",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "CoLA value 58.5 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0085",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "MNLI-m value 83.16 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0086",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "MNLI-mm value 83.69 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0087",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "MRPC/acc/Pearson value 84.8 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0088",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "MRPC/F1/Spearman value 89.31 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0089",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "QNLI value 90.83 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0090",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "QQP/acc/Pearson value 88.94 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0091",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "QQP/F1/Spearman value 84.12 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0092",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "RTE value 70.04 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0093",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "SST-2 value 92.78 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0094",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "STS-B/acc/Pearson value 88.49 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0095",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "STS-B/F1/Spearman value 88.67 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0096",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Ave. value 82.35 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0097",
+   "status": "partial",
+   "evidence": "r10: W4/8A16 (ZeroQuant-LKD) | 58.50 | 83.16 | 83.69 | 84.80/89.31 | 90.83 | 88.94/84.12 | 70.04 | 92.78 | 88.49/88.67 | 82.35 | 31",
+   "rationale": "Time value 31.0 in row r10 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0098",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "CoLA value 56.69 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0099",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "MNLI-m value 82.46 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0100",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "MNLI-mm value 83.06 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0101",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "MRPC/acc/Pearson value 84.07 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0102",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "MRPC/F1/Spearman value 88.03 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0103",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "QNLI value 90.13 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0104",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "QQP/acc/Pearson value 87.04 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0105",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "QQP/F1/Spearman value 80.5 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0106",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "RTE value 70.76 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0107",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "SST-2 value 92.78 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0108",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "STS-B/acc/Pearson value 88.07 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0109",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "STS-B/F1/Spearman value 88.44 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0110",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Ave. value 81.55 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0111",
+   "status": "partial",
+   "evidence": "r11: W4/8A8 (ZeroQuant) | 56.69 | 82.46 | 83.06 | 84.07/88.03 | 90.13 | 87.04/80.50 | 70.76 | 92.78 | 88.07/88.44 | 81.55 | 0",
+   "rationale": "Time value 0.0 in row r11 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0112",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "CoLA value 58.8 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0113",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "MNLI-m value 83.09 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0114",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "MNLI-mm value 83.65 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0115",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "MRPC/acc/Pearson value 85.78 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0116",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "MRPC/F1/Spearman value 89.9 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0117",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "QNLI value 90.76 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0118",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "QQP/acc/Pearson value 89.16 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0119",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "QQP/F1/Spearman value 84.85 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0120",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "RTE value 71.84 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0121",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "SST-2 value 93.0 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0122",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "STS-B/acc/Pearson value 88.16 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0123",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "STS-B/F1/Spearman value 88.55 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0124",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Ave. value 82.71 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0125",
+   "status": "partial",
+   "evidence": "r12: W4/8A8 (ZeroQuant-LKD) | 58.80 | 83.09 | 83.65 | 85.78/89.90 | 90.76 | 89.16/84.85 | 71.84 | 93.00 | 88.16/88.55 | 82.71 | 31",
+   "rationale": "Time value 31.0 in row r12 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0251",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 58.48 for CoLA in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0252",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 89.56 for MRPC in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0253",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 90.62 for QNLI in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0254",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 87.96 for QQP in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0255",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 68.78 for RTE in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0256",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 92.24 for SST-2 in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0257",
+   "status": "partial",
+   "evidence": "r3: W8A8 [76] (QAT) | 58.48 | - | -/89.56 | 90.62 | -/87.96 | 68.78 | 92.24 | 89.04/- | -",
+   "rationale": "Value 89.04 for STS-B in row r3 (W8A8 [76] (QAT)): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0258",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 58.63 for CoLA in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0259",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 82.67 for MNLI in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position. Also 'average of MNLI-m/MNLI-mm' drops the caption's hedge 'basically the average'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0260",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 88.74 for MRPC in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position. Also the 'average of two metrics' characterisation rests on the caption's hedged 'basically'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0261",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 90.41 for QNLI in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0262",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 89.4 for QQP in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position. Also the 'average of two metrics' characterisation rests on the caption's hedged 'basically'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0263",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 68.95 for RTE in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0264",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 92.66 for SST-2 in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0265",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 88.0 for STS-B in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position. Also the 'average of two metrics' characterisation rests on the caption's hedged 'basically'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0266",
+   "status": "partial",
+   "evidence": "r6: W8A8/16 [6] (PTQ)∗ | 58.63 | 82.67 | 88.74 | 90.41 | 89.40 | 68.95 | 92.66 | 88.00 | 82.46 | Unknown",
+   "rationale": "Value 82.46 for Ave. in row r6 (W8A8/16 [6] (PTQ)∗): cells were parser-merged/dropped ('-' entries), so the column pairing is only inferable by position."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0127",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "MNLI-m value 86.65 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0129",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "MRPC/acc/Pearson value 87.99 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0130",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "MRPC/F1/Spearman value 91.62 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0132",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "QQP/acc/Pearson value 91.08 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0133",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "QQP/F1/Spearman value 88.08 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0135",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "SST-2 value 93.46 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0136",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "STS-B/acc/Pearson value 90.34 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0137",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "STS-B/F1/Spearman value 90.11 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0138",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Ave. value 85.03 in row r1 (W16A16 (Baseline)) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0140",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "MNLI-m value 86.65 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0142",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "MRPC/acc/Pearson value 85.29 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0143",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "MRPC/F1/Spearman value 89.43 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0145",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "QQP/acc/Pearson value 91.6 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0146",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "QQP/F1/Spearman value 88.6 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0148",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "SST-2 value 93.23 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0149",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "STS-B/acc/Pearson value 87.55 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0150",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "STS-B/F1/Spearman value 87.65 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0151",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Ave. value 82.78 matches row r3 (W8A8 (QAT)+), but statement omits the '+' footnote that the learning rate was extensively tuned for QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0153",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "CoLA value 60.57 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0154",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "MNLI-m value 75.69 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0155",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "MNLI-mm value 76.94 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0156",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "MRPC/acc/Pearson value 81.13 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0157",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "MRPC/F1/Spearman value 84.93 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0158",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "QNLI value 88.49 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0159",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "QQP/acc/Pearson value 84.04 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0160",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "QQP/F1/Spearman value 74.35 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0161",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "RTE value 46.93 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0162",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "SST-2 value 91.74 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0163",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "STS-B/acc/Pearson value 62.75 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0164",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "STS-B/F1/Spearman value 55.77 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0165",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Ave. value 73.54 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0166",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Time value 31.0 in row r4 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0167",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "CoLA value 63.38 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0168",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "MNLI-m value 86.52 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0169",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "MNLI-mm value 85.64 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0170",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "MRPC/acc/Pearson value 87.75 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0171",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "MRPC/F1/Spearman value 91.5 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0172",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "QNLI value 92.31 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0173",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "QQP/acc/Pearson value 91.09 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0174",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "QQP/F1/Spearman value 88.05 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0175",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "RTE value 72.56 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0176",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "SST-2 value 93.35 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0177",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "STS-B/acc/Pearson value 90.45 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0178",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "STS-B/F1/Spearman value 90.19 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0179",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Ave. value 84.81 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0180",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Time value 0.0 in row r5 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0181",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "CoLA value 0.0 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0182",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "MNLI-m value 16.85 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0183",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "MNLI-mm value 33.24 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0184",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "MRPC/acc/Pearson value 68.38 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0185",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "MRPC/F1/Spearman value 80.89 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0186",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "QNLI value 51.25 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0187",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "QQP/acc/Pearson value 63.18 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0188",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "QQP/F1/Spearman value 0.0 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0189",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "RTE value 52.71 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0190",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "SST-2 value 52.41 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0191",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "STS-B/acc/Pearson value -5.74 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0192",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "STS-B/F1/Spearman value -8.51 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0193",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Ave. value 35.73 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0194",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Time value 31.0 in row r6 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0195",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "CoLA value 62.99 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0196",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "MNLI-m value 84.77 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0197",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "MNLI-mm value 84.42 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0198",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "MRPC/acc/Pearson value 87.5 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0199",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "MRPC/F1/Spearman value 91.16 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0200",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "QNLI value 91.63 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0201",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "QQP/acc/Pearson value 90.03 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0202",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "QQP/F1/Spearman value 86.41 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0203",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "RTE value 48.01 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0204",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "SST-2 value 92.16 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0205",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "STS-B/acc/Pearson value 89.49 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0206",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "STS-B/F1/Spearman value 89.28 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0207",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Ave. value 81.23 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0208",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Time value 0.0 in row r7 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0209",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "CoLA value 63.72 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0210",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "MNLI-m value 84.9 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0211",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "MNLI-mm value 84.81 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0212",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "MRPC/acc/Pearson value 87.99 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0213",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "MRPC/F1/Spearman value 91.39 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0214",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "QNLI value 91.45 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0215",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "QQP/acc/Pearson value 90.34 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0216",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "QQP/F1/Spearman value 86.92 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0217",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "RTE value 51.62 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0218",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "SST-2 value 92.43 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0219",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "STS-B/acc/Pearson value 89.46 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0220",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "STS-B/F1/Spearman value 89.29 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0221",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Ave. value 81.85 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0222",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Time value 550.0 in row r8 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0223",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "CoLA value 62.34 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0224",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "MNLI-m value 84.62 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0225",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "MNLI-mm value 84.25 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0226",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "MRPC/acc/Pearson value 87.75 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0227",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "MRPC/F1/Spearman value 91.38 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0228",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "QNLI value 91.87 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0229",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "QQP/acc/Pearson value 89.86 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0230",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "QQP/F1/Spearman value 86.09 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0231",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "RTE value 47.65 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0232",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "SST-2 value 91.97 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0233",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "STS-B/acc/Pearson value 89.39 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0234",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "STS-B/F1/Spearman value 89.17 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0235",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Ave. value 81.06 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0236",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Time value 0.0 in row r9 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0237",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "CoLA value 63.51 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0238",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "MNLI-m value 84.7 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0239",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "MNLI-mm value 84.71 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0240",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "MRPC/acc/Pearson value 88.73 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0241",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "MRPC/F1/Spearman value 91.99 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0242",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "QNLI value 91.73 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0243",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "QQP/acc/Pearson value 90.25 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0244",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "QQP/F1/Spearman value 86.74 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0245",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "RTE value 49.82 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0246",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "SST-2 value 92.09 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0247",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "STS-B/acc/Pearson value 89.34 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0248",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "STS-B/F1/Spearman value 89.08 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0249",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Ave. value 81.62 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0250",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Time value 550.0 in row r10 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0267",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "LAMBADA value 49.3 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0268",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "PIQA value 66.3 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0269",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "OpenBookQA value 29.4 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0270",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "RTE value 53.8 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0271",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "ReCoRD value 75.1 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0272",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Ave value 38.9 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0273",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Wikitext-2 value 21.5 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0274",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "LAMBADA value 49.3 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0275",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "PIQA value 66.1 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0276",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "OpenBookQA value 29.6 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0277",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "RTE value 54.2 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0278",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "ReCoRD value 74.8 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0279",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "Ave value 38.5 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0280",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "Wikitext-2 value 22.1 in row r2 (W8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0281",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "LAMBADA value 44.7 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0282",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "PIQA value 64.8 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0283",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "OpenBookQA value 28.2 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0284",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "RTE value 52.7 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0285",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "ReCoRD value 69.2 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0286",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "Ave value 37.8 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0287",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "Wikitext-2 value 24.6 in row r3 (W16A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0288",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "LAMBADA value 42.6 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0289",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "PIQA value 64.1 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0290",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "OpenBookQA value 28.0 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0291",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "RTE value 53.1 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0292",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "ReCoRD value 67.5 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0293",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "Ave value 37.8 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0294",
+   "status": "partial",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "Wikitext-2 value 26.2 in row r4 (W8A8) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0295",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "LAMBADA value 0.0 in row r5 (W4/8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0296",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "PIQA value 51.4 in row r5 (W4/8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0297",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "OpenBookQA value 30.2 in row r5 (W4/8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0298",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "RTE value 52.7 in row r5 (W4/8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0299",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "ReCoRD value 16.1 in row r5 (W4/8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0300",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "Ave value 28.9 in row r5 (W4/8A16) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0301",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "LAMBADA value 49.3 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0302",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "PIQA value 66.3 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0303",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "OpenBookQA value 29.4 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0304",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "RTE value 53.8 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0305",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "ReCoRD value 75.1 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0306",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Ave value 38.9 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0307",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Wikitext-2 value 21.5 in row r1 (W16A16) matches, but statement adds unstated gloss \"unquantized FP16\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0308",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "LAMBADA value 42.6 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0309",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "PIQA value 64.1 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0310",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "OpenBookQA value 28.0 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0311",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "RTE value 53.1 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0312",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "ReCoRD value 67.5 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0313",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "Ave value 37.8 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0314",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "Wikitext-2 value 26.2 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0315",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "Time value 7.0 in row r2 (W8A8 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0316",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "LAMBADA value 51.0 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0317",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "PIQA value 66.5 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0318",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "OpenBookQA value 29.2 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0319",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "RTE value 53.4 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0320",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "ReCoRD value 74.9 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0321",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "Ave value 38.7 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0322",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "Wikitext-2 value 21.7 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0323",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "Time value 0.0 in row r3 (W8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0324",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "LAMBADA value 0.0 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0325",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "PIQA value 51.4 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0326",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "OpenBookQA value 30.2 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0327",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "RTE value 52.7 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0328",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "ReCoRD value 16.1 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0329",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Ave value 28.9 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0330",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Time value 7.0 in row r4 (W4/8A16 (PTQ)) matches, but statement adds unstated gloss \"static calibrated activation ranges\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0331",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "LAMBADA value 10.1 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0332",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "PIQA value 58.5 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0333",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "OpenBookQA value 27.2 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0334",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "RTE value 52.0 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0335",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "ReCoRD value 56.5 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0336",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Ave value 33.5 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0337",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Wikitext-2 value 88.6 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0338",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Time value 0.0 in row r5 (W4/8A16 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0339",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "LAMBADA value 39.8 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0340",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "PIQA value 63.8 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0341",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "OpenBookQA value 29.4 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0342",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "RTE value 53.1 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0343",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "ReCoRD value 70.1 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0344",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Ave value 37.0 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0345",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Wikitext-2 value 30.6 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0346",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Time value 1.1 in row r6 (W4/8A16 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0347",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "LAMBADA value 10.5 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0348",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "PIQA value 57.7 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0349",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "OpenBookQA value 28.0 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0350",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "RTE value 52.7 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0351",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "ReCoRD value 55.3 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0352",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Ave value 33.4 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0353",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Wikitext-2 value 92.1 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0354",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Time value 0.0 in row r7 (W4/8A8 (ZeroQuant)) matches, but statement adds unstated gloss \"group-wise weight and token-wise activation quantization, no distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0355",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "LAMBADA value 37.4 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0356",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "PIQA value 61.8 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0357",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "OpenBookQA value 28.2 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0358",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "RTE value 53.1 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0359",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "ReCoRD value 68.5 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0360",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Ave value 36.6 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0361",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Wikitext-2 value 31.1 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0362",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Time value 1.1 in row r8 (W4/8A8 (ZeroQuant-LKD)) matches, but statement adds unstated gloss \"layer-by-layer knowledge distillation\"."
+  }
+ ]
+}

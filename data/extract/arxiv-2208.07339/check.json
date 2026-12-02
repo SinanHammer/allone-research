@@ -1,0 +1,763 @@
+{
+ "paper": "arxiv-2208.07339",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.5",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0046",
+   "status": "partial",
+   "evidence": "r2: Enterprise | 8x A100 | 80 GB | OPT-175B / BLOOM",
+   "rationale": "Row r2 has a single model cell although the table has 8-bit and 16-bit columns, so whether OPT-175B / BLOOM belongs to the 8-bit column is only inferable from the merged row."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0047",
+   "status": "supported",
+   "evidence": "r3: Enterprise | 8x A100 | 40 GB | OPT-175B / BLOOM | OPT-66B",
+   "rationale": "Row r3 (A100 40 GB) first value under 8-bit column is OPT-175B / BLOOM; method is the paper's 8-bit method per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0048",
+   "status": "supported",
+   "evidence": "r3: Enterprise | 8x A100 | 40 GB | OPT-175B / BLOOM | OPT-66B",
+   "rationale": "Row r3 second value under 16-bit column is OPT-66B for 8x A100 40 GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0049",
+   "status": "supported",
+   "evidence": "r4: Academic server | 8x RTX 3090 | 24 GB | OPT-175B / BLOOM | OPT-66B",
+   "rationale": "Row r4 academic server 8x RTX 3090 24 GB: 8-bit column is OPT-175B / BLOOM."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0050",
+   "status": "supported",
+   "evidence": "r4: Academic server | 8x RTX 3090 | 24 GB | OPT-175B / BLOOM | OPT-66B",
+   "rationale": "Row r4 16-bit column is OPT-66B for the academic server."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0051",
+   "status": "supported",
+   "evidence": "r5: Academic desktop | 4x RTX 3090 | 24 GB | OPT-66B | OPT-30B",
+   "rationale": "Row r5 academic desktop 4x RTX 3090: 8-bit column is OPT-66B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0052",
+   "status": "supported",
+   "evidence": "r5: Academic desktop | 4x RTX 3090 | 24 GB | OPT-66B | OPT-30B",
+   "rationale": "Row r5 16-bit column is OPT-30B for the academic desktop."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0053",
+   "status": "supported",
+   "evidence": "r6: Paid Cloud | Colab Pro | 15 GB | OPT-13B | GPT-J-6B",
+   "rationale": "Row r6 Colab Pro 15 GB: 8-bit column is OPT-13B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0054",
+   "status": "supported",
+   "evidence": "r6: Paid Cloud | Colab Pro | 15 GB | OPT-13B | GPT-J-6B",
+   "rationale": "Row r6 16-bit column is GPT-J-6B for Colab Pro."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0055",
+   "status": "supported",
+   "evidence": "r7: Free Cloud | Colab | 12 GB | T0/T5-11B | GPT-2 1.3B",
+   "rationale": "Row r7 free Colab 12 GB: 8-bit column is T0/T5-11B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0056",
+   "status": "supported",
+   "evidence": "r7: Free Cloud | Colab | 12 GB | T0/T5-11B | GPT-2 1.3B",
+   "rationale": "Row r7 16-bit column is GPT-2 1.3B for free Colab."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0057",
+   "status": "supported",
+   "evidence": "For example, for BLOOM-176B, we reduce the memory footprint of the model by 1.96x.",
+   "rationale": "Text gives 1.96x footprint reduction for BLOOM-176B with the LLM.int8() decomposition, relative to 16-bit."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0058",
+   "status": "supported",
+   "evidence": "Since most entries are still represented in low-precision, we retain about 50% memory reduction compared to 16-bit.",
+   "rationale": "Text says about 50% memory reduction vs 16-bit because most entries stay low precision."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0059",
+   "status": "supported",
+   "evidence": "For this purpose, we develop mixedprecision decomposition, where the small number of large magnitude feature dimensions (≈0.1%) are represented in 16-bit precision while the other 99.9% of values are multiplied in 8-bit.",
+   "rationale": "Text gives about 0.1% in 16-bit and 99.9% multiplied in 8-bit."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0060",
+   "status": "supported",
+   "evidence": "Since the number of outlier feature dimensions is not larger than 7 (|O| ≤ 7) for transformers up to 13B parameters, this decomposition operation only consumes about 0.1% additional memory.",
+   "rationale": "Text states |O| <= 7 up to 13B params and about 0.1% additional memory."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0061",
+   "status": "supported",
+   "evidence": "Since the number of outlier feature dimensions is not larger than 7 (|O| ≤ 7) for transformers up to 13B parameters",
+   "rationale": "Block states at most 7 outlier feature dimensions for transformers up to 13B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0131",
+   "status": "supported",
+   "evidence": "This separation into 8-bit and 16-bit allows for high-precision multiplication of outliers while using memory-efficient matrix multiplication with 8-bit weights of more than 99.9% of values.",
+   "rationale": "Block states separation allows high-precision outlier multiplication and 8-bit multiplication for more than 99.9% of values."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0062",
+   "status": "supported",
+   "evidence": "In our work, we find that α = 6.0 is sufficient to reduce transformer performance degradation close to zero.",
+   "rationale": "Text finds alpha = 6.0 sufficient to reduce degradation close to zero."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0107",
+   "status": "supported",
+   "evidence": "We find that given input matrix Xf16 ∈ Rs×h , these outliers occur systematically for almost all sequence dimensions s but are limited to specific feature/hidden dimensions h.",
+   "rationale": "Text says outliers occur for almost all sequence dimensions but only in specific hidden dimensions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0063",
+   "status": "supported",
+   "evidence": "LLM.int8() run times is about two times faster for large matrix multiplications equivalent to those in 175B models.",
+   "rationale": "Block states about two times faster for large matmuls equivalent to 175B models; FP16 baseline is from the preceding sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0064",
+   "status": "supported",
+   "evidence": "The quantization overhead can slow inference for models with less than 6.7B parameters, as compared to a FP16 baseline.",
+   "rationale": "Block states quantization overhead can slow inference below 6.7B vs FP16 baseline."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0065",
+   "status": "supported",
+   "evidence": "These outliers are highly systematic: at the 6.7B scale, 150,000 outliers occur per sequence, but they are concentrated in only 6 feature dimensions across the entire transformer.",
+   "rationale": "Block states 150,000 outliers per sequence at 6.7B concentrated in 6 feature dimensions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0066",
+   "status": "supported",
+   "evidence": "These outliers are highly systematic: at the 6.7B scale, 150,000 outliers occur per sequence, but they are concentrated in only 6 feature dimensions across the entire transformer.",
+   "rationale": "Block states outliers concentrated in only 6 feature dimensions at 6.7B scale."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0069",
+   "status": "supported",
+   "evidence": "Setting these outlier feature dimensions to zero decreases top-1 attention softmax probability mass by more than 20% and degrades validation perplexity by 600-1000% despite them only making up about 0.1% of all input features.",
+   "rationale": "Block gives 600-1000% perplexity degradation when outlier dimensions zeroed, about 0.1% of features."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0070",
+   "status": "supported",
+   "evidence": "Setting these outlier feature dimensions to zero decreases top-1 attention softmax probability mass by more than 20% and degrades validation perplexity by 600-1000% despite them only making up about 0.1% of all input features.",
+   "rationale": "Block states more than 20% decrease in top-1 attention softmax mass on zeroing outliers."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0071",
+   "status": "supported",
+   "evidence": "In contrast, removing the same amount of random features decreases the probability by a maximum of 0.3% and degrades perplexity by about 0.1%.",
+   "rationale": "Block states random removal gives max 0.3% probability decrease and about 0.1% perplexity degradation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0067",
+   "status": "supported",
+   "evidence": "For example, for a 6.7B transformer with a sequence length of 2048, we find about 150k outlier features per sequence for the entire transformer, but these features are concentrated in only 6 different hidden dimensions.",
+   "rationale": "Block gives 6.7B, seq len 2048, about 150k outliers in 6 hidden dimensions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0068",
+   "status": "supported",
+   "evidence": "While up to 150k outliers exist per 2048 token sequence for a 13B model, these outlier features are highly systematic and only representing at most 7 unique feature dimensions hi.",
+   "rationale": "Block gives up to 150k outliers per 2048-token sequence for 13B and at most 7 feature dimensions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0072",
+   "status": "supported",
+   "evidence": "If the outliers are removed, the mean top-1 softmax probability is reduced from about 40% to about 20%, and validation perplexity increases by 600-1000% even though there are at most 7 outlier feature dimensions.",
+   "rationale": "Block says mean top-1 softmax prob falls from about 40% to about 20% when outliers removed, at most 7 dims."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0073",
+   "status": "supported",
+   "evidence": "If the outliers are removed, the mean top-1 softmax probability is reduced from about 40% to about 20%, and validation perplexity increases by 600-1000% even though there are at most 7 outlier feature dimensions.",
+   "rationale": "Block states perplexity increases 600-1000% with at most 7 outlier dimensions removed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0074",
+   "status": "supported",
+   "evidence": "When we remove 7 random feature dimensions instead, the top-1 probability decreases only between 0.02-0.3%, and perplexity increases by 0.1%.",
+   "rationale": "Block gives 0.02-0.3% top-1 decrease and 0.1% perplexity increase for 7 random dimensions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0075",
+   "status": "supported",
+   "evidence": "When we remove 7 random feature dimensions instead, the top-1 probability decreases only between 0.02-0.3%, and perplexity increases by 0.1%.",
+   "rationale": "Block states perplexity increases by 0.1% when 7 random dimensions removed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0109",
+   "status": "supported",
+   "evidence": "These outliers are critical for transformer performance.",
+   "rationale": "Block states outliers are critical; removal impact on probability and perplexity is in the same paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0076",
+   "status": "supported",
+   "evidence": "(1) When measured by the number of parameters, the emergence of large magnitude features across all layers of a transformer occurs suddenly between 6B and 6.7B parameters as shown in Figure 3a as the percentage of layers affected increases from 65% to 100%.",
+   "rationale": "Block states layers affected rise from 65% to 100% between 6B and 6.7B parameters."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0077",
+   "status": "supported",
+   "evidence": "The number of sequence dimensions affected increases rapidly from 35% to 75%.",
+   "rationale": "Block states sequence dimensions affected rise from 35% to 75% in the same transition."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0099",
+   "status": "supported",
+   "evidence": "This sudden shift co-occurs with the point where quantization begins to fail.",
+   "rationale": "Block says the sudden shift co-occurs with the point where quantization begins to fail."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0078",
+   "status": "supported",
+   "evidence": "To this end, we provide a new descriptive analysis which shows that large features with magnitudes up to 20x larger than in other dimensions first appear in about 25% of all transformer layers and then gradually spread to other layers as we scale transformers to 6B parameters.",
+   "rationale": "Block states up to 20x magnitude, first in about 25% of layers, spreading up to 6B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0105",
+   "status": "supported",
+   "evidence": "At around 6.7B parameters, a phase shift occurs, and all transformer layers and 75% of all sequence dimensions are affected by extreme",
+   "rationale": "Block states phase shift at about 6.7B with all layers and 75% of sequence dimensions affected."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0106",
+   "status": "partial",
+   "evidence": "To scale beyond 6.7B parameters without performance degradation, it is critical to understand the emergence of extreme outliers in the feature dimensions of the hidden states during inference.",
+   "rationale": "Block says it is critical to understand outliers, not that scaling requires 'handling' them, and 'Int8 inference' is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0079",
+   "status": "supported",
+   "evidence": "The second most common outlier occurs in only a single layer ( 2% of layers), indicating that this is a reasonable threshold.",
+   "rationale": "Block says second most common outlier occurs in a single layer (2%), in the 125M calibration model context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0103",
+   "status": "supported",
+   "evidence": "For the number of layers affected by outliers, we find that outlier features are systematic in large models: they either occur in most layers or not at all. On the other hand, they are probabilistic in small models: they occur sometimes in some layers for each sequence.",
+   "rationale": "Block says outliers are systematic in large models and probabilistic in small models as described."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0104",
+   "status": "supported",
+   "evidence": "We find that using mixed-precision decomposition, perplexity degradation stops if we treat any feature with a magnitude 6 or larger as an outlier feature.",
+   "rationale": "Block states perplexity degradation stops for magnitude 6 or larger features treated as outliers with decomposition."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0080",
+   "status": "supported",
+   "evidence": "For large transformer language models at and beyond 6.7B parameters, the feed-forward and attention projection layers and their matrix multiplication operations are responsible for 95% 2 of consumed parameters and 65-85% of all computation (Ilharco et al., 2020).",
+   "rationale": "Block gives 65-85% of computation at and beyond 6.7B parameters."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0081",
+   "status": "supported",
+   "evidence": "For large transformer language models at and beyond 6.7B parameters, the feed-forward and attention projection layers and their matrix multiplication operations are responsible for 95% 2 of consumed parameters and 65-85% of all computation (Ilharco et al., 2020).",
+   "rationale": "Block gives 95% of consumed parameters for these layers at and beyond 6.7B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0116",
+   "status": "supported",
+   "evidence": "While these methods reduce memory use, they degrade performance, usually require tuning quantization further after training, and have only been studied for models with less than 350M parameters.",
+   "rationale": "Block describes earlier 8-bit methods degrading performance, needing tuning, studied below 350M."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0082",
+   "status": "supported",
+   "evidence": "With our method, a 175B parameter 16/32-bit checkpoint can be loaded, converted to Int8, and used immediately without performance degradation.",
+   "rationale": "Abstract states 175B 16/32-bit checkpoint loaded, converted to Int8, used without degradation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0083",
+   "status": "supported",
+   "evidence": "Using LLM.int8(), we show empirically it is possible to perform inference in LLMs with up to 175B parameters without any performance degradation.",
+   "rationale": "Abstract states LLM.int8() inference with up to 175B params without degradation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0084",
+   "status": "supported",
+   "evidence": "We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance.",
+   "rationale": "Abstract says the Int8 procedure for FFN/attention projection layers halves memory with full precision performance; method name via title block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0085",
+   "status": "supported",
+   "evidence": "We show that with the first part of our method, vector-wise quantization, it is possible to retain performance at scales up to 2.7B parameters.",
+   "rationale": "Block states vector-wise quantization retains performance up to 2.7B parameters."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0128",
+   "status": "supported",
+   "evidence": "For vector-wise quantization, matrix multiplication can be seen as a sequence of independent inner products of row and column vectors. As such, we can use a separate quantization normalization constant for each inner product to improve quantization precision.",
+   "rationale": "Block describes matmul as independent inner products with separate normalization constants."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0086",
+   "status": "supported",
+   "evidence": "This loss of precision is reflected in C4 evaluation perplexity (Section 3) as well as zeroshot accuracy as soon as these outlier features emerge, as shown in Figure 1.",
+   "rationale": "Block says precision loss shows in C4 perplexity and zeroshot accuracy once outliers emerge at 6.7B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0129",
+   "status": "supported",
+   "evidence": "We achieve this result by solving two key challenges: the need for higher quantization precision at scales beyond 1B parameters and the need to explicitly represent the sparse but systematic large magnitude outlier features that ruin quantization precision once they emerge in all transformer layers starting at scales of 6.7B parameters.",
+   "rationale": "Block states both challenges: precision beyond 1B and outliers from 6.7B ruining precision."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0087",
+   "status": "supported",
+   "evidence": "We can see once systematic outliers occur at a scale of 6.7B parameters, regular quantization methods fail, while LLM.int8() maintains 16-bit accuracy.",
+   "rationale": "Figure 1 caption says regular methods fail at 6.7B while LLM.int8() keeps 16-bit accuracy on OPT mean zeroshot."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0088",
+   "status": "supported",
+   "evidence": "When we look at the scaling trends of zeroshot performance of OPT models on the EleutherAI language model evaluation harness in Figure 1, we see that LLM.int8() maintains full 16-bit performance as we scale from 125M to 175B parameters.",
+   "rationale": "Block says LLM.int8() maintains 16-bit performance from 125M to 175B on OPT in the harness."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0089",
+   "status": "supported",
+   "evidence": "On the other hand, the baseline, 8-bit absmax vector-wise quantization, scales poorly and degenerates into random performance.",
+   "rationale": "Block says 8-bit absmax vector-wise baseline degenerates into random performance."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0090",
+   "status": "supported",
+   "evidence": "We see that absmax, row-wise, and zeropoint quantization fail as we scale, where models after 2.7B parameters perform worse than smaller models.",
+   "rationale": "Block says models after 2.7B perform worse; fairseq 125M-13B C4 setup from condition block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0091",
+   "status": "supported",
+   "evidence": "Zeropoint quantization fails instead beyond 6.7B parameters.",
+   "rationale": "Block says zeropoint fails beyond 6.7B parameters; fairseq setup from b0168."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0092",
+   "status": "supported",
+   "evidence": "Our method, LLM.int8(), is the only method that preserves perplexity. As such, LLM.int8() is the only method with a favorable scaling trend.",
+   "rationale": "Block says LLM.int8() is the only method preserving perplexity and with favorable scaling."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0093",
+   "status": "supported",
+   "evidence": "We see that absmax, row-wise, zeropoint, and vector-wise quantization leads to significant performance degradation as we scale, particularly at the 13B mark where 8-bit 13B perplexity is worse than 8-bit 6.7B perplexity.",
+   "rationale": "Table 1 caption states the degradation and the 13B vs 6.7B perplexity comparison."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0094",
+   "status": "supported",
+   "evidence": "If we use LLM.int8(), we recover full perplexity as we scale.",
+   "rationale": "Caption says LLM.int8() recovers full perplexity as scale grows 125M to 13B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0095",
+   "status": "partial",
+   "evidence": "Zeropoint quantization shows an advantage due to asymmetric quantization but is no longer advantageous when used with mixed-precision decomposition.",
+   "rationale": "Block says zeropoint shows an advantage due to asymmetric quantization and not with mixed-precision decomposition, but does not say advantage 'over absmax'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0096",
+   "status": "supported",
+   "evidence": "However, vector-wise still has an advantage over row-wise quantization, indicating that the enhanced quantization precision of the model weights is needed to retain full precision predictive performance.",
+   "rationale": "Block says vector-wise still has advantage over row-wise even with full LLM.int8() decomposition."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0126",
+   "status": "partial",
+   "evidence": "the advantage of zeropoint quantization disappears indicating that the remaining decomposed features are symmetric",
+   "rationale": "Zeropoint advantage disappearing with the full method is stated, but 'over absmax' is not named in the block and 'remaining decomposed features' is reworded as 'features remaining after decomposing out outliers'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0097",
+   "status": "supported",
+   "evidence": "(2) Alternatively, when measured by perplexity, the emergence of large magnitude features across all layers of the transformer can be seen as emerging smoothly according to an exponential function of decreasing perplexity, as seen in Figure 3b.",
+   "rationale": "Block says emergence is smooth, exponential function of decreasing perplexity, Figure 3b."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0098",
+   "status": "supported",
+   "evidence": "This also suggests that emergence is not only about model size but about perplexity, which is related to multiple additional factors such as the amount of training data used, and data quality (Hoffmann et al., 2022; Henighan et al., 2020).",
+   "rationale": "Block says emergence is not only about model size but perplexity, linked to data amount and quality."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0100",
+   "status": "supported",
+   "evidence": "(4) The number of outliers features increases strictly monotonically with respect to decreasing C4 perplexity as shown in Figure 4b, while a relationship with model size is non-monotonic.",
+   "rationale": "Block states strictly monotonic with decreasing C4 perplexity and non-monotonic with model size."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0101",
+   "status": "supported",
+   "evidence": "This indicates that model perplexity rather than mere model size determines the phase shift.",
+   "rationale": "Block says this indicates perplexity rather than mere size determines the phase shift."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0120",
+   "status": "supported",
+   "evidence": "We hypothesize that model size is only one important covariate among many that are required to reach emergence.",
+   "rationale": "Block states the hypothesis that model size is one important covariate among many."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0102",
+   "status": "supported",
+   "evidence": "(3) Median outlier feature magnitude rapidly increases once outlier features occur in all layers of the transformer, as shown in Figure 4a.",
+   "rationale": "Block states median outlier magnitude rapidly increases once outliers occur in all layers."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0118",
+   "status": "supported",
+   "evidence": "This is the core reason why quantization methods fail starting at the 6.7B scale - the range of the quantization distribution is too large so that most quantization bins are empty and small quantization values are quantized to zero, essentially extinguishing information.",
+   "rationale": "Block gives this as the core reason, with empty bins and small values quantized to zero."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0119",
+   "status": "supported",
+   "evidence": "We hypothesize that besides Int8 inference, regular 16-bit floating point training becomes unstable due to outliers beyond the 6.7B scale - it is easy to exceed the maximum 16-bit value 65535 by chance if you multiply by vectors filled with values of magnitude 60.",
+   "rationale": "Block states the hedged hypothesis about 16-bit training instability with 65535 and magnitude 60."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0108",
+   "status": "supported",
+   "evidence": "However, almost all outliers have a strict asymmetric distribution: they are either solely positive or negative (see Appendix C).",
+   "rationale": "Block says almost all outliers are solely positive or negative."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0124",
+   "status": "supported",
+   "evidence": "This makes zeropoint quantization particularly effective for these outliers, as zeropoint quantization is an asymmetric quantization method that scales these outliers into the full [-127, 127] range.",
+   "rationale": "Block links asymmetric distribution to zeropoint effectiveness and the [-127, 127] range."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0125",
+   "status": "supported",
+   "evidence": "However, at the 13B scale, even zeropoint quantization fails due to accumulated quantization errors and the quick growth of outlier magnitudes, as seen in Figure 4a.",
+   "rationale": "Block says at 13B even zeropoint fails due to accumulated errors and fast outlier growth."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0110",
+   "status": "supported",
+   "evidence": "To make sure that the observed phenomena are not due to bugs in software, we evaluate transformers that were trained in three different software frameworks.",
+   "rationale": "Block says three software frameworks, models up to 13B, to rule out software bugs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0111",
+   "status": "supported",
+   "evidence": "We have demonstrated for the first time that multi-billion parameter transformers can be quantized to Int8 and used immediately for inference without performance degradation.",
+   "rationale": "Conclusion states multi-billion transformers quantized to Int8 without degradation; LLM.int8() named in the same block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0112",
+   "status": "supported",
+   "evidence": "While we quantize a 175B model to Int8 without performance degradation, additional emergent properties might disrupt our quantization methods at larger scales.",
+   "rationale": "Limitations block says additional emergent properties might disrupt methods at larger scales; hedge kept."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0113",
+   "status": "supported",
+   "evidence": "However, an initial exploration of this problem indicated that a solution required additional quantization methods beyond those we developed here, and we leave this for future work.",
+   "rationale": "Block says initial exploration indicated additional methods were required for attention Int8 multiplication."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0114",
+   "status": "supported",
+   "evidence": "ZeroQuant achieves zero-degradation performance for 8-bit quantization of a 20B model.",
+   "rationale": "Block states ZeroQuant achieves zero-degradation 8-bit on a 20B model."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0115",
+   "status": "supported",
+   "evidence": "Another parallel work is GLM-130B which uses insights from our work to achieve zero-degradation 8-bit quantization (Zeng et al., 2022).",
+   "rationale": "Block says GLM-130B achieves zero-degradation 8-bit with 16-bit matmul and 8-bit weight storage."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0117",
+   "status": "supported",
+   "evidence": "The main challenge with quantization methods that use a single scaling constant per tensor is that a single outlier can reduce the quantization precision of all other values.",
+   "rationale": "Block states a single outlier reduces precision of all other values with a per-tensor constant."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0127",
+   "status": "supported",
+   "evidence": "As such, it is desirable to have multiple scaling constants per tensor, such as block-wise constants (Dettmers et al., 2022), so that the effect of that outliers is confined to each block.",
+   "rationale": "Block says multiple constants such as block-wise confine outlier effect to each block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0121",
+   "status": "supported",
+   "evidence": "The median magnitude of the largest outlier feature in (a) indicates a sudden shift in outlier size. This appears to be the prime reason why quantization methods fail after emergence.",
+   "rationale": "Caption says sudden shift in median largest outlier magnitude appears to be the prime reason for failure."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0122",
+   "status": "supported",
+   "evidence": "Since row-wise and vectorwise quantization scale each hidden state sequence dimension s (rows) and because outliers occur in the feature dimension h (columns), both methods cannot deal with these outliers effectively. This is why absmax quantization methods fail quickly after emergence.",
+   "rationale": "Block says row-wise and vectorwise scale rows while outliers sit in columns, so absmax methods fail."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0123",
+   "status": "supported",
+   "evidence": "However, vector-wise quantization, our best quantization technique, quantizes each row for the hidden state, which is ineffective for outlier features.",
+   "rationale": "Block says vector-wise quantizes each row, ineffective for outlier feature columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0130",
+   "status": "supported",
+   "evidence": "In our analysis, we demonstrate that a significant problem for billion-scale 8-bit transformers is that they have large magnitude features (columns), which are important for transformer performance and require high precision quantization.",
+   "rationale": "Block says billion-scale 8-bit transformers have important large-magnitude feature columns needing high precision."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0006",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 125M column reads 87.76, matching 87.76; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0007",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 1.3B column reads 16.55, matching 16.55; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0008",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 2.7B column reads 15.11, matching 15.11; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0009",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 6.7B column reads 14.59, matching 14.59; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0010",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 13B column reads 19.08, matching 19.08; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0011",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 125M column reads 56.66, matching 56.66; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0012",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 1.3B column reads 16.24, matching 16.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0013",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 2.7B column reads 14.76, matching 14.76; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0014",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 6.7B column reads 13.49, matching 13.49; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0015",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 13B column reads 13.94, matching 13.94; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0016",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 125M column reads 30.93, matching 30.93; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0017",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 1.3B column reads 17.08, matching 17.08; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0018",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 2.7B column reads 15.24, matching 15.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0019",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 6.7B column reads 14.13, matching 14.13; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0020",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 13B column reads 16.49, matching 16.49; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0021",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 125M column reads 35.84, matching 35.84; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0022",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 1.3B column reads 16.82, matching 16.82; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0023",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 2.7B column reads 14.98, matching 14.98; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0024",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 6.7B column reads 14.13, matching 14.13; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0025",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 13B column reads 16.48, matching 16.48; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0026",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 125M column reads 25.72, matching 25.72; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0027",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 1.3B column reads 15.94, matching 15.94; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0028",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 2.7B column reads 14.36, matching 14.36; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0029",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 6.7B column reads 13.38, matching 13.38; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0030",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 13B column reads 13.47, matching 13.47; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0031",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 125M column reads 30.76, matching 30.76; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0032",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 1.3B column reads 16.19, matching 16.19; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0033",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 2.7B column reads 14.65, matching 14.65; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0034",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 6.7B column reads 13.25, matching 13.25; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0035",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 13B column reads 12.46, matching 12.46; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0036",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 125M column reads 25.83, matching 25.83; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0037",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 1.3B column reads 15.93, matching 15.93; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0038",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 2.7B column reads 14.44, matching 14.44; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0039",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 6.7B column reads 13.24, matching 13.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0040",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 13B column reads 12.45, matching 12.45; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0041",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 125M column reads 25.69, matching 25.69; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0042",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 1.3B column reads 15.92, matching 15.92; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0043",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 2.7B column reads 14.43, matching 14.43; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0044",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 6.7B column reads 13.24, matching 13.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0045",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 13B column reads 12.45, matching 12.45; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  }
+ ]
+}

@@ -1,0 +1,2641 @@
+{
+ "paper": "arxiv-2402.04396",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0001",
+   "status": "supported",
+   "evidence": "r1: HADAMARD | 8.22 | 6.06 | 4.16",
+   "rationale": "Table 1 row HADAMARD, column 2-7B reads 8.22; QuIP# 2-bit no FT and context length 4096 come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0002",
+   "status": "supported",
+   "evidence": "r1: HADAMARD | 8.22 | 6.06 | 4.16",
+   "rationale": "Table 1 row HADAMARD, column 2-13B reads 6.06; QuIP# 2-bit no FT and context length 4096 come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0003",
+   "status": "supported",
+   "evidence": "r1: HADAMARD | 8.22 | 6.06 | 4.16",
+   "rationale": "Table 1 row HADAMARD, column 2-70B reads 4.16; QuIP# 2-bit no FT and context length 4096 come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0004",
+   "status": "supported",
+   "evidence": "r2: FOURIER | 8.30 | 6.08 | 4.17",
+   "rationale": "Table 1 row FOURIER, column 2-7B reads 8.30; QuIP# 2-bit no FT and context length 4096 come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0005",
+   "status": "supported",
+   "evidence": "r2: FOURIER | 8.30 | 6.08 | 4.17",
+   "rationale": "Table 1 row FOURIER, column 2-13B reads 6.08; QuIP# 2-bit no FT and context length 4096 come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0006",
+   "status": "supported",
+   "evidence": "r2: FOURIER | 8.30 | 6.08 | 4.17",
+   "rationale": "Table 1 row FOURIER, column 2-70B reads 4.17; QuIP# 2-bit no FT and context length 4096 come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0007",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, WikiText2 column 1-7 reads 5.68; statement says 5.68; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0008",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, WikiText2 column 1-13 reads 5.09; statement says 5.09; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0009",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, WikiText2 column 1-30 reads 4.10; statement says 4.10; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0010",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, WikiText2 column 1-65 reads 3.53; statement says 3.53; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0012",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, WikiText2 column 2-13 reads 4.88; statement says 4.88; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0014",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, C4 column 1-7 reads 7.08; statement says 7.08; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0015",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, C4 column 1-13 reads 6.61; statement says 6.61; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0016",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, C4 column 1-30 reads 5.98; statement says 5.98; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0017",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, C4 column 1-65 reads 5.62; statement says 5.62; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0019",
+   "status": "supported",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Row FP16 at 16 bits, C4 column 2-13 reads 6.47; statement says 6.47; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0021",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, WikiText2 column 1-7 reads 6.08; statement says 6.08; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0022",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, WikiText2 column 1-13 reads 5.34; statement says 5.34; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0023",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, WikiText2 column 1-30 reads 4.39; statement says 4.39; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0024",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, WikiText2 column 1-65 reads 3.76; statement says 3.76; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0026",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, WikiText2 column 2-13 reads 5.12; statement says 5.12; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0027",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, C4 column 1-7 reads 7.52; statement says 7.52; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0028",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, C4 column 1-13 reads 6.86; statement says 6.86; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0029",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, C4 column 1-30 reads 6.17; statement says 6.17; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0030",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, C4 column 1-65 reads 5.77; statement says 5.77; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0032",
+   "status": "supported",
+   "evidence": "r3: AWQ | 4 | 6.08 | 5.34 | 4.39 | 3.76 | 6.15 | 5.12 | - | 7.52 | 6.86 | 6.17 | 5.77 | 7.68 | 6.74 | -",
+   "rationale": "Row AWQ at 4 bits, C4 column 2-13 reads 6.74; statement says 6.74; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0033",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, WikiText2 column 1-7 reads 5.86; statement says 5.86; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0034",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, WikiText2 column 1-13 reads 5.21; statement says 5.21; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0035",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, WikiText2 column 1-30 reads 4.25; statement says 4.25; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0036",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, WikiText2 column 1-65 reads 3.71; statement says 3.71; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0038",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, WikiText2 column 2-13 reads 5.02; statement says 5.02; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0040",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, C4 column 1-7 reads 7.34; statement says 7.34; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0041",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, C4 column 1-13 reads 6.76; statement says 6.76; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0042",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, C4 column 1-30 reads 6.11; statement says 6.11; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0043",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, C4 column 1-65 reads 5.73; statement says 5.73; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0045",
+   "status": "supported",
+   "evidence": "r4: OMNIQ | 4 | 5.86 | 5.21 | 4.25 | 3.71 | 5.74 | 5.02 | 3.47 | 7.34 | 6.76 | 6.11 | 5.73 | 7.35 | 6.65 | 5.65",
+   "rationale": "Row OMNIQ at 4 bits, C4 column 2-13 reads 6.65; statement says 6.65; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0047",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, WikiText2 column 1-7 reads 5.83; statement says 5.83; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0048",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, WikiText2 column 1-13 reads 5.20; statement says 5.20; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0049",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, WikiText2 column 1-30 reads 4.23; statement says 4.23; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0050",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, WikiText2 column 1-65 reads 3.63; statement says 3.63; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0052",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, WikiText2 column 2-13 reads 5.00; statement says 5.00; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0054",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, C4 column 1-7 reads 7.25; statement says 7.25; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0055",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, C4 column 1-13 reads 6.70; statement says 6.70; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0056",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, C4 column 1-30 reads 6.06; statement says 6.06; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0057",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, C4 column 1-65 reads 5.68; statement says 5.68; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0059",
+   "status": "supported",
+   "evidence": "r5: QUIP# NO FT & NO E8 | 4 | 5.83 | 5.20 | 4.23 | 3.63 | 5.66 | 5.00 | 3.42 | 7.25 | 6.70 | 6.06 | 5.68 | 7.17 | 6.59 | 5.59",
+   "rationale": "Row QUIP# NO FT & NO E8 at 4 bits, C4 column 2-13 reads 6.59; statement says 6.59; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0061",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, WikiText2 column 1-7 reads 5.76; statement says 5.76; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0062",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, WikiText2 column 1-13 reads 5.17; statement says 5.17; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0063",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, WikiText2 column 1-30 reads 4.18; statement says 4.18; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0064",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, WikiText2 column 1-65 reads 3.60; statement says 3.60; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0066",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, WikiText2 column 2-13 reads 4.95; statement says 4.95; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0068",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, C4 column 1-7 reads 7.18; statement says 7.18; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0069",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, C4 column 1-13 reads 6.67; statement says 6.67; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0070",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, C4 column 1-30 reads 6.03; statement says 6.03; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0071",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, C4 column 1-65 reads 5.66; statement says 5.66; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0073",
+   "status": "supported",
+   "evidence": "r6: QUIP# | 4 | 5.76 | 5.17 | 4.18 | 3.60 | 5.56 | 4.95 | 3.38 | 7.18 | 6.67 | 6.03 | 5.66 | 7.07 | 6.54 | 5.56",
+   "rationale": "Row QUIP# at 4 bits, C4 column 2-13 reads 6.54; statement says 6.54; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0075",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, WikiText2 column 1-7 reads 11.9; statement says 11.9; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0076",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, WikiText2 column 1-13 reads 7.45; statement says 7.45; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0077",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, WikiText2 column 1-30 reads 10.0; statement says 10.0; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0078",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, WikiText2 column 1-65 reads 5.21; statement says 5.21; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0080",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, WikiText2 column 2-13 reads 10.5; statement says 10.5; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0081",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, C4 column 1-7 reads 13.3; statement says 13.3; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0082",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, C4 column 1-13 reads 9.13; statement says 9.13; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0083",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, C4 column 1-30 reads 12.7; statement says 12.7; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0084",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, C4 column 1-65 reads 7.11; statement says 7.11; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0086",
+   "status": "supported",
+   "evidence": "r7: AWQ | 3 | 11.9 | 7.45 | 10.0 | 5.21 | 24.0 | 10.5 | - | 13.3 | 9.13 | 12.7 | 7.11 | 23.9 | 13.1 | -",
+   "rationale": "Row AWQ at 3 bits, C4 column 2-13 reads 13.1; statement says 13.1; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0087",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, WikiText2 column 1-7 reads 6.49; statement says 6.49; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0088",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, WikiText2 column 1-13 reads 5.68; statement says 5.68; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0089",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, WikiText2 column 1-30 reads 4.74; statement says 4.74; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0090",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, WikiText2 column 1-65 reads 4.04; statement says 4.04; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0092",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, WikiText2 column 2-13 reads 5.58; statement says 5.58; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0094",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, C4 column 1-7 reads 8.19; statement says 8.19; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0095",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, C4 column 1-13 reads 7.32; statement says 7.32; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0096",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, C4 column 1-30 reads 6.57; statement says 6.57; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0097",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, C4 column 1-65 reads 6.07; statement says 6.07; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0099",
+   "status": "supported",
+   "evidence": "r8: OMNIQ | 3 | 6.49 | 5.68 | 4.74 | 4.04 | 6.58 | 5.58 | 3.92 | 8.19 | 7.32 | 6.57 | 6.07 | 8.65 | 7.44 | 6.06",
+   "rationale": "Row OMNIQ at 3 bits, C4 column 2-13 reads 7.44; statement says 7.44; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0101",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, WikiText2 column 1-7 reads 6.29; statement says 6.29; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0102",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, WikiText2 column 1-13 reads 5.52; statement says 5.52; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0103",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, WikiText2 column 1-30 reads 4.54; statement says 4.54; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0104",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, WikiText2 column 1-65 reads 3.91; statement says 3.91; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0106",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, WikiText2 column 2-13 reads 5.34; statement says 5.34; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0108",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, C4 column 1-7 reads 7.82; statement says 7.82; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0109",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, C4 column 1-13 reads 6.98; statement says 6.98; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0110",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, C4 column 1-30 reads 6.29; statement says 6.29; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0111",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, C4 column 1-65 reads 5.86; statement says 5.86; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0113",
+   "status": "supported",
+   "evidence": "r9: QUIP# NO FT & NO E8 | 3 | 6.29 | 5.52 | 4.54 | 3.91 | 6.19 | 5.34 | 3.71 | 7.82 | 6.98 | 6.29 | 5.86 | 7.85 | 6.98 | 5.78",
+   "rationale": "Row QUIP# NO FT & NO E8 at 3 bits, C4 column 2-13 reads 6.98; statement says 6.98; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0115",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, WikiText2 column 1-7 reads 5.98; statement says 5.98; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0116",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, WikiText2 column 1-13 reads 5.31; statement says 5.31; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0117",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, WikiText2 column 1-30 reads 4.36; statement says 4.36; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0118",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, WikiText2 column 1-65 reads 3.78; statement says 3.78; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0120",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, WikiText2 column 2-13 reads 5.10; statement says 5.10; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0122",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, C4 column 1-7 reads 7.39; statement says 7.39; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0123",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, C4 column 1-13 reads 6.83; statement says 6.83; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0124",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, C4 column 1-30 reads 6.17; statement says 6.17; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0125",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, C4 column 1-65 reads 5.77; statement says 5.77; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0127",
+   "status": "supported",
+   "evidence": "r10: QUIP# | 3 | 5.98 | 5.31 | 4.36 | 3.78 | 5.79 | 5.10 | 3.56 | 7.39 | 6.83 | 6.17 | 5.77 | 7.32 | 6.72 | 5.67",
+   "rationale": "Row QUIP# at 3 bits, C4 column 2-13 reads 6.72; statement says 6.72; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0129",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, WikiText2 column 1-7 reads 15.5; statement says 15.5; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0130",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, WikiText2 column 1-13 reads 13.2; statement says 13.2; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0131",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, WikiText2 column 1-30 reads 8.71; statement says 8.71; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0132",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, WikiText2 column 1-65 reads 7.58; statement says 7.58; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0134",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, WikiText2 column 2-13 reads 17.2; statement says 17.2; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0136",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, C4 column 1-7 reads 24.9; statement says 24.9; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0137",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, C4 column 1-13 reads 18.3; statement says 18.3; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0138",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, C4 column 1-30 reads 13.9; statement says 13.9; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0139",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, C4 column 1-65 reads 10.8; statement says 10.8; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0141",
+   "status": "supported",
+   "evidence": "r11: OMNIQ | 2 | 15.5 | 13.2 | 8.71 | 7.58 | 37.4 | 17.2 | 7.81 | 24.9 | 18.3 | 13.9 | 10.8 | 90.6 | 26.8 | 12.3",
+   "rationale": "Row OMNIQ at 2 bits, C4 column 2-13 reads 26.8; statement says 26.8; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0143",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, WikiText2 column 1-7 reads 9.95; statement says 9.95; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0144",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, WikiText2 column 1-13 reads 7.18; statement says 7.18; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0145",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, WikiText2 column 1-30 reads 5.80; statement says 5.80; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0146",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, WikiText2 column 1-65 reads 5.02; statement says 5.02; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0148",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, WikiText2 column 2-13 reads 7.60; statement says 7.60; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0150",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, C4 column 1-7 reads 11.7; statement says 11.7; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0151",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, C4 column 1-13 reads 8.67; statement says 8.67; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0152",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, C4 column 1-30 reads 7.55; statement says 7.55; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0153",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, C4 column 1-65 reads 6.83; statement says 6.83; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0155",
+   "status": "supported",
+   "evidence": "r12: QUIP# NO FT & NO E8 | 2 | 9.95 | 7.18 | 5.80 | 5.02 | 12.3 | 7.60 | 4.87 | 11.7 | 8.67 | 7.55 | 6.83 | 14.8 | 9.57 | 6.82",
+   "rationale": "Row QUIP# NO FT & NO E8 at 2 bits, C4 column 2-13 reads 9.57; statement says 9.57; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0157",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, WikiText2 column 1-7 reads 6.86; statement says 6.86; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0158",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, WikiText2 column 1-13 reads 5.97; statement says 5.97; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0159",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, WikiText2 column 1-30 reads 5.02; statement says 5.02; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0160",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, WikiText2 column 1-65 reads 4.36; statement says 4.36; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0162",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, WikiText2 column 2-13 reads 5.74; statement says 5.74; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0164",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, C4 column 1-7 reads 8.36; statement says 8.36; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0165",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, C4 column 1-13 reads 7.48; statement says 7.48; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0166",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, C4 column 1-30 reads 6.71; statement says 6.71; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0167",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, C4 column 1-65 reads 6.19; statement says 6.19; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0169",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 6.86 | 5.97 | 5.02 | 4.36 | 6.66 | 5.74 | 4.16 | 8.36 | 7.48 | 6.71 | 6.19 | 8.35 | 7.45 | 6.12",
+   "rationale": "Row QUIP# at 2 bits, C4 column 2-13 reads 7.45; statement says 7.45; context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0171",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 51.1; statement says 51.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0172",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 77.7; statement says 77.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0173",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 81.1; statement says 81.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0174",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 77.0; statement says 77.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0175",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 45.6; statement says 45.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0176",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 73.3; statement says 73.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0177",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 73.5; statement says 73.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0178",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 69.6; statement says 69.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0179",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 40.0; statement says 40.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0180",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 69.3; statement says 69.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0181",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 78.5; statement says 78.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0182",
+   "status": "supported",
+   "evidence": "r1: FP16 | 16 | 51.1 | 77.7 | 81.1 | 77.0 | 16 | 45.6 | 73.3 | 73.5 | 69.6 | 16 | 40.0 | 69.3 | 78.5 | 67.3",
+   "rationale": "Row FP16 (16 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 67.3; statement says 67.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0183",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 49.8; statement says 49.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0184",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 77.9; statement says 77.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0185",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 80.7; statement says 80.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0186",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 75.8; statement says 75.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0187",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 43.1; statement says 43.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0188",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 70.2; statement says 70.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0189",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 78.4; statement says 78.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0190",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 67.8; statement says 67.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0191",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 37.9; statement says 37.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0192",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 67.8; statement says 67.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0193",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 77.1; statement says 77.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0194",
+   "status": "supported",
+   "evidence": "r2: OMNIQ | 4 | 49.8 | 77.9 | 80.7 | 75.8 | 4 | 43.1 | 70.2 | 78.4 | 67.8 | 4 | 37.9 | 67.8 | 77.1 | 67.0",
+   "rationale": "Row OMNIQ (4 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 67.0; statement says 67.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0195",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 47.0; statement says 47.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0196",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 74.3; statement says 74.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0197",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 80.3; statement says 80.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0198",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 76.0; statement says 76.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0199",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 44.9; statement says 44.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0200",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 73.3; statement says 73.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0201",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 79.0; statement says 79.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0202",
+   "status": "supported",
+   "evidence": "r3: QUIP | 4 | 47.0 | 74.3 | 80.3 | 76.0 | 4 | 44.9 | 73.3 | 79.0 | 69.7 | 4 | -",
+   "rationale": "Row QUIP (4 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 69.7; statement says 69.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0203",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.07 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 51.0; statement says 51.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0204",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.07 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 78.1; statement says 78.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0205",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.07 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 81.4; statement says 81.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0206",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.07 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 76.9; statement says 76.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0207",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (3.94 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 43.9; statement says 43.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0208",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (3.94 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 72.2; statement says 72.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0209",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (3.94 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 78.6; statement says 78.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0210",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (3.94 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 70.4; statement says 70.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0211",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.04 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 40.3; statement says 40.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0212",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.04 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 68.9; statement says 68.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0213",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.04 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 77.7; statement says 77.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0214",
+   "status": "supported",
+   "evidence": "r4: AQLM | 4.07 | 51.0 | 78.1 | 81.4 | 76.9 | 3.94 | 43.9 | 72.2 | 78.6 | 70.4 | 4.04 | 40.3 | 68.9 | 77.7 | 67.3",
+   "rationale": "Row AQLM (4.04 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 67.3; statement says 67.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0215",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 50.6; statement says 50.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0216",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 78.1; statement says 78.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0217",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 81.4; statement says 81.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0218",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 77.1; statement says 77.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0219",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 45.5; statement says 45.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0220",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 73.9; statement says 73.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0221",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 78.9; statement says 78.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0222",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 69.9; statement says 69.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0223",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 40.5; statement says 40.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0224",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 69.1; statement says 69.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0225",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 78.4; statement says 78.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0226",
+   "status": "supported",
+   "evidence": "r5: QUIP# | 4 | 50.6 | 78.1 | 81.4 | 77.1 | 4 | 45.5 | 73.9 | 78.9 | 69.9 | 4 | 40.5 | 69.1 | 78.4 | 67.6",
+   "rationale": "Row QUIP# (4 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 67.6; statement says 67.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0227",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 47.6; statement says 47.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0228",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 75.7; statement says 75.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0229",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 79.7; statement says 79.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0230",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 73.5; statement says 73.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0231",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 42.0; statement says 42.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0232",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 69.0; statement says 69.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0233",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 77.7; statement says 77.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0234",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 65.9; statement says 65.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0235",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 35.3; statement says 35.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0236",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 62.6; statement says 62.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0237",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 73.6; statement says 73.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0238",
+   "status": "supported",
+   "evidence": "r6: OMNIQ | 3 | 47.6 | 75.7 | 79.7 | 73.5 | 3 | 42.0 | 69.0 | 77.7 | 65.9 | 3 | 35.3 | 62.6 | 73.6 | 63.6",
+   "rationale": "Row OMNIQ (3 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 63.6; statement says 63.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0239",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 46.3; statement says 46.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0240",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 73.2; statement says 73.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0241",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 80.0; statement says 80.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0242",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 74.6; statement says 74.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0243",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 41.5; statement says 41.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0244",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 70.4; statement says 70.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0245",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 76.9; statement says 76.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0246",
+   "status": "supported",
+   "evidence": "r7: QUIP | 3 | 46.3 | 73.2 | 80.0 | 74.6 | 3 | 41.5 | 70.4 | 76.9 | 69.9 | 3 | -",
+   "rationale": "Row QUIP (3 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 69.9; statement says 69.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0247",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.01 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 50.0; statement says 50.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0248",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.01 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 77.6; statement says 77.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0249",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.01 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 81.3; statement says 81.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0250",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.01 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 77.2; statement says 77.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0251",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.03 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 43.6; statement says 43.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0252",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.03 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 73.5; statement says 73.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0253",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.03 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 77.8; statement says 77.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0254",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.03 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 67.6; statement says 67.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0255",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.04 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 38.7; statement says 38.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0256",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.04 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 67.8; statement says 67.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0257",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.04 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 76.6; statement says 76.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0258",
+   "status": "supported",
+   "evidence": "r8: AQLM | 3.01 | 50.0 | 77.6 | 81.3 | 77.2 | 3.03 | 43.6 | 73.5 | 77.8 | 67.6 | 3.04 | 38.7 | 67.8 | 76.6 | 68.4",
+   "rationale": "Row AQLM (3.04 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 68.4; statement says 68.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0259",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 50.9; statement says 50.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0260",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 77.7; statement says 77.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0261",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 81.4; statement says 81.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0262",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 76.4; statement says 76.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0263",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 44.0; statement says 44.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0264",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 72.5; statement says 72.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0265",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 78.4; statement says 78.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0266",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 69.1; statement says 69.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0267",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 39.2; statement says 39.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0268",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 68.4; statement says 68.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0269",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 77.3; statement says 77.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0270",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 50.9 | 77.7 | 81.4 | 76.4 | 3 | 44.0 | 72.5 | 78.4 | 69.1 | 3 | 39.2 | 68.4 | 77.3 | 66.5",
+   "rationale": "Row QUIP# (3 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 66.5; statement says 66.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0271",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 28.7; statement says 28.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0272",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 55.4; statement says 55.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0273",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 68.8; statement says 68.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0274",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 53.2; statement says 53.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0275",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 23.0; statement says 23.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0276",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 44.4; statement says 44.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0277",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 62.6; statement says 62.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0278",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 52.6; statement says 52.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0279",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 21.6; statement says 21.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0280",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 35.2; statement says 35.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0281",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 57.5; statement says 57.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0282",
+   "status": "supported",
+   "evidence": "r10: OMNIQ | 2 | 28.7 | 55.4 | 68.8 | 53.2 | 2 | 23.0 | 44.4 | 62.6 | 52.6 | 2 | 21.6 | 35.2 | 57.5 | 51.5",
+   "rationale": "Row OMNIQ (2 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 51.5; statement says 51.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0283",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 34.0; statement says 34.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0284",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 62.2; statement says 62.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0285",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 74.8; statement says 74.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0286",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 67.5; statement says 67.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0287",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 23.5; statement says 23.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0288",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 45.2; statement says 45.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0289",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 62.0; statement says 62.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0290",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 52.8; statement says 52.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0291",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 19.4; statement says 19.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0292",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 26.0; statement says 26.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0293",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 54.6; statement says 54.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0294",
+   "status": "supported",
+   "evidence": "r11: QUIP | 2 | 34.0 | 62.2 | 74.8 | 67.5 | 2 | 23.5 | 45.2 | 62.0 | 52.8 | 2 | 19.4 | 26.0 | 54.6 | 51.8",
+   "rationale": "Row QUIP (2 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 51.8; statement says 51.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0295",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.07 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 47.9; statement says 47.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0296",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.07 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 77.7; statement says 77.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0297",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.07 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 80.4; statement says 80.4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0298",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.07 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 75.9; statement says 75.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0299",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (1.97 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 38.5; statement says 38.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0300",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (1.97 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 67.0; statement says 67.0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0301",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (1.97 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 75.1; statement says 75.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0302",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (1.97 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 69.5; statement says 69.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0303",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.02 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 33.6; statement says 33.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0304",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.02 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 62.8; statement says 62.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0305",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.02 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 73.5; statement says 73.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0306",
+   "status": "supported",
+   "evidence": "r12: AQLM | 2.07 | 47.9 | 77.7 | 80.4 | 75.9 | 1.97 | 38.5 | 67.0 | 75.1 | 69.5 | 2.02 | 33.6 | 62.8 | 73.5 | 64.6",
+   "rationale": "Row AQLM (2.02 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 64.6; statement says 64.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0307",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-70 (caption order 70,13,7), ARC-Challenge cell reads 48.7; statement says 48.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0308",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-70 (caption order 70,13,7), ARC-Easy cell reads 77.3; statement says 77.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0309",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-70 (caption order 70,13,7), PIQA cell reads 80.3; statement says 80.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0310",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-70 (caption order 70,13,7), WinoGrande cell reads 75.9; statement says 75.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0311",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-13 (caption order 70,13,7), ARC-Challenge cell reads 39.5; statement says 39.5."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0312",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-13 (caption order 70,13,7), ARC-Easy cell reads 69.3; statement says 69.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0313",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-13 (caption order 70,13,7), PIQA cell reads 77.3; statement says 77.3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0314",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-13 (caption order 70,13,7), WinoGrande cell reads 67.7; statement says 67.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0315",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-7 (caption order 70,13,7), ARC-Challenge cell reads 34.6; statement says 34.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0316",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-7 (caption order 70,13,7), ARC-Easy cell reads 64.6; statement says 64.6."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0317",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-7 (caption order 70,13,7), PIQA cell reads 75.1; statement says 75.1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0318",
+   "status": "supported",
+   "evidence": "r13: QUIP# | 2 | 48.7 | 77.3 | 80.3 | 75.9 | 2 | 39.5 | 69.3 | 77.3 | 67.7 | 2 | 34.6 | 64.6 | 75.1 | 64.9",
+   "rationale": "Row QUIP# (2 bits), block 2-7 (caption order 70,13,7), WinoGrande cell reads 64.9; statement says 64.9."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0319",
+   "status": "supported",
+   "evidence": "r3: FP16 | 16 | 5.12 | 6.63 | 16 | 4.57 | 6.05 | 16 | 3.12 | 4.97",
+   "rationale": "Row FP16 (16 bits), 2-7 column group, W2 cell reads 5.12; statement 5.12; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0320",
+   "status": "supported",
+   "evidence": "r3: FP16 | 16 | 5.12 | 6.63 | 16 | 4.57 | 6.05 | 16 | 3.12 | 4.97",
+   "rationale": "Row FP16 (16 bits), 2-7 column group, C4 cell reads 6.63; statement 6.63; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0321",
+   "status": "supported",
+   "evidence": "r3: FP16 | 16 | 5.12 | 6.63 | 16 | 4.57 | 6.05 | 16 | 3.12 | 4.97",
+   "rationale": "Row FP16 (16 bits), 2-13 column group, W2 cell reads 4.57; statement 4.57; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0322",
+   "status": "supported",
+   "evidence": "r3: FP16 | 16 | 5.12 | 6.63 | 16 | 4.57 | 6.05 | 16 | 3.12 | 4.97",
+   "rationale": "Row FP16 (16 bits), 2-13 column group, C4 cell reads 6.05; statement 6.05; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0323",
+   "status": "supported",
+   "evidence": "r3: FP16 | 16 | 5.12 | 6.63 | 16 | 4.57 | 6.05 | 16 | 3.12 | 4.97",
+   "rationale": "Row FP16 (16 bits), 2-70 column group, W2 cell reads 3.12; statement 3.12; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0324",
+   "status": "supported",
+   "evidence": "r3: FP16 | 16 | 5.12 | 6.63 | 16 | 4.57 | 6.05 | 16 | 3.12 | 4.97",
+   "rationale": "Row FP16 (16 bits), 2-70 column group, C4 cell reads 4.97; statement 4.97; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0325",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "Row QUIP# (4 bits), 2-7 column group, W2 cell reads 5.19; statement 5.19; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0326",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "Row QUIP# (4 bits), 2-7 column group, C4 cell reads 6.75; statement 6.75; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0327",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "Row QUIP# (4 bits), 2-13 column group, W2 cell reads 4.63; statement 4.63; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0328",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "Row QUIP# (4 bits), 2-13 column group, C4 cell reads 6.13; statement 6.13; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0329",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "Row QUIP# (4 bits), 2-70 column group, W2 cell reads 3.18; statement 3.18; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0330",
+   "status": "supported",
+   "evidence": "r4: QUIP# | 4 | 5.19 | 6.75 | 4 | 4.63 | 6.13 | 4 | 3.18 | 5.02",
+   "rationale": "Row QUIP# (4 bits), 2-70 column group, C4 cell reads 5.02; statement 5.02; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0331",
+   "status": "supported",
+   "evidence": "r5: ë NO FT | 4 | 5.22 | 6.79 | 4 | 4.65 | 6.15 | 4 | 3.18 | 5.02",
+   "rationale": "Row NO FT (4 bits), 2-7 column group, W2 cell reads 5.22; statement 5.22; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0332",
+   "status": "supported",
+   "evidence": "r5: ë NO FT | 4 | 5.22 | 6.79 | 4 | 4.65 | 6.15 | 4 | 3.18 | 5.02",
+   "rationale": "Row NO FT (4 bits), 2-7 column group, C4 cell reads 6.79; statement 6.79; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0333",
+   "status": "supported",
+   "evidence": "r5: ë NO FT | 4 | 5.22 | 6.79 | 4 | 4.65 | 6.15 | 4 | 3.18 | 5.02",
+   "rationale": "Row NO FT (4 bits), 2-13 column group, W2 cell reads 4.65; statement 4.65; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0334",
+   "status": "supported",
+   "evidence": "r5: ë NO FT | 4 | 5.22 | 6.79 | 4 | 4.65 | 6.15 | 4 | 3.18 | 5.02",
+   "rationale": "Row NO FT (4 bits), 2-13 column group, C4 cell reads 6.15; statement 6.15; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0335",
+   "status": "supported",
+   "evidence": "r5: ë NO FT | 4 | 5.22 | 6.79 | 4 | 4.65 | 6.15 | 4 | 3.18 | 5.02",
+   "rationale": "Row NO FT (4 bits), 2-70 column group, W2 cell reads 3.18; statement 3.18; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0336",
+   "status": "supported",
+   "evidence": "r5: ë NO FT | 4 | 5.22 | 6.79 | 4 | 4.65 | 6.15 | 4 | 3.18 | 5.02",
+   "rationale": "Row NO FT (4 bits), 2-70 column group, C4 cell reads 5.02; statement 5.02; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0337",
+   "status": "supported",
+   "evidence": "r6: ë NO E8 | 4 | 5.29 | 6.86 | 4 | 4.68 | 6.20 | 4 | 3.22 | 5.05",
+   "rationale": "Row NO E8 (4 bits), 2-7 column group, W2 cell reads 5.29; statement 5.29; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0338",
+   "status": "supported",
+   "evidence": "r6: ë NO E8 | 4 | 5.29 | 6.86 | 4 | 4.68 | 6.20 | 4 | 3.22 | 5.05",
+   "rationale": "Row NO E8 (4 bits), 2-7 column group, C4 cell reads 6.86; statement 6.86; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0339",
+   "status": "supported",
+   "evidence": "r6: ë NO E8 | 4 | 5.29 | 6.86 | 4 | 4.68 | 6.20 | 4 | 3.22 | 5.05",
+   "rationale": "Row NO E8 (4 bits), 2-13 column group, W2 cell reads 4.68; statement 4.68; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0340",
+   "status": "supported",
+   "evidence": "r6: ë NO E8 | 4 | 5.29 | 6.86 | 4 | 4.68 | 6.20 | 4 | 3.22 | 5.05",
+   "rationale": "Row NO E8 (4 bits), 2-13 column group, C4 cell reads 6.20; statement 6.20; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0341",
+   "status": "supported",
+   "evidence": "r6: ë NO E8 | 4 | 5.29 | 6.86 | 4 | 4.68 | 6.20 | 4 | 3.22 | 5.05",
+   "rationale": "Row NO E8 (4 bits), 2-70 column group, W2 cell reads 3.22; statement 3.22; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0342",
+   "status": "supported",
+   "evidence": "r6: ë NO E8 | 4 | 5.29 | 6.86 | 4 | 4.68 | 6.20 | 4 | 3.22 | 5.05",
+   "rationale": "Row NO E8 (4 bits), 2-70 column group, C4 cell reads 5.05; statement 5.05; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0343",
+   "status": "supported",
+   "evidence": "r7: QUIP | 4 | - | 4 | 4.76 | 6.29 | 4 | 3.58 | 5.38",
+   "rationale": "Row QUIP (4 bits), 2-13 column group, W2 cell reads 4.76; statement 4.76; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0344",
+   "status": "supported",
+   "evidence": "r7: QUIP | 4 | - | 4 | 4.76 | 6.29 | 4 | 3.58 | 5.38",
+   "rationale": "Row QUIP (4 bits), 2-13 column group, C4 cell reads 6.29; statement 6.29; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0345",
+   "status": "supported",
+   "evidence": "r7: QUIP | 4 | - | 4 | 4.76 | 6.29 | 4 | 3.58 | 5.38",
+   "rationale": "Row QUIP (4 bits), 2-70 column group, W2 cell reads 3.58; statement 3.58; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0346",
+   "status": "supported",
+   "evidence": "r7: QUIP | 4 | - | 4 | 4.76 | 6.29 | 4 | 3.58 | 5.38",
+   "rationale": "Row QUIP (4 bits), 2-70 column group, C4 cell reads 5.38; statement 5.38; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0347",
+   "status": "supported",
+   "evidence": "r8: AQLM | 4.04 | 5.21 | 6.74 | 3.94 | 4.64 | 6.14 | 4.07 | 3.17 | 5.01",
+   "rationale": "Row AQLM (4.04 bits), 2-7 column group, W2 cell reads 5.21; statement 5.21; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0348",
+   "status": "supported",
+   "evidence": "r8: AQLM | 4.04 | 5.21 | 6.74 | 3.94 | 4.64 | 6.14 | 4.07 | 3.17 | 5.01",
+   "rationale": "Row AQLM (4.04 bits), 2-7 column group, C4 cell reads 6.74; statement 6.74; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0349",
+   "status": "supported",
+   "evidence": "r8: AQLM | 4.04 | 5.21 | 6.74 | 3.94 | 4.64 | 6.14 | 4.07 | 3.17 | 5.01",
+   "rationale": "Row AQLM (3.94 bits), 2-13 column group, W2 cell reads 4.64; statement 4.64; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0350",
+   "status": "supported",
+   "evidence": "r8: AQLM | 4.04 | 5.21 | 6.74 | 3.94 | 4.64 | 6.14 | 4.07 | 3.17 | 5.01",
+   "rationale": "Row AQLM (3.94 bits), 2-13 column group, C4 cell reads 6.14; statement 6.14; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0351",
+   "status": "supported",
+   "evidence": "r8: AQLM | 4.04 | 5.21 | 6.74 | 3.94 | 4.64 | 6.14 | 4.07 | 3.17 | 5.01",
+   "rationale": "Row AQLM (4.07 bits), 2-70 column group, W2 cell reads 3.17; statement 3.17; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0352",
+   "status": "supported",
+   "evidence": "r8: AQLM | 4.04 | 5.21 | 6.74 | 3.94 | 4.64 | 6.14 | 4.07 | 3.17 | 5.01",
+   "rationale": "Row AQLM (4.07 bits), 2-70 column group, C4 cell reads 5.01; statement 5.01; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0353",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 5.41 | 7.04 | 3 | 4.78 | 6.35 | 3 | 3.35 | 5.15",
+   "rationale": "Row QUIP# (3 bits), 2-7 column group, W2 cell reads 5.41; statement 5.41; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0354",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 5.41 | 7.04 | 3 | 4.78 | 6.35 | 3 | 3.35 | 5.15",
+   "rationale": "Row QUIP# (3 bits), 2-7 column group, C4 cell reads 7.04; statement 7.04; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0355",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 5.41 | 7.04 | 3 | 4.78 | 6.35 | 3 | 3.35 | 5.15",
+   "rationale": "Row QUIP# (3 bits), 2-13 column group, W2 cell reads 4.78; statement 4.78; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0356",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 5.41 | 7.04 | 3 | 4.78 | 6.35 | 3 | 3.35 | 5.15",
+   "rationale": "Row QUIP# (3 bits), 2-13 column group, C4 cell reads 6.35; statement 6.35; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0357",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 5.41 | 7.04 | 3 | 4.78 | 6.35 | 3 | 3.35 | 5.15",
+   "rationale": "Row QUIP# (3 bits), 2-70 column group, W2 cell reads 3.35; statement 3.35; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0358",
+   "status": "supported",
+   "evidence": "r9: QUIP# | 3 | 5.41 | 7.04 | 3 | 4.78 | 6.35 | 3 | 3.35 | 5.15",
+   "rationale": "Row QUIP# (3 bits), 2-70 column group, C4 cell reads 5.15; statement 5.15; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0359",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "Row NO FT (3 bits), 2-7 column group, W2 cell reads 5.60; statement 5.60; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0360",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "Row NO FT (3 bits), 2-7 column group, C4 cell reads 7.34; statement 7.34; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0361",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "Row NO FT (3 bits), 2-13 column group, W2 cell reads 4.90; statement 4.90; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0362",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "Row NO FT (3 bits), 2-13 column group, C4 cell reads 6.50; statement 6.50; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0363",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "Row NO FT (3 bits), 2-70 column group, W2 cell reads 3.41; statement 3.41; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0364",
+   "status": "supported",
+   "evidence": "r10: ë NO FT | 3 | 5.60 | 7.34 | 3 | 4.90 | 6.50 | 3 | 3.41 | 5.20",
+   "rationale": "Row NO FT (3 bits), 2-70 column group, C4 cell reads 5.20; statement 5.20; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0365",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "Row NO E8 (3 bits), 2-7 column group, W2 cell reads 5.77; statement 5.77; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0366",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "Row NO E8 (3 bits), 2-7 column group, C4 cell reads 7.61; statement 7.61; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0367",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "Row NO E8 (3 bits), 2-13 column group, W2 cell reads 4.99; statement 4.99; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0368",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "Row NO E8 (3 bits), 2-13 column group, C4 cell reads 6.65; statement 6.65; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0369",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "Row NO E8 (3 bits), 2-70 column group, W2 cell reads 3.48; statement 3.48; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0370",
+   "status": "supported",
+   "evidence": "r11: ë NO E8 | 3 | 5.77 | 7.61 | 3 | 4.99 | 6.65 | 3 | 3.48 | 5.28",
+   "rationale": "Row NO E8 (3 bits), 2-70 column group, C4 cell reads 5.28; statement 5.28; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0371",
+   "status": "supported",
+   "evidence": "r12: QUIP | 3 | - | 3 | 5.12 | 6.79 | 3 | 3.87 | 5.67",
+   "rationale": "Row QUIP (3 bits), 2-13 column group, W2 cell reads 5.12; statement 5.12; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0372",
+   "status": "supported",
+   "evidence": "r12: QUIP | 3 | - | 3 | 5.12 | 6.79 | 3 | 3.87 | 5.67",
+   "rationale": "Row QUIP (3 bits), 2-13 column group, C4 cell reads 6.79; statement 6.79; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0373",
+   "status": "supported",
+   "evidence": "r12: QUIP | 3 | - | 3 | 5.12 | 6.79 | 3 | 3.87 | 5.67",
+   "rationale": "Row QUIP (3 bits), 2-70 column group, W2 cell reads 3.87; statement 3.87; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0374",
+   "status": "supported",
+   "evidence": "r12: QUIP | 3 | - | 3 | 5.12 | 6.79 | 3 | 3.87 | 5.67",
+   "rationale": "Row QUIP (3 bits), 2-70 column group, C4 cell reads 5.67; statement 5.67; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0375",
+   "status": "supported",
+   "evidence": "r13: AQLM | 3.04 | 5.46 | 7.10 | 3.03 | 4.83 | 6.37 | 3.01 | 3.36 | 5.17",
+   "rationale": "Row AQLM (3.04 bits), 2-7 column group, W2 cell reads 5.46; statement 5.46; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0376",
+   "status": "supported",
+   "evidence": "r13: AQLM | 3.04 | 5.46 | 7.10 | 3.03 | 4.83 | 6.37 | 3.01 | 3.36 | 5.17",
+   "rationale": "Row AQLM (3.04 bits), 2-7 column group, C4 cell reads 7.10; statement 7.10; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0377",
+   "status": "supported",
+   "evidence": "r13: AQLM | 3.04 | 5.46 | 7.10 | 3.03 | 4.83 | 6.37 | 3.01 | 3.36 | 5.17",
+   "rationale": "Row AQLM (3.03 bits), 2-13 column group, W2 cell reads 4.83; statement 4.83; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0378",
+   "status": "supported",
+   "evidence": "r13: AQLM | 3.04 | 5.46 | 7.10 | 3.03 | 4.83 | 6.37 | 3.01 | 3.36 | 5.17",
+   "rationale": "Row AQLM (3.03 bits), 2-13 column group, C4 cell reads 6.37; statement 6.37; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0379",
+   "status": "supported",
+   "evidence": "r13: AQLM | 3.04 | 5.46 | 7.10 | 3.03 | 4.83 | 6.37 | 3.01 | 3.36 | 5.17",
+   "rationale": "Row AQLM (3.01 bits), 2-70 column group, W2 cell reads 3.36; statement 3.36; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0380",
+   "status": "supported",
+   "evidence": "r13: AQLM | 3.04 | 5.46 | 7.10 | 3.03 | 4.83 | 6.37 | 3.01 | 3.36 | 5.17",
+   "rationale": "Row AQLM (3.01 bits), 2-70 column group, C4 cell reads 5.17; statement 5.17; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0381",
+   "status": "supported",
+   "evidence": "r14: QUIP# | 2 | 6.19 | 8.16 | 2 | 5.35 | 7.20 | 2 | 3.91 | 5.71",
+   "rationale": "Row QUIP# (2 bits), 2-7 column group, W2 cell reads 6.19; statement 6.19; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0382",
+   "status": "supported",
+   "evidence": "r14: QUIP# | 2 | 6.19 | 8.16 | 2 | 5.35 | 7.20 | 2 | 3.91 | 5.71",
+   "rationale": "Row QUIP# (2 bits), 2-7 column group, C4 cell reads 8.16; statement 8.16; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0383",
+   "status": "supported",
+   "evidence": "r14: QUIP# | 2 | 6.19 | 8.16 | 2 | 5.35 | 7.20 | 2 | 3.91 | 5.71",
+   "rationale": "Row QUIP# (2 bits), 2-13 column group, W2 cell reads 5.35; statement 5.35; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0384",
+   "status": "supported",
+   "evidence": "r14: QUIP# | 2 | 6.19 | 8.16 | 2 | 5.35 | 7.20 | 2 | 3.91 | 5.71",
+   "rationale": "Row QUIP# (2 bits), 2-13 column group, C4 cell reads 7.20; statement 7.20; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0385",
+   "status": "supported",
+   "evidence": "r14: QUIP# | 2 | 6.19 | 8.16 | 2 | 5.35 | 7.20 | 2 | 3.91 | 5.71",
+   "rationale": "Row QUIP# (2 bits), 2-70 column group, W2 cell reads 3.91; statement 3.91; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0386",
+   "status": "supported",
+   "evidence": "r14: QUIP# | 2 | 6.19 | 8.16 | 2 | 5.35 | 7.20 | 2 | 3.91 | 5.71",
+   "rationale": "Row QUIP# (2 bits), 2-70 column group, C4 cell reads 5.71; statement 5.71; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0387",
+   "status": "supported",
+   "evidence": "r15: ë NO FT | 2 | 8.22 | 11.0 | 2 | 6.06 | 8.07 | 2 | 4.16 | 6.01",
+   "rationale": "Row NO FT (2 bits), 2-7 column group, W2 cell reads 8.22; statement 8.22; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0388",
+   "status": "supported",
+   "evidence": "r15: ë NO FT | 2 | 8.22 | 11.0 | 2 | 6.06 | 8.07 | 2 | 4.16 | 6.01",
+   "rationale": "Row NO FT (2 bits), 2-7 column group, C4 cell reads 11.0; statement 11.0; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0389",
+   "status": "supported",
+   "evidence": "r15: ë NO FT | 2 | 8.22 | 11.0 | 2 | 6.06 | 8.07 | 2 | 4.16 | 6.01",
+   "rationale": "Row NO FT (2 bits), 2-13 column group, W2 cell reads 6.06; statement 6.06; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0390",
+   "status": "supported",
+   "evidence": "r15: ë NO FT | 2 | 8.22 | 11.0 | 2 | 6.06 | 8.07 | 2 | 4.16 | 6.01",
+   "rationale": "Row NO FT (2 bits), 2-13 column group, C4 cell reads 8.07; statement 8.07; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0391",
+   "status": "supported",
+   "evidence": "r15: ë NO FT | 2 | 8.22 | 11.0 | 2 | 6.06 | 8.07 | 2 | 4.16 | 6.01",
+   "rationale": "Row NO FT (2 bits), 2-70 column group, W2 cell reads 4.16; statement 4.16; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0392",
+   "status": "supported",
+   "evidence": "r15: ë NO FT | 2 | 8.22 | 11.0 | 2 | 6.06 | 8.07 | 2 | 4.16 | 6.01",
+   "rationale": "Row NO FT (2 bits), 2-70 column group, C4 cell reads 6.01; statement 6.01; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0393",
+   "status": "supported",
+   "evidence": "r16: ë NO E8 | 2 | 11.2 | 14.5 | 2 | 7.04 | 9.37 | 2 | 4.58 | 6.51",
+   "rationale": "Row NO E8 (2 bits), 2-7 column group, W2 cell reads 11.2; statement 11.2; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0394",
+   "status": "supported",
+   "evidence": "r16: ë NO E8 | 2 | 11.2 | 14.5 | 2 | 7.04 | 9.37 | 2 | 4.58 | 6.51",
+   "rationale": "Row NO E8 (2 bits), 2-7 column group, C4 cell reads 14.5; statement 14.5; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0395",
+   "status": "supported",
+   "evidence": "r16: ë NO E8 | 2 | 11.2 | 14.5 | 2 | 7.04 | 9.37 | 2 | 4.58 | 6.51",
+   "rationale": "Row NO E8 (2 bits), 2-13 column group, W2 cell reads 7.04; statement 7.04; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0396",
+   "status": "supported",
+   "evidence": "r16: ë NO E8 | 2 | 11.2 | 14.5 | 2 | 7.04 | 9.37 | 2 | 4.58 | 6.51",
+   "rationale": "Row NO E8 (2 bits), 2-13 column group, C4 cell reads 9.37; statement 9.37; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0397",
+   "status": "supported",
+   "evidence": "r16: ë NO E8 | 2 | 11.2 | 14.5 | 2 | 7.04 | 9.37 | 2 | 4.58 | 6.51",
+   "rationale": "Row NO E8 (2 bits), 2-70 column group, W2 cell reads 4.58; statement 4.58; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0398",
+   "status": "supported",
+   "evidence": "r16: ë NO E8 | 2 | 11.2 | 14.5 | 2 | 7.04 | 9.37 | 2 | 4.58 | 6.51",
+   "rationale": "Row NO E8 (2 bits), 2-70 column group, C4 cell reads 6.51; statement 6.51; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0399",
+   "status": "supported",
+   "evidence": "r17: QUIP | 2 | - | 2 | 13.5 | 16.2 | 2 | 5.90 | 8.17",
+   "rationale": "Row QUIP (2 bits), 2-13 column group, W2 cell reads 13.5; statement 13.5; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0400",
+   "status": "supported",
+   "evidence": "r17: QUIP | 2 | - | 2 | 13.5 | 16.2 | 2 | 5.90 | 8.17",
+   "rationale": "Row QUIP (2 bits), 2-13 column group, C4 cell reads 16.2; statement 16.2; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0401",
+   "status": "supported",
+   "evidence": "r17: QUIP | 2 | - | 2 | 13.5 | 16.2 | 2 | 5.90 | 8.17",
+   "rationale": "Row QUIP (2 bits), 2-70 column group, W2 cell reads 5.90; statement 5.90; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0402",
+   "status": "supported",
+   "evidence": "r17: QUIP | 2 | - | 2 | 13.5 | 16.2 | 2 | 5.90 | 8.17",
+   "rationale": "Row QUIP (2 bits), 2-70 column group, C4 cell reads 8.17; statement 8.17; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0403",
+   "status": "supported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "Row AQLM (2.02 bits), 2-7 column group, W2 cell reads 6.93; statement 6.93; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0404",
+   "status": "supported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "Row AQLM (2.02 bits), 2-7 column group, C4 cell reads 8.84; statement 8.84; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0405",
+   "status": "supported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "Row AQLM (1.97 bits), 2-13 column group, W2 cell reads 5.70; statement 5.70; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0406",
+   "status": "supported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "Row AQLM (1.97 bits), 2-13 column group, C4 cell reads 7.59; statement 7.59; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0407",
+   "status": "supported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "Row AQLM (2.07 bits), 2-70 column group, W2 cell reads 3.94; statement 3.94; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0408",
+   "status": "supported",
+   "evidence": "r18: AQLM | 2.02 | 6.93 | 8.84 | 1.97 | 5.70 | 7.59 | 2.07 | 3.94 | 5.72",
+   "rationale": "Row AQLM (2.07 bits), 2-70 column group, C4 cell reads 5.72; statement 5.72; 4096 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0409",
+   "status": "supported",
+   "evidence": "r1: 2-7B | 170.50 | 29.60% | 117.73 | 40.87%",
+   "rationale": "Table 5 row 2-7B, 2-bit tokens/s cell reads 170.50; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0410",
+   "status": "supported",
+   "evidence": "r1: 2-7B | 170.50 | 29.60% | 117.73 | 40.87%",
+   "rationale": "Table 5 row 2-7B, 2-bit memory-bandwidth % cell reads 29.60%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0411",
+   "status": "supported",
+   "evidence": "r1: 2-7B | 170.50 | 29.60% | 117.73 | 40.87%",
+   "rationale": "Table 5 row 2-7B, 4-bit tokens/s cell reads 117.73; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0412",
+   "status": "supported",
+   "evidence": "r1: 2-7B | 170.50 | 29.60% | 117.73 | 40.87%",
+   "rationale": "Table 5 row 2-7B, 4-bit memory-bandwidth % cell reads 40.87%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0413",
+   "status": "supported",
+   "evidence": "r2: 2-13B | 104.83 | 33.80% | 71.09 | 45.84%",
+   "rationale": "Table 5 row 2-13B, 2-bit tokens/s cell reads 104.83; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0414",
+   "status": "supported",
+   "evidence": "r2: 2-13B | 104.83 | 33.80% | 71.09 | 45.84%",
+   "rationale": "Table 5 row 2-13B, 2-bit memory-bandwidth % cell reads 33.80%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0415",
+   "status": "supported",
+   "evidence": "r2: 2-13B | 104.83 | 33.80% | 71.09 | 45.84%",
+   "rationale": "Table 5 row 2-13B, 4-bit tokens/s cell reads 71.09; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0416",
+   "status": "supported",
+   "evidence": "r2: 2-13B | 104.83 | 33.80% | 71.09 | 45.84%",
+   "rationale": "Table 5 row 2-13B, 4-bit memory-bandwidth % cell reads 45.84%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0417",
+   "status": "supported",
+   "evidence": "r3: 1-30B | 51.60 | 38.39% | 32.50 | 48.36%",
+   "rationale": "Table 5 row 1-30B, 2-bit tokens/s cell reads 51.60; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0418",
+   "status": "supported",
+   "evidence": "r3: 1-30B | 51.60 | 38.39% | 32.50 | 48.36%",
+   "rationale": "Table 5 row 1-30B, 2-bit memory-bandwidth % cell reads 38.39%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0419",
+   "status": "supported",
+   "evidence": "r3: 1-30B | 51.60 | 38.39% | 32.50 | 48.36%",
+   "rationale": "Table 5 row 1-30B, 4-bit tokens/s cell reads 32.50; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0420",
+   "status": "supported",
+   "evidence": "r3: 1-30B | 51.60 | 38.39% | 32.50 | 48.36%",
+   "rationale": "Table 5 row 1-30B, 4-bit memory-bandwidth % cell reads 48.36%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0421",
+   "status": "supported",
+   "evidence": "r4: 2-70B | 32.74 | 56.84% | OOM",
+   "rationale": "Table 5 row 2-70B, 2-bit tokens/s cell reads 32.74; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0422",
+   "status": "supported",
+   "evidence": "r4: 2-70B | 32.74 | 56.84% | OOM",
+   "rationale": "Table 5 row 2-70B, 2-bit memory-bandwidth % cell reads 56.84%; hardware and library come from the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0423",
+   "status": "supported",
+   "evidence": "r1: FP16 | 33.1 TOK/S | OOM",
+   "rationale": "Table 6 row FP16, column 2-7B reads 33.1 TOK/S; RTX 4090 and HuggingFace implementation are in the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0424",
+   "status": "supported",
+   "evidence": "r2: AQLM 2 BIT | 20.6 | 8.27",
+   "rationale": "Table 6 row AQLM 2 BIT, column 2-7B reads 20.6; RTX 4090 and HuggingFace implementation are in the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0425",
+   "status": "supported",
+   "evidence": "r2: AQLM 2 BIT | 20.6 | 8.27",
+   "rationale": "Table 6 row AQLM 2 BIT, column 2-70B reads 8.27; RTX 4090 and HuggingFace implementation are in the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0426",
+   "status": "supported",
+   "evidence": "r3: QUIP# 2 BIT | 106.3 | 25.9",
+   "rationale": "Table 6 row QUIP# 2 BIT, column 2-7B reads 106.3; RTX 4090 and HuggingFace implementation are in the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0427",
+   "status": "supported",
+   "evidence": "r3: QUIP# 2 BIT | 106.3 | 25.9",
+   "rationale": "Table 6 row QUIP# 2 BIT, column 2-70B reads 25.9; RTX 4090 and HuggingFace implementation are in the caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0428",
+   "status": "supported",
+   "evidence": "Our experiments show that QuIP# outperforms existing PTQ methods, enables new behaviors in PTQ scaling, and supports fast inference.",
+   "rationale": "Abstract states the weight-only PTQ method and the three claimed outcomes verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0429",
+   "status": "supported",
+   "evidence": "QuIP# significantly outperforms existing PTQ methods including OmniQuant (Shao et al., 2024), QuIP (Chee et al., 2023) (a previous, separate work), and AQLM (Egiazarian et al., 2024).",
+   "rationale": "Introduction says QuIP# significantly outperforms OmniQuant, QuIP and AQLM; \"LLM\" is an implicit scope."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0430",
+   "status": "supported",
+   "evidence": "To the best of our knowledge, QuIP# is also the first PTQ method where 3-bit models scale better than 4-bit models.",
+   "rationale": "Hedge \"to the best of our knowledge\" is retained and the 3-bit vs 4-bit scaling claim matches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0431",
+   "status": "supported",
+   "evidence": "Our \"proof of concept\" CUDA implementation of QuIP# achieves over 50% of peak memory bandwidth on a NVIDIA RTX 4090, validating our design choices.",
+   "rationale": "Block says the proof-of-concept CUDA implementation exceeds 50% of peak memory bandwidth on an RTX 4090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0432",
+   "status": "supported",
+   "evidence": "For example, Llama 2 70B only requires < 20GB of memory when quantized to 2 bits.",
+   "rationale": "Text gives Llama 2 70B under 20GB at 2-bit quantization, matching the < 20GB value."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0433",
+   "status": "partial",
+   "evidence": "In LLMs, incoherent weight and Hessian matrices mean that both the thing being rounded (weights) and important rounding directions (Hessians) are not too large in any coordinate. This enables quantization with provably bounded error.",
+   "rationale": "Block says \"Hessian\" matrices; the added qualifier \"proxy-Hessian\" is not in the block or its neighbours."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0434",
+   "status": "supported",
+   "evidence": "For example, using a 16 bit scale per group of 64 weights requires an extra 0.25 bits per weight.",
+   "rationale": "The 0.25 extra bits per weight for a 16-bit scale per group of 64 weights is stated, as is its significance at extreme compression."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0435",
+   "status": "supported",
+   "evidence": "Alternatively, keeping outliers in high precision requires storing unstructured high precision matrices, which are slow to multiply by.",
+   "rationale": "Block states that keeping outliers in high precision needs unstructured high-precision matrices that are slow to multiply by."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0436",
+   "status": "supported",
+   "evidence": "This increase is significant in extreme compression regimes, whereas incoherence processing has minimal inference overhead and allows more bits to be spent on actually quantizing model weights.",
+   "rationale": "Block contrasts grouping/outlier storage with incoherence processing having minimal inference overhead and freeing bits."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0437",
+   "status": "supported",
+   "evidence": "For example, with some extrapolation, LLM-QAT (Liu et al., 2023) 4 bit (4-16-16) performs around the same as QuIP# 4 bit with or without FT.",
+   "rationale": "Hedge \"with some extrapolation\" is kept, and the 4-bit LLM-QAT vs QuIP# with or without FT comparison matches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0438",
+   "status": "supported",
+   "evidence": "However, QuIP# can quantize a 70B parameter model in a few hours on a single 8 GPU node while LLM-QAT needs 960 GPU-hours to generate training data alone.",
+   "rationale": "Both the 960 GPU-hours for LLM-QAT data generation and the few hours on one 8-GPU node for 70B QuIP# are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0439",
+   "status": "supported",
+   "evidence": "This change yields three advantages: (1) the theoretical bound on the incoherence parameter µ is improved; (2) the asymptotic cost of multiplying by the structured random orthogonal matrix is improved from Θ(n√n) to Θ(n log n);",
+   "rationale": "Advantages (1) and (2) in the block give the improved bound and the Theta(n sqrt n) to Theta(n log n) cost."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0440",
+   "status": "supported",
+   "evidence": "Additionally, we show in Section 6.4 that this change by itself improves the perplexity of quantized LLMs.",
+   "rationale": "Block says Section 6.4 shows this change by itself improves perplexity of quantized LLMs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0441",
+   "status": "supported",
+   "evidence": "QuIP#'s RHT achieves superior incoherence via a log dependence on the matrix size rather that the Kronecker method's log-squared dependence.",
+   "rationale": "Block says the RHT achieves superior incoherence via a log rather than log-squared dependence on matrix size."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0442",
+   "status": "supported",
+   "evidence": "Since n, m ≫ 1000 for LLMs, SU and SV add less than 0.01 bits per weight (see Section F.1 for more details).",
+   "rationale": "The sign vectors SU and SV adding less than 0.01 bits per weight is stated for LLMs in the RHT procedure."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0443",
+   "status": "supported",
+   "evidence": "In practice, we find that the RFFT performs slightly worse than the RHT but still achieves strong results (Table 1).",
+   "rationale": "Block says RFFT performs slightly worse than RHT yet still strong, citing Table 1; hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0444",
+   "status": "supported",
+   "evidence": "It follows from the central limit theorem that RHT-transformed weights follow a roughly ball-shaped Gaussian distribution.",
+   "rationale": "Block states RHT-transformed weights follow a roughly ball-shaped Gaussian by the central limit theorem."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0445",
+   "status": "supported",
+   "evidence": "However, rounding weights one at a time, as QuIP does with its LDLQ, ignores this shaping-producing a set of representable weight vectors that is shaped like a hypercube rather than a ball.",
+   "rationale": "Block says one-at-a-time rounding as in QuIP LDLQ ignores the shape and gives a hypercube-shaped representable set."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0446",
+   "status": "supported",
+   "evidence": "E8P requires only 1KiB of space and therefore fits in the L1 cache of any modern GPU, even after duplicating for bank conflicts (32×).",
+   "rationale": "E8P needing 1KiB and fitting the L1 cache of any modern GPU even with 32x duplication is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0447",
+   "status": "supported",
+   "evidence": "This means that kd can be at most ≈ 10 for an unstructured C.",
+   "rationale": "Block says kd can be at most about 10 for an unstructured codebook that must fit L1 cache after 32x duplication."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0448",
+   "status": "supported",
+   "evidence": "The E8-based codebooks achieve lower MSEs than all other presented codebooks, including those based on the D4 lattice (the evenparity vectors in Z4 ), which achieves the kissing number in R4 .",
+   "rationale": "Block says E8-based codebooks achieve lower MSE than all other presented codebooks, including D4-based ones, for a standard multivariate Gaussian."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0449",
+   "status": "supported",
+   "evidence": "Increasing the vector dimension decreases the error for the half integer grid, as the resulting codebook is closer in shape to the source distribution.",
+   "rationale": "Block states that increasing vector dimension decreases error for the half-integer grid because the codebook shape better matches the source."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0450",
+   "status": "supported",
+   "evidence": "E8-based codebooks outperform other presented codebooks due to the underlying packing density and high dimensionality of E8.",
+   "rationale": "Figure 3 caption attributes E8 codebooks outperforming others to packing density and high dimensionality of E8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0451",
+   "status": "supported",
+   "evidence": "The E8 lattice works well for low bitrates (e.g. 2 bits), but quickly becomes intractable at higher bitrates due to codebook size.",
+   "rationale": "Block says E8 works well at low bitrates like 2 bits but becomes intractable at higher bitrates due to codebook size."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0452",
+   "status": "supported",
+   "evidence": "One could also use more advanced multi-codebook quantization approaches other than RVQ, but we found that RVQ was sufficient to achieve strong quantization performance.",
+   "rationale": "Block says RVQ was sufficient to achieve strong quantization performance for higher-bitrate codebooks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0453",
+   "status": "supported",
+   "evidence": "Our fine tuning method runs on a small development set and can be performed in around 50 GPU-hours for a 70B parameter model.",
+   "rationale": "Fine-tuning on a small development set in around 50 GPU-hours for a 70B model matches, with the inter-layer motivation in the same block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0454",
+   "status": "supported",
+   "evidence": "This mitigates the activation error caused by an individual linear layer during quantization, and can be parallelized across transformer blocks.",
+   "rationale": "Block says within-block fine-tuning mitigates activation error caused by an individual linear layer during quantization."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0455",
+   "status": "supported",
+   "evidence": "While this means we must store the sign vectors in FP16 instead of as bitvectors, the size of LLM matrices means that the sign vectors still add less than 0.01 bits per weight.",
+   "rationale": "Block says sign vectors stored in FP16 still add less than 0.01 bits per weight because of LLM matrix sizes."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0456",
+   "status": "supported",
+   "evidence": "Notably, while AWQ falls apart at even 2.15 bits (Shao et al., 2024) and OmniQuant produces unusable models at 2 bits, QuIP# produces high quality models that are close to OmniQuant 3 bit models.",
+   "rationale": "Block gives AWQ failing at 2.15 bits, OmniQuant unusable at 2 bits, QuIP# near OmniQuant 3-bit, at context length 2048 per Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0457",
+   "status": "supported",
+   "evidence": "QuIP# without fine-tuning or lattice codebooks significantly outperforms OmniQuant and AWQ, which both rely on heuristics to reduce model outliers during quantization.",
+   "rationale": "Block says QuIP# without fine-tuning or lattice codebooks significantly outperforms OmniQuant and AWQ, with Table 2 at context length 2048."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0458",
+   "status": "supported",
+   "evidence": "At 2 and 3 bits, QuIP# either significantly outperforms similar-sized AQLM models or achieves similar performance with a smaller model 5 .",
+   "rationale": "Neighbouring text gives the 2- and 3-bit AQLM comparison for Table 4 at context length 4096, with hedge \"either...or\" kept."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0459",
+   "status": "supported",
+   "evidence": "At 4 bits, both methods perform similarly. This is not surprising as state-ofthe-art 4 bit models are all very close to FP16 performance.",
+   "rationale": "Block says both methods perform similarly at 4 bits and gives the near-FP16 explanation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0460",
+   "status": "supported",
+   "evidence": "Both AQLM and QuIP# signficantly outperform OmniQuant, which correlates with the perpelxity results.",
+   "rationale": "Block says AQLM and QuIP# significantly outperform OmniQuant in Table 3 zero-shot results on Llama 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0461",
+   "status": "supported",
+   "evidence": "AQLM and QuIP# both perform very close to FP16 at higher bitrates and for larger models, but QuIP# tends to outperform AQLM at lower bitrates and model sizes.",
+   "rationale": "Block says both are very close to FP16 at higher bitrates and larger models, and QuIP# tends to outperform AQLM at lower ones."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0462",
+   "status": "supported",
+   "evidence": "We note that zeroshot tasks have an element of randomness and even FP16 numbers can disagree by up to 0.5%.",
+   "rationale": "Block says zeroshot tasks have randomness and even FP16 numbers can disagree by up to 0.5%."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0463",
+   "status": "partial",
+   "evidence": "5 In our experience, at extreme quantization levels, even 0.1 bits can make a significant difference in quantization quality.",
+   "rationale": "Footnote prefixes the claim with \"In our experience\"; the statement drops this and states it as a general fact."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0464",
+   "status": "supported",
+   "evidence": "On both Llama 1 and 2, QuIP# 3 bit outperforms QuIP# 4 bit and QuIP# 2 bit offers similar scaling to 3 and 4 bit models.",
+   "rationale": "Block says on both Llama 1 and 2, QuIP# 3-bit outperforms 4-bit and 2-bit scales similarly, on Wikitext2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0465",
+   "status": "supported",
+   "evidence": "Furthermore, on Llama 2, QuIP# 3 bit outperforms a theoretical lossless 4 bit model (FP16 at 4 bits).",
+   "rationale": "Block says on Llama 2 QuIP# 3-bit outperforms a theoretical lossless 4-bit model (FP16 at 4 bits)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0466",
+   "status": "supported",
+   "evidence": "QuIP# 3-bit models also scale better than theoretically lossless 4-bit models, a previously unseen result.",
+   "rationale": "Figure 1 caption says 3-bit models scale better than lossless 4-bit; plot axis label gives Wikitext2 perplexity at ctx 4096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0467",
+   "status": "supported",
+   "evidence": "Like Llama 2, QuIP# 3 bit scales better than QuIP# 4 bit for Llama 1 models and QuIP# 2 bit scales similarly to higher bitrates.",
+   "rationale": "Figure 4 caption states the Llama 1 3-bit vs 4-bit and 2-bit scaling results; the axis label gives Wikitext2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0468",
+   "status": "supported",
+   "evidence": "Since small-batch autoregressive decoding is usually memory bound, a smaller model requires less data to be read and can therefore be served faster.",
+   "rationale": "Block says small-batch autoregressive decoding is usually memory bound so a smaller model can be served faster."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0469",
+   "status": "supported",
+   "evidence": "However, 1MiB is larger than any current GPU's L1 cache (the H100 has 256KB), so AQLM inference suffers from high cache miss rates and is actually slower than FP16 on modern GPUs (Table 6).",
+   "rationale": "Block says 1MiB codebooks exceed GPU L1 cache, giving high miss rates and slower-than-FP16 AQLM inference; per-layer from neighbouring text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0470",
+   "status": "supported",
+   "evidence": "The RHT can be computed in essentially O(n log n) time and E8P only requires 1KiB and can be decoded from with very few (< 5) instructions per weight.",
+   "rationale": "Block says E8P needs only 1KiB and decodes with very few (< 5) instructions per weight."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0471",
+   "status": "supported",
+   "evidence": "QuIP# is able to achieve over 50% of peak memory bandwidth with a 2 bit model even with minimal kernel fusion in the RHT, validating our design choices.",
+   "rationale": "Block says QuIP# achieves over 50% of peak memory bandwidth with a 2 bit model even with minimal kernel fusion in the RHT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0472",
+   "status": "supported",
+   "evidence": "Compared to QuIP's published throughput numbers (measured on an A6000), QuIP# on an A6000 achieves roughly twice the inference throughput at the same bitrate, making QuIP# strictly better.",
+   "rationale": "Block says QuIP# on an A6000 achieves roughly twice QuIP published throughput at the same bitrate."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0473",
+   "status": "supported",
+   "evidence": "Compared to existing \"fast inference\" quantization methods such as SpQR (Dettmers et al., 2023) and SqueezeLLM (Kim et al., 2023), we again find that QuIP# offers significantly higher throughput (> 40%) at the same or better quantization quality.",
+   "rationale": "Block says QuIP# offers significantly higher throughput (> 40%) than SpQR and SqueezeLLM at same or better quality."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0474",
+   "status": "supported",
+   "evidence": "Unlike AQLM, whose codebook is too large to fit in L1 cache, QuIP# achieves significant speedups over FP16.",
+   "rationale": "Table 6 caption states QuIP# achieves significant speedups over FP16 unlike AQLM whose codebook does not fit L1 cache."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0475",
+   "status": "supported",
+   "evidence": "At all bitrates, each component of QuIP# brings additional performance gains.",
+   "rationale": "Block says each QuIP# component adds gains at all bitrates in the Table 4 ablation at context length 4096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0476",
+   "status": "supported",
+   "evidence": "The RHT offers stronger incoherence properties than the Kronecker factorization (Section 3), which improves performance.",
+   "rationale": "Block says RHT offers stronger incoherence than Kronecker factorization, which improves performance."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0477",
+   "status": "supported",
+   "evidence": "To the best of our knowledge, QuIP# is the first PTQ method to achieve superior scaling at 3 bits over 4 bits and similar scaling at 2 bits to higher bitrates.",
+   "rationale": "Conclusion keeps the hedge and states the 3-bit over 4-bit and 2-bit similar-scaling claim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0478",
+   "status": "supported",
+   "evidence": "Our results indicate that, in the near future, 2 bit models are likely to scale better than 3 bit ones.",
+   "rationale": "Conclusion says 2 bit models are likely to scale better than 3 bit ones in the near future, hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0479",
+   "status": "supported",
+   "evidence": "We present QuIP#, a weight-only post training compression method that achieves state-of-the-art results on LLMs at 2, 3, and 4 bits per weight.",
+   "rationale": "Conclusion describes QuIP# as weight-only with state-of-the-art results at 2, 3 and 4 bits per weight."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0011",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 5.47 is the FP16 row, Llama-2-7B wikitext2 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0013",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 3.32 is the FP16 row, Llama-2-70B wikitext2 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0018",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 6.97 is the FP16 row, Llama-2-7B c4 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0020",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 5.52 is the FP16 row, Llama-2-70B c4 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  }
+ ]
+}

@@ -1,0 +1,1519 @@
+{
+ "paper": "arxiv-2210.17323",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.3",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0001",
+   "status": "partial",
+   "evidence": "r0: Method | RN18 - 4bit | 69.76 % 3bit | RN50 - 4bit | 76.13% 3bit",
+   "rationale": "The header cell next to ResNet18 carries 69.76 % but the block never labels it as the full-precision baseline, so the 'full precision' condition is inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0002",
+   "status": "partial",
+   "evidence": "r0: Method | RN18 - 4bit | 69.76 % 3bit | RN50 - 4bit | 76.13% 3bit",
+   "rationale": "The header cell next to ResNet50 carries 76.13% but the block never labels it as the full-precision baseline, so the 'full precision' condition is inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0003",
+   "status": "supported",
+   "evidence": "r1: AdaRound | 69.34 | 68.37 | 75.84 | 75.14",
+   "rationale": "AdaRound row, column RN18 4bit (r0 header) = 69.34."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0004",
+   "status": "supported",
+   "evidence": "r1: AdaRound | 69.34 | 68.37 | 75.84 | 75.14",
+   "rationale": "AdaRound row, column RN18 3bit (r0 header) = 68.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0005",
+   "status": "supported",
+   "evidence": "r1: AdaRound | 69.34 | 68.37 | 75.84 | 75.14",
+   "rationale": "AdaRound row, column RN50 4bit (r0 header) = 75.84."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0006",
+   "status": "supported",
+   "evidence": "r1: AdaRound | 69.34 | 68.37 | 75.84 | 75.14",
+   "rationale": "AdaRound row, column RN50 3bit (r0 header) = 75.14."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0007",
+   "status": "supported",
+   "evidence": "r2: AdaQuant | 68.12 | 59.21 | 74.68 | 64.98",
+   "rationale": "AdaQuant row, column RN18 4bit (r0 header) = 68.12."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0008",
+   "status": "supported",
+   "evidence": "r2: AdaQuant | 68.12 | 59.21 | 74.68 | 64.98",
+   "rationale": "AdaQuant row, column RN18 3bit (r0 header) = 59.21."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0009",
+   "status": "supported",
+   "evidence": "r2: AdaQuant | 68.12 | 59.21 | 74.68 | 64.98",
+   "rationale": "AdaQuant row, column RN50 4bit (r0 header) = 74.68."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0010",
+   "status": "supported",
+   "evidence": "r2: AdaQuant | 68.12 | 59.21 | 74.68 | 64.98",
+   "rationale": "AdaQuant row, column RN50 3bit (r0 header) = 64.98."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0011",
+   "status": "supported",
+   "evidence": "r3: BRECQ | 69.37 | 68.47 | 75.88 | 75.32",
+   "rationale": "BRECQ row, column RN18 4bit (r0 header) = 69.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0012",
+   "status": "supported",
+   "evidence": "r3: BRECQ | 69.37 | 68.47 | 75.88 | 75.32",
+   "rationale": "BRECQ row, column RN18 3bit (r0 header) = 68.47."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0013",
+   "status": "supported",
+   "evidence": "r3: BRECQ | 69.37 | 68.47 | 75.88 | 75.32",
+   "rationale": "BRECQ row, column RN50 4bit (r0 header) = 75.88."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0014",
+   "status": "supported",
+   "evidence": "r3: BRECQ | 69.37 | 68.47 | 75.88 | 75.32",
+   "rationale": "BRECQ row, column RN50 3bit (r0 header) = 75.32."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0015",
+   "status": "supported",
+   "evidence": "r4: OBQ | 69.56 | 68.69 | 75.72 | 75.24",
+   "rationale": "OBQ row, column RN18 4bit (r0 header) = 69.56."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0016",
+   "status": "supported",
+   "evidence": "r4: OBQ | 69.56 | 68.69 | 75.72 | 75.24",
+   "rationale": "OBQ row, column RN18 3bit (r0 header) = 68.69."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0017",
+   "status": "supported",
+   "evidence": "r4: OBQ | 69.56 | 68.69 | 75.72 | 75.24",
+   "rationale": "OBQ row, column RN50 4bit (r0 header) = 75.72."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0018",
+   "status": "supported",
+   "evidence": "r4: OBQ | 69.56 | 68.69 | 75.72 | 75.24",
+   "rationale": "OBQ row, column RN50 3bit (r0 header) = 75.24."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0019",
+   "status": "supported",
+   "evidence": "r5: GPTQ | 69.37 | 67.88 | 75.71 | 74.87",
+   "rationale": "GPTQ row, column RN18 4bit (r0 header) = 69.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0020",
+   "status": "supported",
+   "evidence": "r5: GPTQ | 69.37 | 67.88 | 75.71 | 74.87",
+   "rationale": "GPTQ row, column RN18 3bit (r0 header) = 67.88."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0021",
+   "status": "supported",
+   "evidence": "r5: GPTQ | 69.37 | 67.88 | 75.71 | 74.87",
+   "rationale": "GPTQ row, column RN50 4bit (r0 header) = 75.71."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0022",
+   "status": "supported",
+   "evidence": "r5: GPTQ | 69.37 | 67.88 | 75.71 | 74.87",
+   "rationale": "GPTQ row, column RN50 3bit (r0 header) = 74.87."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0023",
+   "status": "supported",
+   "evidence": "r1: Runtime | 20.9m | 44.9m | 1.6h | 4.2h",
+   "rationale": "Runtime row under the OPT header (r0), column 13B = 20.9m; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0024",
+   "status": "supported",
+   "evidence": "r1: Runtime | 20.9m | 44.9m | 1.6h | 4.2h",
+   "rationale": "Runtime row under the OPT header (r0), column 30B = 44.9m; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0025",
+   "status": "supported",
+   "evidence": "r1: Runtime | 20.9m | 44.9m | 1.6h | 4.2h",
+   "rationale": "Runtime row under the OPT header (r0), column 66B = 1.6h; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0026",
+   "status": "supported",
+   "evidence": "r1: Runtime | 20.9m | 44.9m | 1.6h | 4.2h",
+   "rationale": "Runtime row under the OPT header (r0), column 175B = 4.2h; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0027",
+   "status": "supported",
+   "evidence": "r3: Runtime | 2.9m | 5.2m | 10.0m | 3.8h",
+   "rationale": "Runtime row under the BLOOM header (r2), column 1.7B = 2.9m; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0028",
+   "status": "supported",
+   "evidence": "r3: Runtime | 2.9m | 5.2m | 10.0m | 3.8h",
+   "rationale": "Runtime row under the BLOOM header (r2), column 3B = 5.2m; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0029",
+   "status": "supported",
+   "evidence": "r3: Runtime | 2.9m | 5.2m | 10.0m | 3.8h",
+   "rationale": "Runtime row under the BLOOM header (r2), column 7.1B = 10.0m; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0030",
+   "status": "supported",
+   "evidence": "r3: Runtime | 2.9m | 5.2m | 10.0m | 3.8h",
+   "rationale": "Runtime row under the BLOOM header (r2), column 176B = 3.8h; setup block gives single A100 and GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0031",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 125M = 27.65; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0032",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 350M = 22.00; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0033",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 1.3B = 14.63; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0034",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 2.7B = 12.47; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0035",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 6.7B = 10.86; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0036",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 13B = 10.13; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0037",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 30B = 9.56; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0038",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 66B = 9.34; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0039",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "'full | 16' row (r1), column 175B = 8.34; FP16 equals the Figure 1 baseline label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0040",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 125M: cell '37.28 31.12', RTN is value #1 = 37.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0041",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 125M: cell '37.28 31.12', GPTQ is value #2 = 31.12."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0042",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 350M: cell '25.94 24.24', RTN is value #1 = 25.94."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0043",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 350M: cell '25.94 24.24', GPTQ is value #2 = 24.24."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0044",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 1.3B: cell '48.17 15.47', RTN is value #1 = 48.17."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0045",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 1.3B: cell '48.17 15.47', GPTQ is value #2 = 15.47."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0046",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 2.7B: cell '16.92 12.87', RTN is value #1 = 16.92."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0047",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 2.7B: cell '16.92 12.87', GPTQ is value #2 = 12.87."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0048",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 6.7B: cell '12.10 11.39', RTN is value #1 = 12.10."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0049",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 6.7B: cell '12.10 11.39', GPTQ is value #2 = 11.39."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0050",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 13B: cell '11.32 10.31', RTN is value #1 = 11.32."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0051",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 13B: cell '11.32 10.31', GPTQ is value #2 = 10.31."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0052",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 30B: cell '10.98 9.63', RTN is value #1 = 10.98."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0053",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 30B: cell '10.98 9.63', GPTQ is value #2 = 9.63."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0054",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 66B: cell '110 9.55', RTN is value #1 = 110."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0055",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 66B: cell '110 9.55', GPTQ is value #2 = 9.55."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0056",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 175B: cell '10.54 8.37', RTN is value #1 = 10.54."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0057",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "4-bit merged RTN GPTQ row (r2), column 175B: cell '10.54 8.37', GPTQ is value #2 = 8.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0058",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 125M: cell '1.3e3 53.85', RTN is value #1 = 1.3e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0059",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 125M: cell '1.3e3 53.85', GPTQ is value #2 = 53.85."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0060",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 350M: cell '64.57 33.79', RTN is value #1 = 64.57."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0061",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 350M: cell '64.57 33.79', GPTQ is value #2 = 33.79."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0062",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 1.3B: cell '1.3e4 20.97', RTN is value #1 = 1.3e4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0063",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 1.3B: cell '1.3e4 20.97', GPTQ is value #2 = 20.97."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0064",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 2.7B: cell '1.6e4 16.88', RTN is value #1 = 1.6e4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0065",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 2.7B: cell '1.6e4 16.88', GPTQ is value #2 = 16.88."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0066",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 6.7B: cell '5.8e3 14.86', RTN is value #1 = 5.8e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0067",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 6.7B: cell '5.8e3 14.86', GPTQ is value #2 = 14.86."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0068",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 13B: cell '3.4e3 11.61', RTN is value #1 = 3.4e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0069",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 13B: cell '3.4e3 11.61', GPTQ is value #2 = 11.61."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0070",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 30B: cell '1.6e3 10.27', RTN is value #1 = 1.6e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0071",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 30B: cell '1.6e3 10.27', GPTQ is value #2 = 10.27."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0072",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 66B: cell '6.1e3 14.16', RTN is value #1 = 6.1e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0073",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 66B: cell '6.1e3 14.16', GPTQ is value #2 = 14.16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0074",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 175B: cell '7.3e3 8.68', RTN is value #1 = 7.3e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0075",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "3-bit merged RTN GPTQ row (r3), column 175B: cell '7.3e3 8.68', GPTQ is value #2 = 8.68."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0076",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "BLOOM 'full | 16' row (r1), column 560M = 22.42."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0077",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "BLOOM 'full | 16' row (r1), column 1.1B = 17.69."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0078",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "BLOOM 'full | 16' row (r1), column 1.7B = 15.39."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0079",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "BLOOM 'full | 16' row (r1), column 3B = 13.48."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0080",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "BLOOM 'full | 16' row (r1), column 7.1B = 11.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0081",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "BLOOM 'full | 16' row (r1), column 176B = 8.11."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0082",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-560M, 4-bit merged RTN GPTQ row (r2): cell '25.90 24.03', RTN is value #1 = 25.90. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0083",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-560M, 4-bit merged RTN GPTQ row (r2): cell '25.90 24.03', GPTQ is value #2 = 24.03. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0084",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-1.1B, 4-bit merged RTN GPTQ row (r2): cell '22.00 19.05', RTN is value #1 = 22.00. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0085",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-1.1B, 4-bit merged RTN GPTQ row (r2): cell '22.00 19.05', GPTQ is value #2 = 19.05. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0086",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-1.7B, 4-bit merged RTN GPTQ row (r2): cell '16.97 16.48', RTN is value #1 = 16.97. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0087",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-1.7B, 4-bit merged RTN GPTQ row (r2): cell '16.97 16.48', GPTQ is value #2 = 16.48. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0088",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-3B, 4-bit merged RTN GPTQ row (r2): cell '14.76 14.20', RTN is value #1 = 14.76. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0089",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-3B, 4-bit merged RTN GPTQ row (r2): cell '14.76 14.20', GPTQ is value #2 = 14.20. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0090",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-7.1B, 4-bit merged RTN GPTQ row (r2): cell '12.10 11.73', RTN is value #1 = 12.10. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0091",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-7.1B, 4-bit merged RTN GPTQ row (r2): cell '12.10 11.73', GPTQ is value #2 = 11.73. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0092",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-176B, 4-bit merged RTN GPTQ row (r2): cell '8.37 8.21', RTN is value #1 = 8.37. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0093",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "BLOOM-176B, 4-bit merged RTN GPTQ row (r2): cell '8.37 8.21', GPTQ is value #2 = 8.21. Row has a single '4' for bits, shared by both methods."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0094",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-560M, 3-bit merged RTN GPTQ row (r4): cell '57.08 32.31', RTN is value #1 = 57.08. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0095",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-560M, 3-bit merged RTN GPTQ row (r4): cell '57.08 32.31', GPTQ is value #2 = 32.31. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0096",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-1.1B, 3-bit merged RTN GPTQ row (r4): cell '50.19 25.08', RTN is value #1 = 50.19. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0097",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-1.1B, 3-bit merged RTN GPTQ row (r4): cell '50.19 25.08', GPTQ is value #2 = 25.08. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0098",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-1.7B, 3-bit merged RTN GPTQ row (r4): cell '63.59 21.11', RTN is value #1 = 63.59. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0099",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-1.7B, 3-bit merged RTN GPTQ row (r4): cell '63.59 21.11', GPTQ is value #2 = 21.11. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0100",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-176B, 3-bit merged RTN GPTQ row (r4): cell '571 8.64', RTN is value #1 = 571. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0101",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "BLOOM-176B, 3-bit merged RTN GPTQ row (r4): cell '571 8.64', GPTQ is value #2 = 8.64. Blank 3B cell keeps the remaining cells aligned with the six size columns."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0102",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), OPT-175B block, Wiki2 column = 8.34."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0103",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), OPT-175B block, PTB column = 12.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0104",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), OPT-175B block, C4 column = 10.13."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0105",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), OPT-175B block, LAMB. column = 75.59."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0106",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), BLOOM-176B block, Wiki2 column = 8.11."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0107",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), BLOOM-176B block, PTB column = 14.59."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0108",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), BLOOM-176B block, C4 column = 11.71."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0109",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "Row r2 (Baseline 16), BLOOM-176B block, LAMB. column = 67.40."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0110",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), OPT-175B block, Wiki2 column = 10.54."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0111",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), OPT-175B block, PTB column = 14.22."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0112",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), OPT-175B block, C4 column = 11.61."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0113",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), OPT-175B block, LAMB. column = 71.34."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0114",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), BLOOM-176B block, Wiki2 column = 8.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0115",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), BLOOM-176B block, PTB column = 15.00."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0116",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), BLOOM-176B block, C4 column = 12.04."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0117",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "Row r3 (RTN 4), BLOOM-176B block, LAMB. column = 66.70."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0118",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), OPT-175B block, Wiki2 column = 8.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0119",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), OPT-175B block, PTB column = 12.26."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0120",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), OPT-175B block, C4 column = 10.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0121",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), OPT-175B block, LAMB. column = 76.80."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0122",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), BLOOM-176B block, Wiki2 column = 8.21."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0123",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), BLOOM-176B block, PTB column = 14.75."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0124",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), BLOOM-176B block, C4 column = 11.81."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0125",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "Row r4 (GPTQ 4), BLOOM-176B block, LAMB. column = 67.71."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0126",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), OPT-175B block, Wiki2 column = 7.3e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0127",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), OPT-175B block, PTB column = 8.0e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0128",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), OPT-175B block, C4 column = 4.6e3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0129",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), OPT-175B block, LAMB. column = 0."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0130",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), BLOOM-176B block, Wiki2 column = 571.."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0131",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), BLOOM-176B block, PTB column = 107.."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0132",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), BLOOM-176B block, C4 column = 598.."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0133",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "Row r5 (RTN 3), BLOOM-176B block, LAMB. column = 0.17."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0134",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), OPT-175B block, Wiki2 column = 8.68."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0135",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), OPT-175B block, PTB column = 12.68."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0136",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), OPT-175B block, C4 column = 10.67."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0137",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), OPT-175B block, LAMB. column = 76.19."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0138",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), BLOOM-176B block, Wiki2 column = 8.64."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0139",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), BLOOM-176B block, PTB column = 15.57."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0140",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), BLOOM-176B block, C4 column = 12.27."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0141",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "Row r6 (GPTQ 3), BLOOM-176B block, LAMB. column = 65.10."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0142",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), OPT-175B block, Wiki2 column = 8.45."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0143",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), OPT-175B block, PTB column = 12.48."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0144",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), OPT-175B block, C4 column = 10.47."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0145",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), OPT-175B block, LAMB. column = 77.39."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0146",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), BLOOM-176B block, Wiki2 column = 8.35."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0147",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), BLOOM-176B block, PTB column = 15.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0148",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), BLOOM-176B block, C4 column = 11.98."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0149",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "Row r7 (GPTQ 3/g1024), BLOOM-176B block, LAMB. column = 67.47."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0150",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), OPT-175B block, Wiki2 column = 8.45."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0151",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), OPT-175B block, PTB column = 12.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0152",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), OPT-175B block, C4 column = 10.36."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0153",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), OPT-175B block, LAMB. column = 76.42."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0154",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), BLOOM-176B block, Wiki2 column = 8.26."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0155",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), BLOOM-176B block, PTB column = 14.89."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0156",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), BLOOM-176B block, C4 column = 11.85."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0157",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "Row r8 (GPTQ 3/g128), BLOOM-176B block, LAMB. column = 67.86."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0158",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "FP16 column, first value of '589ms 230ms' pairs with first GPU name A6000 = 589ms; OPT-175B and kernel from b0114/b0111."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0159",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "3bit column, first value of '130ms 71ms' pairs with A6000 = 130ms; 2 GPUs from '8 -> 2'; kernel named in b0111."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0160",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "Speedup column, first value of '4.53x 3.24x' pairs with A6000 = 4.53x."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0161",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "GPU reduction column, '8 -> 2' first pair for A6000: FP16 needs 8 GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0162",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "GPU reduction column, '8 -> 2' first pair for A6000: 3-bit needs 2 GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0163",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "FP16 column, second value of '589ms 230ms' pairs with A100-80GB = 230ms; 5 GPUs from '5 -> 1'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0164",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "3bit column, second value of '130ms 71ms' pairs with A100 = 71ms; 1 GPU from '5 -> 1'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0165",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "Speedup column, second value of '4.53x 3.24x' pairs with A100 = 3.24x (b0114 rounds to about 3.25x)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0166",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "GPU reduction column, '8 -> 2 5 -> 1' second pair for A100: FP16 needs 5 GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0167",
+   "status": "supported",
+   "evidence": "r1: A6000 - 48GB A100 - 80GB | 589ms 230ms | 130ms 71ms | 4.53× 3.24× | 8 → 2 5 → 1",
+   "rationale": "GPU reduction column, '8 -> 2 5 -> 1' second pair for A100: 3-bit needs 1 GPU."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0168",
+   "status": "supported",
+   "evidence": "r1: OPT-175B | 8.34 | 9.58 | 9.18 | 8.94 | 8.68",
+   "rationale": "OPT-175B row (r1), column FP16 (r0) = 8.34; FP16 column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0169",
+   "status": "supported",
+   "evidence": "r1: OPT-175B | 8.34 | 9.58 | 9.18 | 8.94 | 8.68",
+   "rationale": "OPT-175B row (r1), column g128 (r0) = 9.58; caption says 2-bit, group size 128."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0170",
+   "status": "supported",
+   "evidence": "r1: OPT-175B | 8.34 | 9.58 | 9.18 | 8.94 | 8.68",
+   "rationale": "OPT-175B row (r1), column g64 (r0) = 9.18; caption says 2-bit, group size 64."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0171",
+   "status": "supported",
+   "evidence": "r1: OPT-175B | 8.34 | 9.58 | 9.18 | 8.94 | 8.68",
+   "rationale": "OPT-175B row (r1), column g32 (r0) = 8.94; caption says 2-bit, group size 32."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0172",
+   "status": "supported",
+   "evidence": "r1: OPT-175B | 8.34 | 9.58 | 9.18 | 8.94 | 8.68",
+   "rationale": "OPT-175B row (r1), column 3-bit (r0) = 8.68; 3-bit column is the vanilla per-row 3-bit GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0173",
+   "status": "supported",
+   "evidence": "r2: BLOOM | 8.11 | 9.55 | 9.17 | 8.83 | 8.64",
+   "rationale": "BLOOM row (r2), column FP16 (r0) = 8.11; FP16 column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0174",
+   "status": "supported",
+   "evidence": "r2: BLOOM | 8.11 | 9.55 | 9.17 | 8.83 | 8.64",
+   "rationale": "BLOOM row (r2), column g128 (r0) = 9.55; caption says 2-bit, group size 128."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0175",
+   "status": "supported",
+   "evidence": "r2: BLOOM | 8.11 | 9.55 | 9.17 | 8.83 | 8.64",
+   "rationale": "BLOOM row (r2), column g64 (r0) = 9.17; caption says 2-bit, group size 64."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0176",
+   "status": "supported",
+   "evidence": "r2: BLOOM | 8.11 | 9.55 | 9.17 | 8.83 | 8.64",
+   "rationale": "BLOOM row (r2), column g32 (r0) = 8.83; caption says 2-bit, group size 32."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0177",
+   "status": "supported",
+   "evidence": "r2: BLOOM | 8.11 | 9.55 | 9.17 | 8.83 | 8.64",
+   "rationale": "BLOOM row (r2), column 3-bit (r0) = 8.64; 3-bit column is the vanilla per-row 3-bit GPTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0178",
+   "status": "supported",
+   "evidence": "GPTQ can quantize GPT models with 175 billion parameters in approximately four GPU hours, reducing the bitwidth down to 3 or 4 bits per weight",
+   "rationale": "Abstract states 175B models, about four GPU hours and 3 or 4 bits per weight, matching all three details."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0179",
+   "status": "supported",
+   "evidence": "of around 3.25x when using high-end GPUs (NVIDIA A100)",
+   "rationale": "Abstract gives around 3.25x for A100 against FP16 as asserted."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0180",
+   "status": "supported",
+   "evidence": "4.5x when using more cost-effective ones (NVIDIA A6000)",
+   "rationale": "Abstract gives 4.5x for the A6000 against FP16 as asserted."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0200",
+   "status": "partial",
+   "evidence": "Our method more than doubles the compression gains relative to previously-proposed one-shot quantization methods",
+   "rationale": "Source says compression 'gains' more than double; the statement recasts this as doubling the compression itself and adds 'round-to-nearest' and 'similar accuracy' not in this sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0201",
+   "status": "supported",
+   "evidence": "we also show that our method can still provide reasonable accuracy in the extreme quantization regime, in which weights are quantized to 2-bit or even ternary quantization levels",
+   "rationale": "Abstract sentence says exactly this for 2-bit and ternary."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0181",
+   "status": "supported",
+   "evidence": "the parameters of GPT3-175B occupy 326GB (counting in multiples of 1024) of memory when stored in a compact float16 format",
+   "rationale": "Sentence gives 326GB for GPT3-175B in float16 with the multiples-of-1024 note."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0182",
+   "status": "supported",
+   "evidence": "At this scale, ZeroQuant already takes ≈ 3 hours of compute",
+   "rationale": "Text says the 1.3B-parameter scale is the largest ZeroQuant's layer-wise distillation handles and it takes about 3 hours."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0207",
+   "status": "supported",
+   "evidence": "GPTQ quantizes models 100× larger in ≈ 4 hours",
+   "rationale": "Text says GPTQ handles models 100x larger than ZeroQuant's 1.3B limit in about 4 hours."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0244",
+   "status": "supported",
+   "evidence": "LLM.int8() observes that activation outliers in a few feature dimensions break the quantization of larger models, and proposes to fix this problem by keeping those dimensions in higher precision.",
+   "rationale": "Related-work sentence states this about LLM.int8()."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0183",
+   "status": "supported",
+   "evidence": "reports a 3 hour runtime (on the same hardware) for a 1.3B model",
+   "rationale": "'Same hardware' refers to the preceding sentence's single NVIDIA A100, so all stated conditions are covered."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0220",
+   "status": "supported",
+   "evidence": "GPTQ quantizes 1-3 billion parameter models in a matter of minutes and 175B ones in a few hours",
+   "rationale": "Text gives minutes for 1-3B and hours for 175B; the preceding sentence fixes a single A100 GPU."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0184",
+   "status": "supported",
+   "evidence": "it can fully quantize the ResNet-50 model (25M parameters) in ≈ 1 hour on a single GPU",
+   "rationale": "Sentence gives about 1 hour for ResNet-50 on a single GPU for the OBQ algorithm described in this section."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0185",
+   "status": "partial",
+   "evidence": "while taking only < 1 minute rather than ≈ 1 hour",
+   "rationale": "The < 1 minute versus about 1 hour claim is made for 'smaller models' in general (also BERT-base, OPT-125M), not specifically ResNet18/50 as the statement narrows it."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0216",
+   "status": "supported",
+   "evidence": "GPTQ performs on par at 4-bit, and slightly worse than the most accurate methods at 3-bit.",
+   "rationale": "Text states this for Table 1 (ResNet18/50); Table 1 numbers agree."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0217",
+   "status": "supported",
+   "evidence": "it significantly outperforms AdaQuant, the fastest amongst prior PTQ methods",
+   "rationale": "Text says GPTQ significantly outperforms AdaQuant in the ResNet18/50 comparison."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0218",
+   "status": "supported",
+   "evidence": "At 4 bits, both methods perform similarly, and for 3 bits, GPTQ surprisingly performs slightly better.",
+   "rationale": "Text states this for OBQ vs GPTQ on BERT-base and OPT-125M."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0219",
+   "status": "supported",
+   "evidence": "We suspect that this is because some of the additional heuristics used by OBQ, such as early outlier rounding, might require careful adjustments for optimal performance on non-vision models.",
+   "rationale": "Text gives this hedged explanation and the statement keeps the hedge ('may')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0186",
+   "status": "supported",
+   "evidence": "GPTQ loses only 0.03 perplexity at 4-bit on the 175B model",
+   "rationale": "Text gives 0.03 loss for OPT-175B at 4-bit; Table 3 (8.34 to 8.37 WikiText2) is consistent."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0187",
+   "status": "supported",
+   "evidence": "while RTN drops 2.2 points",
+   "rationale": "Text gives a 2.2 point RTN drop for 4-bit on the 175B model; Table 3 (8.34 to 10.54) confirms."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0221",
+   "status": "supported",
+   "evidence": "On OPT models, GPTQ clearly outperforms RTN, by significant margins.",
+   "rationale": "Text says this for OPT at the 3- and 4-bit study; Table 3 WikiText2 confirms."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0222",
+   "status": "supported",
+   "evidence": "GPTQ loses only 0.03 perplexity at 4-bit on the 175B model, while RTN drops 2.2 points, performing worse than the 10× smaller full-precision 13B model",
+   "rationale": "Text states this; Table 3 OPT-175B RTN 10.54 exceeds FP16 OPT-13B 10.13, matching the claim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0223",
+   "status": "supported",
+   "evidence": "At 3-bit, RTN collapses completely, while GPTQ can still maintain reasonable perplexity, in particular for larger models.",
+   "rationale": "Text states this for the OPT/BLOOM 3-bit results."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0224",
+   "status": "supported",
+   "evidence": "BLOOM shows a similar pattern: the gaps between methods are however usually a bit smaller, indicating that this model family might be easier to quantize.",
+   "rationale": "Text says BLOOM shows a similar pattern with usually smaller gaps, matching the statement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0225",
+   "status": "partial",
+   "evidence": "larger models generally (with the exception of OPT-66B 2 ) appear easier to quantize",
+   "rationale": "Text says larger models generally are easier to quantize except OPT-66B, but does not name GPTQ and RTN as the methods for this trend as the statement does."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0227",
+   "status": "supported",
+   "evidence": "We focus on these perplexitybased tasks, as they are known to be particularly sensitive to model quantization",
+   "rationale": "Text states perplexity-based tasks (WikiText2, PTB, C4 listed just before) are particularly sensitive to quantization."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0188",
+   "status": "supported",
+   "evidence": "quantized to 3 bits, this model takes approximately 63GB of memory, including the embeddings and the output layer",
+   "rationale": "Text gives approximately 63GB for 3-bit OPT-175B including FP16 embeddings and output layer."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0189",
+   "status": "supported",
+   "evidence": "consumes another ≈ 9GB for the maximum of 2048 tokens",
+   "rationale": "Text gives about 9GB for the complete key/value history at the 2048-token maximum."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0190",
+   "status": "supported",
+   "evidence": "standard FP16 execution requires 5x80GB GPUs",
+   "rationale": "Text states FP16 OPT-175B execution needs 5 GPUs of 80GB (80GB A100 named in the same paragraph)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0191",
+   "status": "supported",
+   "evidence": "the state-of-the-art 8bit LLM.int8() quantizer (Dettmers et al., 2022) requires 3 such GPUs",
+   "rationale": "'Such GPUs' are the 80GB ones of the previous clause, so 3 for 8-bit LLM.int8() matches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0192",
+   "status": "supported",
+   "evidence": "is about 3.25× faster than the FP16 version (running on 5 GPUs) in terms of average time per token",
+   "rationale": "Sentence gives about 3.25x for 3-bit OPT-175B on a single A100 versus FP16 on 5 GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0193",
+   "status": "supported",
+   "evidence": "reduces latency from 589 milliseconds for FP16 inference (on 8 GPUs) to 130 milliseconds, a 4.5× latency reduction",
+   "rationale": "Sentence gives 589 ms to 130 ms, 4.5x, on 2x A6000 with FP16 on 8 GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0235",
+   "status": "supported",
+   "evidence": "More accessible GPUs, such as the NVIDIA A6000, have much lower memory bandwidth, so this strategy is even more effective",
+   "rationale": "Text says the strategy is even more effective on A6000 due to lower memory bandwidth, backed by 4.5x vs about 3.25x."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0194",
+   "status": "supported",
+   "evidence": "which achieves 9.20 WikiText2 PPL on OPT-175B",
+   "rationale": "Text states ternary quantization with group size 8 gives 9.20 WikiText2 perplexity on OPT-175B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0195",
+   "status": "supported",
+   "evidence": "the perplexity increase is already less than 1.5 points",
+   "rationale": "Text says the group-size-128 increase is under 1.5 points; Table 7 (OPT 9.58-8.34=1.24, BLOOM 9.55-8.11=1.44) agrees."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0196",
+   "status": "supported",
+   "evidence": "dropping to 0.6 - 0.7 at ≈ 2.6 bit (group-size 32)",
+   "rationale": "Text gives 0.6-0.7 at group-size 32; Table 7 (OPT 8.94-8.34=0.60, BLOOM 8.83-8.11=0.72) agrees."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0239",
+   "status": "supported",
+   "evidence": "grouping also makes it possible to achieve reasonable performance for extreme quantization, to around 2-bits per component on average",
+   "rationale": "Text says grouping enables reasonable performance at around 2 bits per component on average."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0240",
+   "status": "supported",
+   "evidence": "which is only slightly worse than vanilla 3-bit",
+   "rationale": "Text says group-size 32 at about 2.6 bit is only slightly worse than vanilla 3-bit; Table 7 (OPT 8.94 vs 8.68, BLOOM 8.83 vs 8.64) agrees."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0197",
+   "status": "supported",
+   "evidence": "group-size 1024 (≈ 0.02 extra bits) improves perplexities by about 0.2 on average",
+   "rationale": "Sentence gives about 0.2 average improvement for group size 1024; Table 5 3/g1024 vs 3-bit rows confirm the 3-bit setting."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0198",
+   "status": "supported",
+   "evidence": "GPTQ is still able to maintain good performance on most tasks, losing only 0.3 - 0.6 points for more than 5× compression",
+   "rationale": "Text gives 0.3-0.6 'on most tasks' at 3-bit; statement keeps the 'most' hedge (Table 5 PTB/BLOOM exceed 0.6 for a few cells)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0199",
+   "status": "supported",
+   "evidence": "at 4 bits, GPTQ models reach only ≤ 0.25 lower perplexity than the full-precision versions",
+   "rationale": "Text gives at most 0.25 gap at 4 bits; Table 5 gaps are 0.03 to 0.25 on both models, consistent with the statement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0228",
+   "status": "supported",
+   "evidence": "At 3-bit, RTN collapses, while GPTQ is still able to maintain good performance on most tasks, losing only 0.3 - 0.6 points for more than 5× compression",
+   "rationale": "Text states this for BLOOM-176B and OPT-175B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0229",
+   "status": "supported",
+   "evidence": "with a large gap to RTN results on OPT-175B",
+   "rationale": "Text notes a large GPTQ-RTN gap at 4 bits on OPT-175B; Table 5 (10.54 vs 8.37) agrees."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0202",
+   "status": "supported",
+   "evidence": "while this works well for low compression targets, e.g., 8-bit weights, they fail to preserve accuracy at higher rates",
+   "rationale": "Text says basic RTN at GPT-175B scale works for 8-bit but fails at higher rates."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0203",
+   "status": "supported",
+   "evidence": "GPTQ can quantize the largest publicly-available models, OPT-175B and BLOOM-176B, in approximately four GPU hours, with minimal increase in perplexity",
+   "rationale": "Sentence states both models, about four GPU hours and minimal perplexity increase."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0204",
+   "status": "supported",
+   "evidence": "we are able to run the compressed OPT-175B model for the first time on a single NVIDIA A100 GPU, or using only two more cost-effective NVIDIA A6000 GPUs",
+   "rationale": "Sentence states single A100 or two A6000s for compressed OPT-175B; GPTQ compression comes from b0050."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0205",
+   "status": "supported",
+   "evidence": "prior post-training methods only remain accurate at 8 bits",
+   "rationale": "Sentence says 3-4 bit quantization of hundreds-of-billions-parameter models is shown here and prior post-training methods only remain accurate at 8 bits."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0206",
+   "status": "supported",
+   "evidence": "compression induces non-trivial tradeoffs between the accuracy of the language modeling (perplexity), bit-width, and the size of the original model",
+   "rationale": "Sentence states non-trivial tradeoffs among perplexity, bit-width and original model size."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0208",
+   "status": "supported",
+   "evidence": "its improvement over quantizing the weights in arbitrary order is generally small, in particular on large, heavily-parametrized layers",
+   "rationale": "Text says OBQ's greedy-order gain over arbitrary order is generally small, especially on large layers."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0245",
+   "status": "partial",
+   "evidence": "Most likely, this is because the slightly lower number of quantized weights with large individual error is balanced out by those weights being quantized towards the end of the process",
+   "rationale": "Mechanism is given only as 'Most likely'; the statement asserts it as established cause and drops the hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0209",
+   "status": "supported",
+   "evidence": "will show that this typically yields results with a final squared error that is similar to the original solutions",
+   "rationale": "Text says same-order quantization typically gives similar final squared error to OBQ (the 'layer-output' wording is a minor gloss)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0210",
+   "status": "supported",
+   "evidence": "This reduces the overall runtime from O(drow · d3col ) to O(max {drow · d2col , d3col}), i.e., by a factor of min {drow, dcol}",
+   "rationale": "Text gives exactly this runtime reduction for same-order quantization."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0246",
+   "status": "supported",
+   "evidence": "HF depends only on the layer inputs XF , which are the same for all rows, and not on any weights",
+   "rationale": "Text explains the shared inverse Hessian across rows by dependence on layer inputs only, not on weights."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0211",
+   "status": "supported",
+   "evidence": "This provides an order of magnitude speedup for very large models in practice, making it a critical component of our algorithm.",
+   "rationale": "Text states order-of-magnitude speedup for very large models; B = 128 appears in b0081."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0212",
+   "status": "supported",
+   "evidence": "it almost certainly occurs for at least a few layers on models that are larger than a few billion parameters",
+   "rationale": "Text states the indefiniteness almost certainly occurs for at least a few layers above a few billion parameters and becomes more probable with size."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0249",
+   "status": "partial",
+   "evidence": "The main issue appears to be the repeated applications of Equation (5), which accumulate various numerical errors, especially through the additional matrix inversion.",
+   "rationale": "Source attributes errors to repeated applications of Equation (5) and the extra inversion; 'block' inverse-Hessian updates is the statement's own characterisation, not in this text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0250",
+   "status": "supported",
+   "evidence": "it can occur that the matrix H-1 F becomes indefinite, which we notice can cause the algorithm to aggressively update the remaining weights in incorrect directions, resulting in an arbitrarily-bad quantization of the corresponding layer",
+   "rationale": "Text states exactly this consequence of an indefinite inverse Hessian."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0213",
+   "status": "supported",
+   "evidence": "For smaller models, applying dampening, that is adding a small constant λ (we always choose 1% of the average diagonal value) to the diagonal elements of H appears to be sufficient to avoid numerical issues.",
+   "rationale": "Text gives 1% of the average diagonal for smaller models; the source hedges with 'appears', which the statement drops lightly."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0214",
+   "status": "supported",
+   "evidence": "In combination with mild dampening, the resulting method is robust enough to execute on huge models without issues.",
+   "rationale": "Text says Cholesky plus mild dampening is robust for huge models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0251",
+   "status": "supported",
+   "evidence": "the row removal via (3) for our symmetric H-1 essentially corresponds to taking a Cholesky decomposition",
+   "rationale": "Text says row removal is essentially a Cholesky decomposition, so Cholesky kernels can precompute needed rows."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0252",
+   "status": "supported",
+   "evidence": "As a bonus, using a well-optimized Cholesky kernel also yields further speedup.",
+   "rationale": "Text states the speedup from a well-optimized Cholesky kernel."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0215",
+   "status": "supported",
+   "evidence": "We find that this brings noticeable improvements at negligible extra cost.",
+   "rationale": "Text says quantizing on the already-quantized block's inputs brings noticeable improvements at negligible cost ('accuracy' is implied)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0226",
+   "status": "partial",
+   "evidence": "it appears that this is correlated with the fact that this trained model has a significant fraction of dead units in the early layers, which may make it harder to compress",
+   "rationale": "Footnote only says an unnamed 'this' (the OPT-66B exception, not in the cited block) correlates with dead units; 'harder than its size suggests' is inferred and the hedging 'may' is dropped."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0230",
+   "status": "supported",
+   "evidence": "grouping interacts very well with GPTQ, as the group parameters can be determined during the quantization process of each layer, always using the most current updated weights",
+   "rationale": "Text states exactly this reason for the good interaction with grouping."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0231",
+   "status": "supported",
+   "evidence": "Unlike LLM.int8(), which reduces memory costs but has the same runtime as the FP16 baseline, we show that our quantized models can achieve significant speedups for this application.",
+   "rationale": "Text contrasts LLM.int8() (same runtime as FP16) with GPTQ's significant speedups for generation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0232",
+   "status": "supported",
+   "evidence": "Increasing the speed at which the user receives generated results is challenging, as compute is dominated by matrix-vector products. Unlike matrix-matrix products, these are primarily limited by memory bandwidth.",
+   "rationale": "Text says generation compute is dominated by matrix-vector products that are primarily memory-bandwidth limited."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0233",
+   "status": "supported",
+   "evidence": "While dequantization consumes extra compute, the kernel has to access a lot less memory, leading to significant speedups, as shown in Table 6.",
+   "rationale": "Text gives this mechanism for the quantized-matrix full-precision-vector kernel."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0234",
+   "status": "supported",
+   "evidence": "We note that almost all of the speedup is due to our kernels, as communication costs are negligible in our standard HuggingFace-accelerate-like setting",
+   "rationale": "Text states this for the Table 6 speedups (OPT-175B per b0114) with the HuggingFace-accelerate-like setting as the reason."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0236",
+   "status": "supported",
+   "evidence": "quantization appears \"easier\" across the whole spectrum of models at 4-bit, where even RTN performs relatively well, and 2) at 3-bit, RTN breaks down, while GPTQ still provides good accuracy",
+   "rationale": "Text states this for the zero-shot LAMBADA results; Figure 3 caption in b0116 covers OPT and BLOOM."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0237",
+   "status": "supported",
+   "evidence": "As shown in the last rows of Table 5, this can bring noticeable extra accuracy for the largest models at 3-bit.",
+   "rationale": "Text says grouping gives noticeable extra 3-bit accuracy for the largest models, which Table 5 shows are OPT-175B and BLOOM-176B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0238",
+   "status": "supported",
+   "evidence": "as visualized in Figure 4, it significantly reduces the accuracy losses for medium sized models at 4-bit precision",
+   "rationale": "Text says grouping significantly reduces 4-bit losses on medium models; Figure 4 labels (b0155/b0157/b0158) give OPT 1.3B to 30B and g1024/g128."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0241",
+   "status": "supported",
+   "evidence": "GPTQ can accurately compress some of the largest publicly-available models down to 3 and 4 bits, which leads to significant usability improvements, and to end-to-end speedups, at low accuracy loss",
+   "rationale": "Summary sentence states this verbatim in substance."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0242",
+   "status": "supported",
+   "evidence": "our method obtains speedups from reduced memory movement, and does not lead to computational reductions",
+   "rationale": "Limitations sentence states speedups come from reduced memory movement, not reduced computation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0243",
+   "status": "supported",
+   "evidence": "our method currently does not provide speedups for the actual multiplications, due to the lack of hardware support for mixed-precision operands (e.g. FP16 x INT4) on mainstream architectures",
+   "rationale": "Sentence gives this limitation and reason, matching the statement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0247",
+   "status": "supported",
+   "evidence": "a direct implementation of the scheme described previously will not be fast in practice, because the algorithm has a relatively low compute-to-memory-access ratio",
+   "rationale": "Text gives low compute-to-memory ratio and, in the same paragraph, the memory-bandwidth bottleneck on GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0248",
+   "status": "supported",
+   "evidence": "The final rounding decisions for column i are only affected by updates performed on this very column, and so updates to later columns are irrelevant at this point in the process.",
+   "rationale": "Text gives this as the reason updates can be lazily batched."
+  }
+ ]
+}

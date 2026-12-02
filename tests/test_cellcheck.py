@@ -51,6 +51,14 @@ def test_defers_instead_of_confirming(value, statement, cond, reason):
     assert r.verdict is None and r.reason.startswith(reason), r.reason
 
 
+def test_gloss_in_statement_defers():
+    ok = item(31.12, "GPTQ 4-bit OPT-125M (per-row) WikiText2 perplexity is 31.12")
+    assert check_cell(ok, BLOCK, ALLOWED).verdict  # "per-row" is in the setup paragraph
+    gloss = item(31.12, "GPTQ (second-order token-wise reconstruction) 4-bit OPT-125M WikiText2 perplexity is 31.12")
+    r = check_cell(gloss, BLOCK, ALLOWED)
+    assert r.verdict is None and r.reason.startswith("statement gloss")
+
+
 def test_condition_rules():
     ok = item(31.12, "GPTQ 4-bit OPT-125M WikiText2 perplexity is 31.12",
               activation_bits=16, group_size=-1, calibration_data="C4", calibration_samples=128)

@@ -1,0 +1,1687 @@
+{
+ "paper": "arxiv-2211.10438",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0028",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row of Table 3, Average column is 66.9; Table 2 gives FP16/FP16 settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0029",
+   "status": "supported",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row of Table 3, WikiText column is 10.99; Table 2 gives FP16/FP16 settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0037",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row of Table 3, Average column is 35.5; Table 2 gives per-tensor/per-tensor dynamic settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0038",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row of Table 3, WikiText column is 93080; Table 2 gives per-tensor/per-tensor dynamic settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0046",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row of Table 3, Average column is 35.8; Table 2 gives group-wise/per-token dynamic settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0047",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row of Table 3, WikiText column is 84648; Table 2 gives group-wise/per-token dynamic settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0055",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row of Table 3, Average column is 66.7; Table 2 gives per-channel/per-token dynamic+FP16 settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0056",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row of Table 3, WikiText column is 11.1; Table 2 gives per-channel/per-token dynamic+FP16 settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0064",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row of Table 3, Average column is 36.0; Table 2 gives per-tensor/per-tensor static settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0065",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row of Table 3, WikiText column is 96151; Table 2 gives per-tensor/per-tensor static settings."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0073",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row of Table 3, Average column is 66.5; Table 2 gives per-tensor/per-token dynamic settings. alpha 0.5 and 512 Pile calibration samples are in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0074",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row of Table 3, WikiText column is 11.11; Table 2 gives per-tensor/per-token dynamic settings. alpha 0.5 and 512 Pile calibration samples are in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0082",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row of Table 3, Average column is 66.4; Table 2 gives per-tensor/per-tensor dynamic settings. alpha 0.5 and 512 Pile calibration samples are in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0083",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row of Table 3, WikiText column is 11.14; Table 2 gives per-tensor/per-tensor dynamic settings. alpha 0.5 and 512 Pile calibration samples are in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0091",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row of Table 3, Average column is 66.8; Table 2 gives per-tensor/per-tensor static settings. alpha 0.5 and 512 Pile calibration samples are in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0092",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row of Table 3, WikiText column is 11.17; Table 2 gives per-tensor/per-tensor static settings. alpha 0.5 and 512 Pile calibration samples are in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0093",
+   "status": "supported",
+   "evidence": "r1: FP16 | 71.6% | 68.2% | 73.8%",
+   "rationale": "FP16 row of Table 4, OPT-175B column is 71.6 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0094",
+   "status": "supported",
+   "evidence": "r1: FP16 | 71.6% | 68.2% | 73.8%",
+   "rationale": "FP16 row of Table 4, BLOOM-176B column is 68.2 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0095",
+   "status": "supported",
+   "evidence": "r1: FP16 | 71.6% | 68.2% | 73.8%",
+   "rationale": "FP16 row of Table 4, GLM-130B column is 73.8 on average(LAMBADA, MMLU, MNLI, QNLI) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0096",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 32.3% | 64.2% | 26.9%",
+   "rationale": "W8A8 row of Table 4, OPT-175B column is 32.3 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0097",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 32.3% | 64.2% | 26.9%",
+   "rationale": "W8A8 row of Table 4, BLOOM-176B column is 64.2 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0098",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 32.3% | 64.2% | 26.9%",
+   "rationale": "W8A8 row of Table 4, GLM-130B column is 26.9 on average(LAMBADA, MMLU, MNLI, QNLI) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0099",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 31.7% | 67.4% | 26.7%",
+   "rationale": "ZeroQuant row of Table 4, OPT-175B column is 31.7 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0100",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 31.7% | 67.4% | 26.7%",
+   "rationale": "ZeroQuant row of Table 4, BLOOM-176B column is 67.4 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0101",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 31.7% | 67.4% | 26.7%",
+   "rationale": "ZeroQuant row of Table 4, GLM-130B column is 26.7 on average(LAMBADA, MMLU, MNLI, QNLI) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0102",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 71.4% | 68.0% | 73.8%",
+   "rationale": "LLM.int8() row of Table 4, OPT-175B column is 71.4 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0103",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 71.4% | 68.0% | 73.8%",
+   "rationale": "LLM.int8() row of Table 4, BLOOM-176B column is 68.0 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0104",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 71.4% | 68.0% | 73.8%",
+   "rationale": "LLM.int8() row of Table 4, GLM-130B column is 73.8 on average(LAMBADA, MMLU, MNLI, QNLI) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0105",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 31.7% | 54.1% | 63.5%",
+   "rationale": "Outlier Suppression row of Table 4, OPT-175B column is 31.7 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0106",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 31.7% | 54.1% | 63.5%",
+   "rationale": "Outlier Suppression row of Table 4, BLOOM-176B column is 54.1 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0107",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 31.7% | 54.1% | 63.5%",
+   "rationale": "Outlier Suppression row of Table 4, GLM-130B column is 63.5 on average(LAMBADA, MMLU, MNLI, QNLI) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0108",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 71.2% | 68.3% | 73.7%",
+   "rationale": "SmoothQuant-O1 row of Table 4, OPT-175B column is 71.2 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0109",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 71.2% | 68.3% | 73.7%",
+   "rationale": "SmoothQuant-O1 row of Table 4, BLOOM-176B column is 68.3 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0110",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 71.2% | 68.3% | 73.7%",
+   "rationale": "SmoothQuant-O1 row of Table 4, GLM-130B column is 73.7 on average(LAMBADA, MMLU, MNLI, QNLI) per caption. alpha 0.75 for GLM is in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0111",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 71.1% | 68.4% | 72.5%",
+   "rationale": "SmoothQuant-O2 row of Table 4, OPT-175B column is 71.1 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0112",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 71.1% | 68.4% | 72.5%",
+   "rationale": "SmoothQuant-O2 row of Table 4, BLOOM-176B column is 68.4 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0113",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 71.1% | 68.4% | 72.5%",
+   "rationale": "SmoothQuant-O2 row of Table 4, GLM-130B column is 72.5 on average(LAMBADA, MMLU, MNLI, QNLI) per caption. alpha 0.75 for GLM is in b0096."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0114",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 71.1% | 67.4% | 72.8%",
+   "rationale": "SmoothQuant-O3 row of Table 4, OPT-175B column is 71.1 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0115",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 71.1% | 67.4% | 72.8%",
+   "rationale": "SmoothQuant-O3 row of Table 4, BLOOM-176B column is 67.4 on average(WinoGrande, HellaSwag, PIQA, LAMBADA) per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0116",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 71.1% | 67.4% | 72.8%",
+   "rationale": "SmoothQuant-O3 row of Table 4, GLM-130B column is 72.8 on average(LAMBADA, MMLU, MNLI, QNLI) per caption. Top-2% clipping for GLM static calibration is stated in b0109."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0137",
+   "status": "supported",
+   "evidence": "r1: Llama-2-7B | FP16 W8A8 SQ | 5.474 5.515 | 0.85",
+   "rationale": "Llama-2-7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 5.474 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0138",
+   "status": "supported",
+   "evidence": "r1: Llama-2-7B | FP16 W8A8 SQ | 5.474 5.515 | 0.85",
+   "rationale": "Llama-2-7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 5.515 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0139",
+   "status": "supported",
+   "evidence": "r2: Llama-2-13B | FP16 W8A8 SQ | 4.950 4.929 | 0.85",
+   "rationale": "Llama-2-13B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 4.95 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0140",
+   "status": "supported",
+   "evidence": "r2: Llama-2-13B | FP16 W8A8 SQ | 4.950 4.929 | 0.85",
+   "rationale": "Llama-2-13B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 4.929 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0141",
+   "status": "supported",
+   "evidence": "r3: Llama-2-70B | FP16 W8A8 SQ | 3.320 3.359 | 0.9",
+   "rationale": "Llama-2-70B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 3.32 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0142",
+   "status": "supported",
+   "evidence": "r3: Llama-2-70B | FP16 W8A8 SQ | 3.320 3.359 | 0.9",
+   "rationale": "Llama-2-70B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 3.359 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0143",
+   "status": "supported",
+   "evidence": "r4: Falcon-7B | FP16 W8A8 SQ | 6.590 6.629 | 0.6",
+   "rationale": "Falcon-7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 6.59 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0144",
+   "status": "supported",
+   "evidence": "r4: Falcon-7B | FP16 W8A8 SQ | 6.590 6.629 | 0.6",
+   "rationale": "Falcon-7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 6.629 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0145",
+   "status": "supported",
+   "evidence": "r5: Falcon-40B | FP16 W8A8 SQ | 5.228 5.255 | 0.7",
+   "rationale": "Falcon-40B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 5.228 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0146",
+   "status": "supported",
+   "evidence": "r5: Falcon-40B | FP16 W8A8 SQ | 5.228 5.255 | 0.7",
+   "rationale": "Falcon-40B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 5.255 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0147",
+   "status": "supported",
+   "evidence": "r6: Mistral-7B | FP16 W8A8 SQ | 5.253 5.277 | 0.8",
+   "rationale": "Mistral-7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 5.253 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0148",
+   "status": "supported",
+   "evidence": "r6: Mistral-7B | FP16 W8A8 SQ | 5.253 5.277 | 0.8",
+   "rationale": "Mistral-7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 5.277 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0149",
+   "status": "supported",
+   "evidence": "r7: Mixtral-8x7B | FP16 W8A8 SQ | 3.842 3.893 | 0.8",
+   "rationale": "Mixtral-8x7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 3.842 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0150",
+   "status": "supported",
+   "evidence": "r7: Mixtral-8x7B | FP16 W8A8 SQ | 3.842 3.893 | 0.8",
+   "rationale": "Mixtral-8x7B row of Table 7: merged 'FP16 W8A8 SQ' cell pairs in order FP16 with the first PPL and W8A8 SQ with the second, giving 3.893 here; seq len 2048 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0151",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 512 row: decoding latency cell is 422 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0152",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 512 row: decoding latency cell is 314 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0153",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 512 row: decoding speedup over FP16 cell is 1.35 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0154",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 512 row: memory cell is 57.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0155",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 512 row: memory cell is 30.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0156",
+   "status": "supported",
+   "evidence": "r3: 1 | 512 | 422 | 314 | 1.35× | 57 | 30 | 1.91×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 512 row: memory saving over FP16 cell is 1.91 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0157",
+   "status": "supported",
+   "evidence": "r4: 1 | 1024 | 559 | 440 | 1.27× | 58 | 31 | 1.87×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 1024 row: decoding latency cell is 559 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0158",
+   "status": "supported",
+   "evidence": "r4: 1 | 1024 | 559 | 440 | 1.27× | 58 | 31 | 1.87×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 1024 row: decoding latency cell is 440 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0159",
+   "status": "supported",
+   "evidence": "r4: 1 | 1024 | 559 | 440 | 1.27× | 58 | 31 | 1.87×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 1024 row: decoding speedup over FP16 cell is 1.27 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0160",
+   "status": "supported",
+   "evidence": "r4: 1 | 1024 | 559 | 440 | 1.27× | 58 | 31 | 1.87×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 1024 row: memory cell is 58.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0161",
+   "status": "supported",
+   "evidence": "r4: 1 | 1024 | 559 | 440 | 1.27× | 58 | 31 | 1.87×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 1024 row: memory cell is 31.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0162",
+   "status": "supported",
+   "evidence": "r4: 1 | 1024 | 559 | 440 | 1.27× | 58 | 31 | 1.87×",
+   "rationale": "OPT-30B block of Table 8, bs 1 seq 1024 row: memory saving over FP16 cell is 1.87 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0163",
+   "status": "supported",
+   "evidence": "r5: 16 | 512 | 2488 | 1753 | 1.42× | 69 | 44 | 1.59×",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 512 row: decoding latency cell is 2488 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0164",
+   "status": "supported",
+   "evidence": "r5: 16 | 512 | 2488 | 1753 | 1.42× | 69 | 44 | 1.59×",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 512 row: decoding latency cell is 1753 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0165",
+   "status": "supported",
+   "evidence": "r5: 16 | 512 | 2488 | 1753 | 1.42× | 69 | 44 | 1.59×",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 512 row: decoding speedup over FP16 cell is 1.42 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0166",
+   "status": "supported",
+   "evidence": "r5: 16 | 512 | 2488 | 1753 | 1.42× | 69 | 44 | 1.59×",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 512 row: memory cell is 69.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0167",
+   "status": "supported",
+   "evidence": "r5: 16 | 512 | 2488 | 1753 | 1.42× | 69 | 44 | 1.59×",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 512 row: memory cell is 44.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0168",
+   "status": "supported",
+   "evidence": "r5: 16 | 512 | 2488 | 1753 | 1.42× | 69 | 44 | 1.59×",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 512 row: memory saving over FP16 cell is 1.59 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0169",
+   "status": "supported",
+   "evidence": "r6: 16 | 1024 | OOM | 3947 | - | OOM | 61 | -",
+   "rationale": "Table 8 OPT-30B bs 16 seq 1024 row shows OOM for FP16 in both latency and memory columns, so it ran out of memory."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0170",
+   "status": "supported",
+   "evidence": "r6: 16 | 1024 | OOM | 3947 | - | OOM | 61 | -",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 1024 row: decoding latency cell is 3947 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0171",
+   "status": "supported",
+   "evidence": "r6: 16 | 1024 | OOM | 3947 | - | OOM | 61 | -",
+   "rationale": "OPT-30B block of Table 8, bs 16 seq 1024 row: memory cell is 61.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0172",
+   "status": "supported",
+   "evidence": "r8: 1 | 512 | 426 | 359 | 1.19× | 44 | 23 | 1.87×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 512 row: decoding latency cell is 426 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0173",
+   "status": "supported",
+   "evidence": "r8: 1 | 512 | 426 | 359 | 1.19× | 44 | 23 | 1.87×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 512 row: decoding latency cell is 359 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0174",
+   "status": "supported",
+   "evidence": "r8: 1 | 512 | 426 | 359 | 1.19× | 44 | 23 | 1.87×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 512 row: decoding speedup over FP16 cell is 1.19 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0175",
+   "status": "supported",
+   "evidence": "r8: 1 | 512 | 426 | 359 | 1.19× | 44 | 23 | 1.87×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 512 row: memory cell is 44.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0176",
+   "status": "supported",
+   "evidence": "r8: 1 | 512 | 426 | 359 | 1.19× | 44 | 23 | 1.87×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 512 row: memory cell is 23.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0177",
+   "status": "supported",
+   "evidence": "r8: 1 | 512 | 426 | 359 | 1.19× | 44 | 23 | 1.87×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 512 row: memory saving over FP16 cell is 1.87 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0178",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 1024 row: decoding latency cell is 571 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0179",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 1024 row: decoding latency cell is 475 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0180",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 1024 row: decoding speedup over FP16 cell is 1.2 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0181",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 1024 row: memory cell is 44.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0182",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 1024 row: memory cell is 24.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0183",
+   "status": "supported",
+   "evidence": "r9: 1 | 1024 | 571 | 475 | 1.20× | 44 | 24 | 1.85×",
+   "rationale": "OPT-175B block of Table 8, bs 1 seq 1024 row: memory saving over FP16 cell is 1.85 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0184",
+   "status": "supported",
+   "evidence": "r10: 16 | 512 | 2212 | 1628 | 1.36× | 50 | 30 | 1.67×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 512 row: decoding latency cell is 2212 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0185",
+   "status": "supported",
+   "evidence": "r10: 16 | 512 | 2212 | 1628 | 1.36× | 50 | 30 | 1.67×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 512 row: decoding latency cell is 1628 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0186",
+   "status": "supported",
+   "evidence": "r10: 16 | 512 | 2212 | 1628 | 1.36× | 50 | 30 | 1.67×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 512 row: decoding speedup over FP16 cell is 1.36 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0187",
+   "status": "supported",
+   "evidence": "r10: 16 | 512 | 2212 | 1628 | 1.36× | 50 | 30 | 1.67×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 512 row: memory cell is 50.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0188",
+   "status": "supported",
+   "evidence": "r10: 16 | 512 | 2212 | 1628 | 1.36× | 50 | 30 | 1.67×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 512 row: memory cell is 30.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0189",
+   "status": "supported",
+   "evidence": "r10: 16 | 512 | 2212 | 1628 | 1.36× | 50 | 30 | 1.67×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 512 row: memory saving over FP16 cell is 1.67 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0190",
+   "status": "supported",
+   "evidence": "r11: 16 | 1024 | 4133 | 3231 | 1.28× | 56 | 37 | 1.52×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 1024 row: decoding latency cell is 4133 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0191",
+   "status": "supported",
+   "evidence": "r11: 16 | 1024 | 4133 | 3231 | 1.28× | 56 | 37 | 1.52×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 1024 row: decoding latency cell is 3231 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0192",
+   "status": "supported",
+   "evidence": "r11: 16 | 1024 | 4133 | 3231 | 1.28× | 56 | 37 | 1.52×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 1024 row: decoding speedup over FP16 cell is 1.28 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0193",
+   "status": "supported",
+   "evidence": "r11: 16 | 1024 | 4133 | 3231 | 1.28× | 56 | 37 | 1.52×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 1024 row: memory cell is 56.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0194",
+   "status": "supported",
+   "evidence": "r11: 16 | 1024 | 4133 | 3231 | 1.28× | 56 | 37 | 1.52×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 1024 row: memory cell is 37.0 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0195",
+   "status": "supported",
+   "evidence": "r11: 16 | 1024 | 4133 | 3231 | 1.28× | 56 | 37 | 1.52×",
+   "rationale": "OPT-175B block of Table 8, bs 16 seq 1024 row: memory saving over FP16 cell is 1.52 (header r1 columns FP16/Ours/Speedup/FP16/Ours/Saving); A100 80GB from b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0200",
+   "status": "supported",
+   "evidence": "r1: FP16 | 76.6% | 62.1% | 81.0% | 72.9% | 73.1%",
+   "rationale": "Table 9 FP16 row, Average column is 73.1%; average over LAMBADA, HellaSwag, PIQA, WinoGrande per header."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0205",
+   "status": "supported",
+   "evidence": "r2: INT8 | 77.2% | 60.4% | 80.7% | 74.1% | 73.1%",
+   "rationale": "Table 9 INT8 row, Average column is 73.1%; average over LAMBADA, HellaSwag, PIQA, WinoGrande per header."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0206",
+   "status": "supported",
+   "evidence": "r1: 128 | FP16 INT8 | 16 8 | 232ms 253ms | 1040GB 527GB",
+   "rationale": "Table 10 row seq len 128: merged FP16/INT8 cells map 16 GPUs and latency 232ms to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0207",
+   "status": "supported",
+   "evidence": "r1: 128 | FP16 INT8 | 16 8 | 232ms 253ms | 1040GB 527GB",
+   "rationale": "Table 10 row seq len 128: merged FP16/INT8 cells map 16 GPUs and memory 1040GB to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0208",
+   "status": "supported",
+   "evidence": "r1: 128 | FP16 INT8 | 16 8 | 232ms 253ms | 1040GB 527GB",
+   "rationale": "Table 10 row seq len 128: merged FP16/INT8 cells map 8 GPUs and latency 253ms to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0209",
+   "status": "supported",
+   "evidence": "r1: 128 | FP16 INT8 | 16 8 | 232ms 253ms | 1040GB 527GB",
+   "rationale": "Table 10 row seq len 128: merged FP16/INT8 cells map 8 GPUs and memory 527GB to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0210",
+   "status": "supported",
+   "evidence": "r2: 256 | FP16 INT8 | 16 8 | 451ms 434ms | 1054GB 533GB",
+   "rationale": "Table 10 row seq len 256: merged FP16/INT8 cells map 16 GPUs and latency 451ms to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0211",
+   "status": "supported",
+   "evidence": "r2: 256 | FP16 INT8 | 16 8 | 451ms 434ms | 1054GB 533GB",
+   "rationale": "Table 10 row seq len 256: merged FP16/INT8 cells map 16 GPUs and memory 1054GB to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0212",
+   "status": "supported",
+   "evidence": "r2: 256 | FP16 INT8 | 16 8 | 451ms 434ms | 1054GB 533GB",
+   "rationale": "Table 10 row seq len 256: merged FP16/INT8 cells map 8 GPUs and latency 434ms to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0213",
+   "status": "supported",
+   "evidence": "r2: 256 | FP16 INT8 | 16 8 | 451ms 434ms | 1054GB 533GB",
+   "rationale": "Table 10 row seq len 256: merged FP16/INT8 cells map 8 GPUs and memory 533GB to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0214",
+   "status": "supported",
+   "evidence": "r3: 512 | FP16 INT8 | 16 8 | 838ms 839ms | 1068GB 545GB",
+   "rationale": "Table 10 row seq len 512: merged FP16/INT8 cells map 16 GPUs and latency 838ms to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0215",
+   "status": "supported",
+   "evidence": "r3: 512 | FP16 INT8 | 16 8 | 838ms 839ms | 1068GB 545GB",
+   "rationale": "Table 10 row seq len 512: merged FP16/INT8 cells map 16 GPUs and memory 1068GB to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0216",
+   "status": "supported",
+   "evidence": "r3: 512 | FP16 INT8 | 16 8 | 838ms 839ms | 1068GB 545GB",
+   "rationale": "Table 10 row seq len 512: merged FP16/INT8 cells map 8 GPUs and latency 839ms to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0217",
+   "status": "supported",
+   "evidence": "r3: 512 | FP16 INT8 | 16 8 | 838ms 839ms | 1068GB 545GB",
+   "rationale": "Table 10 row seq len 512: merged FP16/INT8 cells map 8 GPUs and memory 545GB to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0218",
+   "status": "supported",
+   "evidence": "r4: 1024 | FP16 INT8 | 16 8 | 1707ms 1689ms | 1095GB 570GB",
+   "rationale": "Table 10 row seq len 1024: merged FP16/INT8 cells map 16 GPUs and latency 1707ms to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0219",
+   "status": "supported",
+   "evidence": "r4: 1024 | FP16 INT8 | 16 8 | 1707ms 1689ms | 1095GB 570GB",
+   "rationale": "Table 10 row seq len 1024: merged FP16/INT8 cells map 16 GPUs and memory 1095GB to FP16 in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0220",
+   "status": "supported",
+   "evidence": "r4: 1024 | FP16 INT8 | 16 8 | 1707ms 1689ms | 1095GB 570GB",
+   "rationale": "Table 10 row seq len 1024: merged FP16/INT8 cells map 8 GPUs and latency 1689ms to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0221",
+   "status": "supported",
+   "evidence": "r4: 1024 | FP16 INT8 | 16 8 | 1707ms 1689ms | 1095GB 570GB",
+   "rationale": "Table 10 row seq len 1024: merged FP16/INT8 cells map 8 GPUs and memory 570GB to SmoothQuant in order; text confirms 16 to 8 GPUs and A100 80GB."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0222",
+   "status": "supported",
+   "evidence": "r2: FP16 | 152.6 | 296.3 | 343.0 | 659.9",
+   "rationale": "Table 11 FP16 row, OPT-13B column at seq len 256 (header r1) is 152.6 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0223",
+   "status": "supported",
+   "evidence": "r2: FP16 | 152.6 | 296.3 | 343.0 | 659.9",
+   "rationale": "Table 11 FP16 row, OPT-13B column at seq len 512 (header r1) is 296.3 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0224",
+   "status": "supported",
+   "evidence": "r2: FP16 | 152.6 | 296.3 | 343.0 | 659.9",
+   "rationale": "Table 11 FP16 row, OPT-30B column at seq len 256 (header r1) is 343 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0225",
+   "status": "supported",
+   "evidence": "r2: FP16 | 152.6 | 296.3 | 343.0 | 659.9",
+   "rationale": "Table 11 FP16 row, OPT-30B column at seq len 512 (header r1) is 659.9 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0226",
+   "status": "supported",
+   "evidence": "r3: LLM.int8() | 237.1 | 371.5 | 387.9 | 654.9",
+   "rationale": "Table 11 LLM.int8() row, OPT-13B column at seq len 256 (header r1) is 237.1 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0227",
+   "status": "supported",
+   "evidence": "r3: LLM.int8() | 237.1 | 371.5 | 387.9 | 654.9",
+   "rationale": "Table 11 LLM.int8() row, OPT-13B column at seq len 512 (header r1) is 371.5 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0228",
+   "status": "supported",
+   "evidence": "r3: LLM.int8() | 237.1 | 371.5 | 387.9 | 654.9",
+   "rationale": "Table 11 LLM.int8() row, OPT-30B column at seq len 256 (header r1) is 387.9 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0229",
+   "status": "supported",
+   "evidence": "r3: LLM.int8() | 237.1 | 371.5 | 387.9 | 654.9",
+   "rationale": "Table 11 LLM.int8() row, OPT-30B column at seq len 512 (header r1) is 654.9 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0230",
+   "status": "supported",
+   "evidence": "r4: SmoothQuant-O1 | 124.5 | 243.3 | 246.7 | 490.7",
+   "rationale": "Table 11 SmoothQuant-O1 row, OPT-13B column at seq len 256 (header r1) is 124.5 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0231",
+   "status": "supported",
+   "evidence": "r4: SmoothQuant-O1 | 124.5 | 243.3 | 246.7 | 490.7",
+   "rationale": "Table 11 SmoothQuant-O1 row, OPT-13B column at seq len 512 (header r1) is 243.3 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0232",
+   "status": "supported",
+   "evidence": "r4: SmoothQuant-O1 | 124.5 | 243.3 | 246.7 | 490.7",
+   "rationale": "Table 11 SmoothQuant-O1 row, OPT-30B column at seq len 256 (header r1) is 246.7 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0233",
+   "status": "supported",
+   "evidence": "r4: SmoothQuant-O1 | 124.5 | 243.3 | 246.7 | 490.7",
+   "rationale": "Table 11 SmoothQuant-O1 row, OPT-30B column at seq len 512 (header r1) is 490.7 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0234",
+   "status": "supported",
+   "evidence": "r5: SmoothQuant-O2 | 120.5 | 235.1 | 240.2 | 478.3",
+   "rationale": "Table 11 SmoothQuant-O2 row, OPT-13B column at seq len 256 (header r1) is 120.5 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0235",
+   "status": "supported",
+   "evidence": "r5: SmoothQuant-O2 | 120.5 | 235.1 | 240.2 | 478.3",
+   "rationale": "Table 11 SmoothQuant-O2 row, OPT-13B column at seq len 512 (header r1) is 235.1 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0236",
+   "status": "supported",
+   "evidence": "r5: SmoothQuant-O2 | 120.5 | 235.1 | 240.2 | 478.3",
+   "rationale": "Table 11 SmoothQuant-O2 row, OPT-30B column at seq len 256 (header r1) is 240.2 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0237",
+   "status": "supported",
+   "evidence": "r5: SmoothQuant-O2 | 120.5 | 235.1 | 240.2 | 478.3",
+   "rationale": "Table 11 SmoothQuant-O2 row, OPT-30B column at seq len 512 (header r1) is 478.3 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0238",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 112.1 | 223.1 | 227.6 | 458.4",
+   "rationale": "Table 11 SmoothQuant-O3 row, OPT-13B column at seq len 256 (header r1) is 112.1 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0239",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 112.1 | 223.1 | 227.6 | 458.4",
+   "rationale": "Table 11 SmoothQuant-O3 row, OPT-13B column at seq len 512 (header r1) is 223.1 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0240",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 112.1 | 223.1 | 227.6 | 458.4",
+   "rationale": "Table 11 SmoothQuant-O3 row, OPT-30B column at seq len 256 (header r1) is 227.6 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0241",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 112.1 | 223.1 | 227.6 | 458.4",
+   "rationale": "Table 11 SmoothQuant-O3 row, OPT-30B column at seq len 512 (header r1) is 458.4 ms; batch size 4 from caption, PyTorch single A100 80GB from b0212/b0123."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0242",
+   "status": "supported",
+   "evidence": "We demonstrate up to 1.56× speedup and 2× memory reduction for LLMs with negligible loss in accuracy.",
+   "rationale": "Abstract states the 1.56x speedup and 2x memory reduction with negligible accuracy loss for SmoothQuant W8A8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0243",
+   "status": "supported",
+   "evidence": "SmoothQuant enables serving 530B LLM within a single node.",
+   "rationale": "Abstract sentence says SmoothQuant enables serving a 530B LLM within a single node."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0244",
+   "status": "supported",
+   "evidence": "Based on the fact that weights are easy to quantize while activations are not, SmoothQuant smooths the activation outliers by offline migrating the quantization difficulty from activations to weights with a mathematically equivalent transformation.",
+   "rationale": "Abstract gives the weights-easy/activations-hard rationale and offline difficulty migration via an equivalent transformation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0245",
+   "status": "supported",
+   "evidence": "SmoothQuant enables an INT8 quantization of both weights and activations for all the matrix multiplications in LLMs, including OPT, BLOOM, GLM, MT-NLG, Llama-1/2, Falcon, Mistral, and Mixtral models.",
+   "rationale": "Abstract lists all named model families for INT8 weight-and-activation quantization of all matrix multiplications."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0246",
+   "status": "supported",
+   "evidence": "For instance, INT8 quantization of weights and activations can halve the GPU memory usage and nearly double the throughput of matrix multiplications compared to FP16.",
+   "rationale": "Introduction says INT8 weight/activation quantization halves GPU memory and nearly doubles matmul throughput versus FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0247",
+   "status": "supported",
+   "evidence": "When we scale up LLMs beyond 6.7B parameters, systematic outliers with large magnitude will emerge in activations (Dettmers et al., 2022), leading to large quantization errors and accuracy degradation.",
+   "rationale": "Text says outliers emerge in activations beyond 6.7B parameters, causing quantization error and accuracy degradation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0248",
+   "status": "supported",
+   "evidence": "However, it can not maintain the accuracy for the large OPT model with 175 billion parameters (see Section 5.2).",
+   "rationale": "Intro says ZeroQuant (per-token dynamic activation, group-wise weight per b0012) cannot maintain OPT-175B accuracy."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0249",
+   "status": "supported",
+   "evidence": "However, it is hard to implement the decomposition efficiently on hardware accelerators.",
+   "rationale": "Text states the LLM.int8() decomposition is hard to implement efficiently on hardware accelerators."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0250",
+   "status": "supported",
+   "evidence": "SmoothQuant relies on a key observation: even if activations are much harder to quantize than weights due to the presence of outliers (Dettmers et al., 2022), different tokens exhibit similar variations across their channels.",
+   "rationale": "Intro states the activations-harder-than-weights observation and similar per-channel variation across tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0251",
+   "status": "supported",
+   "evidence": "Experiments show that SmoothQuant is hardware-efficient: it can maintain the performance of OPT-175B (Zhang et al., 2022), BLOOM-176B (Scao et al., 2022) , GLM-130B (Zeng et al., 2022), and MT-NLG 530B (Smith et al., 2022), leading to up to 1.51× speed up and 1.96× memory saving on PyTorch.",
+   "rationale": "Intro states the four models are maintained and 1.51x speedup / 1.96x memory saving on PyTorch."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0252",
+   "status": "supported",
+   "evidence": "We integrate SmoothQuant into FasterTransformer, the state-of-theart transformer serving framework, achieving up to 1.56× speedup and halving the memory usage compared with FP16.",
+   "rationale": "Intro states FasterTransformer integration gives up to 1.56x speedup and halves memory versus FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0253",
+   "status": "supported",
+   "evidence": "Remarkably, SmoothQuant allows serving large models like OPT-175B using only half number of GPUs compared to FP16 while being faster, and enabling the serving of a 530B model within one 8-GPU node.",
+   "rationale": "Intro states OPT-175B served with half the GPUs while being faster and 530B within one 8-GPU node."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0254",
+   "status": "supported",
+   "evidence": "The weight distribution is quite uniform and flat, which is easy to quantize.",
+   "rationale": "List item says weight distribution is uniform and flat and easy to quantize, under the heading that activations are harder."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0255",
+   "status": "supported",
+   "evidence": "Previous work has shown that quantizing the weights of LLMs with INT8 or even with INT4 does not degrade accuracy (Dettmers et al., 2022; Yao et al., 2022; Zeng et al., 2022), which echoes our observation.",
+   "rationale": "Text states INT8/INT4 weight quantization does not degrade accuracy, attributed to prior work but said to echo the authors observation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0256",
+   "status": "supported",
+   "evidence": "The scale of outliers in activations is ∼ 100× larger than most of the activation values.",
+   "rationale": "Bullet gives the ~100x outlier scale relative to most activation values, keeping the approximate sign."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0257",
+   "status": "supported",
+   "evidence": "In the case of per-tensor quantization (Equation 1), the large outliers dominate the maximum magnitude measurement, leading to low effective quantization bits/levels (Figure 2) for non-outlier channels",
+   "rationale": "Bullet states per-tensor quantization lets outliers dominate the max, leaving low effective levels for non-outlier channels."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0258",
+   "status": "supported",
+   "evidence": "For non-outlier channels, the effective quantization levels would be very small (2-3), leading to large quantization errors.",
+   "rationale": "Bullet gives 2-3 effective levels for non-outlier channels; INT8 (N=8) is stated in the setup paragraphs b0045/b0046."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0259",
+   "status": "supported",
+   "evidence": "If one channel has an outlier, it persistently appears in all tokens (Figure 4, red).",
+   "rationale": "Text says outliers sit in a small fraction of channels and a channel with an outlier persists across all tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0260",
+   "status": "supported",
+   "evidence": "The variance amongst the channels for a given token is large (the activations in some channels are very large, but most are small), but the variance between the magnitudes of a given channel across tokens is small (outlier channels are consistently large).",
+   "rationale": "Text states large across-channel variance per token but small per-channel variance across tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0261",
+   "status": "supported",
+   "evidence": "Due to the persistence of outliers and the small variance inside each channel, if we could perform per-channel quantization (Bondarenko et al., 2021) of the activation (i.e., using a different quantization step for each channel), the quantization error would be much smaller compared to per-tensor quantization, while per-token quantization helps little.",
+   "rationale": "Text states persistence and small within-channel variance imply per-channel quantization would err much less than per-tensor while per-token helps little."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0262",
+   "status": "supported",
+   "evidence": "In Table 1, we verify the assumption that simulated per-channel activation quantization successfully bridges the accuracy with the FP16 baseline",
+   "rationale": "Table 1 per-channel INT8 row is within 0.2 points of FP16 for OPT 6.7B-175B while per-tensor/per-token rows are far lower; caption and text say only per-channel preserves accuracy."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0263",
+   "status": "supported",
+   "evidence": "However, per-channel activation quantization does not map well to hardware-accelerated GEMM kernels, that rely on a sequence of operations executed at a high throughput (e.g., Tensor Core MMAs) and do not tolerate the insertion of instructions with a lower throughput (e.g., conversions or CUDA Core FMAs) in that sequence.",
+   "rationale": "Text states per-channel activation quantization maps poorly to hardware GEMM kernels and scaling is only along outer dimensions (next block b0078 sentence)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0264",
+   "status": "supported",
+   "evidence": "Therefore, previous works all use per-token activation quantization for linear layers (Dettmers et al., 2022; Yao et al., 2022), although they cannot address the difficulty of activation quantization (only slightly better than per-tensor).",
+   "rationale": "Text says previous works use per-token activation quantization yet cannot solve the difficulty, only slightly better than per-tensor."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0265",
+   "status": "supported",
+   "evidence": "Observations: (1) there are a few channels in the original activation map whose magnitudes are very large (greater than 70); (2) the variance in one activation channel is small; (3) the original weight distribution is flat and uniform.",
+   "rationale": "Figure 4 caption lists the three observations for a linear layer in OPT-13B including magnitudes greater than 70."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0266",
+   "status": "supported",
+   "evidence": "In the end, the outliers in the activation are greatly smoothed while the weight is still pretty smooth and flat.",
+   "rationale": "Figure 4 caption says after SmoothQuant activation outliers are greatly smoothed while weights stay smooth and flat."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0267",
+   "status": "supported",
+   "evidence": "We find that, in this case, the quantization errors would be large for the weights (outlier channels are migrated to weights now), leading to a large accuracy degradation (see Figure 10).",
+   "rationale": "Text says s_j=max(|X_j|) pushes all difficulty to weights with large weight quantization errors and accuracy degradation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0268",
+   "status": "supported",
+   "evidence": "Similarly, the model performance is bad due to the activation quantization errors.",
+   "rationale": "Text says the reverse choice s_j=1/max(|W_j|) leads to bad performance from activation quantization errors."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0269",
+   "status": "supported",
+   "evidence": "We find that for most of the models, e.g., all OPT (Zhang et al., 2022) and BLOOM (Scao et al., 2022) models, α = 0.5 is a well-balanced point to evenly split the quantization difficulty, especially when we are using the same quantizer for weights and activations (e.g., per-tensor, static quantization).",
+   "rationale": "Text says alpha=0.5 is a well-balanced point for most models such as all OPT and BLOOM, especially with the same quantizer for both."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0270",
+   "status": "supported",
+   "evidence": "For some other models where activation outliers are more significant (e.g., GLM-130B (Zeng et al., 2022) has ∼30% outliers, which are more difficult for activation quantization), we can choose a larger α to migrate more quantization difficulty to weights (like 0.75).",
+   "rationale": "Text says GLM-130B has ~30% outliers, harder for activations, so a larger alpha such as 0.75 can be chosen."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0271",
+   "status": "supported",
+   "evidence": "The formula ensures that the weights and activations at the corresponding channel share a similar maximum value, thus sharing the same quantization difficulty.",
+   "rationale": "Text says the formula (alpha=0.5 as illustrated) gives weights and activations a similar channel maximum, hence the same difficulty."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0272",
+   "status": "supported",
+   "evidence": "The migration strength α = 0.5 is a general sweet spot for all the OPT and BLOOM models, and α = 0.75 for GLM-130B since its activations are more difficult to quantize (Zeng et al., 2022).",
+   "rationale": "Setup text gives alpha=0.5 for all OPT and BLOOM models and 0.75 for GLM-130B because its activations are harder to quantize."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0273",
+   "status": "supported",
+   "evidence": "As shown in Table 3, SmoothQuant can match the FP16 accuracy on all evaluation datasets with all quantization schemes.",
+   "rationale": "Text says SmoothQuant matches FP16 accuracy on all datasets with all schemes (O1-O3) for Table 3, which is OPT-175B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0274",
+   "status": "supported",
+   "evidence": "LLM.int8() can match the floating point accuracy because they use floating-point values to represent outliers, which leads to a large latency overhead (Table 11).",
+   "rationale": "Text attributes LLM.int8() matching FP16 to its use of floating-point outliers with large latency overhead; Table 3 is OPT-175B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0275",
+   "status": "supported",
+   "evidence": "The W8A8, ZeroQuant, and Outlier Suppression baselines produce nearly random results, indicating that naively quantizing the activation of LLMs will destroy the performance.",
+   "rationale": "Text says W8A8, ZeroQuant and Outlier Suppression give nearly random results in Table 3 (OPT-175B); LLM.int8() is correctly excluded."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0276",
+   "status": "partial",
+   "evidence": "We can quantize the 3 largest, openly available LLM models into INT8 without degrading the accuracy.",
+   "rationale": "Caption and text say no degradation, but the same paragraph reports O3 degrades BLOOM-176B by 0.8% and GLM-130B by 1%, so the unqualified claim overstates."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0277",
+   "status": "supported",
+   "evidence": "Compared with the OPT-175B model, the BLOOM-176B model is easier to quantize: none of the baselines completely destroys the model; even the naive W8A8 pertensor dynamic quantization only degrades the accuracy by 4%.",
+   "rationale": "Text says naive W8A8 per-tensor dynamic degrades BLOOM accuracy by only 4% and BLOOM is easier than OPT-175B; Table 4 gives 68.2 to 64.2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0278",
+   "status": "supported",
+   "evidence": "The O1 and O2 levels of SmoothQuant successfully maintain the floating point accuracy, while the O3 level (pertensor static) degrades the average accuracy by 0.8%, which we attribute to the discrepancy between the statically collected statistics and the real evaluation samples' activation statistics.",
+   "rationale": "Text gives O3 per-tensor static degrading BLOOM average by 0.8% (68.2 to 67.4 in Table 4), O1/O2 maintaining accuracy, with the stated attribution."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0279",
+   "status": "supported",
+   "evidence": "The O1 and O2 levels of SmoothQuant successfully maintain the floating point accuracy, while the O3 level (pertensor static) degrades the average accuracy by 0.8%, which we attribute to the discrepancy between the statically collected statistics and the real evaluation samples' activation statistics.",
+   "rationale": "Text attributes the BLOOM O3 drop to static statistics differing from evaluation activation statistics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0280",
+   "status": "supported",
+   "evidence": "Nonetheless, SmoothQuant-O1 can match the FP16 accuracy, while SmoothQuant-O3 only degrades the accuracy by 1%, which significantly outperforms the baselines.",
+   "rationale": "Text says GLM-130B O1 matches FP16 and O3 degrades by only 1% (73.8 to 72.8 in Table 4), outperforming baselines."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0281",
+   "status": "supported",
+   "evidence": "On the contrary, the GLM-130B model is more difficult to quantize (which echos Zeng et al.).",
+   "rationale": "Text says GLM-130B is more difficult to quantize, following the BLOOM-easier-than-OPT discussion; Table 4 naive W8A8 gives 26.9 for GLM versus 64.2 for BLOOM."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0282",
+   "status": "partial",
+   "evidence": "Note that different model/training designs have different quantization difficulties, which we hope will inspire future research.",
+   "rationale": "Source sentence is generic (different designs have different quantization difficulties); the statement adds an INT8 W8A8 scope not in that sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0283",
+   "status": "supported",
+   "evidence": "In Figure 7, we show that SmoothQuant can work on all scales of OPT models, matching the FP16 accuracy with INT8 quantization.",
+   "rationale": "Text says SmoothQuant works on all scales of OPT matching FP16 with INT8; Figure 7 caption identifies the setting as O3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0284",
+   "status": "supported",
+   "evidence": "LLM.int8() requires mixed precision and suffers from slowing down.",
+   "rationale": "Figure 7 caption (OPT models) says LLM.int8() requires mixed precision and suffers slowdown."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0285",
+   "status": "supported",
+   "evidence": "Our results show that SmoothQuant successfully preserves model accuracy with W8A8 quantization, whereas the baselines fail to do so.",
+   "rationale": "Text says SmoothQuant preserves OPT-IML-30B accuracy while baselines fail; Table 5 shows W8A8, ZeroQuant, Outlier Suppression collapsing (LLM.int8() matches, and is not named in the statement)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0286",
+   "status": "supported",
+   "evidence": "As the architecture of instruction-tuned LLMs is not fundamentally different from vanilla LLMs, and their pre-training processes are very similar, SmoothQuant is applicable to instruction-tuned LLMs as well.",
+   "rationale": "Text gives the architecture/pre-training similarity as the reason SmoothQuant applies to instruction-tuned LLMs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0287",
+   "status": "supported",
+   "evidence": "Through initial experiments, we find LLaMA models generally have less severe activation outlier issues compared to models like OPT and BLOOM.",
+   "rationale": "Text says LLaMA models generally have less severe activation outliers than OPT and BLOOM from initial experiments."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0288",
+   "status": "supported",
+   "evidence": "SmoothQuant enables W8A8 quantization at a negligible performance degradation.",
+   "rationale": "Text says W8A8 at negligible degradation; Table 6 shows 11.51/11.56, 10.05/10.08, 7.53/7.56, 6.17/6.20 for 7B-65B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0289",
+   "status": "supported",
+   "evidence": "The results, detailed in Table 7, demonstrate that SmoothQuant enables W8A8 quantization while maintaining performance with minimal loss across these varied architectures.",
+   "rationale": "Text says SmoothQuant keeps performance with minimal loss across Llama-2, Falcon, Mistral, Mixtral (Table 7 is WikiText-2 perplexity)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0290",
+   "status": "supported",
+   "evidence": "SmoothQuant is consistently faster than the FP16 baseline, getting a 1.51x speedup on OPT-30B when the sequence length is 256.",
+   "rationale": "Text gives 1.51x on OPT-30B at seq len 256; Table 11 PyTorch batch 4 gives 343.0/227.6 = 1.51, and Figure 8 caption names O3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0291",
+   "status": "supported",
+   "evidence": "We also see a trend that the larger the model, the more significant the acceleration.",
+   "rationale": "Text states the trend that larger models get more significant acceleration in the PyTorch implementation (O3 per Figure 8 caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0292",
+   "status": "supported",
+   "evidence": "Figure 8: The PyTorch implementation of SmoothQuant-O3 achieves up to 1.51× speedup and 1.96× memory saving for OPT models on a single NVIDIA A100-80GB GPU, while LLM.int8() slows down the inference in most cases.",
+   "rationale": "Figure 8 caption states up to 1.96x memory saving for OPT on a single A100-80GB with PyTorch SmoothQuant-O3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0293",
+   "status": "supported",
+   "evidence": "Figure 8: The PyTorch implementation of SmoothQuant-O3 achieves up to 1.51× speedup and 1.96× memory saving for OPT models on a single NVIDIA A100-80GB GPU, while LLM.int8() slows down the inference in most cases.",
+   "rationale": "Figure 8 caption states up to 1.51x speedup on a single A100-80GB and LLM.int8() slowing inference in most cases."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0294",
+   "status": "supported",
+   "evidence": "is almost always slower than the FP16 baseline, which is due to the large overhead of the mixed-precision activation representation.",
+   "rationale": "Text says LLM.int8() is almost always slower than FP16 due to mixed-precision overhead, in the PyTorch Figure 8 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0295",
+   "status": "supported",
+   "evidence": "In terms of memory, SmoothQuant and LLM.int8() can all nearly halve the memory usage of the FP16 model, while SmoothQuant saves slightly more memory because it uses fully INT8 GEMMs.",
+   "rationale": "Text says both nearly halve memory and SmoothQuant saves slightly more due to fully INT8 GEMMs, in the PyTorch discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0296",
+   "status": "supported",
+   "evidence": "As shown in Figure 9 (top), compared to FasterTransformer's FP16 implementation of OPT, SmoothQuant-O3 can further reduce the execution latency of OPT-13B and OPT-30B by up to 1.56× when using a single GPU.",
+   "rationale": "Text gives up to 1.56x latency reduction for OPT-13B/30B on a single GPU with FasterTransformer SmoothQuant-O3; the section is context stage."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0297",
+   "status": "partial",
+   "evidence": "This is challenging since FasterTransformer is already more than 3× faster compared to the PyTorch implementation for OPT-30B.",
+   "rationale": "Source says FasterTransformer is more than 3x faster than PyTorch for OPT-30B but does not state the precision; the statement adds FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0298",
+   "status": "supported",
+   "evidence": "Remarkably, for bigger models that have to be distributed across multiple GPUs, SmoothQuant achieves similar or even better latency using only half the number of GPUs (1 GPU instead of 2 for OPT-66B, 4 GPUs instead of 8 for OPT-175B).",
+   "rationale": "Text says similar or better latency with half the GPUs: 1 vs 2 for OPT-66B and 4 vs 8 for OPT-175B, in the SmoothQuant-O3 FasterTransformer context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0299",
+   "status": "supported",
+   "evidence": "The amount of memory needed when using SmoothQuant-O3 in FasterTransformer is reduced by a factor of almost 2×, as shown on Figure 9 (bottom).",
+   "rationale": "Text says memory reduced by almost 2x with SmoothQuant-O3 in FasterTransformer; Figure 9 caption adds the FP16 comparison."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0300",
+   "status": "supported",
+   "evidence": "SmoothQuant constantly reduces the per-token decoding latency compared to FP16 (up to 1.42x speedup).",
+   "rationale": "Decoding paragraph says per-token decoding latency is reduced versus FP16 with up to 1.42x, matching the 1.42x row of Table 8 (OPT-30B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0301",
+   "status": "supported",
+   "evidence": "Additionally, SmoothQuant halves the memory footprints for LLM inference, enabling the deployment of LLMs at a significantly lower cost.",
+   "rationale": "Decoding paragraph says SmoothQuant halves memory footprints for LLM inference, as stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0302",
+   "status": "supported",
+   "evidence": "As shown in Table 9 and 10, SmoothQuant enables W8A8 quantization of the 530B model at a negligible accuracy loss.",
+   "rationale": "Text says Tables 9 and 10 show W8A8 quantization of the 530B model at negligible accuracy loss."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0303",
+   "status": "supported",
+   "evidence": "The reduced model size allows us to serve the model using half number of the GPUs (16 to 8) at a similar latency, enabling the serving of a >500B model within a single node (8×A100 80GB GPUs).",
+   "rationale": "Text says serving with half the GPUs (16 to 8) at similar latency within a single node of 8 A100 80GB GPUs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0304",
+   "status": "supported",
+   "evidence": "We can see that the coarser the quantization granularity (from O1 to O3), the lower the latency.",
+   "rationale": "Text says coarser granularity O1 to O3 yields lower latency; Table 11 shows OPT-13B/30B decreasing across O1, O2, O3."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0305",
+   "status": "supported",
+   "evidence": "And static quantization can significantly accelerate inference compared with dynamic quantization because we no longer need to calculate the quantization step sizes at runtime.",
+   "rationale": "Text says static quantization significantly accelerates inference over dynamic because step sizes need not be computed at runtime."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0306",
+   "status": "supported",
+   "evidence": "SmoothQuant is faster than FP16 baseline under all settings, while LLM.int8() is usually slower.",
+   "rationale": "Text and Table 11 caption say SmoothQuant is faster than FP16 in all settings and LLM.int8() usually slower at batch size 4 (3 of 4 cells slower)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0307",
+   "status": "supported",
+   "evidence": "When α is too small (<0.4), the activations are hard to quantize; when α is too large (>0.6), the weights will be hard to quantize.",
+   "rationale": "Text gives alpha<0.4 hard for activations and alpha>0.6 hard for weights, ablated on OPT-175B with LAMBADA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0308",
+   "status": "supported",
+   "evidence": "Only when we choose α from the sweet spot region (0.4-0.6) can we get small quantization errors for both weights and activations, and maintain the model performance after quantization.",
+   "rationale": "Text gives sweet spot 0.4-0.6 for small errors in both and maintained performance, on OPT-175B with LAMBADA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0309",
+   "status": "supported",
+   "evidence": "However, it only succeeds on small language models such as BERT (Devlin et al., 2019) and BART (Lewis et al., 2019) and fails to maintain the accuracy for LLMs (Table 4).",
+   "rationale": "Text says Outlier Suppression fails to maintain LLM accuracy (Table 4); its row is 31.7/54.1/63.5 versus FP16 71.6/68.2/73.8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0310",
+   "status": "supported",
+   "evidence": "We propose SmoothQuant, an accurate and efficient posttraining quantization method to enable lossless 8-bit weight and activation quantization for LLMs up to 530B parameters.",
+   "rationale": "Conclusion says lossless 8-bit weight and activation quantization for LLMs up to 530B parameters."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0311",
+   "status": "supported",
+   "evidence": "SmoothQuant enables the quantization for both weight and activations for all GEMMs in the LLMs, which significantly reduces the inference latency and memory usage compared with the mixed-precision activation quantization baseline.",
+   "rationale": "Conclusion says all-GEMM quantization significantly reduces latency and memory versus the mixed-precision baseline, identified as LLM.int8() in the intro."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0312",
+   "status": "supported",
+   "evidence": "We integrate SmoothQuant into PyTorch and FasterTransformer, getting up to 1.56× inference acceleration and halving the memory footprint.",
+   "rationale": "Conclusion says integration into PyTorch and FasterTransformer gives up to 1.56x acceleration and halves memory."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0021",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, LAMBADA column reads 74.7%, matching 74.7; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0022",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, HellaSwag column reads 59.3%, matching 59.3; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0023",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, PIQA column reads 79.7%, matching 79.7; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0024",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, WinoGrande column reads 72.6%, matching 72.6; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0025",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, OpenBookQA column reads 34.0%, matching 34.0; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0026",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, RTE column reads 59.9%, matching 59.9; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0027",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, COPA column reads 88.0%, matching 88.0; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0030",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, LAMBADA column reads 0.0%, matching 0.0; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0031",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, HellaSwag column reads 25.6%, matching 25.6; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0032",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, PIQA column reads 53.4%, matching 53.4; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0033",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, WinoGrande column reads 50.3%, matching 50.3; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0034",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, OpenBookQA column reads 14.0%, matching 14.0; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0035",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, RTE column reads 49.5%, matching 49.5; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0036",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, COPA column reads 56.0%, matching 56.0; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0039",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, LAMBADA column reads 0.0%*, matching 0.0; group-wise weights and per-token dynamic activations are in Table 2 and the caption footnote confirms leaving self-attention input in FP16 did not fix OPT-175B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0040",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, HellaSwag column reads 26.0%, matching 26.0; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0041",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, PIQA column reads 51.7%, matching 51.7; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0042",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, WinoGrande column reads 49.3%, matching 49.3; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0043",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, OpenBookQA column reads 17.8%, matching 17.8; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0044",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, RTE column reads 50.9%, matching 50.9; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0045",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, COPA column reads 55.0%, matching 55.0; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0048",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, LAMBADA column reads 74.7%, matching 74.7; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0049",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, HellaSwag column reads 59.2%, matching 59.2; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0050",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, PIQA column reads 79.7%, matching 79.7; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0051",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, WinoGrande column reads 72.1%, matching 72.1; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0052",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, OpenBookQA column reads 34.2%, matching 34.2; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0053",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, RTE column reads 60.3%, matching 60.3; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0054",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, COPA column reads 87.0%, matching 87.0; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0057",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, LAMBADA column reads 0.00%, matching 0.0; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0058",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, HellaSwag column reads 25.8%, matching 25.8; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0059",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, PIQA column reads 52.5%, matching 52.5; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0060",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, WinoGrande column reads 48.6%, matching 48.6; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0061",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, OpenBookQA column reads 16.6%, matching 16.6; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0062",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, RTE column reads 53.4%, matching 53.4; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0063",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, COPA column reads 55.0%, matching 55.0; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0066",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, LAMBADA column reads 74.7%, matching 74.7; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0067",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, HellaSwag column reads 59.2%, matching 59.2; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0068",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, PIQA column reads 79.7%, matching 79.7; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0069",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, WinoGrande column reads 71.2%, matching 71.2; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0070",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, OpenBookQA column reads 33.4%, matching 33.4; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0071",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, RTE column reads 58.1%, matching 58.1; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0072",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, COPA column reads 89.0%, matching 89.0; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0075",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, LAMBADA column reads 75.0%, matching 75.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0076",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, HellaSwag column reads 59.0%, matching 59.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0077",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, PIQA column reads 79.2%, matching 79.2; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0078",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, WinoGrande column reads 71.2%, matching 71.2; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0079",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, OpenBookQA column reads 33.0%, matching 33.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0080",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, RTE column reads 59.6%, matching 59.6; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0081",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, COPA column reads 88.0%, matching 88.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0084",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, LAMBADA column reads 74.6%, matching 74.6; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0085",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, HellaSwag column reads 58.9%, matching 58.9; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0086",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, PIQA column reads 79.7%, matching 79.7; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0087",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, WinoGrande column reads 71.2%, matching 71.2; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0088",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, OpenBookQA column reads 33.4%, matching 33.4; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0089",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, RTE column reads 59.9%, matching 59.9; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0090",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, COPA column reads 90.0%, matching 90.0; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0117",
+   "status": "partial",
+   "evidence": "r1: FP16 | 69.12% | 14.26",
+   "rationale": "OPT-IML-30B Table 5, FP16 row, LAMBADA column reads 69.12%, matching 69.12; the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0118",
+   "status": "partial",
+   "evidence": "r1: FP16 | 69.12% | 14.26",
+   "rationale": "OPT-IML-30B Table 5, FP16 row, wikitext2 column reads 14.26, matching 14.26; the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0119",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 4.21% | 576.53",
+   "rationale": "OPT-IML-30B Table 5, W8A8 row, LAMBADA column reads 4.21%, matching 4.21; the word 'Naive' characterising W8A8 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0120",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 4.21% | 576.53",
+   "rationale": "OPT-IML-30B Table 5, W8A8 row, wikitext2 column reads 576.53, matching 576.53; the word 'Naive' characterising W8A8 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0121",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 5.12% | 455.12",
+   "rationale": "OPT-IML-30B Table 5, ZeroQuant row, LAMBADA column reads 5.12%, matching 5.12; ZeroQuant granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0122",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 5.12% | 455.12",
+   "rationale": "OPT-IML-30B Table 5, ZeroQuant row, wikitext2 column reads 455.12, matching 455.12; ZeroQuant granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0123",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 69.14% | 14.27",
+   "rationale": "OPT-IML-30B Table 5, LLM.int8() row, LAMBADA column reads 69.14%, matching 69.14; LLM.int8() granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0124",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 69.14% | 14.27",
+   "rationale": "OPT-IML-30B Table 5, LLM.int8() row, wikitext2 column reads 14.27, matching 14.27; LLM.int8() granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0125",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 9485.62",
+   "rationale": "OPT-IML-30B Table 5, Outlier Suppression row, LAMBADA column reads 0.00%, matching 0.0; Outlier Suppression granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0126",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 9485.62",
+   "rationale": "OPT-IML-30B Table 5, Outlier Suppression row, wikitext2 column reads 9485.62, matching 9485.62; Outlier Suppression granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0127",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 69.77% | 14.37",
+   "rationale": "OPT-IML-30B Table 5, SmoothQuant-O3 row, LAMBADA column reads 69.77%, matching 69.77; SmoothQuant-O3 granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0128",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 69.77% | 14.37",
+   "rationale": "OPT-IML-30B Table 5, SmoothQuant-O3 row, wikitext2 column reads 14.37, matching 14.37; SmoothQuant-O3 granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0133",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 11.56 in the 7B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0134",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 10.08 in the 13B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0135",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 7.56 in the 30B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0136",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 6.20 in the 65B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  }
+ ]
+}

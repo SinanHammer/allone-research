@@ -1,0 +1,883 @@
+{
+ "paper": "v05_recheck_p2",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.5",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0127",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column MNLI-m: cell '86.65' gives 86.65 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0129",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column MRPC: cell '87.99/91.62' gives 87.99 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0130",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column MRPC: cell '87.99/91.62' gives 91.62 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0132",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column QQP: cell '91.08/88.08' gives 91.08 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0133",
+   "status": "partial",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column QQP: cell '91.08/88.08' gives 88.08 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0135",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column SST-2: cell '93.46' gives 93.46 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0136",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column STS-B: cell '90.34/90.11' gives 90.34 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0137",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column STS-B: cell '90.34/90.11' gives 90.11 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0138",
+   "status": "supported",
+   "evidence": "r1: W16A16 (Baseline) | 63.35 | 86.65 | 85.91 | 87.99/91.62 | 92.24 | 91.08/88.08 | 74.01 | 93.46 | 90.34/90.11 | 85.03 | N/A",
+   "rationale": "Row 'W16A16 (Baseline)', column Ave.: cell '85.03' gives 85.03 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0140",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column MNLI-m: cell '86.65' gives 86.65 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0142",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column MRPC: cell '85.29/89.43' gives 85.29 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0143",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column MRPC: cell '85.29/89.43' gives 89.43 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0145",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column QQP: cell '91.60/88.60' gives 91.6 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0146",
+   "status": "partial",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column QQP: cell '91.60/88.60' gives 88.6 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0148",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column SST-2: cell '93.23' gives 93.23 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0149",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column STS-B: cell '87.55/87.65' gives 87.55 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0150",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column STS-B: cell '87.55/87.65' gives 87.65 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0151",
+   "status": "supported",
+   "evidence": "r3: W8A8 (QAT)+ | 59.85 | 86.65 | 86.35 | 85.29/89.43 | 92.55 | 91.60/88.60 | 61.37 | 93.23 | 87.55/87.65 | 82.78 | 7181",
+   "rationale": "Row 'W8A8 (QAT)+', column Ave.: cell '82.78' gives 82.78 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0154",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column MNLI-m: cell '75.69' gives 75.69 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0156",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column MRPC: cell '81.13/84.93' gives 81.13 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0157",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column MRPC: cell '81.13/84.93' gives 84.93 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0159",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column QQP: cell '84.04/74.35' gives 84.04 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0160",
+   "status": "partial",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column QQP: cell '84.04/74.35' gives 74.35 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0162",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column SST-2: cell '91.74' gives 91.74 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0163",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column STS-B: cell '62.75/55.77' gives 62.75 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0164",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column STS-B: cell '62.75/55.77' gives 55.77 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0165",
+   "status": "supported",
+   "evidence": "r4: W8A8 (PTQ) | 60.57 | 75.69 | 76.94 | 81.13/84.93 | 88.49 | 84.04/74.35 | 46.93 | 91.74 | 62.75/55.77 | 73.54 | 31",
+   "rationale": "Row 'W8A8 (PTQ)', column Ave.: cell '73.54' gives 73.54 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0168",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column MNLI-m: cell '86.52' gives 86.52 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0170",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column MRPC: cell '87.75/91.50' gives 87.75 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0171",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column MRPC: cell '87.75/91.50' gives 91.5 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0173",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column QQP: cell '91.09/88.05' gives 91.09 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0174",
+   "status": "partial",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column QQP: cell '91.09/88.05' gives 88.05 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0176",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column SST-2: cell '93.35' gives 93.35 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0177",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column STS-B: cell '90.45/90.19' gives 90.45 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0178",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column STS-B: cell '90.45/90.19' gives 90.19 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0179",
+   "status": "supported",
+   "evidence": "r5: W8A8 (ZeroQuant) | 63.38 | 86.52 | 85.64 | 87.75/91.50 | 92.31 | 91.09/88.05 | 72.56 | 93.35 | 90.45/90.19 | 84.81 | 0",
+   "rationale": "Row 'W8A8 (ZeroQuant)', column Ave.: cell '84.81' gives 84.81 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0181",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column CoLA: cell '0.00' gives 0.0 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0182",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column MNLI-m: cell '16.85' gives 16.85 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0183",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column MNLI-mm: cell '33.24' gives 33.24 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0184",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column MRPC: cell '68.38/80.89' gives 68.38 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0185",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column MRPC: cell '68.38/80.89' gives 80.89 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0186",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column QNLI: cell '51.25' gives 51.25 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0187",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column QQP: cell '63.18/0.00' gives 63.18 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0188",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column QQP: cell '63.18/0.00' gives 0.0 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0189",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column RTE: cell '52.71' gives 52.71 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0190",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column SST-2: cell '52.41' gives 52.41 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0191",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column STS-B: cell '-5.74/-8.51' gives -5.74 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0192",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column STS-B: cell '-5.74/-8.51' gives -8.51 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0193",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column Ave.: cell '35.73' gives 35.73 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0194",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (PTQ) | 0.00 | 16.85 | 33.24 | 68.38/80.89 | 51.25 | 63.18/0.00 | 52.71 | 52.41 | -5.74/-8.51 | 35.73 | 31",
+   "rationale": "Row 'W4/8A16 (PTQ)', column Ave. Time (s): cell '31' gives 31.0 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0195",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column CoLA: cell '62.99' gives 62.99 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0196",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column MNLI-m: cell '84.77' gives 84.77 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0197",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column MNLI-mm: cell '84.42' gives 84.42 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0198",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column MRPC: cell '87.50/91.16' gives 87.5 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0199",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column MRPC: cell '87.50/91.16' gives 91.16 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0200",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column QNLI: cell '91.63' gives 91.63 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0201",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column QQP: cell '90.03/86.41' gives 90.03 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0202",
+   "status": "partial",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column QQP: cell '90.03/86.41' gives 86.41 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0203",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column RTE: cell '48.01' gives 48.01 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0204",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column SST-2: cell '92.16' gives 92.16 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0205",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column STS-B: cell '89.49/89.28' gives 89.49 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0206",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column STS-B: cell '89.49/89.28' gives 89.28 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0207",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column Ave.: cell '81.23' gives 81.23 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0208",
+   "status": "supported",
+   "evidence": "r7: W4/8A16 (ZeroQuant) | 62.99 | 84.77 | 84.42 | 87.50/91.16 | 91.63 | 90.03/86.41 | 48.01 | 92.16 | 89.49/89.28 | 81.23 | 0",
+   "rationale": "Row 'W4/8A16 (ZeroQuant)', column Ave. Time (s): cell '0' gives 0.0 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0209",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column CoLA: cell '63.72' gives 63.72 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0210",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column MNLI-m: cell '84.90' gives 84.9 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0211",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column MNLI-mm: cell '84.81' gives 84.81 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0212",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column MRPC: cell '87.99/91.39' gives 87.99 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0213",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column MRPC: cell '87.99/91.39' gives 91.39 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0214",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column QNLI: cell '91.45' gives 91.45 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0215",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column QQP: cell '90.34/86.92' gives 90.34 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0216",
+   "status": "partial",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column QQP: cell '90.34/86.92' gives 86.92 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0217",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column RTE: cell '51.62' gives 51.62 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0218",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column SST-2: cell '92.43' gives 92.43 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0219",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column STS-B: cell '89.46/89.29' gives 89.46 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0220",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column STS-B: cell '89.46/89.29' gives 89.29 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0221",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column Ave.: cell '81.85' gives 81.85 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0222",
+   "status": "supported",
+   "evidence": "r8: W4/8A16 (ZeroQuant-LKD) | 63.72 | 84.90 | 84.81 | 87.99/91.39 | 91.45 | 90.34/86.92 | 51.62 | 92.43 | 89.46/89.29 | 81.85 | 550",
+   "rationale": "Row 'W4/8A16 (ZeroQuant-LKD)', column Ave. Time (s): cell '550' gives 550.0 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0223",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column CoLA: cell '62.34' gives 62.34 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0224",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column MNLI-m: cell '84.62' gives 84.62 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0225",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column MNLI-mm: cell '84.25' gives 84.25 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0226",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column MRPC: cell '87.75/91.38' gives 87.75 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0227",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column MRPC: cell '87.75/91.38' gives 91.38 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0228",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column QNLI: cell '91.87' gives 91.87 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0229",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column QQP: cell '89.86/86.09' gives 89.86 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0230",
+   "status": "partial",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column QQP: cell '89.86/86.09' gives 86.09 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0231",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column RTE: cell '47.65' gives 47.65 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0232",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column SST-2: cell '91.97' gives 91.97 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0233",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column STS-B: cell '89.39/89.17' gives 89.39 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0234",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column STS-B: cell '89.39/89.17' gives 89.17 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0235",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column Ave.: cell '81.06' gives 81.06 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0236",
+   "status": "supported",
+   "evidence": "r9: W4/8A8 (ZeroQuant) | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06 | 0",
+   "rationale": "Row 'W4/8A8 (ZeroQuant)', column Ave. Time (s): cell '0' gives 0.0 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0237",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column CoLA: cell '63.51' gives 63.51 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0238",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column MNLI-m: cell '84.70' gives 84.7 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0239",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column MNLI-mm: cell '84.71' gives 84.71 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0240",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column MRPC: cell '88.73/91.99' gives 88.73 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0241",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column MRPC: cell '88.73/91.99' gives 91.99 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0242",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column QNLI: cell '91.73' gives 91.73 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0243",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column QQP: cell '90.25/86.74' gives 90.25 at position 1; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0244",
+   "status": "partial",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column QQP: cell '90.25/86.74' gives 86.74 at position 2; QQP metric order (accuracy/F1) is only inferable from the garbled metric header table b0256."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0245",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column RTE: cell '49.82' gives 49.82 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0246",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column SST-2: cell '92.09' gives 92.09 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0247",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column STS-B: cell '89.34/89.08' gives 89.34 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0248",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column STS-B: cell '89.34/89.08' gives 89.08 at position 2; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0249",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column Ave.: cell '81.62' gives 81.62 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0250",
+   "status": "supported",
+   "evidence": "r10: W4/8A8 (ZeroQuant-LKD) | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62 | 550",
+   "rationale": "Row 'W4/8A8 (ZeroQuant-LKD)', column Ave. Time (s): cell '550' gives 550.0 at position 1; method, bit scheme and dev set match caption/notation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0108",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "fp16 baseline 7B scratch: value 47 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0109",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "fp16 baseline 13B scratch: value 37 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0110",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "fp16 baseline 30B scratch: value 19 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0111",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "fp16 baseline 7B prefix: value 46 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0112",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "fp16 baseline 13B prefix: value 31 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0113",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "fp16 baseline 30B prefix: value 17 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0114",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with PyTorch 7B scratch: value 30 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0115",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with PyTorch 13B scratch: value 24 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0116",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with PyTorch 30B scratch: value 8.8 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0117",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "SpQR with PyTorch 30B prefix: value 6.5 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0118",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with the optimized 7B scratch: value 57 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0119",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "SpQR with the optimized 7B prefix: value 55 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0120",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with the optimized 13B scratch: value 44 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0121",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "SpQR with the optimized 13B prefix: value 37 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0122",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with the optimized 30B scratch: value 22 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0123",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "SpQR with the optimized 30B prefix: value 22 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0124",
+   "status": "partial",
+   "evidence": "r2: prefix 1024 | 47 ± 2.3 | 37 ± 0.8 0.9 | 19 ± 1.1 | OOM | 30 ± 2.2 27 | 24 ± 1.2 ± | 8.8 ± 0.4 | OOM OOM | 57 ± 2.4 | 44 ± 0.5 | 22 ± 0.9 | 12 ± 0.6",
+   "rationale": "SpQR with the optimized 65B scratch: value 12 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the scratch assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0125",
+   "status": "partial",
+   "evidence": "r3:  | 46 ± 2.4 | 31 ± | 17 ± 0.8 | OOM | ± 1.6 | 21 1.1 | 6.5 ± 0.7 |  | 55 ± 2.1 | 37 ± 0.8 | 22 ± 1.3 | 11 ± 0.6",
+   "rationale": "SpQR with the optimized 65B prefix: value 11 is present, but row labels are parser-shifted ('LLaMA scratch' in the header row, 'prefix 1024' on the first data row) and cells are garbled, so the prefix assignment is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0625",
+   "status": "partial",
+   "evidence": "However, ZeroQuant can still achieve an 81.65 average score.",
+   "rationale": "81.65 and PTQ losing all accuracy are stated for W4/8A16, but the block never names BERT-base (neighbouring context discusses BERTlarge), so the model is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0626",
+   "status": "partial",
+   "evidence": "the accuracy can be further boosted to 82.35 with a cost of 31s per task using only a single GPU, which is 93.5x cheaper than INT8 QAT",
+   "rationale": "82.35, 31s, single GPU and 93.5x match, but the expanded name 'layer-by-layer knowledge distillation' is an added gloss for LKD and BERT-base is not stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0628",
+   "status": "partial",
+   "evidence": "We also test ZeroQuant and ZeroQuant-LKD under the W4/8A8 quantization scheme and both of them achieve similar accuracy performance as W4/8A16.",
+   "rationale": "Similar accuracy under W4/8A8 vs W4/8A16 is stated, but 'BERT-base GLUE' is not named in this block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0596",
+   "status": "supported",
+   "evidence": "our INT8 model achieves up to 5.19x/4.16x speedup on BERTbase/GPT-3350M on A100 GPUs",
+   "rationale": "5.19x pairs with BERTbase (first of BERTbase/GPT-3350M) over FP16 on A100 GPUs, with the 'up to' hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0597",
+   "status": "supported",
+   "evidence": "our INT8 model achieves up to 5.19x/4.16x speedup on BERTbase/GPT-3350M on A100 GPUs",
+   "rationale": "4.16x pairs with GPT-3350M (second of the slash pair) over FP16 on A100 GPUs; INT8 weights and activations stated in the previous sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0636",
+   "status": "partial",
+   "evidence": "we can reduce the accuracy gap from 1.1% to 0.2% and the perplexity (PPL) gap from 4.7 to 0.2 with no activation range calibration cost",
+   "rationale": "Gap 1.1% to 0.2% at W8A8 on GPT-3350M is stated, but the block does not say the gap is measured against FP16 (added reference)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0637",
+   "status": "partial",
+   "evidence": "the perplexity (PPL) gap from 4.7 to 0.2 with no activation range calibration cost",
+   "rationale": "PPL gap 4.7 to 0.2 (Wikitext-2 from the preceding sentence) is stated, but 'to FP16' as the reference is not stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0480",
+   "status": "partial",
+   "evidence": "OmniQuant markedly enhances the average accuracy by +4.99% ∼ +11.80% across various models at W4A4 quantization",
+   "rationale": "Range 4.99-11.80 at W4A4 matches, but 'LLaMA-1 models', 'relative to prior methods' and 'percentage points' are not stated (text says 'various models' and '%')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0481",
+   "status": "supported",
+   "evidence": "in the LLaMA-7B, OmniQuant even surpasses the recent QAT method, LLM-QAT (Liu et al., 2023b), by an impressive margin of +6.22%",
+   "rationale": "+6.22% over LLM-QAT on LLaMA-7B in the W4A4 discussion; 6-zero-shot-task average from the Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0256",
+   "status": "partial",
+   "evidence": "In the case of Weight-only Quantization with AWQ, certain models, such as Falcon-7B and Falcon-40B, exhibit slight improvements in W2 quantization.",
+   "rationale": "Falcon-7B/40B slight W2 improvements with AWQ are stated, but 'over plain W2' adds an unstated comparison baseline."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0257",
+   "status": "partial",
+   "evidence": "quantizing to W4A4 with SmoothQuant results in higher GPT-4 scores for LLaMA2-13B and LLaMA2-70B, enabling them to generate meaningful responses, especially in the first-turn dialogue.",
+   "rationale": "Higher GPT-4 scores for LLaMA2-13B/70B at W4A4 with SmoothQuant is stated, but the comparator 'plain W4A4' is not given in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0225",
+   "status": "partial",
+   "evidence": "larger models generally (with the exception of OPT-66B 2 ) appear easier to quantize",
+   "rationale": "The trend and OPT-66B exception are stated, but the block does not tie it to 'with GPTQ and RTN' specifically."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0335",
+   "status": "supported",
+   "evidence": "Clearly, weight access dominates the memory traffic for on-device LLMs.",
+   "rationale": "Block says weight access dominates memory traffic and the Fig. 3 caption (condition block) says weight-only quantization is more effective for on-device LLMs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0046",
+   "status": "partial",
+   "evidence": "r2: Enterprise | 8x A100 | 80 GB | OPT-175B / BLOOM",
+   "rationale": "Row r2 has a single model cell although the table has 8-bit and 16-bit columns, so whether OPT-175B / BLOOM belongs to the 8-bit column is only inferable from the merged row."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0126",
+   "status": "partial",
+   "evidence": "the advantage of zeropoint quantization disappears indicating that the remaining decomposed features are symmetric",
+   "rationale": "Zeropoint advantage disappearing with the full method is stated, but 'over absmax' is not named in the block and 'remaining decomposed features' is reworded as 'features remaining after decomposing out outliers'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0595",
+   "status": "supported",
+   "evidence": "at any given moment, the device memory is primarily populated only with a single extra layer's footprint, making billion-scale model distillation feasible with limited training budget and GPU devices",
+   "rationale": "Layer-by-layer quantization and single extra layer memory footprint making billion-scale distillation feasible are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0632",
+   "status": "partial",
+   "evidence": "it only takes about 550s to finish each task even on BERTlarge, which is 13x cheaper than QAT",
+   "rationale": "About 550s per task on BERTlarge and 13x cheaper than QAT match, but 'Layer-by-layer knowledge distillation' is an added expansion of LKD not given in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0125",
+   "status": "partial",
+   "evidence": "Our 4-bit quantized LLAMA2-70B model has losses of at most 0.47 WikiText-2 perplexity and retains 99% of the zero-shot performance.",
+   "rationale": "99% on LLAMA2-70B with 4-bit weights, activations and KV cache is stated, but the block does not say the reference is FP16 performance."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0463",
+   "status": "partial",
+   "evidence": "In our experience, at extreme quantization levels, even 0.1 bits can make a significant difference in quantization quality.",
+   "rationale": "Statement drops the 'In our experience' hedge and adds 'per weight', which the footnote does not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0230",
+   "status": "partial",
+   "evidence": "for most LLMs and tasks, W4, W4A8, and KV4 quantization has negligible performance loss (< 2%)",
+   "rationale": "Negligible loss (<2%) for W4, W4A8, KV4 matches, but 'basic NLP tasks' is an added characterisation; text says 'most LLMs and tasks'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0261",
+   "status": "supported",
+   "evidence": "For long-context tasks (≥4k), most LLMs are more sensitive to KV Cache Quantization than Weight-only and Weight-Activation Quantization.",
+   "rationale": "Block states exactly this comparison for long-context tasks with the 'most LLMs' hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2311.09755-0203",
+   "status": "partial",
+   "evidence": "BoolQ and RTE present the highest levels of dispersion, with ranges up to 6.6% and 9.4%, respectively.",
+   "rationale": "6.6% (BoolQ) and 9.4% (RTE) match, but 'ten zero-shot tasks' and 'compressed LLaMA models' are not stated in this block (ten refers to calibration sets in the context)."
+  }
+ ]
+}

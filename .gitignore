@@ -9,7 +9,8 @@ __pycache__/
 data/raw/*
 !data/raw/.gitkeep
 # check inputs carry long passages of the papers' text (not only short quotes; see D-005) and are regenerable
-data/extract/*/check_input.jsonl
+data/extract/*/check_input*.jsonl
+data/inject/*/check_input*.jsonl
 # run logs and per-run status files
 *.log
 data/corpus/*_status.jsonl

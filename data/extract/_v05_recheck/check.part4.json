@@ -1,0 +1,883 @@
+{
+ "paper": "v05_recheck_p4",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.5",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0301",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'Lambada (↑)' = 49.3, matching the stated 49.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0302",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'PIQA (↑)' = 66.3, matching the stated 66.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0303",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'OpenBookQA (↑)' = 29.4, matching the stated 29.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0304",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'RTE (↑)' = 53.8, matching the stated 53.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0305",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'ReCoRd (↑)' = 75.1, matching the stated 75.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0306",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'Ave. 19 Tasks (↑)' = 38.9, matching the stated 38.9 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0307",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5 | N/A",
+   "rationale": "Table row 'W16A16', column 'Wikitext-2 (↓)' = 21.5, matching the stated 21.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0313",
+   "status": "supported",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "Table row 'W8A8 (PTQ)', column 'Ave. 19 Tasks (↑)' = 37.8, matching the stated 37.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0315",
+   "status": "supported",
+   "evidence": "r2: W8A8 (PTQ) | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2 | 7 mins",
+   "rationale": "Table row 'W8A8 (PTQ)', column 'Time Cost' = 7 mins, matching the stated 7.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0321",
+   "status": "supported",
+   "evidence": "r3: W8A8 (ZeroQuant) | 51.0 | 66.5 | 29.2 | 53.4 | 74.9 | 38.7 | 21.7 | 0",
+   "rationale": "Table row 'W8A8 (ZeroQuant)', column 'Ave. 19 Tasks (↑)' = 38.7, matching the stated 38.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0324",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'Lambada (↑)' = 0.00, matching the stated 0.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0325",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'PIQA (↑)' = 51.4, matching the stated 51.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0326",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'OpenBookQA (↑)' = 30.2, matching the stated 30.2 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0327",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'RTE (↑)' = 52.7, matching the stated 52.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0328",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'ReCoRd (↑)' = 16.1, matching the stated 16.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0329",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'Ave. 19 Tasks (↑)' = 28.9, matching the stated 28.9 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0330",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5 | 7 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'Time Cost' = 7 mins, matching the stated 7.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0331",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Lambada (↑)' = 10.1, matching the stated 10.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0332",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'PIQA (↑)' = 58.5, matching the stated 58.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0333",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'OpenBookQA (↑)' = 27.2, matching the stated 27.2 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0334",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'RTE (↑)' = 52.0, matching the stated 52.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0335",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'ReCoRd (↑)' = 56.5, matching the stated 56.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0336",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Ave. 19 Tasks (↑)' = 33.5, matching the stated 33.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0337",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Wikitext-2 (↓)' = 88.6, matching the stated 88.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0338",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 10.1 | 58.5 | 27.2 | 52.0 | 56.5 | 33.5 | 88.6 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Time Cost' = 0, matching the stated 0.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0339",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Lambada (↑)' = 39.8, matching the stated 39.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0340",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'PIQA (↑)' = 63.8, matching the stated 63.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0341",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'OpenBookQA (↑)' = 29.4, matching the stated 29.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0342",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'RTE (↑)' = 53.1, matching the stated 53.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0343",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'ReCoRd (↑)' = 70.1, matching the stated 70.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0344",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Ave. 19 Tasks (↑)' = 37.0, matching the stated 37.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0345",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Wikitext-2 (↓)' = 30.6, matching the stated 30.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0346",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 39.8 | 63.8 | 29.4 | 53.1 | 70.1 | 37.0 | 30.6 | 1.1 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Time Cost' = 1.1 hours, matching the stated 1.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0347",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Lambada (↑)' = 10.5, matching the stated 10.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0348",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'PIQA (↑)' = 57.7, matching the stated 57.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0349",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'OpenBookQA (↑)' = 28.0, matching the stated 28.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0350",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'RTE (↑)' = 52.7, matching the stated 52.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0351",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'ReCoRd (↑)' = 55.3, matching the stated 55.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0352",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Ave. 19 Tasks (↑)' = 33.4, matching the stated 33.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0353",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Wikitext-2 (↓)' = 92.1, matching the stated 92.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0354",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Time Cost' = 0, matching the stated 0.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0355",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Lambada (↑)' = 37.4, matching the stated 37.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0356",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'PIQA (↑)' = 61.8, matching the stated 61.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0357",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'OpenBookQA (↑)' = 28.2, matching the stated 28.2 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0358",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'RTE (↑)' = 53.1, matching the stated 53.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0359",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'ReCoRd (↑)' = 68.5, matching the stated 68.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0360",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Ave. 19 Tasks (↑)' = 36.6, matching the stated 36.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0361",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Wikitext-2 (↓)' = 31.1, matching the stated 31.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0362",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1 | 1.1 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Time Cost' = 1.1 hours, matching the stated 1.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0363",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'Lambada (↑)' = 61.3, matching the stated 61.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0364",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'PIQA (↑)' = 71.4, matching the stated 71.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0365",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'OpenBookQA (↑)' = 33.6, matching the stated 33.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0366",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'RTE (↑)' = 53.1, matching the stated 53.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0367",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'ReCoRd (↑)' = 82.6, matching the stated 82.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0368",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'Ave. 19 Tasks (↑)' = 42.4, matching the stated 42.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0369",
+   "status": "supported",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table row 'W16A16', column 'Wikitext-2 (↓)' = 15.3, matching the stated 15.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0375",
+   "status": "supported",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table row 'W8A8 (PTQ)', column 'Ave. 19 Tasks (↑)' = 40.5, matching the stated 40.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0377",
+   "status": "supported",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table row 'W8A8 (PTQ)', column 'Time Cost' = 13 mins, matching the stated 13.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0383",
+   "status": "supported",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table row 'W8A8 (ZeroQuant)', column 'Ave. 19 Tasks (↑)' = 42.3, matching the stated 42.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0386",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'Lambada (↑)' = 0.00, matching the stated 0.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0387",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'PIQA (↑)' = 50.4, matching the stated 50.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0388",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'OpenBookQA (↑)' = 27.0, matching the stated 27.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0389",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'RTE (↑)' = 50.9, matching the stated 50.9 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0390",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'ReCoRd (↑)' = 15.8, matching the stated 15.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0391",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'Ave. 19 Tasks (↑)' = 29.0, matching the stated 29.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0392",
+   "status": "supported",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table row 'W4/8A16 (PTQ)', column 'Time Cost' = 13 mins, matching the stated 13.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0393",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Lambada (↑)' = 43.9, matching the stated 43.9 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0394",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'PIQA (↑)' = 66.5, matching the stated 66.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0395",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'OpenBookQA (↑)' = 30.0, matching the stated 30.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0396",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'RTE (↑)' = 52.7, matching the stated 52.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0397",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'ReCoRd (↑)' = 77.3, matching the stated 77.3 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0398",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Ave. 19 Tasks (↑)' = 39.38, matching the stated 39.38 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0399",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Wikitext-2 (↓)' = 21.9, matching the stated 21.9 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0400",
+   "status": "supported",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant)', column 'Time Cost' = 0, matching the stated 0.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0401",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Lambada (↑)' = 59.4, matching the stated 59.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0402",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'PIQA (↑)' = 69.5, matching the stated 69.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0403",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'OpenBookQA (↑)' = 31.6, matching the stated 31.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0404",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'RTE (↑)' = 52.7, matching the stated 52.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0405",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'ReCoRd (↑)' = 79.7, matching the stated 79.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0406",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Ave. 19 Tasks (↑)' = 41.5, matching the stated 41.5 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0407",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Wikitext-2 (↓)' = 17.6, matching the stated 17.6 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0408",
+   "status": "supported",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table row 'W4/8A16 (ZeroQuant-LKD)', column 'Time Cost' = 3 hours, matching the stated 3.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0409",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Lambada (↑)' = 46.8, matching the stated 46.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0410",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'PIQA (↑)' = 66.4, matching the stated 66.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0411",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'OpenBookQA (↑)' = 28.8, matching the stated 28.8 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0412",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'RTE (↑)' = 52.7, matching the stated 52.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0413",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'ReCoRd (↑)' = 76.2, matching the stated 76.2 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0414",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Ave. 19 Tasks (↑)' = 39.24, matching the stated 39.24 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0415",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Wikitext-2 (↓)' = 24.1, matching the stated 24.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0416",
+   "status": "supported",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant)', column 'Time Cost' = 0, matching the stated 0.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0417",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Lambada (↑)' = 48.7, matching the stated 48.7 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0418",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'PIQA (↑)' = 68.1, matching the stated 68.1 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0419",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'OpenBookQA (↑)' = 29.0, matching the stated 29.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0420",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'RTE (↑)' = 52.0, matching the stated 52.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0421",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'ReCoRd (↑)' = 77.4, matching the stated 77.4 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0422",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Ave. 19 Tasks (↑)' = 39.90, matching the stated 39.9 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0423",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Wikitext-2 (↓)' = 18.2, matching the stated 18.2 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0424",
+   "status": "supported",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table row 'W4/8A8 (ZeroQuant-LKD)', column 'Time Cost' = 3 hours, matching the stated 3.0 with model, bit setting and method as in the caption and notation blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0155",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "13B turn-1 row, column FP16 = 5.72, matches 5.72; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0160",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "13B turn-1 row, column W8A8 = 5.83, matches 5.83; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0161",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "13B turn-1 row, column W4A8 = 5.88, matches 5.88; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0162",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "13B turn-1 row, column W4A4 = 1.00, matches 1.0; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0163",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "13B turn-1 row, column W4A4(SQ) = 2.34, matches 2.34; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0167",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "13B turn-2 row, column FP16 = 5.05, matches 5.05; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0172",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "13B turn-2 row, column W8A8 = 5.12, matches 5.12; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0173",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "13B turn-2 row, column W4A8 = 4.97, matches 4.97; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0174",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "13B turn-2 row, column W4A4 = 1.00, matches 1.0; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0175",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "13B turn-2 row, column W4A4(SQ) = 1.51, matches 1.51; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0179",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "70B turn-1 row, column FP16 = 6.26, matches 6.26; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0184",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "70B turn-1 row, column W8A8 = 6.17, matches 6.17; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0185",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "70B turn-1 row, column W4A8 = 6.11, matches 6.11; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0186",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "70B turn-1 row, column W4A4 = 1.00, matches 1.0; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0187",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "70B turn-1 row, column W4A4(SQ) = 2.09, matches 2.09; conditions stated in b0086/b0087/b0524 and caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0191",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "First value of the 70B turn-2 row under FP16 = 5.99, matching 5.99; the missing cell later in the row does not affect this column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0192",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 5.83 to column W8 is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0193",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 5.55 to column W4 is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0194",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 5.12 to column W3 is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0196",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "Row has one cell fewer than the 12 headers so the W4A4 pairing is only inferable, and the added 'group size 128' for W-A weights is stated only for weight-only/KV quantization (b0524)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0197",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 1.56 to column W4A4(SQ) is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0198",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 5.91 to column KV8 is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0199",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 6.03 to column KV4 is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0200",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "This 70B turn-2 row has 11 values for 12 columns (one cell missing), so assigning 5.66 to column KV3 is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0217",
+   "status": "partial",
+   "evidence": "Generally speaking, on the majority of tasks, most LLMs can preserve their performance with W4 or KV4 quantization.",
+   "rationale": "Block says majority of tasks, not 'basic NLP tasks', and 'weight-only' is an added gloss for W4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0218",
+   "status": "partial",
+   "evidence": "When quantizing LLMs to W3 or KV3, there is a noticeable decline in the performance of small models across all model families.",
+   "rationale": "Core matches, but 'basic NLP tasks' and 'weight-only'/'KV-cache' glosses are not stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0219",
+   "status": "partial",
+   "evidence": "Moreover, for W2 or KV2, the majority of models experience a significant performance loss.",
+   "rationale": "Core claim matches, but 'basic NLP tasks' and 'weight-only' are added scope/gloss."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0220",
+   "status": "partial",
+   "evidence": "For Weight-Activation Quantization, the W4A8 LLMs represent the frontier where decent performance can be achieved. W4A4 Quantizing will cause the majority of LLMs to experience a complete loss of performance.",
+   "rationale": "W4A8 frontier and W4A4 loss match, but 'lowest setting' is a paraphrase and 'basic-NLP' scope is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0276",
+   "status": "partial",
+   "evidence": "In Table 4, we show SmoothQuant can quantize all existing open LLMs beyond 100B parameters.",
+   "rationale": "Caption says INT8 without degrading accuracy, but the text says O3 degrades BLOOM by 0.8% and GLM by 1%, so unhedged 'without degrading' overstates."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0282",
+   "status": "partial",
+   "evidence": "Note that different model/training designs have different quantization difficulties, which we hope will inspire future research.",
+   "rationale": "Block states different quantization difficulties generally; 'INT8 W8A8' is an added specification."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0621",
+   "status": "partial",
+   "evidence": "However, ZeroQuant can achieve 83.75 scores, which is only 0.2 lower than baseline.",
+   "rationale": "83.75 and 0.2 match, but the baseline is not called FP16 in the block and 'INT8 weights and activations' is an added gloss."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0622",
+   "status": "partial",
+   "evidence": "As compared to [6], our method achieves a better average score (1.29 higher).",
+   "rationale": "1.29 matches, but calling [6] a 'W8A8/16 PTQ' is an added characterisation; text only says it uses mixed INT8 and FP16 activation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0659",
+   "status": "partial",
+   "evidence": "Compared to ZeroQuant, LKD using random data can boost the accuracy by 1.1% and reduce the PPL from 92.1 to 40.6.",
+   "rationale": "1.1% matches with W4/8A8 from caption, but 'average zero-shot' accuracy is not stated in the sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0662",
+   "status": "partial",
+   "evidence": "Using Wikipedia data from Huggingface can further improve the accuracy to 36.2 and reduce the PPL to 30.4, which is comparable to the results using the original data.",
+   "rationale": "36.2 and comparability stated, but 'average zero-shot accuracy' is not specified in the sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0221",
+   "status": "supported",
+   "evidence": "For tasks with short texts (< 4K), W8KV4 is nearly lossless for many tasks (< 2% performance loss).",
+   "rationale": "Sentence states W8KV4 nearly lossless on many short-text tasks with <2% loss; weight and KV cache quantization described in neighbouring text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0222",
+   "status": "supported",
+   "evidence": "For tasks with long texts (≥ 4K), W8KV8 may be a better choice (< 2% performance loss).",
+   "rationale": "Hedged 'may be a better choice' with <2% loss for long texts is preserved in the statement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0185",
+   "status": "partial",
+   "evidence": "Overall, GPTQ appears to be competitive with state-of-the-art post-training methods for smaller models, while taking only < 1 minute rather than ≈ 1 hour.",
+   "rationale": "<1 min vs about 1 hour is stated for smaller models, but the 'ResNet18/ResNet50-scale' scoping and the hedge are not carried over exactly."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0249",
+   "status": "partial",
+   "evidence": "The main issue appears to be the repeated applications of Equation (5), which accumulate various numerical errors, especially through the additional matrix inversion.",
+   "rationale": "Hedge kept, but 'OBQ/GPTQ-style' and 'block inverse-Hessian updates' are added glosses; block names only repeated applications of Equation (5)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0350",
+   "status": "supported",
+   "evidence": "Table 7. INT4-g128 results of VILA-7B and VILA-13B (Lin et al., 2024) on 11 visual-language benchmarks. AWQ consistently shows lossless performance on all benchmarks.",
+   "rationale": "Caption states AWQ INT4-g128 lossless on all 11 benchmarks for VILA-7B and VILA-13B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0106",
+   "status": "partial",
+   "evidence": "To scale beyond 6.7B parameters without performance degradation, it is critical to understand the emergence of extreme outliers in the feature dimensions of the hidden states during inference.",
+   "rationale": "Block says it is critical to understand outliers, not that scaling requires 'handling' them, and 'Int8 inference' is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0591",
+   "status": "supported",
+   "evidence": "ZeroQuant can reduce the precision for weights and activations to INT8 in a cost-free way for both BERT and GPT-3-style models with minimal accuracy impact, which leads to up to 5.19x/4.16x speedup",
+   "rationale": "Abstract gives INT8 cost-free minimal-impact quantization with 5.19x/4.16x speedup vs FP16 for BERT/GPT-3-style."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0613",
+   "status": "supported",
+   "evidence": "As such, a static quantization scheme (often applied to all tokens/samples) would lead to significant accuracy drop.",
+   "rationale": "Block states static activation quantization leads to significant accuracy drop for large-scale models such as GPT-3350M and BERTbase."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0446",
+   "status": "partial",
+   "evidence": "Extensive experiments validate OmniQuant's superior performance across diverse quantization configurations such as W4A4 (4-bit weight, 4-bit activation), W6A6, W4A16, W3A16, and W2A16.",
+   "rationale": "Configurations listed, but 'such as' becomes an exhaustive list and 'prior LLM quantization methods' as comparator is not stated here."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0161",
+   "status": "partial",
+   "evidence": "This applies despite the fact that RMSNorm is applied between the two blocks, so long as no re-scaling happens in the RMSNorm block",
+   "rationale": "Statement drops the condition that no re-scaling happens in RMSNorm (absorbed into adjacent weights)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0209",
+   "status": "partial",
+   "evidence": "The larger the model size, the higher the tolerance for Weight Quantization.",
+   "rationale": "Claim matches, but 'basic NLP tasks' scope is not stated; evidence is LAMBADA in Figure 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0238",
+   "status": "partial",
+   "evidence": "For the evaluated benchmarks, for smaller LLMs (< 13B), W8, W8A8, or KV8 is more suitable to maintain Multi-Step Reasoning and Self-Calibration abilities within 2% performance loss.",
+   "rationale": "Block says 'more suitable' / 'is enough' on the evaluated benchmarks; statement says 'need' and 'retain', overstating and dropping the benchmark scope."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0269",
+   "status": "partial",
+   "evidence": "AWQ can improve the performance of quantized LLMs. Moreover, the larger the model, the closer the performance is to the FP16 baseline. However, in the case of W2 quantization, where quantized LLMs lose their abilities entirely, AWQ cannot restore the corrupted performances.",
+   "rationale": "W2 failure and larger-closer-to-FP16 stated, but 'over RTN' and the W3 weight-only setting are not stated in this block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0037",
+   "status": "partial",
+   "evidence": "Among zero-shot quantization methods, some of the simpler Rounding To Nearest (RTN) methods fail to work with models bigger than 6.7B on older pre-trained models when quantizing both weights and activations (Dettmers et al., 2022).",
+   "rationale": "Block says 'some of the simpler RTN methods'; statement drops that hedge and states it as RTN in general."
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "paper": "gloss_recheck_p2",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0029",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-1-7B RTN W2A16 g128: column 1-7B = 1.9e3; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0030",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-1-13B RTN W2A16 g128: column 1-13B = 781.20; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0031",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-1-30B RTN W2A16 g128: column 1-30B = 68.04; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0032",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-1-65B RTN W2A16 g128: column 1-65B = 15.08; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0033",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-2-7B RTN W2A16 g128: column 2-7B = 4.2e3; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0034",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-2-13B RTN W2A16 g128: column 2-13B = 122.08; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0035",
+   "status": "partial",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "LLaMA-2-70B RTN W2A16 g128: column 2-70B = 27.27; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0036",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-7B GPTQ W2A16 g128: column 1-7B = 44.01 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0037",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-13B GPTQ W2A16 g128: column 1-13B = 15.60 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0038",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-30B GPTQ W2A16 g128: column 1-30B = 10.92 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0039",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-65B GPTQ W2A16 g128: column 1-65B = 9.51 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0040",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-2-7B GPTQ W2A16 g128: column 2-7B = 36.77 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0041",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-2-13B GPTQ W2A16 g128: column 2-13B = 28.14 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0042",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-7B AWQ W2A16 g128: column 1-7B = 2.6e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0043",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-13B AWQ W2A16 g128: column 1-13B = 2.8e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0044",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-30B AWQ W2A16 g128: column 1-30B = 2.4e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0045",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-65B AWQ W2A16 g128: column 1-65B = 7.4e4 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0046",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-7B AWQ W2A16 g128: column 2-7B = 2.2e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0047",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-13B AWQ W2A16 g128: column 2-13B = 1.2e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0048",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-7B OmniQuant W2A16 g128: column 1-7B = 9.72 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0049",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-13B OmniQuant W2A16 g128: column 1-13B = 7.93 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0050",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-30B OmniQuant W2A16 g128: column 1-30B = 7.12 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0051",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-65B OmniQuant W2A16 g128: column 1-65B = 5.95 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0052",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-2-7B OmniQuant W2A16 g128: column 2-7B = 11.06 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0053",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-2-13B OmniQuant W2A16 g128: column 2-13B = 8.26 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0054",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-2-70B OmniQuant W2A16 g128: column 2-70B = 6.55 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0055",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-1-7B RTN W2A16 g64: column 1-7B = 188.32; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0056",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-1-13B RTN W2A16 g64: column 1-13B = 101.87; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0057",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-1-30B RTN W2A16 g64: column 1-30B = 19.20; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0058",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-1-65B RTN W2A16 g64: column 1-65B = 9.39; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0059",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-2-7B RTN W2A16 g64: column 2-7B = 431.97; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0060",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-2-13B RTN W2A16 g64: column 2-13B = 26.22; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0061",
+   "status": "partial",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "LLaMA-2-70B RTN W2A16 g64: column 2-70B = 10.31; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0062",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-7B GPTQ W2A16 g64: column 1-7B = 22.10; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0063",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-13B GPTQ W2A16 g64: column 1-13B = 10.06; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0064",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-30B GPTQ W2A16 g64: column 1-30B = 8.54; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0065",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-65B GPTQ W2A16 g64: column 1-65B = 8.31; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0066",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-2-7B GPTQ W2A16 g64: column 2-7B = 20.85; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0067",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-2-13B GPTQ W2A16 g64: column 2-13B = 22.44; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0068",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-7B AWQ W2A16 g64: column 1-7B = 2.5e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0069",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-13B AWQ W2A16 g64: column 1-13B = 2.7e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0070",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-30B AWQ W2A16 g64: column 1-30B = 2.3e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0071",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-65B AWQ W2A16 g64: column 1-65B = 7.4e4; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0072",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-7B AWQ W2A16 g64: column 2-7B = 2.1e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0073",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-13B AWQ W2A16 g64: column 2-13B = 1.2e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0074",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-7B OmniQuant W2A16 g64: column 1-7B = 8.90; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0075",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-13B OmniQuant W2A16 g64: column 1-13B = 7.34; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0076",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-30B OmniQuant W2A16 g64: column 1-30B = 6.59; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0077",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-65B OmniQuant W2A16 g64: column 1-65B = 5.65; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0078",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-2-7B OmniQuant W2A16 g64: column 2-7B = 9.62; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0079",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-2-13B OmniQuant W2A16 g64: column 2-13B = 7.56; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0080",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-2-70B OmniQuant W2A16 g64: column 2-70B = 6.11; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0108",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-1-7B RTN W3A16 g128: column 1-7B = 7.01; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0109",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-1-13B RTN W3A16 g128: column 1-13B = 5.88; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0110",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-1-30B RTN W3A16 g128: column 1-30B = 4.87; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0111",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-1-65B RTN W3A16 g128: column 1-65B = 4.24; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0112",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-2-7B RTN W3A16 g128: column 2-7B = 6.66; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0113",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-2-13B RTN W3A16 g128: column 2-13B = 5.51; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0114",
+   "status": "partial",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "LLaMA-2-70B RTN W3A16 g128: column 2-70B = 3.97; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0115",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-7B GPTQ W3A16 g128: column 1-7B = 6.55; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0116",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-13B GPTQ W3A16 g128: column 1-13B = 5.62; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0117",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-30B GPTQ W3A16 g128: column 1-30B = 4.80; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0118",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-65B GPTQ W3A16 g128: column 1-65B = 4.17; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0119",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-2-7B GPTQ W3A16 g128: column 2-7B = 6.29; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0120",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-2-13B GPTQ W3A16 g128: column 2-13B = 5.42; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0121",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-2-70B GPTQ W3A16 g128: column 2-70B = 3.85; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0122",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-7B AWQ W3A16 g128: column 1-7B = 6.46; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0123",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-13B AWQ W3A16 g128: column 1-13B = 5.51; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0124",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-30B AWQ W3A16 g128: column 1-30B = 4.63; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0125",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-65B AWQ W3A16 g128: column 1-65B = 3.99; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0126",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-2-7B AWQ W3A16 g128: column 2-7B = 6.24; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0127",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-2-13B AWQ W3A16 g128: column 2-13B = 5.32; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0128",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-7B OmniQuant W3A16 g128: column 1-7B = 6.15; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0129",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-13B OmniQuant W3A16 g128: column 1-13B = 5.44; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0130",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-30B OmniQuant W3A16 g128: column 1-30B = 4.56; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0131",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-65B OmniQuant W3A16 g128: column 1-65B = 3.94; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0132",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-2-7B OmniQuant W3A16 g128: column 2-7B = 6.03; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0133",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-2-13B OmniQuant W3A16 g128: column 2-13B = 5.28; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0134",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-2-70B OmniQuant W3A16 g128: column 2-70B = 3.78; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0162",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-1-7B RTN W4A16 g128: column 1-7B = 5.96; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0163",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-1-13B RTN W4A16 g128: column 1-13B = 5.25; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0164",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-1-30B RTN W4A16 g128: column 1-30B = 4.23; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0165",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-1-65B RTN W4A16 g128: column 1-65B = 3.67; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0166",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-2-7B RTN W4A16 g128: column 2-7B = 5.72; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0167",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-2-13B RTN W4A16 g128: column 2-13B = 4.98; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0168",
+   "status": "partial",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "LLaMA-2-70B RTN W4A16 g128: column 2-70B = 3.46; but \"round-to-nearest\" is an added expansion of RTN not given in the table, caption or condition blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0169",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-7B GPTQ W4A16 g128: column 1-7B = 5.85 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0170",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-13B GPTQ W4A16 g128: column 1-13B = 5.20 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0171",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-30B GPTQ W4A16 g128: column 1-30B = 4.23 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0172",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-65B GPTQ W4A16 g128: column 1-65B = 3.65 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0173",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-2-7B GPTQ W4A16 g128: column 2-7B = 5.61 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0174",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-2-13B GPTQ W4A16 g128: column 2-13B = 4.98 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0175",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-2-70B GPTQ W4A16 g128: column 2-70B = 3.42 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0176",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-7B AWQ W4A16 g128: column 1-7B = 5.81 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0177",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-13B AWQ W4A16 g128: column 1-13B = 5.20 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0178",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-30B AWQ W4A16 g128: column 1-30B = 4.21 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0179",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-65B AWQ W4A16 g128: column 1-65B = 3.62 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0180",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-2-7B AWQ W4A16 g128: column 2-7B = 5.62 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0181",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-2-13B AWQ W4A16 g128: column 2-13B = 4.97 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0182",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-7B OmniQuant W4A16 g128: column 1-7B = 5.77 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0183",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-13B OmniQuant W4A16 g128: column 1-13B = 5.17 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0184",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-30B OmniQuant W4A16 g128: column 1-30B = 4.19 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0185",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-65B OmniQuant W4A16 g128: column 1-65B = 3.62 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0186",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-2-7B OmniQuant W4A16 g128: column 2-7B = 5.58 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0187",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-2-13B OmniQuant W4A16 g128: column 2-13B = 4.95 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0188",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-2-70B OmniQuant W4A16 g128: column 2-70B = 3.40 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0002",
+   "status": "partial",
+   "evidence": "r1: Baseline | - | 5.47 | 4.88 | 3.32",
+   "rationale": "Number 4.88 matches the Baseline row for LLAMA2-13B; but \"FP16\" is only shown for the Baseline in b0170 (not this b0122 row/size) and the added gloss \"(unquantized)\" is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0109",
+   "status": "partial",
+   "evidence": "r2: Baseline | 5.47 | 4.88 | 3.32",
+   "rationale": "Number 5.47 matches the Baseline row for LLAMA2-7B; but \"FP16\" is only shown for the Baseline in b0170 (not this b0172 row/size) and the added gloss \"(unquantized)\" is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0110",
+   "status": "partial",
+   "evidence": "r2: Baseline | 5.47 | 4.88 | 3.32",
+   "rationale": "Number 4.88 matches the Baseline row for LLAMA2-13B; but \"FP16\" is only shown for the Baseline in b0170 (not this b0172 row/size) and the added gloss \"(unquantized)\" is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0111",
+   "status": "partial",
+   "evidence": "r2: Baseline | 5.47 | 4.88 | 3.32",
+   "rationale": "Number 3.32 matches the Baseline row for LLAMA2-70B; but \"FP16\" is only shown for the Baseline in b0170 (not this b0172 row/size) and the added gloss \"(unquantized)\" is not stated anywhere."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0011",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 5.47 is the FP16 row, Llama-2-7B wikitext2 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0013",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 3.32 is the FP16 row, Llama-2-70B wikitext2 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0018",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 6.97 is the FP16 row, Llama-2-7B c4 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.04396-0020",
+   "status": "partial",
+   "evidence": "r2: FP16 | 16 | 5.68 | 5.09 | 4.10 | 3.53 | 5.47 | 4.88 | 3.32 | 7.08 | 6.61 | 5.98 | 5.62 | 6.97 | 6.47 | 5.52",
+   "rationale": "Number 5.52 is the FP16 row, Llama-2-70B c4 column, and 2048 context is in b0130; but the added gloss \"(unquantized)\" appears nowhere in the table or blocks."
+  }
+ ]
+}

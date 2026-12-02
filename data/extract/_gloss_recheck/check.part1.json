@@ -1,0 +1,715 @@
+{
+ "paper": "gloss_recheck_p1",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0021",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, LAMBADA column reads 74.7%, matching 74.7; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0022",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, HellaSwag column reads 59.3%, matching 59.3; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0023",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, PIQA column reads 79.7%, matching 79.7; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0024",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, WinoGrande column reads 72.6%, matching 72.6; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0025",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, OpenBookQA column reads 34.0%, matching 34.0; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0026",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, RTE column reads 59.9%, matching 59.9; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0027",
+   "status": "partial",
+   "evidence": "r1: FP16 | 74.7% | 59.3% | 79.7% | 72.6% | 34.0% | 59.9% | 88.0% | 66.9% | 10.99",
+   "rationale": "FP16 row, COPA column reads 88.0%, matching 88.0; but the added gloss '(unquantized)' for the FP16 baseline is not stated in the table, caption or setup blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0030",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, LAMBADA column reads 0.0%, matching 0.0; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0031",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, HellaSwag column reads 25.6%, matching 25.6; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0032",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, PIQA column reads 53.4%, matching 53.4; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0033",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, WinoGrande column reads 50.3%, matching 50.3; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0034",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, OpenBookQA column reads 14.0%, matching 14.0; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0035",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, RTE column reads 49.5%, matching 49.5; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0036",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 0.0% | 25.6% | 53.4% | 50.3% | 14.0% | 49.5% | 56.0% | 35.5% | 93080",
+   "rationale": "W8A8 row, COPA column reads 56.0%, matching 56.0; but the characterisation 'Naive' for W8A8 is not stated anywhere (Table 2 only lists per-tensor weights / per-tensor dynamic activations)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0039",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, LAMBADA column reads 0.0%*, matching 0.0; group-wise weights and per-token dynamic activations are in Table 2 and the caption footnote confirms leaving self-attention input in FP16 did not fix OPT-175B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0040",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, HellaSwag column reads 26.0%, matching 26.0; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0041",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, PIQA column reads 51.7%, matching 51.7; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0042",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, WinoGrande column reads 49.3%, matching 49.3; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0043",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, OpenBookQA column reads 17.8%, matching 17.8; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0044",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, RTE column reads 50.9%, matching 50.9; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0045",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 0.0%* | 26.0% | 51.7% | 49.3% | 17.8% | 50.9% | 55.0% | 35.8% | 84648",
+   "rationale": "ZeroQuant row, COPA column reads 55.0%, matching 55.0; group-wise weights and per-token dynamic activations are in Table 2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0048",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, LAMBADA column reads 74.7%, matching 74.7; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0049",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, HellaSwag column reads 59.2%, matching 59.2; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0050",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, PIQA column reads 79.7%, matching 79.7; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0051",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, WinoGrande column reads 72.1%, matching 72.1; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0052",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, OpenBookQA column reads 34.2%, matching 34.2; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0053",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, RTE column reads 60.3%, matching 60.3; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0054",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 74.7% | 59.2% | 79.7% | 72.1% | 34.2% | 60.3% | 87.0% | 66.7% | 11.10",
+   "rationale": "LLM.int8() row, COPA column reads 87.0%, matching 87.0; weight/activation quantization granularity matches the LLM.int8() row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0057",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, LAMBADA column reads 0.00%, matching 0.0; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0058",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, HellaSwag column reads 25.8%, matching 25.8; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0059",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, PIQA column reads 52.5%, matching 52.5; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0060",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, WinoGrande column reads 48.6%, matching 48.6; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0061",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, OpenBookQA column reads 16.6%, matching 16.6; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0062",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, RTE column reads 53.4%, matching 53.4; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0063",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 25.8% | 52.5% | 48.6% | 16.6% | 53.4% | 55.0% | 36.0% | 96151",
+   "rationale": "Outlier Suppression row, COPA column reads 55.0%, matching 55.0; weight/activation quantization granularity matches the Outlier Suppression row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0066",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, LAMBADA column reads 74.7%, matching 74.7; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0067",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, HellaSwag column reads 59.2%, matching 59.2; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0068",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, PIQA column reads 79.7%, matching 79.7; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0069",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, WinoGrande column reads 71.2%, matching 71.2; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0070",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, OpenBookQA column reads 33.4%, matching 33.4; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0071",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, RTE column reads 58.1%, matching 58.1; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0072",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O1 | 74.7% | 59.2% | 79.7% | 71.2% | 33.4% | 58.1% | 89.0% | 66.5% | 11.11",
+   "rationale": "SmoothQuant-O1 row, COPA column reads 89.0%, matching 89.0; weight/activation quantization granularity matches the SmoothQuant-O1 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0075",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, LAMBADA column reads 75.0%, matching 75.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0076",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, HellaSwag column reads 59.0%, matching 59.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0077",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, PIQA column reads 79.2%, matching 79.2; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0078",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, WinoGrande column reads 71.2%, matching 71.2; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0079",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, OpenBookQA column reads 33.0%, matching 33.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0080",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, RTE column reads 59.6%, matching 59.6; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0081",
+   "status": "supported",
+   "evidence": "r7: SmoothQuant-O2 | 75.0% | 59.0% | 79.2% | 71.2% | 33.0% | 59.6% | 88.0% | 66.4% | 11.14",
+   "rationale": "SmoothQuant-O2 row, COPA column reads 88.0%, matching 88.0; weight/activation quantization granularity matches the SmoothQuant-O2 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0084",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, LAMBADA column reads 74.6%, matching 74.6; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0085",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, HellaSwag column reads 58.9%, matching 58.9; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0086",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, PIQA column reads 79.7%, matching 79.7; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0087",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, WinoGrande column reads 71.2%, matching 71.2; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0088",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, OpenBookQA column reads 33.4%, matching 33.4; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0089",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, RTE column reads 59.9%, matching 59.9; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0090",
+   "status": "supported",
+   "evidence": "r8: SmoothQuant-O3 | 74.6% | 58.9% | 79.7% | 71.2% | 33.4% | 59.9% | 90.0% | 66.8% | 11.17",
+   "rationale": "SmoothQuant-O3 row, COPA column reads 90.0%, matching 90.0; weight/activation quantization granularity matches the SmoothQuant-O3 row of Table 2 and zero-shot is stated in the setup."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0117",
+   "status": "partial",
+   "evidence": "r1: FP16 | 69.12% | 14.26",
+   "rationale": "OPT-IML-30B Table 5, FP16 row, LAMBADA column reads 69.12%, matching 69.12; the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0118",
+   "status": "partial",
+   "evidence": "r1: FP16 | 69.12% | 14.26",
+   "rationale": "OPT-IML-30B Table 5, FP16 row, wikitext2 column reads 14.26, matching 14.26; the added gloss '(unquantized)' on FP16 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0119",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 4.21% | 576.53",
+   "rationale": "OPT-IML-30B Table 5, W8A8 row, LAMBADA column reads 4.21%, matching 4.21; the word 'Naive' characterising W8A8 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0120",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 4.21% | 576.53",
+   "rationale": "OPT-IML-30B Table 5, W8A8 row, wikitext2 column reads 576.53, matching 576.53; the word 'Naive' characterising W8A8 is not stated in the blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0121",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 5.12% | 455.12",
+   "rationale": "OPT-IML-30B Table 5, ZeroQuant row, LAMBADA column reads 5.12%, matching 5.12; ZeroQuant granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0122",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant | 5.12% | 455.12",
+   "rationale": "OPT-IML-30B Table 5, ZeroQuant row, wikitext2 column reads 455.12, matching 455.12; ZeroQuant granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0123",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 69.14% | 14.27",
+   "rationale": "OPT-IML-30B Table 5, LLM.int8() row, LAMBADA column reads 69.14%, matching 69.14; LLM.int8() granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0124",
+   "status": "supported",
+   "evidence": "r4: LLM.int8() | 69.14% | 14.27",
+   "rationale": "OPT-IML-30B Table 5, LLM.int8() row, wikitext2 column reads 14.27, matching 14.27; LLM.int8() granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0125",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 9485.62",
+   "rationale": "OPT-IML-30B Table 5, Outlier Suppression row, LAMBADA column reads 0.00%, matching 0.0; Outlier Suppression granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0126",
+   "status": "supported",
+   "evidence": "r5: Outlier Suppression | 0.00% | 9485.62",
+   "rationale": "OPT-IML-30B Table 5, Outlier Suppression row, wikitext2 column reads 9485.62, matching 9485.62; Outlier Suppression granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0127",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 69.77% | 14.37",
+   "rationale": "OPT-IML-30B Table 5, SmoothQuant-O3 row, LAMBADA column reads 69.77%, matching 69.77; SmoothQuant-O3 granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0128",
+   "status": "supported",
+   "evidence": "r6: SmoothQuant-O3 | 69.77% | 14.37",
+   "rationale": "OPT-IML-30B Table 5, SmoothQuant-O3 row, wikitext2 column reads 14.37, matching 14.37; SmoothQuant-O3 granularity is given in Table 2 and WikiText-2/LAMBADA/W8A8 in the Table 5 discussion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0133",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 11.56 in the 7B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0134",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 10.08 in the 13B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0135",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 7.56 in the 30B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0136",
+   "status": "supported",
+   "evidence": "r2: W8A8 SmoothQuant | 11.56 | 10.08 | 7.56 | 6.20",
+   "rationale": "Merged row 'W8A8 SmoothQuant' gives 6.20 in the 65B column; per-token activation quantization, alpha=0.8 and sequence length 512 are in the Table 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0006",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 125M column reads 87.76, matching 87.76; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0007",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 1.3B column reads 16.55, matching 16.55; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0008",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 2.7B column reads 15.11, matching 15.11; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0009",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 6.7B column reads 14.59, matching 14.59; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0010",
+   "status": "partial",
+   "evidence": "r2: Int8 absmax | 87.76 | 16.55 | 15.11 | 14.59 | 19.08",
+   "rationale": "Int8 absmax row, 13B column reads 19.08, matching 19.08; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0011",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 125M column reads 56.66, matching 56.66; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0012",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 1.3B column reads 16.24, matching 16.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0013",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 2.7B column reads 14.76, matching 14.76; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0014",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 6.7B column reads 13.49, matching 13.49; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0015",
+   "status": "partial",
+   "evidence": "r3: Int8 zeropoint | 56.66 | 16.24 | 14.76 | 13.49 | 13.94",
+   "rationale": "Int8 zeropoint row, 13B column reads 13.94, matching 13.94; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0016",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 125M column reads 30.93, matching 30.93; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0017",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 1.3B column reads 17.08, matching 17.08; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0018",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 2.7B column reads 15.24, matching 15.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0019",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 6.7B column reads 14.13, matching 14.13; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0020",
+   "status": "partial",
+   "evidence": "r4: Int8 absmax row-wise | 30.93 | 17.08 | 15.24 | 14.13 | 16.49",
+   "rationale": "Int8 absmax row-wise row, 13B column reads 16.49, matching 16.49; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0021",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 125M column reads 35.84, matching 35.84; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0022",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 1.3B column reads 16.82, matching 16.82; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0023",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 2.7B column reads 14.98, matching 14.98; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0024",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 6.7B column reads 14.13, matching 14.13; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0025",
+   "status": "partial",
+   "evidence": "r5: Int8 absmax vector-wise | 35.84 | 16.82 | 14.98 | 14.13 | 16.48",
+   "rationale": "Int8 absmax vector-wise row, 13B column reads 16.48, matching 16.48; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0026",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 125M column reads 25.72, matching 25.72; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0027",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 1.3B column reads 15.94, matching 15.94; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0028",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 2.7B column reads 14.36, matching 14.36; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0029",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 6.7B column reads 13.38, matching 13.38; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0030",
+   "status": "partial",
+   "evidence": "r6: Int8 zeropoint vector-wise | 25.72 | 15.94 | 14.36 | 13.38 | 13.47",
+   "rationale": "Int8 zeropoint vector-wise row, 13B column reads 13.47, matching 13.47; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0031",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 125M column reads 30.76, matching 30.76; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0032",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 1.3B column reads 16.19, matching 16.19; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0033",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 2.7B column reads 14.65, matching 14.65; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0034",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 6.7B column reads 13.25, matching 13.25; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0035",
+   "status": "partial",
+   "evidence": "r7: Int8 absmax row-wise + decomposition | 30.76 | 16.19 | 14.65 | 13.25 | 12.46",
+   "rationale": "Int8 absmax row-wise + decomposition row, 13B column reads 12.46, matching 12.46; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0036",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 125M column reads 25.83, matching 25.83; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0037",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 1.3B column reads 15.93, matching 15.93; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0038",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 2.7B column reads 14.44, matching 14.44; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0039",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 6.7B column reads 13.24, matching 13.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0040",
+   "status": "partial",
+   "evidence": "r8: Absmax LLM.int8() (vector-wise + decomp) | 25.83 | 15.93 | 14.44 | 13.24 | 12.45",
+   "rationale": "Absmax LLM.int8() (vector-wise + decomp) row, 13B column reads 12.45, matching 12.45; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0041",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 125M column reads 25.69, matching 25.69; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0042",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 1.3B column reads 15.92, matching 15.92; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0043",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 2.7B column reads 14.43, matching 14.43; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0044",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 6.7B column reads 13.24, matching 13.24; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0045",
+   "status": "partial",
+   "evidence": "r9: Zeropoint LLM.int8() (vector-wise + decomp) | 25.69 | 15.92 | 14.43 | 13.24 | 12.45",
+   "rationale": "Zeropoint LLM.int8() (vector-wise + decomp) row, 13B column reads 12.45, matching 12.45; but the added gloss '(Int8 weights and inputs)' is not stated (blocks only say 8-bit/Int8 quantization)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0102",
+   "status": "supported",
+   "evidence": "r5: Round zero | 3.75 | 5.76 | 7.01 | 3.63",
+   "rationale": "Table 3 row 'Round zero', Wiki2 column reads 3.75 (LLaMA-65B per caption, 3.63 avg bits); the ablation wording is described in the ablation paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0103",
+   "status": "supported",
+   "evidence": "r5: Round zero | 3.75 | 5.76 | 7.01 | 3.63",
+   "rationale": "Table 3 row 'Round zero', C4 column reads 5.76 (LLaMA-65B per caption, 3.63 avg bits); the ablation wording is described in the ablation paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0104",
+   "status": "supported",
+   "evidence": "r5: Round zero | 3.75 | 5.76 | 7.01 | 3.63",
+   "rationale": "Table 3 row 'Round zero', PTB column reads 7.01 (LLaMA-65B per caption, 3.63 avg bits); the ablation wording is described in the ablation paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0105",
+   "status": "supported",
+   "evidence": "r6: w/o act order | 3.74 | 5.76 | 7.05 | 3.63",
+   "rationale": "Table 3 row 'w/o act order', Wiki2 column reads 3.74 (LLaMA-65B per caption, 3.63 avg bits); the ablation wording is described in the ablation paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0106",
+   "status": "supported",
+   "evidence": "r6: w/o act order | 3.74 | 5.76 | 7.05 | 3.63",
+   "rationale": "Table 3 row 'w/o act order', C4 column reads 5.76 (LLaMA-65B per caption, 3.63 avg bits); the ablation wording is described in the ablation paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0107",
+   "status": "supported",
+   "evidence": "r6: w/o act order | 3.74 | 5.76 | 7.05 | 3.63",
+   "rationale": "Table 3 row 'w/o act order', PTB column reads 7.05 (LLaMA-65B per caption, 3.63 avg bits); the ablation wording is described in the ablation paragraph."
+  }
+ ]
+}

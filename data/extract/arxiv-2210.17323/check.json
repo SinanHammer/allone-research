@@ -1,19 +1,19 @@
 {
  "paper": "arxiv-2210.17323",
  "checker": "claude-sonnet-5-5",
- "spec_version": "0.3",
+ "spec_version": "0.5",
  "verdicts": [
   {
    "assertion_id": "assertion:arxiv-2210.17323-0001",
    "status": "partial",
-   "evidence": "r0: Method | RN18 - 4bit | 69.76 % 3bit | RN50 - 4bit | 76.13% 3bit",
-   "rationale": "The header cell next to ResNet18 carries 69.76 % but the block never labels it as the full-precision baseline, so the 'full precision' condition is inferred."
+   "evidence": "RN18 - 4bit | 69.76 % 3bit",
+   "rationale": "ResNet18 baseline number appears only merged into the header cell with a 3-bit label; 'full-precision' pairing is inferable but not stated."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0002",
    "status": "partial",
-   "evidence": "r0: Method | RN18 - 4bit | 69.76 % 3bit | RN50 - 4bit | 76.13% 3bit",
-   "rationale": "The header cell next to ResNet50 carries 76.13% but the block never labels it as the full-precision baseline, so the 'full precision' condition is inferred."
+   "evidence": "RN50 - 4bit | 76.13% 3bit",
+   "rationale": "ResNet50 baseline number appears only merged into the header cell with a 3-bit label; 'full-precision' pairing is inferable but not stated."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0003",
@@ -1086,8 +1086,8 @@
   {
    "assertion_id": "assertion:arxiv-2210.17323-0200",
    "status": "partial",
-   "evidence": "Our method more than doubles the compression gains relative to previously-proposed one-shot quantization methods",
-   "rationale": "Source says compression 'gains' more than double; the statement recasts this as doubling the compression itself and adds 'round-to-nearest' and 'similar accuracy' not in this sentence."
+   "evidence": "Our method more than doubles the compression gains relative to previously-proposed one-shot quantization methods, preserving accuracy, allowing us for the first time to execute an 175 billion-parameter model inside a single GPU for generative inference.",
+   "rationale": "Core claim matches, but '(such as round-to-nearest)' is an added example not tied to the doubling claim, and 'similar accuracy' rewords 'preserving accuracy'."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0201",
@@ -1140,8 +1140,8 @@
   {
    "assertion_id": "assertion:arxiv-2210.17323-0185",
    "status": "partial",
-   "evidence": "while taking only < 1 minute rather than ≈ 1 hour",
-   "rationale": "The < 1 minute versus about 1 hour claim is made for 'smaller models' in general (also BERT-base, OPT-125M), not specifically ResNet18/50 as the statement narrows it."
+   "evidence": "Overall, GPTQ appears to be competitive with state-of-the-art post-training methods for smaller models, while taking only < 1 minute rather than ≈ 1 hour.",
+   "rationale": "<1 min vs about 1 hour is stated for smaller models, but the 'ResNet18/ResNet50-scale' scoping and the hedge are not carried over exactly."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0216",
@@ -1207,7 +1207,7 @@
    "assertion_id": "assertion:arxiv-2210.17323-0225",
    "status": "partial",
    "evidence": "larger models generally (with the exception of OPT-66B 2 ) appear easier to quantize",
-   "rationale": "Text says larger models generally are easier to quantize except OPT-66B, but does not name GPTQ and RTN as the methods for this trend as the statement does."
+   "rationale": "The trend and OPT-66B exception are stated, but the block does not tie it to 'with GPTQ and RTN' specifically."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0227",
@@ -1357,7 +1357,7 @@
    "assertion_id": "assertion:arxiv-2210.17323-0245",
    "status": "partial",
    "evidence": "Most likely, this is because the slightly lower number of quantized weights with large individual error is balanced out by those weights being quantized towards the end of the process",
-   "rationale": "Mechanism is given only as 'Most likely'; the statement asserts it as established cause and drops the hedge."
+   "rationale": "Drops the hedge 'Most likely' and the 'on large layers' scope, stating the explanation as established fact."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0209",
@@ -1393,7 +1393,7 @@
    "assertion_id": "assertion:arxiv-2210.17323-0249",
    "status": "partial",
    "evidence": "The main issue appears to be the repeated applications of Equation (5), which accumulate various numerical errors, especially through the additional matrix inversion.",
-   "rationale": "Source attributes errors to repeated applications of Equation (5) and the extra inversion; 'block' inverse-Hessian updates is the statement's own characterisation, not in this text."
+   "rationale": "Hedge kept, but 'OBQ/GPTQ-style' and 'block inverse-Hessian updates' are added glosses; block names only repeated applications of Equation (5)."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0250",
@@ -1434,8 +1434,8 @@
   {
    "assertion_id": "assertion:arxiv-2210.17323-0226",
    "status": "partial",
-   "evidence": "it appears that this is correlated with the fact that this trained model has a significant fraction of dead units in the early layers, which may make it harder to compress",
-   "rationale": "Footnote only says an unnamed 'this' (the OPT-66B exception, not in the cited block) correlates with dead units; 'harder than its size suggests' is inferred and the hedging 'may' is dropped."
+   "evidence": "2 Upon closer inspection of the OPT-66B model, it appears that this is correlated with the fact that this trained model has a significant fraction of dead units in the early layers, which may make it harder to compress.",
+   "rationale": "Footnote says it 'appears' correlated with dead units and 'may' make it harder to compress; statement drops the hedges and adds 'than its size suggests', which is not stated."
   },
   {
    "assertion_id": "assertion:arxiv-2210.17323-0230",

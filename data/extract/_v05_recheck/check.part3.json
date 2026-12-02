@@ -1,0 +1,883 @@
+{
+ "paper": "v05_recheck_p3",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.5",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0539",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE CoLA (dev) Matthews correlation equals -0.79; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0540",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE MNLI-m (dev) accuracy equals 33.07; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0541",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE MNLI-mm (dev) accuracy equals 32.94; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0542",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE MRPC (dev) accuracy equals 68.38; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0543",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE MRPC (dev) F1 equals 80.54; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0544",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE QNLI (dev) accuracy equals 49.42; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0545",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE QQP (dev) accuracy equals 63.18; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0546",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE QQP (dev) F1 equals 0.0; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0547",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE RTE (dev) accuracy equals 52.71; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0548",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE SST-2 (dev) accuracy equals 52.29; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0549",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE STS-B (dev) Pearson correlation equals -4.27; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0550",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE STS-B (dev) Spearman correlation equals -1.9; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0551",
+   "status": "supported",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "Table 9 r1 (PTQ) cell for GLUE dev average (excluding WNLI) GLUE average score equals 35.85; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0552",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE CoLA (dev) Matthews correlation equals 59.81; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0553",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE MNLI-m (dev) accuracy equals 66.63; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0554",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE MNLI-mm (dev) accuracy equals 68.79; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0555",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE MRPC (dev) accuracy equals 68.63; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0556",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE MRPC (dev) F1 equals 71.17; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0557",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE QNLI (dev) accuracy equals 83.87; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0558",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE QQP (dev) accuracy equals 78.24; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0559",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE QQP (dev) F1 equals 61.3; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0560",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE RTE (dev) accuracy equals 46.93; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0561",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE SST-2 (dev) accuracy equals 89.45; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0562",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE STS-B (dev) Pearson correlation equals 54.58; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0563",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE STS-B (dev) Spearman correlation equals 32.52; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0564",
+   "status": "supported",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "Table 9 r2 (group-wise weight quantization) cell for GLUE dev average (excluding WNLI) GLUE average score equals 66.52; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0565",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE CoLA (dev) Matthews correlation equals 62.34; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0566",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE MNLI-m (dev) accuracy equals 84.62; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0567",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE MNLI-mm (dev) accuracy equals 84.25; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0568",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE MRPC (dev) accuracy equals 87.75; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0569",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE MRPC (dev) F1 equals 91.38; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0570",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE QNLI (dev) accuracy equals 91.87; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0571",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE QQP (dev) accuracy equals 89.86; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0572",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE QQP (dev) F1 equals 86.09; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0573",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE RTE (dev) accuracy equals 47.65; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0574",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE SST-2 (dev) accuracy equals 91.97; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0575",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE STS-B (dev) Pearson correlation equals 89.39; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0576",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE STS-B (dev) Spearman correlation equals 89.17; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0577",
+   "status": "supported",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "Table 9 r3 (ZeroQuant) cell for GLUE dev average (excluding WNLI) GLUE average score equals 81.06; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0578",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE CoLA (dev) Matthews correlation equals 63.51; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0579",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE MNLI-m (dev) accuracy equals 84.7; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0580",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE MNLI-mm (dev) accuracy equals 84.71; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0581",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE MRPC (dev) accuracy equals 88.73; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0582",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE MRPC (dev) F1 equals 91.99; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0583",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE QNLI (dev) accuracy equals 91.73; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0584",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE QQP (dev) accuracy equals 90.25; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0585",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE QQP (dev) F1 equals 86.74; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0586",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE RTE (dev) accuracy equals 49.82; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0587",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE SST-2 (dev) accuracy equals 92.09; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0588",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE STS-B (dev) Pearson correlation equals 89.34; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0589",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE STS-B (dev) Spearman correlation equals 89.08; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0590",
+   "status": "supported",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "Table 9 r4 (ZeroQuant-LKD) cell for GLUE dev average (excluding WNLI) GLUE average score equals 81.62; ablation flags and W4/8A8 scheme given by caption and notation block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0425",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: LAMBADA value 10.5; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0426",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: PIQA value 57.7; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0427",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: OpenBookQA value 28.0; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0428",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: RTE value 52.7; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0429",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: ReCoRD value 55.3; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0430",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: average of 19 accuracy-based zero-shot tasks value 33.4; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0431",
+   "status": "supported",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Table 10 row ZeroQuant / data -: Wikitext-2 value 92.1; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0432",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: LAMBADA value 26.1; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0433",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: PIQA value 59.3; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0434",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: OpenBookQA value 29.2; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0435",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: RTE value 50.5; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0436",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: ReCoRD value 64.9; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0437",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: average of 19 accuracy-based zero-shot tasks value 34.5; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0438",
+   "status": "supported",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Table 10 row ZeroQuant-LKD / data random data: Wikitext-2 value 40.6; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0439",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: LAMBADA value 33.9; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0440",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: PIQA value 62.4; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0441",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: OpenBookQA value 28.0; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0442",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: RTE value 52.7; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0443",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: ReCoRD value 69.5; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0444",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: average of 19 accuracy-based zero-shot tasks value 36.2; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0445",
+   "status": "supported",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Table 10 row ZeroQuant-LKD / data Wikipedia: Wikitext-2 value 30.4; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0446",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: LAMBADA value 37.4; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0447",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: PIQA value 61.8; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0448",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: OpenBookQA value 28.2; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0449",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: RTE value 53.1; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0450",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: ReCoRD value 68.5; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0451",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: average of 19 accuracy-based zero-shot tasks value 36.6; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0452",
+   "status": "supported",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Table 10 row ZeroQuant-LKD / data original training data: Wikitext-2 value 31.1; zero-shot and W4/8A8 stated in caption, data sources in b0129."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0029",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-7B: 1.9e3; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0030",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-13B: 781.20; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0031",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-30B: 68.04; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0032",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-65B: 15.08; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0033",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-2-7B: 4.2e3; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0034",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-2-13B: 122.08; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0035",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-2-70B: 27.27; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0055",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-7B: 188.32; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0056",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-13B: 101.87; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0057",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-30B: 19.20; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0058",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-65B: 9.39; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0059",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-2-7B: 431.97; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0060",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-2-13B: 26.22; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0061",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-2-70B: 10.31; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0108",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-7B: 7.01; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0109",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-13B: 5.88; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0110",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-30B: 4.87; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0111",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-65B: 4.24; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0112",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-2-7B: 6.66; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0113",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-2-13B: 5.51; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0114",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-2-70B: 3.97; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0162",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-7B: 5.96; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0163",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-13B: 5.25; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0164",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-30B: 4.23; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0165",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-65B: 3.67; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0166",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-2-7B: 5.72; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0167",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-2-13B: 4.98; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0168",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-2-70B: 3.46; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0267",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 49.3 for LAMBADA matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0268",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 66.3 for PIQA matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0269",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 29.4 for OpenBookQA matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0270",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 53.8 for RTE matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0271",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 75.1 for ReCoRD matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0272",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 38.9 for average of 19 accuracy-based zero-shot tasks matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0273",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 49.3 | 66.3 | 29.4 | 53.8 | 75.1 | 38.9 | 21.5",
+   "rationale": "Value 21.5 for Wikitext-2 matches the W16A16 row, but 'unquantized FP16' is an added characterisation; blocks only say W16A16 (16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0279",
+   "status": "partial",
+   "evidence": "r2: W8A16 | 49.3 | 66.1 | 29.6 | 54.2 | 74.8 | 38.5 | 22.1",
+   "rationale": "Average 38.5 matches the W8A16 row, but 'FP16' for the 16-bit side is not stated in the allowed blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0286",
+   "status": "partial",
+   "evidence": "r3: W16A8 | 44.7 | 64.8 | 28.2 | 52.7 | 69.2 | 37.8 | 24.6",
+   "rationale": "Average 37.8 matches the W16A8 row, but 'FP16' for the 16-bit side is not stated in the allowed blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0293",
+   "status": "supported",
+   "evidence": "r4: W8A8 | 42.6 | 64.1 | 28.0 | 53.1 | 67.5 | 37.8 | 26.2",
+   "rationale": "W8A8 row average 37.8 matches; INT8 weights and activations follow from the PTQ discussion of the W8A8 row."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0295",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "W4/8A16 LAMBADA value 0.0 matches the table row, but 'FP16 activations' is not stated (only A16 = 16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0296",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "W4/8A16 PIQA value 51.4 matches the table row, but 'FP16 activations' is not stated (only A16 = 16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0297",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "W4/8A16 OpenBookQA value 30.2 matches the table row, but 'FP16 activations' is not stated (only A16 = 16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0298",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "W4/8A16 RTE value 52.7 matches the table row, but 'FP16 activations' is not stated (only A16 = 16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0299",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "W4/8A16 ReCoRD value 16.1 matches the table row, but 'FP16 activations' is not stated (only A16 = 16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0300",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 | 0.00 | 51.4 | 30.2 | 52.7 | 16.1 | 28.9 | 1.76e5",
+   "rationale": "W4/8A16 average of 19 accuracy-based zero-shot tasks value 28.9 matches the table row, but 'FP16 activations' is not stated (only A16 = 16-bit)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0001",
+   "status": "partial",
+   "evidence": "RN18 - 4bit | 69.76 % 3bit",
+   "rationale": "ResNet18 baseline number appears only merged into the header cell with a 3-bit label; 'full-precision' pairing is inferable but not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0002",
+   "status": "partial",
+   "evidence": "RN50 - 4bit | 76.13% 3bit",
+   "rationale": "ResNet50 baseline number appears only merged into the header cell with a 3-bit label; 'full-precision' pairing is inferable but not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0119",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 4.21% | 576.53",
+   "rationale": "Row W8A8 gives LAMBADA 4.21% and b0091 gives per-tensor weight / per-tensor dynamic activation, but 'Naive' is an added characterisation and the b0091 cells are merged."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2211.10438-0120",
+   "status": "partial",
+   "evidence": "r2: W8A8 | 4.21% | 576.53",
+   "rationale": "Row W8A8 gives WikiText 576.53, but 'Naive' is an added characterisation and the per-tensor settings come from a merged b0091 row."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0608",
+   "status": "partial",
+   "evidence": "As can be seen, different tokens have dramatically different activation ranges.",
+   "rationale": "The text plots GPT-3350M only and says INT8 activation hurts both models; extending the token range variance to BERT is not stated in this block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0610",
+   "status": "partial",
+   "evidence": "There is a 10x difference between the largest magnitudes of different rows",
+   "rationale": "The 10x row spread is for one attention output matrix of GPT-3350M; generalising to GPT-3-style models and 'single-matrix' wording are not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0652",
+   "status": "partial",
+   "evidence": "To quantize GPT-NeoX20B to W8A8 for all GeMMs, the accuracy significantly decreases.",
+   "rationale": "Block states the accuracy decrease but never attributes it to ZeroQuant, and 'INT8 weights and activations' is an added gloss for this assertion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0655",
+   "status": "partial",
+   "evidence": "Our W8A8/16 achieves similar accuracy performance but can reduce both the GPU resource requirement (from 2 A100 GPUs to 1) and the latency from 65ms to 25ms, which together lead to 5.2x better throughput/efficiency.",
+   "rationale": "Numbers 2 to 1 A100, 65 to 25 ms, 5.2x match, but 'similar to FP16' and 'ZeroQuant' are not stated; the comparator for similar accuracy is unspecified."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0146",
+   "status": "supported",
+   "evidence": "r2: 7B | 73.32 | 66.41 | 69.63",
+   "rationale": "Second value after 7B is under W3 RTN (66.41); LAMBADA per caption, asymmetric group-wise g128 per b0087/b0524 (7B row has a missing cell later in the row)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0154",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "Last value of the 70B row is under W4A4 SQ (38.11); caption defines SQ as SmoothQuant, b0087 gives group-wise weights and symmetric per-token activations."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0200",
+   "status": "partial",
+   "evidence": "Our method more than doubles the compression gains relative to previously-proposed one-shot quantization methods, preserving accuracy, allowing us for the first time to execute an 175 billion-parameter model inside a single GPU for generative inference.",
+   "rationale": "Core claim matches, but '(such as round-to-nearest)' is an added example not tied to the doubling claim, and 'similar accuracy' rewords 'preserving accuracy'."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0245",
+   "status": "partial",
+   "evidence": "Most likely, this is because the slightly lower number of quantized weights with large individual error is balanced out by those weights being quantized towards the end of the process",
+   "rationale": "Drops the hedge 'Most likely' and the 'on large layers' scope, stating the explanation as established fact."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0343",
+   "status": "supported",
+   "evidence": "AWQ consistently improves the INT3-g128 quantized Vicuna models over RTN and GPTQ under both scales (7B and 13B)",
+   "rationale": "INT3-g128 Vicuna 7B and 13B, GPT-4 comparison against FP16 on 80 questions, AWQ better than RTN and GPTQ are all stated in b0268."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2208.07339-0061",
+   "status": "supported",
+   "evidence": "Since the number of outlier feature dimensions is not larger than 7 (|O| ≤ 7) for transformers up to 13B parameters",
+   "rationale": "Block states at most 7 outlier feature dimensions for transformers up to 13B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0524",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 20.47 | 10.35 | 29.13ms (1x)",
+   "rationale": "29.13 ms is the W16A16 latency (first 50 tokens per b0114), but 'unquantized' is added and the row has a missing PPL cell."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0600",
+   "status": "supported",
+   "evidence": "We also demonstrate that LKD can use other datasets to achieve similar performance to the original training data.",
+   "rationale": "Block states LKD can use other datasets for similar performance to the original training data in ZeroQuant."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.03078-0172",
+   "status": "partial",
+   "evidence": "unstructured outliers reduce perplexity significantly faster than their row counterpart and the criterion of [DZ22], even after accounting for the different memory footprint.",
+   "rationale": "Matches on 3-bit SpQR, LLaMA-65B (Fig 4), WikiText2, but 'column-outlier criterion' is an added characterisation of [DZ22]."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2404.00456-0127",
+   "status": "supported",
+   "evidence": "on a LLAMA2-70B model, QuaRot achieves up to 3.33× prefill speedups (on a batch size 64 with 2048 sequence length), and 3.89× memory saving during the decoding stage",
+   "rationale": "Block states 3.89x memory saving in decoding on LLAMA2-70B with 4-bit inference; FP16 comparison in b0168."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0216",
+   "status": "supported",
+   "evidence": "Notably, the Kurtosis of the Activation increases significantly with the size of the model, which means more outliers in the Activation tensors of larger LLMs.",
+   "rationale": "Block states exactly this kurtosis-with-size and more-outliers inference."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0235",
+   "status": "supported",
+   "evidence": "we find that the mathematical task is much more sensitive than the common-sense task",
+   "rationale": "Block states math multi-step reasoning is much more sensitive than common-sense; GSM8K/StrategyQA are in b0023."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0265",
+   "status": "supported",
+   "evidence": "within 2% accuracy loss, most LLMs can be quantized to W4, W4A8, or KV4 for short texts (<4k), and W4, W4A8, or KV8 for long texts (≥4k)",
+   "rationale": "Block states the 2% loss thresholds and bit settings for short and long texts on LongEval and Multi-Doc QA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2405.20835-0031",
+   "status": "partial",
+   "evidence": "Their findings seem to indicate variations in Llama-1 7B (Touvron et al., 2023a) downstream task performance based on calibration data used.",
+   "rationale": "Drops the hedge 'seem to indicate' and the authors' note that variations mostly lie within two standard deviations; 'quantized' is also implied."
+  }
+ ]
+}

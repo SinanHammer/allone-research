@@ -1,0 +1,16 @@
+{
+ "accepted": 131,
+ "rejected": 0,
+ "reasons": {},
+ "warnings": [
+  "spec_version '0.2' != 0.3",
+  "b0036: non-standard condition keys ['intervention']",
+  "b0036: non-standard condition keys ['intervention']",
+  "b0036: non-standard condition keys ['intervention']",
+  "b0264: non-standard condition keys ['intervention']",
+  "b0264: non-standard condition keys ['intervention']",
+  "b0264: non-standard condition keys ['intervention']",
+  "b0264: non-standard condition keys ['intervention']"
+ ],
+ "rejected_items": []
+}

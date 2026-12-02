@@ -1,0 +1,473 @@
+{
+ "paper": "arxiv-2402.18158",
+ "checker": "code:cellcheck@0.1",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0019",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 1 ('Weight AbsMax') holds 0.27; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0020",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 2 ('Weight Std') holds 0.02; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0021",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 3 ('Weight Kurtosis') holds 13.16; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0022",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 4 ('Activation AbsMax') holds 31.2; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0023",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 5 ('Activation Std') holds 0.72; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0024",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 6 ('Activation Kurtosis') holds 544.97; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0025",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 7 ('KV Cache AbsMax') holds 11.49; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0026",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 8 ('KV Cache Std') holds 1.88; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0027",
+   "status": "supported",
+   "evidence": "r2: OPT-1.3B | 0.27 | 0.02 | 13.16 | 31.20 | 0.72 | 544.97 | 11.49 | 1.88 | 7.53",
+   "rationale": "code: row r2 ('OPT-1.3B'), column 9 ('KV Cache Kurtosis') holds 7.53; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0028",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 1 ('Weight AbsMax') holds 0.16; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0029",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 2 ('Weight Std') holds 0.02; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0030",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 3 ('Weight Kurtosis') holds 8.74; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0031",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 4 ('Activation AbsMax') holds 44.55; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0032",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 5 ('Activation Std') holds 0.72; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0033",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 6 ('Activation Kurtosis') holds 1562.67; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0034",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 7 ('KV Cache AbsMax') holds 10.25; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0035",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 8 ('KV Cache Std') holds 1.71; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0036",
+   "status": "supported",
+   "evidence": "r3: OPT-6.7B | 0.16 | 0.02 | 8.74 | 44.55 | 0.72 | 1562.67 | 10.25 | 1.71 | 6.38",
+   "rationale": "code: row r3 ('OPT-6.7B'), column 9 ('KV Cache Kurtosis') holds 6.38; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0037",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 1 ('Weight AbsMax') holds 0.11; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0038",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 2 ('Weight Std') holds 0.01; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0039",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 3 ('Weight Kurtosis') holds 5.19; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0040",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 4 ('Activation AbsMax') holds 64.36; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0041",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 5 ('Activation Std') holds 0.71; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0042",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 6 ('Activation Kurtosis') holds 4945.32; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0043",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 7 ('KV Cache AbsMax') holds 13.22; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0044",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 8 ('KV Cache Std') holds 2.91; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0045",
+   "status": "supported",
+   "evidence": "r4: OPT-66B | 0.11 | 0.01 | 5.19 | 64.36 | 0.71 | 4945.32 | 13.22 | 2.91 | 7.40",
+   "rationale": "code: row r4 ('OPT-66B'), column 9 ('KV Cache Kurtosis') holds 7.4; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0046",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 1 ('Weight AbsMax') holds 0.54; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0047",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 2 ('Weight Std') holds 0.02; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0048",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 3 ('Weight Kurtosis') holds 4.93; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0049",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 4 ('Activation AbsMax') holds 27.11; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0050",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 5 ('Activation Std') holds 0.3; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0051",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 6 ('Activation Kurtosis') holds 1167.38; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0052",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 7 ('KV Cache AbsMax') holds 11.99; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0053",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 8 ('KV Cache Std') holds 0.98; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0054",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-7B | 0.54 | 0.02 | 4.93 | 27.11 | 0.30 | 1167.38 | 11.99 | 0.98 | 14.58",
+   "rationale": "code: row r5 ('LLaMA2-7B'), column 9 ('KV Cache Kurtosis') holds 14.58; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0055",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 1 ('Weight AbsMax') holds 0.52; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0056",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 2 ('Weight Std') holds 0.02; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0057",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 3 ('Weight Kurtosis') holds 4.83; conditions ['aggregation', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0058",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 4 ('Activation AbsMax') holds 27.02; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0059",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 5 ('Activation Std') holds 0.22; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0060",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 6 ('Activation Kurtosis') holds 1279.15; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0061",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 7 ('KV Cache AbsMax') holds 11.22; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0062",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 8 ('KV Cache Std') holds 1.07; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0063",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | 0.52 | 0.02 | 4.83 | 27.02 | 0.22 | 1279.15 | 11.22 | 1.07 | 10.79",
+   "rationale": "code: row r6 ('LLaMA2-70B'), column 9 ('KV Cache Kurtosis') holds 10.79; conditions ['aggregation', 'calibration_data', 'model', 'statistic', 'tensor_type'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0145",
+   "status": "supported",
+   "evidence": "r2: 7B | 73.32 | 66.41 | 69.63 | 0.00 | 4.31 | 25.56",
+   "rationale": "code: row r2 ('7B'), column 1 ('FP16') holds 73.32; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0147",
+   "status": "supported",
+   "evidence": "r2: 7B | 73.32 | 66.41 | 69.63 | 0.00 | 4.31 | 25.56",
+   "rationale": "code: row r2 ('7B'), column 3 ('W3 AWQ') holds 69.63; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0148",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "code: row r3 ('70B'), column 1 ('FP16') holds 78.96; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0153",
+   "status": "supported",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "code: row r3 ('70B'), column 6 ('W4A4 RTN') holds 0.04; conditions ['activation_bits', 'activation_granularity', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0159",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "code: row r2 ('LLaMA2-13B-chat'), column 6 ('W Quant. W3(AWQ)') holds 5.71; conditions ['activation_bits', 'dialogue_turn', 'eval_task', 'group_size', 'method', 'metric', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0171",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "code: row r3 ('LLaMA2-13B-chat'), column 6 ('W Quant. W3(AWQ)') holds 4.19; conditions ['activation_bits', 'dialogue_turn', 'eval_task', 'group_size', 'method', 'metric', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0183",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "code: row r4 ('LLaMA2-70B-chat'), column 6 ('W Quant. W3(AWQ)') holds 6.38; conditions ['activation_bits', 'dialogue_turn', 'eval_task', 'group_size', 'method', 'metric', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0195",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "code: row r5 ('LLaMA2-70B-chat'), column 6 ('W Quant. W3(AWQ)') holds 5.44; conditions ['activation_bits', 'dialogue_turn', 'eval_task', 'group_size', 'method', 'metric', 'model', 'weight_bits'] found in cited blocks."
+  }
+ ],
+ "deferred": {
+  "assertion:arxiv-2402.18158-0001": "value is in a header row",
+  "assertion:arxiv-2402.18158-0002": "value is in a header row",
+  "assertion:arxiv-2402.18158-0003": "value is in a header row",
+  "assertion:arxiv-2402.18158-0004": "value is in a header row",
+  "assertion:arxiv-2402.18158-0005": "value is in a header row",
+  "assertion:arxiv-2402.18158-0006": "value is in a header row",
+  "assertion:arxiv-2402.18158-0007": "value is in a header row",
+  "assertion:arxiv-2402.18158-0008": "value is in a header row",
+  "assertion:arxiv-2402.18158-0009": "value is in a header row",
+  "assertion:arxiv-2402.18158-0010": "value is in a header row",
+  "assertion:arxiv-2402.18158-0011": "value is in a header row",
+  "assertion:arxiv-2402.18158-0012": "value is in a header row",
+  "assertion:arxiv-2402.18158-0013": "value is in a header row",
+  "assertion:arxiv-2402.18158-0014": "value is in a header row",
+  "assertion:arxiv-2402.18158-0015": "value is in a header row",
+  "assertion:arxiv-2402.18158-0016": "value is in a header row",
+  "assertion:arxiv-2402.18158-0017": "value is in a header row",
+  "assertion:arxiv-2402.18158-0018": "value is in a header row",
+  "assertion:arxiv-2402.18158-0064": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0065": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0066": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0067": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0068": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0069": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0070": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0071": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0072": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0073": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0074": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0075": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0076": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0077": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0078": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0079": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0080": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0081": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0082": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0083": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0084": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0085": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0086": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0087": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0088": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0089": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0090": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0091": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0092": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0093": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0094": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0095": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0096": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0097": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0098": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0099": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0100": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0101": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0102": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0103": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0104": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0105": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0106": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0107": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0108": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0109": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0110": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0111": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0112": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0113": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0114": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0115": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0116": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0117": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0118": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0119": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0120": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0121": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0122": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0123": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0124": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0125": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0126": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0127": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0128": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0129": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0130": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0131": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0132": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0133": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0134": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0135": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0136": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0137": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0138": "column not identified from statement (14 tied at score 0)",
+  "assertion:arxiv-2402.18158-0139": "column not identified from statement (7 tied at score 1)",
+  "assertion:arxiv-2402.18158-0140": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0141": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0142": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0143": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0144": "conditions not found in allowed blocks: ['tensor_type']",
+  "assertion:arxiv-2402.18158-0146": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0149": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0150": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0151": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0152": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0154": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0155": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2402.18158-0156": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0157": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0158": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0160": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0161": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0162": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0163": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0164": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0165": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0166": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0167": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2402.18158-0168": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0169": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0170": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0172": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0173": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0174": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0175": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0176": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0177": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0178": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0179": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2402.18158-0180": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0181": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0182": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0184": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0185": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0186": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0187": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0188": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0189": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0190": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0191": "column not identified from statement (3 tied at score 2)",
+  "assertion:arxiv-2402.18158-0192": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0193": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2402.18158-0194": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0196": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0197": "column not identified from statement (3 tied at score 1)",
+  "assertion:arxiv-2402.18158-0198": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0199": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)",
+  "assertion:arxiv-2402.18158-0200": "statement gloss not in allowed blocks: (asymmetric group-wise, group size 128)"
+ }
+}

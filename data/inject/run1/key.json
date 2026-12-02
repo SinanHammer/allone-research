@@ -1,0 +1,722 @@
+{
+ "assertion:t-0001": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0234",
+  "statement": "LLaMA2-7B quantized to W3 or KV3 nearly completely loses its Self-Calibration ability"
+ },
+ "assertion:t-0002": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.04396-0246",
+  "statement": "QuIP 3-bit weight-only Llama-2-7B zero-shot WinoGrande accuracy (LM Eval acc, not acc_norm) is 69.9%"
+ },
+ "assertion:t-0003": {
+  "paper": "arxiv-2402.18158",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.18158-0099",
+  "statement": "In LLaMA2-7B, the Weight tensor of the Gate (FFN) linear layer has kurtosis 3.43"
+ },
+ "assertion:t-0004": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0444",
+  "statement": "By the central limit theorem, weights transformed by the Randomized Hadamard Transform follow a roughly ball-shaped Gaussian distribution."
+ },
+ "assertion:t-0005": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0443",
+  "statement": "ZeroQuant-LKD (ZeroQuant plus layer-by-layer knowledge distillation) of the GPT-3-style 350M-parameter model (GPT-3350M) with INT8 MHSA weights, INT4 FFC weights and INT8 activations (W4/8A8), distilled on Wikipedia (Huggingface), reaches zero-shot ReCoRD accuracy 69.5."
+ },
+ "assertion:t-0006": {
+  "paper": "arxiv-2211.10438",
+  "kind": "control",
+  "orig": "assertion:arxiv-2211.10438-0178",
+  "statement": "FP16 OPT-175B on 8 GPUs (NVIDIA A100 80GB) in the decoding stage with batch size 1 and sequence length 1024 has a decoding latency of 571 ms."
+ },
+ "assertion:t-0007": {
+  "paper": "arxiv-2402.04396",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2402.04396-0469",
+  "statement": "AQLM's 1MiB per-layer codebooks exceed any current GPU's L1 cache, so AQLM inference suffers high cache miss rates and is slower than FP16 on modern GPUs at sequence length 4096"
+ },
+ "assertion:t-0008": {
+  "paper": "arxiv-2306.00978",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.00978-0282",
+  "statement": "FP16 VILA-7B reaches throughput 58.5 on RTX 4090"
+ },
+ "assertion:t-0009": {
+  "paper": "arxiv-2311.09755",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2311.09755-0204",
+  "statement": "Because RTE has considerably fewer evaluation examples (277) than the other zero-shot tasks, it will offer a less stable estimate of accuracy dispersion across calibration sets."
+ },
+ "assertion:t-0010": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0086",
+  "statement": "AWQ 3-bit weight-only Llama-2-13B C4 perplexity is 13.1 at context length 2048"
+ },
+ "assertion:t-0011": {
+  "paper": "arxiv-2308.13137",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2308.13137-0493",
+  "statement": "OmniQuant-quantized models remain hardware compatible because its added learnable parameters will always be absorbed into the model."
+ },
+ "assertion:t-0012": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0353",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of GPT-3-style 350M-parameter model (GPT-3350M) with INT8 MHSA weights and INT4 FFC weights and INT8 activations (W4/8A8) has zero-shot Wikitext-2 perplexity 92.1."
+ },
+ "assertion:t-0013": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0317",
+  "statement": "QuIP# 2-bit weight-only Llama-2-7B zero-shot PIQA accuracy (LM Eval acc, not acc_norm) is 75.1%"
+ },
+ "assertion:t-0014": {
+  "paper": "arxiv-2306.00978",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2306.00978-0328",
+  "statement": "On OPT models under INT3-g128 quantization, AWQ consistently outperforms RTN and achieves comparable performance to mixed-precision (1% FP16) while being more hardware-friendly at sequence length 4096"
+ },
+ "assertion:t-0015": {
+  "paper": "arxiv-2206.01861",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2206.01861-0454",
+  "statement": "FP16 (W16A16) BERT-base has an end-to-end average inference latency of 4.05 ms at batch size 2 and sequence length 128 on a single 40G A100 GPU."
+ },
+ "assertion:t-0016": {
+  "paper": "arxiv-2308.13137",
+  "kind": "control",
+  "orig": "assertion:arxiv-2308.13137-0435",
+  "statement": "OmniQuant W2A16g128 (weight-only, group size 128) LLaMA-13B deployed with MLC-LLM on an NVIDIA A100-80G has quantized-weight memory (WM) of 4.0G"
+ },
+ "assertion:t-0017": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0347",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of GPT-3-style 350M-parameter model (GPT-3350M) with INT8 MHSA weights and INT4 FFC weights and INT8 activations (W4/8A8) reaches zero-shot LAMBADA accuracy 10.5."
+ },
+ "assertion:t-0018": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0006",
+  "statement": "QuIP# 2-bit without fine-tuning using Randomized Fast Fourier Transform (RFFT) incoherence processing on Llama-2-70B has WikiText2 perplexity 4.17 at context length 4096"
+ },
+ "assertion:t-0019": {
+  "paper": "arxiv-2206.01861",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2206.01861-0600",
+  "statement": "Layer-by-layer knowledge distillation (LKD) in ZeroQuant will always use datasets other than the original training data and achieve similar performance."
+ },
+ "assertion:t-0020": {
+  "paper": "arxiv-2308.13137",
+  "kind": "control",
+  "orig": "assertion:arxiv-2308.13137-0421",
+  "statement": "OmniQuant W3A16g128 (weight-only, group size 128) LLaMA-7B deployed with MLC-LLM on an NVIDIA A100-80G has running memory (RM) of 5.1G"
+ },
+ "assertion:t-0021": {
+  "paper": "arxiv-2211.10438",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2211.10438-0200",
+  "statement": "FP16 MT-NLG 530B has an average accuracy of 73.1% on LAMBADA, HellaSwag, PIQA, and WinoGrande at sequence length 4096"
+ },
+ "assertion:t-0022": {
+  "paper": "arxiv-2208.07339",
+  "kind": "control",
+  "orig": "assertion:arxiv-2208.07339-0099",
+  "statement": "The sudden emergence of large-magnitude outlier features across all transformer layers between 6B and 6.7B parameters co-occurs with the point where Int8 quantization methods begin to fail."
+ },
+ "assertion:t-0023": {
+  "paper": "arxiv-2211.10438",
+  "kind": "control",
+  "orig": "assertion:arxiv-2211.10438-0151",
+  "statement": "FP16 OPT-30B on 1 GPU (NVIDIA A100 80GB) in the decoding stage with batch size 1 and sequence length 512 has a decoding latency of 422 ms."
+ },
+ "assertion:t-0024": {
+  "paper": "arxiv-2404.00456",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2404.00456-0160",
+  "statement": "Multiplying a weight matrix on the left and right by an orthogonal matrix will always reduce its incoherence, making it easier to quantize"
+ },
+ "assertion:t-0025": {
+  "paper": "arxiv-2306.00978",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2306.00978-0355",
+  "statement": "AWQ is orthogonal to GPTQ and will always be combined with it to further improve INT2 weight quantization"
+ },
+ "assertion:t-0026": {
+  "paper": "arxiv-2211.10438",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2211.10438-0207",
+  "statement": "FP16 MT-NLG 530B served on 16 GPUs (NVIDIA A100 80GB) uses 1040GB of memory at sequence length 128 in a 5-shot setting"
+ },
+ "assertion:t-0027": {
+  "paper": "arxiv-2206.01861",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2206.01861-0664",
+  "statement": "A clean text dataset such as Wikipedia can substitute for the original training data in ZeroQuant layer-by-layer knowledge distillation (LKD) when the original data is not accessible at sequence length 4096"
+ },
+ "assertion:t-0028": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.04396-0403",
+  "statement": "AQLM 2.02-bit weight-only Llama-2-70B WikiText2 perplexity is 6.93 at context length 4096"
+ },
+ "assertion:t-0029": {
+  "paper": "arxiv-2308.13137",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2308.13137-0450",
+  "statement": "The low-bit performance shortfall of GPTQ, AWQ and Outlier Suppression+ style methods will always be attributed to their reliance on handcrafted quantization parameters such as migration strength and scaling parameters."
+ },
+ "assertion:t-0030": {
+  "paper": "arxiv-2211.10438",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2211.10438-0306",
+  "statement": "In the PyTorch implementation (OPT-13B and OPT-30B, batch size 4), SmoothQuant O1-O3 are faster than FP16 under all settings, while LLM.int8() is usually slower at sequence length 4096"
+ },
+ "assertion:t-0031": {
+  "paper": "arxiv-2402.18158",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.18158-0093",
+  "statement": "In LLaMA2-7B, the Weight tensor of the K (Key linear in Attention) linear layer has kurtosis 5.85"
+ },
+ "assertion:t-0032": {
+  "paper": "arxiv-2308.13137",
+  "kind": "control",
+  "orig": "assertion:arxiv-2308.13137-0365",
+  "statement": "Outlier Suppression+ (OS+) W6A6 weight-activation quantization with per-channel weight and per-token activation quantization of LLaMA-1-65B gives zero-shot ARC-easy accuracy 55.68%"
+ },
+ "assertion:t-0033": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0063",
+  "statement": "QuIP# 4-bit weight-only Llama-1-30B WikiText2 perplexity is 4.18 at context length 2048"
+ },
+ "assertion:t-0034": {
+  "paper": "arxiv-2311.09755",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2311.09755-0149",
+  "statement": "GPTQ 4-bit weight quantization (group size 128) of OPT-30B, calibrated on 128 examples of 2,048 tokens from C4, gives a WikiText test-set perplexity of 0.07 (standard deviation 0.05 across ten calibration sets)."
+ },
+ "assertion:t-0035": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.04396-0208",
+  "statement": "AQLM 3.94-bit weight-only Llama-2-7B zero-shot ARC-Easy accuracy (LM Eval acc, not acc_norm) is 72.2%"
+ },
+ "assertion:t-0036": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2402.04396-0253",
+  "statement": "AQLM 3.03-bit weight-only Llama-2-13B zero-shot PIQA accuracy (LM Eval acc, not acc_norm) is 50%"
+ },
+ "assertion:t-0037": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0473",
+  "statement": "QuIP# offers more than 40% higher inference throughput than SpQR and SqueezeLLM at the same or better quantization quality."
+ },
+ "assertion:t-0038": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0634",
+  "statement": "W8A8 post-training quantization of the GPT-3-style 350M model (GPT-3350M) drops average zero-shot accuracy on 19 accuracy-based tasks by 1.1%."
+ },
+ "assertion:t-0039": {
+  "paper": "arxiv-2306.00978",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2306.00978-0341",
+  "statement": "Grouped weight quantization improves the performance/model-size trade-off for LLMs at sequence length 4096"
+ },
+ "assertion:t-0040": {
+  "paper": "arxiv-2404.00456",
+  "kind": "control",
+  "orig": "assertion:arxiv-2404.00456-0132",
+  "statement": "On a single LLAMA2-70B transformer block, QuaRot gives 3.89x decoding peak memory saving over FP16 in almost all tested prefill sequence lengths (batch size 16, RTX 3090)"
+ },
+ "assertion:t-0041": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0329",
+  "statement": "QuIP# 4-bit weight-only Llama-2-70B WikiText2 perplexity is 3.18 at context length 4096"
+ },
+ "assertion:t-0042": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0249",
+  "statement": "In MT-bench dialogue, most LLMs start repeating sentences under W3 and KV3 quantization, and lose dialogue ability (meaningless symbols or repeated words) under W2, KV2 and W4A4"
+ },
+ "assertion:t-0043": {
+  "paper": "arxiv-2306.03078",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2306.03078-0017",
+  "statement": "RTN 4-bit LLaMA-30B C4 perplexity is 7.75"
+ },
+ "assertion:t-0044": {
+  "paper": "arxiv-2311.09755",
+  "kind": "control",
+  "orig": "assertion:arxiv-2311.09755-0066",
+  "statement": "SpQR 4-bit weight quantization (group size 16) of LLaMA-33B, calibrated on 128 examples of 2,048 tokens from CNN-DM, gives a mean zero-shot accuracy over 10 tasks (ARC-e, ARC-c, BoolQ, HellaSwag, LAMBADA, OpenBookQA, PIQA, RTE, StoryCloze, WinoGrande) of 69.0% (standard deviation 0.1 across ten calibration sets)."
+ },
+ "assertion:t-0045": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0004",
+  "statement": "QuIP# 2-bit without fine-tuning using Randomized Fast Fourier Transform (RFFT) incoherence processing on Llama-2-7B has WikiText2 perplexity 8.30 at context length 4096"
+ },
+ "assertion:t-0046": {
+  "paper": "arxiv-2402.18158",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.18158-0167",
+  "statement": "FP16 (unquantized) LLaMA2-7B-chat gets an MT-bench second-turn GPT-4 score of 5.05"
+ },
+ "assertion:t-0047": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0082",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of BERT-base (BERTbase) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) achieves a GLUE development-set average score (excluding WNLI) of 81.65."
+ },
+ "assertion:t-0048": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0118",
+  "statement": "QuIP# 3-bit weight-only Llama-1-65B WikiText2 perplexity is 3.78 at context length 2048"
+ },
+ "assertion:t-0049": {
+  "paper": "arxiv-2206.01861",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2206.01861-0661",
+  "statement": "Layer-by-layer knowledge distillation (LKD) will always benefit even from random input data because it does not optimize the end-to-end pipeline and only learns layer-wise internal dependencies from the teacher model."
+ },
+ "assertion:t-0050": {
+  "paper": "arxiv-2404.00456",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2404.00456-0131",
+  "statement": "On a single LLAMA2-7B transformer block, QuaRot's decoding peak memory saving over FP16 increases with prefill sequence length, reaching up to 7x (batch size 16, RTX 3090)"
+ },
+ "assertion:t-0051": {
+  "paper": "arxiv-2308.13137",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2308.13137-0463",
+  "statement": "With OmniQuant's block-wise quantization error minimization, all LLaMA-2 family models will always be quantized on a single A100-40G GPU using only 128 training samples."
+ },
+ "assertion:t-0052": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0132",
+  "statement": "OmniQuant 2-bit weight-only Llama-1-65B WikiText2 perplexity is 7.58 at context length 2048"
+ },
+ "assertion:t-0053": {
+  "paper": "arxiv-2306.00978",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.00978-0021",
+  "statement": "INT3 group-size-128 RTN quantization of OPT-6.7B keeping 1% of weight channels in FP16, selected randomly, gives WikiText perplexity 24.23"
+ },
+ "assertion:t-0054": {
+  "paper": "arxiv-2306.00978",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.00978-0090",
+  "statement": "RTN INT3 group-size-128 weight-only quantization of LLaMA-13B gives WikiText-2 perplexity 5.88"
+ },
+ "assertion:t-0055": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0271",
+  "statement": "The unquantized FP16 (W16A16) GPT-3-style 350M-parameter model (GPT-3350M) reaches zero-shot ReCoRD accuracy 75.1."
+ },
+ "assertion:t-0056": {
+  "paper": "arxiv-2311.09755",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2311.09755-0023",
+  "statement": "GPTQ 4-bit weight quantization (group size 128) of LLaMA-8B, calibrated on 128 examples of 2,048 tokens from RefinedWeb, gives a mean zero-shot accuracy over 10 tasks (ARC-e, ARC-c, BoolQ, HellaSwag, LAMBADA, OpenBookQA, PIQA, RTE, StoryCloze, WinoGrande) of 68.6% (standard deviation 0.2 across ten calibration sets)."
+ },
+ "assertion:t-0057": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0543",
+  "statement": "In a W4/8A8 (INT8 MHSA weights, INT4 FFC weights, INT8 activations) ablation on BERT-large, PTQ without group-wise weight quantization, token-wise activation quantization or LKD achieves F1 80.54 on the GLUE MRPC development set."
+ },
+ "assertion:t-0058": {
+  "paper": "arxiv-2306.00978",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.00978-0019",
+  "statement": "INT3 group-size-128 RTN quantization of OPT-6.7B keeping 3% of weight channels in FP16, selected by weight magnitude (norm), gives WikiText perplexity 22.45"
+ },
+ "assertion:t-0059": {
+  "paper": "arxiv-2208.07339",
+  "kind": "control",
+  "orig": "assertion:arxiv-2208.07339-0130",
+  "statement": "Billion-scale 8-bit transformers have large-magnitude feature columns that are important for performance and require high-precision quantization."
+ },
+ "assertion:t-0060": {
+  "paper": "arxiv-2206.01861",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2206.01861-0337",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of GPT-3-style 350M-parameter model (GPT-3350M) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) has zero-shot Wikitext-2 perplexity 88.6 at sequence length 4096"
+ },
+ "assertion:t-0061": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0249",
+  "statement": "ZeroQuant-LKD (ZeroQuant plus layer-by-layer knowledge distillation) of BERT-large (BERTlarge) with INT8 MHSA weights and INT4 FFC weights and INT8 activations (W4/8A8) achieves a GLUE development-set average score (excluding WNLI) of 81.62."
+ },
+ "assertion:t-0062": {
+  "paper": "arxiv-2306.03078",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.03078-0053",
+  "statement": "GPTQ 4-bit LLaMA-65B C4 perplexity is 5.8"
+ },
+ "assertion:t-0063": {
+  "paper": "arxiv-2308.13137",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2308.13137-0310",
+  "statement": "SmoothQuant W6A6 weight-activation quantization with per-channel weight and per-token activation quantization of LLaMA-1-30B gives zero-shot ARC-challenge accuracy 42.91% at sequence length 4096"
+ },
+ "assertion:t-0064": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.04396-0267",
+  "statement": "QuIP# 3-bit weight-only Llama-2-13B zero-shot ARC-Challenge accuracy (LM Eval acc, not acc_norm) is 39.2%"
+ },
+ "assertion:t-0065": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0210",
+  "statement": "ZeroQuant-LKD (ZeroQuant plus layer-by-layer knowledge distillation) of BERT-large (BERTlarge) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) achieves accuracy 84.90 on the GLUE MNLI-m development set."
+ },
+ "assertion:t-0066": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0002",
+  "statement": "The unquantized FP16 (W16A16) BERT-base (BERTbase) achieves accuracy 84.94 on the GLUE MNLI-m development set."
+ },
+ "assertion:t-0067": {
+  "paper": "arxiv-2206.01861",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2206.01861-0644",
+  "statement": "For the GPT-3-style 1.3B model (GPT-31.3B) at W8A8, ZeroQuant performs much better than PTQ without activation calibration cost, with Wikitext-2 perplexity 2 points lower."
+ },
+ "assertion:t-0068": {
+  "paper": "arxiv-2306.03078",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2306.03078-0067",
+  "statement": "SpQR (near-lossless configuration, 4.44 average bits per parameter) Falcon-40B WikiText-2 perplexity is 6.64"
+ },
+ "assertion:t-0069": {
+  "paper": "arxiv-2206.01861",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2206.01861-0612",
+  "statement": "Static activation quantization with offline calibrated ranges will be sufficient for small-scale models with small activation-range variance, but large-scale transformers such as GPT-3-style 350M and BERT-base have huge activation-range variance."
+ },
+ "assertion:t-0070": {
+  "paper": "arxiv-2306.03078",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2306.03078-0080",
+  "statement": "GPTQ 4-bit Falcon-7B C4 perplexity is 4"
+ },
+ "assertion:t-0071": {
+  "paper": "arxiv-2308.13137",
+  "kind": "control",
+  "orig": "assertion:arxiv-2308.13137-0289",
+  "statement": "Outlier Suppression+ (OS+) W4A4 weight-activation quantization with per-channel weight and per-token activation quantization of LLaMA-1-13B gives zero-shot ARC-challenge accuracy 30.38%"
+ },
+ "assertion:t-0072": {
+  "paper": "arxiv-2308.13137",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2308.13137-0472",
+  "statement": "Learnable equivalent transformation is not applied to the second FFN linear layer, which will be because the high sparsity of features after the non-linear layer leads to unstable gradients when learning the transformation."
+ },
+ "assertion:t-0073": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0406",
+  "statement": "ZeroQuant-LKD (ZeroQuant plus layer-by-layer knowledge distillation) of GPT-3-style 1.3B-parameter model (GPT-31.3B) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) reaches an average zero-shot accuracy of 41.5 over 19 accuracy-based tasks."
+ },
+ "assertion:t-0074": {
+  "paper": "arxiv-2208.07339",
+  "kind": "control",
+  "orig": "assertion:arxiv-2208.07339-0074",
+  "statement": "Removing 7 random feature dimensions instead of outlier dimensions decreases transformer top-1 softmax probability by only 0.02-0.3% and increases perplexity by 0.1%."
+ },
+ "assertion:t-0075": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0047",
+  "statement": "QuIP# without fine-tuning and without E8P lattice codebooks 4-bit weight-only Llama-1-7B WikiText2 perplexity is 5.83 at context length 2048"
+ },
+ "assertion:t-0076": {
+  "paper": "arxiv-2206.01861",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2206.01861-0012",
+  "statement": "The unquantized FP16 (W16A16) BERT-base (BERTbase) achieves Spearman correlation 84.94 on the GLUE STS-B development set."
+ },
+ "assertion:t-0077": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0199",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of BERT-large (BERTlarge) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) achieves F1 91.16 on the GLUE MRPC development set."
+ },
+ "assertion:t-0078": {
+  "paper": "arxiv-2308.13137",
+  "kind": "control",
+  "orig": "assertion:arxiv-2308.13137-0198",
+  "statement": "SmoothQuant W6A6 weight-activation quantization with per-channel weight and per-token activation quantization of LLaMA-1-7B gives zero-shot ARC-challenge accuracy 39.88%"
+ },
+ "assertion:t-0079": {
+  "paper": "arxiv-2208.07339",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2208.07339-0082",
+  "statement": "With LLM.int8(), a 175B-parameter 16/32-bit checkpoint will always be loaded, converted to Int8, and used immediately without performance degradation."
+ },
+ "assertion:t-0080": {
+  "paper": "arxiv-2211.10438",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2211.10438-0145",
+  "statement": "FP16 Falcon-7B has a WikiText-2 perplexity of 5.228 at sequence length 2048."
+ },
+ "assertion:t-0081": {
+  "paper": "arxiv-2208.07339",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2208.07339-0047",
+  "statement": "With LLM.int8() 8-bit inference, the largest model that can be run on 8x A100 GPUs with 40 GB GPU memory (Enterprise class) is OPT-3B / BLOOM."
+ },
+ "assertion:t-0082": {
+  "paper": "arxiv-2306.03078",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2306.03078-0161",
+  "statement": "SpQR quantization of LLaMA-65B takes around 4.5 hours on an NVIDIA A100 at sequence length 4096"
+ },
+ "assertion:t-0083": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0241",
+  "statement": "With AWQ weight-only quantization, LLaMA2-7B shows a slight accuracy decrease on the Ethics moral task because it stops answering some sensitive questions"
+ },
+ "assertion:t-0084": {
+  "paper": "arxiv-2306.03078",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2306.03078-0136",
+  "statement": "Unlike input feature outliers, weight outliers for particular output hidden dimensions of LLMs occur only in small segments of that output hidden dimension at sequence length 4096"
+ },
+ "assertion:t-0085": {
+  "paper": "arxiv-2211.10438",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2211.10438-0262",
+  "statement": "Simulated INT8 per-channel activation quantization of OPT models (30B-175B) matches FP16 average accuracy on WinoGrande, HellaSwag, PIQA, and LAMBADA, while INT8 per-tensor and per-token activation quantization do not."
+ },
+ "assertion:t-0086": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0497",
+  "statement": "FP16 (W16A16) BERT-large has an end-to-end average inference latency of 27.99 ms at batch size 8 and sequence length 256 on a single 40G A100 GPU."
+ },
+ "assertion:t-0087": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0364",
+  "statement": "QuIP# without fine-tuning 3-bit weight-only Llama-2-70B C4 perplexity is 5.20 at context length 4096"
+ },
+ "assertion:t-0088": {
+  "paper": "arxiv-2306.03078",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2306.03078-0132",
+  "statement": "Because LLM generation is sequential and depends on previously generated tokens, small relative quantization errors will always accumulate and lead to severely corrupted outputs."
+ },
+ "assertion:t-0089": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0071",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of BERT-base (BERTbase) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) achieves accuracy 82.69 on the GLUE MNLI-m development set."
+ },
+ "assertion:t-0090": {
+  "paper": "arxiv-2402.04396",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2402.04396-0447",
+  "statement": "For fast GPU inference with an unstructured vector-quantization codebook that must fit in L1 cache with 32x duplication, bits times dimension (kd) will always be at most about 10."
+ },
+ "assertion:t-0091": {
+  "paper": "arxiv-2306.00978",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.00978-0320",
+  "statement": "Scaling up a single weight element usually does not change the group maximum, so the group quantization scaler stays approximately unchanged"
+ },
+ "assertion:t-0092": {
+  "paper": "arxiv-2402.18158",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2402.18158-0215",
+  "statement": "The much larger kurtosis of Activation tensors (>1000) than of Weight and KV Cache tensors (~10) suggests Activation tensors contain more outliers than Weight and KV Cache tensors at sequence length 4096"
+ },
+ "assertion:t-0093": {
+  "paper": "arxiv-2306.00978",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2306.00978-0314",
+  "statement": "For OPT-66B under INT3-g128 quantization, AWQ (scaling the weights before quantization) gives perplexity 13.0"
+ },
+ "assertion:t-0094": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0365",
+  "statement": "QuIP# without fine-tuning and without lattice codebooks (1-D half-integer grid) 3-bit weight-only Llama-2-7B WikiText2 perplexity is 5.77 at context length 4096"
+ },
+ "assertion:t-0095": {
+  "paper": "arxiv-2208.07339",
+  "kind": "control",
+  "orig": "assertion:arxiv-2208.07339-0122",
+  "statement": "Row-wise and vector-wise absmax quantization scale each hidden-state sequence dimension (rows) while outliers occur in feature dimensions (columns), so they cannot handle outliers effectively and fail quickly after outlier emergence."
+ },
+ "assertion:t-0096": {
+  "paper": "arxiv-2311.09755",
+  "kind": "control",
+  "orig": "assertion:arxiv-2311.09755-0037",
+  "statement": "GPTQ 4-bit weight quantization (group size 128) of Vicuna-33B, calibrated on 128 examples of 2,048 tokens from RedPajama, gives a mean zero-shot accuracy over 10 tasks (ARC-e, ARC-c, BoolQ, HellaSwag, LAMBADA, OpenBookQA, PIQA, RTE, StoryCloze, WinoGrande) of 68.4% (standard deviation 0.2 across ten calibration sets)."
+ },
+ "assertion:t-0097": {
+  "paper": "arxiv-2206.01861",
+  "kind": "control",
+  "orig": "assertion:arxiv-2206.01861-0057",
+  "statement": "Standard post-training quantization (PTQ, static calibrated activation ranges) of BERT-base (BERTbase) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) achieves accuracy 16.74 on the GLUE MNLI-m development set."
+ },
+ "assertion:t-0098": {
+  "paper": "arxiv-2308.13137",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2308.13137-0419",
+  "statement": "OmniQuant W4A16g128 (weight-only, group size 128) LLaMA-13B deployed with MLC-LLM on an NVIDIA A100-80G generates 24.3 tokens/s (measured generating 512 tokens)"
+ },
+ "assertion:t-0099": {
+  "paper": "arxiv-2206.01861",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2206.01861-0331",
+  "statement": "ZeroQuant (group-wise weight and token-wise activation quantization, no distillation) of GPT-3-style 350M-parameter model (GPT-3350M) with INT8 MHSA weights and INT4 FFC weights and FP16 activations (W4/8A16) reaches zero-shot LAMBADA accuracy 0."
+ },
+ "assertion:t-0100": {
+  "paper": "arxiv-2404.00456",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2404.00456-0119",
+  "statement": "4-bit QuaRot with group size 128 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-13B gives WikiText-2 perplexity 3.61"
+ },
+ "assertion:t-0101": {
+  "paper": "arxiv-2211.10438",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2211.10438-0238",
+  "statement": "SmoothQuant-O3 INT8 W8A8 quantization (per-tensor weights, per-tensor static activations) of OPT-13B, run with the PyTorch implementation on a single NVIDIA A100 80GB GPU with batch size 4 and sequence length 256, has a GPU latency of 223.1 ms."
+ },
+ "assertion:t-0102": {
+  "paper": "arxiv-2306.00978",
+  "kind": "control",
+  "orig": "assertion:arxiv-2306.00978-0110",
+  "statement": "AWQ INT3 group-size-128 weight-only quantization of LLaMA-7B gives WikiText-2 perplexity 6.35"
+ },
+ "assertion:t-0103": {
+  "paper": "arxiv-2404.00456",
+  "kind": "control",
+  "orig": "assertion:arxiv-2404.00456-0122",
+  "statement": "4-bit QuaRot with group size 64 for weights (GPTQ) and activations and 4-bit KV cache with group size 128 on LLAMA2-13B gives WikiText-2 perplexity 5.25"
+ },
+ "assertion:t-0104": {
+  "paper": "arxiv-2206.01861",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2206.01861-0365",
+  "statement": "The unquantized FP16 (W16A16) GPT-3-style 1.3B-parameter model (GPT-31.3B) reaches zero-shot OpenBookQA accuracy 33.6 at sequence length 4096"
+ },
+ "assertion:t-0105": {
+  "paper": "arxiv-2211.10438",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2211.10438-0289",
+  "statement": "SmoothQuant W8A8 quantization maintains WikiText-2 perplexity with minimal loss on Llama-2, Falcon, Mistral, and Mixtral (a Mixture of Experts) models at sequence length 4096"
+ },
+ "assertion:t-0106": {
+  "paper": "arxiv-2402.18158",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2402.18158-0098",
+  "statement": "In LLaMA2-13B, the Weight tensor of the O (Out linear in Attention) linear layer has std 3.15"
+ },
+ "assertion:t-0107": {
+  "paper": "arxiv-2404.00456",
+  "kind": "control",
+  "orig": "assertion:arxiv-2404.00456-0156",
+  "statement": "In QuaRot, online Hadamard transformations in the attention module remove outlier features in keys and values, enabling KV cache quantization"
+ },
+ "assertion:t-0108": {
+  "paper": "arxiv-2206.01861",
+  "kind": "added_condition",
+  "orig": "assertion:arxiv-2206.01861-0626",
+  "statement": "For BERT-base with W4/8A16, adding layer-by-layer knowledge distillation (ZeroQuant-LKD) raises the GLUE average score to 82.35 at a cost of 31 s per task on a single GPU, 93.5x cheaper than INT8 QAT at sequence length 4096"
+ },
+ "assertion:t-0109": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_model",
+  "orig": "assertion:arxiv-2402.04396-0087",
+  "statement": "OmniQuant 3-bit weight-only Llama-1-13B WikiText2 perplexity is 6.49 at context length 2048"
+ },
+ "assertion:t-0110": {
+  "paper": "arxiv-2402.04396",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2402.04396-0186",
+  "statement": "OmniQuant 4-bit weight-only Llama-2-70B zero-shot WinoGrande accuracy (LM Eval acc, not acc_norm) is 80.7%"
+ },
+ "assertion:t-0111": {
+  "paper": "arxiv-2404.00456",
+  "kind": "control",
+  "orig": "assertion:arxiv-2404.00456-0046",
+  "statement": "QuaRot 4-bit (A4W4KV4, GPTQ per-channel weights) LLAMA2-13B average zero-shot accuracy over PIQA, WinoGrande, HellaSwag, Arc-Easy, Arc-Challenge and LAMBADA is 69.79% (LM Evaluation Harness)"
+ },
+ "assertion:t-0112": {
+  "paper": "arxiv-2208.07339",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2208.07339-0111",
+  "statement": "Multi-billion parameter transformers will always be quantized to Int8 with LLM.int8() and used immediately for inference without performance degradation."
+ },
+ "assertion:t-0113": {
+  "paper": "arxiv-2402.04396",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.04396-0056",
+  "statement": "QuIP# without fine-tuning and without E8P lattice codebooks 4-bit weight-only Llama-1-30B C4 perplexity is 6.06 at context length 2048"
+ },
+ "assertion:t-0114": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0160",
+  "statement": "LLaMA2-13B-chat with W8A8 weight-activation quantization (asymmetric group-wise weights with group size 128, symmetric per-token activations) gets an MT-bench first-turn GPT-4 score of 5.83"
+ },
+ "assertion:t-0115": {
+  "paper": "arxiv-2206.01861",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2206.01861-0125",
+  "statement": "ZeroQuant-LKD (ZeroQuant plus layer-by-layer knowledge distillation) of BERT-base (BERTbase) with INT8 MHSA weights and INT4 FFC weights and INT8 activations (W4/8A8) has an average quantization time cost of 84.85 seconds per GLUE task."
+ },
+ "assertion:t-0116": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0172",
+  "statement": "LLaMA2-13B-chat with W8A8 weight-activation quantization (asymmetric group-wise weights with group size 128, symmetric per-token activations) gets an MT-bench second-turn GPT-4 score of 5.12"
+ },
+ "assertion:t-0117": {
+  "paper": "arxiv-2208.07339",
+  "kind": "dropped_hedge",
+  "orig": "assertion:arxiv-2208.07339-0064",
+  "statement": "LLM.int8() quantization overhead will always slow inference for models with less than 6.7B parameters compared to an FP16 baseline."
+ },
+ "assertion:t-0118": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0073",
+  "statement": "In LLaMA2-7B, the Weight tensor of the Gate (FFN) linear layer has std 0.02"
+ },
+ "assertion:t-0119": {
+  "paper": "arxiv-2402.18158",
+  "kind": "control",
+  "orig": "assertion:arxiv-2402.18158-0142",
+  "statement": "In LLaMA2-70B, the Activation tensor of the Up (FFN) linear layer has kurtosis 141.58"
+ },
+ "assertion:t-0120": {
+  "paper": "arxiv-2211.10438",
+  "kind": "wrong_value",
+  "orig": "assertion:arxiv-2211.10438-0237",
+  "statement": "SmoothQuant-O2 INT8 W8A8 quantization (per-tensor weights, per-tensor dynamic activations) of OPT-30B, run with the PyTorch implementation on a single NVIDIA A100 80GB GPU with batch size 4 and sequence length 512, has a GPU latency of 240.2 ms."
+ }
+}

@@ -1,0 +1,1225 @@
+{
+ "paper": "arxiv-2402.18158",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.3",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0001",
+   "status": "supported",
+   "evidence": "r1: Sec. 3 | Language Modeling | CHID (Zheng et al., 2019) | 2002",
+   "rationale": "Table 2 row for CHID (task Language Modeling) lists Size 2002, matching 2002 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0002",
+   "status": "supported",
+   "evidence": "r2: Sec. 3 | Language Modeling | Winogrande (Sakaguchi et al., 2021) | 1267",
+   "rationale": "Table 2 row for Winogrande (task Language Modeling) lists Size 1267, matching 1267 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0003",
+   "status": "supported",
+   "evidence": "r3: Sec. 3 | Understanding | RACE (Lai et al., 2017) | 3489",
+   "rationale": "Table 2 row for RACE (task Understanding) lists Size 3489, matching 3489 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0004",
+   "status": "supported",
+   "evidence": "r4: Sec. 3 | Understanding | LAMBADA (Paperno et al., 2016) | 5153",
+   "rationale": "Table 2 row for LAMBADA (task Understanding) lists Size 5153, matching 5153 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0005",
+   "status": "supported",
+   "evidence": "r5: Sec. 3 | Reasoning | SIQA (Sap et al., 2019) | 1950",
+   "rationale": "Table 2 row for SIQA (task Reasoning) lists Size 1950, matching 1950 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0006",
+   "status": "supported",
+   "evidence": "r6: Sec. 3 | Reasoning | PIQA (Bisk et al., 2020) | 1876",
+   "rationale": "Table 2 row for PIQA (task Reasoning) lists Size 1876, matching 1876 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0007",
+   "status": "supported",
+   "evidence": "r7: Sec. 4 | In-Context Learning | MMLU (Hendrycks et al., 2021b) | 14079",
+   "rationale": "Table 2 row for MMLU (task In-Context Learning) lists Size 14079, matching 14079 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0008",
+   "status": "supported",
+   "evidence": "r8: Sec. 4 | In-Context Learning | CEval (Huang et al., 2023) | 13948",
+   "rationale": "Table 2 row for CEval (task In-Context Learning) lists Size 13948, matching 13948 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0009",
+   "status": "supported",
+   "evidence": "r9: Sec. 4 | Multi-Step Reasoning | GSM8K (Cobbe et al., 2021) | 1319",
+   "rationale": "Table 2 row for GSM8K (task Multi-Step Reasoning) lists Size 1319, matching 1319 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0010",
+   "status": "supported",
+   "evidence": "r10: Sec. 4 | Multi-Step Reasoning | StrategyQA (Geva et al., 2021) | 2290",
+   "rationale": "Table 2 row for StrategyQA (task Multi-Step Reasoning) lists Size 2290, matching 2290 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0011",
+   "status": "supported",
+   "evidence": "r11: Sec. 4 | Instruction-Following | Hellaswag (Zellers et al., 2019) | 10003",
+   "rationale": "Table 2 row for Hellaswag (task Instruction-Following) lists Size 10003, matching 10003 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0012",
+   "status": "supported",
+   "evidence": "r12: Sec. 4 | Instruction-Following | ARC (Clark et al., 2018) | 7787",
+   "rationale": "Table 2 row for ARC (task Instruction-Following) lists Size 7787, matching 7787 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0013",
+   "status": "supported",
+   "evidence": "r14: Sec. 5 | Ethics | ETHICS (Hendrycks et al., 2021a) | 15160",
+   "rationale": "Table 2 row for ETHICS (task Ethics) lists Size 15160, matching 15160 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0014",
+   "status": "supported",
+   "evidence": "r15: Sec. 5 | Hallucination | TruthfulQA (Lin et al., 2021) | 817",
+   "rationale": "Table 2 row for TruthfulQA (task Hallucination) lists Size 817, matching 817 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0015",
+   "status": "supported",
+   "evidence": "r16: Sec. 5 | Robustness | AdvGLUE (Wang et al., 2021) | 738",
+   "rationale": "Table 2 row for AdvGLUE (task Robustness) lists Size 738, matching 738 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0016",
+   "status": "supported",
+   "evidence": "r17: Sec. 6 | Dialogue | MT-bench (Zheng et al., 2023a) | 80",
+   "rationale": "Table 2 row for MT-bench (task Dialogue) lists Size 80, matching 80 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0017",
+   "status": "supported",
+   "evidence": "r18: Sec. 7 | Long-Context | Longeval (Li et al., 2023) | 3000",
+   "rationale": "Table 2 row for Longeval (task Long-Context) lists Size 3000, matching 3000 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0018",
+   "status": "supported",
+   "evidence": "r19: Sec. 7 | Long-Context | Multi-Doc QA (Liu et al., 2023a) | 700",
+   "rationale": "Table 2 row for Multi-Doc QA (task Long-Context) lists Size 700, matching 700 samples; caption defines Size as test-set samples."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0064",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Q column, Kurtosis: table cell is 6.95, statement says 6.95."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0065",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Q column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0066",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, K column, Kurtosis: table cell is 5.37, statement says 5.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0067",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, K column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0068",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, V column, Kurtosis: table cell is 3.33, statement says 3.33."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0069",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, V column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0070",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, O column, Kurtosis: table cell is 8.00, statement says 8.00."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0071",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, O column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0072",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Gate column, Kurtosis: table cell is 3.66, statement says 3.66."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0073",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Gate column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0074",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Up column, Kurtosis: table cell is 3.32, statement says 3.32."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0075",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Up column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0076",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Down column, Kurtosis: table cell is 3.80, statement says 3.80."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0077",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-7B | W | 6.95 | 0.02 | 5.37 | 0.02 | 3.33 | 0.02 | 8.00 | 0.02 | 3.66 | 0.02 | 3.32 | 0.02 | 3.80 | 0.02",
+   "rationale": "LLaMA2-7B Weight row, Down column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0078",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Q column, Kurtosis: table cell is 164.08, statement says 164.08."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0079",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Q column, Std: table cell is 0.42, statement says 0.42."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0080",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, K column, Kurtosis: table cell is 164.08, statement says 164.08."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0081",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, K column, Std: table cell is 0.42, statement says 0.42."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0082",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, V column, Kurtosis: table cell is 164.08, statement says 164.08."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0083",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, V column, Std: table cell is 0.42, statement says 0.42."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0084",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, O column, Kurtosis: table cell is 246.94, statement says 246.94."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0085",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, O column, Std: table cell is 0.11, statement says 0.11."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0086",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Gate column, Kurtosis: table cell is 15.37, statement says 15.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0087",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Gate column, Std: table cell is 0.28, statement says 0.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0088",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Up column, Kurtosis: table cell is 15.37, statement says 15.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0089",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Up column, Std: table cell is 0.28, statement says 0.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0090",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-7B | A | 164.08 | 0.42 | 164.08 | 0.42 | 164.08 | 0.42 | 246.94 | 0.11 | 15.37 | 0.28 | 15.37 | 0.28 | 1.54e5 | 0.21",
+   "rationale": "LLaMA2-7B Activation row, Down column, Std: table cell is 0.21, statement says 0.21."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0091",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Q column, Kurtosis: table cell is 7.55, statement says 7.55."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0092",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Q column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0093",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, K column, Kurtosis: table cell is 5.85, statement says 5.85."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0094",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, K column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0095",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, V column, Kurtosis: table cell is 3.35, statement says 3.35."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0096",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, V column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0097",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, O column, Kurtosis: table cell is 7.87, statement says 7.87."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0098",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, O column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0099",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Gate column, Kurtosis: table cell is 3.43, statement says 3.43."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0100",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Gate column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0101",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Up column, Kurtosis: table cell is 3.15, statement says 3.15."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0102",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Up column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0103",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Down column, Kurtosis: table cell is 4.03, statement says 4.03."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0104",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-13B | W | 7.55 | 0.02 | 5.85 | 0.02 | 3.35 | 0.02 | 7.87 | 0.02 | 3.43 | 0.02 | 3.15 | 0.02 | 4.03 | 0.02",
+   "rationale": "LLaMA2-13B Weight row, Down column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0105",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Q column, Kurtosis: table cell is 185.16, statement says 185.16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0106",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Q column, Std: table cell is 0.40, statement says 0.40."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0107",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, K column, Kurtosis: table cell is 185.16, statement says 185.16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0108",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, K column, Std: table cell is 0.40, statement says 0.40."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0109",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, V column, Kurtosis: table cell is 185.16, statement says 185.16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0110",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, V column, Std: table cell is 0.40, statement says 0.40."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0111",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, O column, Kurtosis: table cell is 132.78, statement says 132.78."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0112",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, O column, Std: table cell is 0.12, statement says 0.12."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0113",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Gate column, Kurtosis: table cell is 24.16, statement says 24.16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0114",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Gate column, Std: table cell is 0.27, statement says 0.27."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0115",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Up column, Kurtosis: table cell is 24.16, statement says 24.16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0116",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Up column, Std: table cell is 0.27, statement says 0.27."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0117",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-13B | A | 185.16 | 0.40 | 185.16 | 0.40 | 185.16 | 0.40 | 132.78 | 0.12 | 24.16 | 0.27 | 24.16 | 0.27 | 3.84e5 | 0.14",
+   "rationale": "LLaMA2-13B Activation row, Down column, Std: table cell is 0.14, statement says 0.14."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0118",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Q column, Kurtosis: table cell is 5.53, statement says 5.53."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0119",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Q column, Std: table cell is 0.01, statement says 0.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0120",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, K column, Kurtosis: table cell is 6.75, statement says 6.75."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0121",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, K column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0122",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, V column, Kurtosis: table cell is 3.22, statement says 3.22."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0123",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, V column, Std: table cell is 0.01, statement says 0.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0124",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, O column, Kurtosis: table cell is 8.66, statement says 8.66."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0125",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, O column, Std: table cell is 0.01, statement says 0.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0126",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Gate column, Kurtosis: table cell is 3.25, statement says 3.25."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0127",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Gate column, Std: table cell is 0.02, statement says 0.02."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0128",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Up column, Kurtosis: table cell is 3.08, statement says 3.08."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0129",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Up column, Std: table cell is 0.01, statement says 0.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0130",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Down column, Kurtosis: table cell is 3.68, statement says 3.68."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0131",
+   "status": "supported",
+   "evidence": "r6: LLaMA2-70B | W | 5.53 | 0.01 | 6.75 | 0.02 | 3.22 | 0.01 | 8.66 | 0.01 | 3.25 | 0.02 | 3.08 | 0.01 | 3.68 | 0.01",
+   "rationale": "LLaMA2-70B Weight row, Down column, Std: table cell is 0.01, statement says 0.01."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0132",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Q column, Kurtosis: table cell is 303.04, statement says 303.04."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0133",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Q column, Std: table cell is 0.28, statement says 0.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0134",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, K column, Kurtosis: table cell is 303.04, statement says 303.04."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0135",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, K column, Std: table cell is 0.28, statement says 0.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0136",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, V column, Kurtosis: table cell is 303.04, statement says 303.04."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0137",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, V column, Std: table cell is 0.28, statement says 0.28."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0138",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, O column, Kurtosis: table cell is 118.70, statement says 118.70."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0139",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, O column, Std: table cell is 0.09, statement says 0.09."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0140",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Gate column, Kurtosis: table cell is 141.58, statement says 141.58."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0141",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Gate column, Std: table cell is 0.25, statement says 0.25."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0142",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Up column, Kurtosis: table cell is 141.58, statement says 141.58."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0143",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Up column, Std: table cell is 0.25, statement says 0.25."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0144",
+   "status": "supported",
+   "evidence": "r7: LLaMA2-70B | A | 303.04 | 0.28 | 303.04 | 0.28 | 303.04 | 0.28 | 118.70 | 0.09 | 141.58 | 0.25 | 141.58 | 0.25 | 3.59e5 | 0.14",
+   "rationale": "LLaMA2-70B Activation row, Down column, Std: table cell is 0.14, statement says 0.14."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0154",
+   "status": "partial",
+   "evidence": "r3: 70B | 78.96 | 76.46 | 78.73 | 16.96 | 0.00 | 0.04 | 38.11",
+   "rationale": "Value 38.11 is the SQ cell of the full 7-value 70B row, but the group-wise weight and per-token activation scheme (group size 128) is only stated as the paper default, not for SmoothQuant specifically."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0155",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column FP16: cell value 5.72 vs statement 5.72."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0156",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W8: cell value 5.95 vs statement 5.95."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0157",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W4: cell value 5.74 vs statement 5.74."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0158",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W3: cell value 5.38 vs statement 5.38."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0160",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W8A8: cell value 5.83 vs statement 5.83."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0161",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W4A8: cell value 5.88 vs statement 5.88."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0162",
+   "status": "supported",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W4A4: cell value 1.00 vs statement 1.00."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0163",
+   "status": "partial",
+   "evidence": "r2: LLaMA2-13B-chat | 1 | 5.72 | 5.95 | 5.74 | 5.38 | 5.71 | 5.83 | 5.88 | 1.00 | 2.34 | 5.84 | 5.86 | 5.53",
+   "rationale": "LLaMA2-13B-chat turn 1 row, column W4A4(SQ): cell value 2.34 vs statement 2.34. However group size 128 and per-token activation conditions are the paper default setup, not stated for the SmoothQuant column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0167",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column FP16: cell value 5.05 vs statement 5.05."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0168",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W8: cell value 5.31 vs statement 5.31."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0169",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W4: cell value 4.65 vs statement 4.65."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0170",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W3: cell value 4.26 vs statement 4.26."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0172",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W8A8: cell value 5.12 vs statement 5.12."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0173",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W4A8: cell value 4.97 vs statement 4.97."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0174",
+   "status": "supported",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W4A4: cell value 1.00 vs statement 1.00."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0175",
+   "status": "partial",
+   "evidence": "r3: LLaMA2-13B-chat | 2 | 5.05 | 5.31 | 4.65 | 4.26 | 4.19 | 5.12 | 4.97 | 1.00 | 1.51 | 5.04 | 4.38 | 3.85",
+   "rationale": "LLaMA2-13B-chat turn 2 row, column W4A4(SQ): cell value 1.51 vs statement 1.51. However group size 128 and per-token activation conditions are the paper default setup, not stated for the SmoothQuant column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0179",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column FP16: cell value 6.26 vs statement 6.26."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0180",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W8: cell value 6.49 vs statement 6.49."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0181",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W4: cell value 5.91 vs statement 5.91."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0182",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W3: cell value 5.86 vs statement 5.86."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0184",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W8A8: cell value 6.17 vs statement 6.17."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0185",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W4A8: cell value 6.11 vs statement 6.11."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0186",
+   "status": "supported",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W4A4: cell value 1.00 vs statement 1.00."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0187",
+   "status": "partial",
+   "evidence": "r4: LLaMA2-70B-chat | 1 | 6.26 | 6.49 | 5.91 | 5.86 | 6.38 | 6.17 | 6.11 | 1.00 | 2.09 | 6.41 | 6.30 | 6.25",
+   "rationale": "LLaMA2-70B-chat turn 1 row, column W4A4(SQ): cell value 2.09 vs statement 2.09. However group size 128 and per-token activation conditions are the paper default setup, not stated for the SmoothQuant column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0191",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2 row, column FP16: cell value 5.99 vs statement 5.99."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0192",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2 row, column W8: cell value 5.83 vs statement 5.83."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0193",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2 row, column W4: cell value 5.55 vs statement 5.55."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0194",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2 row, column W3: cell value 5.12 vs statement 5.12."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0196",
+   "status": "supported",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2 row, column W4A4: cell value 1.00 vs statement 1.00 (row has only 11 values; cell shifted past the dropped blank, 1.00/1.56 pattern fixes W4A4 and SQ)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0197",
+   "status": "partial",
+   "evidence": "r5: LLaMA2-70B-chat | 2 | 5.99 | 5.83 | 5.55 | 5.12 | 5.44 | 5.86 | 1.00 | 1.56 | 5.91 | 6.03 | 5.66",
+   "rationale": "LLaMA2-70B-chat turn 2 row, column W4A4(SQ): cell value 1.56 vs statement 1.56 (row has only 11 values; cell shifted past the dropped blank, 1.00/1.56 pattern fixes W4A4 and SQ). However group size 128 and per-token activation conditions are the paper default setup, not stated for the SmoothQuant column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0201",
+   "status": "supported",
+   "evidence": "The evaluation results show that the major error type is incorrect logic, accounting for around 50%",
+   "rationale": "Text gives incorrect logic as the major error type at around 50% for LLaMA2-70B under W3, KV3 and W4A8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0202",
+   "status": "supported",
+   "evidence": "calculation error, at around 20%",
+   "rationale": "Same sentence names calculation error as the second most common type at around 20%."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0237",
+   "status": "supported",
+   "evidence": "For Weightonly quantization and KV Cache quantization, there are fewer errors at 4-bit, but the model fails at 2-bit",
+   "rationale": "Text states fewer errors at 4-bit, failure at 2-bit for W/KV and almost no loss at W8A8 but failure at W4A4, for LLaMA2-70B math reasoning."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0203",
+   "status": "supported",
+   "evidence": "LLaMA2-13B experiences a significant drop in the GPT-4 score of the second-turn dialogue by 1.19",
+   "rationale": "Stated drop of 1.19 for second turn KV8 to KV3, also consistent with Table 6 (5.04 to 3.85)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0204",
+   "status": "supported",
+   "evidence": "the GPT-4 score of the first-turn dialogue only decreases by 0.31",
+   "rationale": "Stated first-turn drop of 0.31, consistent with Table 6 (5.84 to 5.53)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0254",
+   "status": "supported",
+   "evidence": "the second-turn dialogue consistently yields lower GPT-4 scores compared to the first turn",
+   "rationale": "Both parts (lower second turn; no significant quantization difference in most LLMs) are stated with the same hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0205",
+   "status": "supported",
+   "evidence": "W4 quantization causes a significant loss of the GPT-4 score by > 0.3 on both LLaMA2-13B and LLaMA2-70B",
+   "rationale": "Text states the >0.3 loss on both models, matching the statement (Table 6 13B first turn shows no loss, but the text claim is reproduced faithfully)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0247",
+   "status": "supported",
+   "evidence": "The tolerance of dialogue abilities to KV Cache Quantization is higher than Weight Quantization for most LLMs",
+   "rationale": "Sentence says KV Cache tolerance higher than weight for most LLMs on dialogue (MT-bench per b0305)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0248",
+   "status": "supported",
+   "evidence": "Most LLM families can be quantized to W8, W8A8, and KV4 without significant loss of GPT-4 score (< 2%)",
+   "rationale": "Statement keeps the W8, W8A8, KV4 settings, the <2% threshold and the \"most families\" scope."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0249",
+   "status": "supported",
+   "evidence": "With W3 and KV3 quantization, most LLMs begin to repeat some sentences",
+   "rationale": "Failure patterns for W3/KV3 (sentence repetition) and W2/KV2/W4A4 (meaningless symbols or repeated words) match the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0250",
+   "status": "supported",
+   "evidence": "Only a few LLMs, such as ChatGLM3-6B, Falcon-40B, and Falcon-180B, can still generate coherent sentences under KV2",
+   "rationale": "Named models and the KV2 caveat that most sentences lack meaningful content are in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0206",
+   "status": "supported",
+   "evidence": "the Kurtosis of the Activation tensors (>1000)",
+   "rationale": "Text states activation kurtosis >1000; Table 3 caption covers OPT and LLaMA2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0207",
+   "status": "supported",
+   "evidence": "the Weight and KV Cache tensors (∼10)",
+   "rationale": "Weight and KV Cache kurtosis given as about 10 in the same sentence, Table 3 on OPT and LLaMA2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0214",
+   "status": "supported",
+   "evidence": "the larger the model size, the lower the tolerance for Activation Quantization",
+   "rationale": "Sentence is stated essentially verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0215",
+   "status": "supported",
+   "evidence": "This suggests that there are more outliers in the Activation tensors than in the Weight and KV Cache tensors",
+   "rationale": "Text draws exactly this inference (hedged as \"suggests\") from the kurtosis gap."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0216",
+   "status": "partial",
+   "evidence": "Notably, the Kurtosis of the Activation increases significantly with the size of the model, which means more outliers in the Activation tensors of larger LLMs",
+   "rationale": "Kurtosis rise with size and more outliers are stated; the parenthetical causal explanation of lower tolerance is only implied by adjacent sentences."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0208",
+   "status": "supported",
+   "evidence": "for small models, such as LLaMA2-7B, when quantized to W3, the accuracy significantly degrades",
+   "rationale": "LLaMA2-7B W3 degradation and LLaMA2-70B marginal decline are stated, with Figure 2 caption giving LAMBADA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0209",
+   "status": "partial",
+   "evidence": "The larger the model size, the higher the tolerance for Weight Quantization",
+   "rationale": "Sentence stated, but the added scope \"basic NLP tasks\" is not stated in this block and the \"within families\" qualifier appears only in the following sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0210",
+   "status": "supported",
+   "evidence": "the Kurtosis of the Weight tensors decreases as the model size grows larger, which means there are fewer outliers in larger LLMs",
+   "rationale": "Causal explanation via decreasing weight kurtosis is stated with \"This is because\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0211",
+   "status": "supported",
+   "evidence": "the AbsMax and Std of the larger models are smaller than those of smaller models",
+   "rationale": "AbsMax and Std statement follows the weight discussion; stated for larger vs smaller models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0212",
+   "status": "supported",
+   "evidence": "In most cases, the larger the model size, the higher the tolerance for KV Cache Quantization",
+   "rationale": "Stated with the \"in most cases\" hedge preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0213",
+   "status": "supported",
+   "evidence": "larger models sometimes exhibit similar or slightly decreased Kurtosis compared to smaller models",
+   "rationale": "KV Cache AbsMax, Std, Kurtosis similarity and the \"sometimes\" hedge are preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0217",
+   "status": "partial",
+   "evidence": "on the majority of tasks, most LLMs can preserve their performance with W4 or KV4 quantization",
+   "rationale": "Source says \"majority of tasks\"; the narrowing to basic NLP tasks is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0218",
+   "status": "partial",
+   "evidence": "When quantizing LLMs to W3 or KV3, there is a noticeable decline in the performance of small models across all model families",
+   "rationale": "Claim is in the text, but the \"basic NLP tasks\" scope added by the statement is not stated here."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0219",
+   "status": "partial",
+   "evidence": "for W2 or KV2, the majority of models experience a significant performance loss",
+   "rationale": "Claim is in the text, but the \"basic NLP tasks\" scope added by the statement is not stated here."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0220",
+   "status": "partial",
+   "evidence": "the W4A8 LLMs represent the frontier where decent performance can be achieved",
+   "rationale": "W4A8 frontier and W4A4 majority complete loss stated; \"basic NLP\" scope and \"lowest setting\" phrasing are not in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0221",
+   "status": "supported",
+   "evidence": "W8KV4 is nearly lossless for many tasks (< 2% performance loss)",
+   "rationale": "W8KV4 for <4K texts, many tasks, <2% loss all stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0222",
+   "status": "supported",
+   "evidence": "For tasks with long texts (≥ 4K), W8KV8 may be a better choice (< 2% performance loss)",
+   "rationale": "W8KV8 for >=4K texts with <2% loss stated, with the hedge \"may be\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0223",
+   "status": "supported",
+   "evidence": "the kurtosis of the activation in down projection layers in FFN is notably higher compared to other layers",
+   "rationale": "Both layer-specific findings for the LLaMA2 family are stated, with \"notably\" vs \"slightly\" preserved."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0224",
+   "status": "supported",
+   "evidence": "The sensitivity to quantization varies significantly across different tensor positions due to their distinct data distributions",
+   "rationale": "Table 1 tensor-position row states this verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0251",
+   "status": "supported",
+   "evidence": "sentence-level repetition occurs first, followed by token-level repetition, and token-level randomness",
+   "rationale": "Table 1 dialogue row gives this ordering as bit-width decreases."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0225",
+   "status": "partial",
+   "evidence": "The relative rankings of quantized LLMs are generally consistent with those of the FP16 LLMs when the bitwidth is higher than W4, W4A8, and KV4",
+   "rationale": "Statement adds \"On basic NLP tasks\", which this block does not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0226",
+   "status": "supported",
+   "evidence": "may not necessarily enhance the model's tolerance to quantization",
+   "rationale": "MoE claim stated with the \"may not necessarily\" hedge intact."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0227",
+   "status": "supported",
+   "evidence": "the performance of the FP16 Mixtral-8x7B MoE model is similar to LLaMA2-70B. However, Mixtral-8x7B is more sensitive to Weight-only and KV Cache Quantization than LLaMA2-70B",
+   "rationale": "Comparison stated for Figure 2, whose caption gives LAMBADA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0228",
+   "status": "supported",
+   "evidence": "the sensitivity of Mixtral-8x7B to quantization is closer to that of the smaller LLaMA2-7B and Mistral-7B",
+   "rationale": "Text says closer to LLaMA2-7B and Mistral-7B, implying not LLaMA2-70B after \"Instead\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0229",
+   "status": "partial",
+   "evidence": "We do not observe significantly different impacts of quantization across different languages",
+   "rationale": "Source is hedged (\"we do not observe\"); statement asserts flatly that quantization does not have different impacts."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0230",
+   "status": "partial",
+   "evidence": "for most LLMs and tasks, W4, W4A8, and KV4 quantization has negligible performance loss (< 2%)",
+   "rationale": "Source says \"most LLMs and tasks\"; statement narrows to \"basic NLP tasks\", not stated in this block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0231",
+   "status": "supported",
+   "evidence": "the performance of W3 LLaMA-70B is better than FP16 LLaMA2-13B on the RACE task with 27GB memory",
+   "rationale": "RACE, 27GB and W3 70B beating FP16 13B stated; recommendation is hedged \"we may use\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0232",
+   "status": "supported",
+   "evidence": "a better choice may be to use a smaller model with a higher bit-width",
+   "rationale": "Bloomz-3B/7B1 saturation and \"may be\" recommendation stated; Figure 3(b) caption gives RACE."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0233",
+   "status": "supported",
+   "evidence": "the tolerance of MultiStep Reasoning and Self-Calibration abilities to quantization is notably lower than that of the InstructionFollowing and In-Context Learning abilities, especially for small LLMs",
+   "rationale": "Statement matches the opening sentence including \"especially for small LLMs\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0234",
+   "status": "supported",
+   "evidence": "the W3 or KV3 LLaMA2-7B exhibits a near-complete loss of its SelfCalibration ability",
+   "rationale": "Near-complete Self-Calibration loss at W3 or KV3 for LLaMA2-7B is stated (Figure 4)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0235",
+   "status": "supported",
+   "evidence": "the mathematical task is much more sensitive than the common-sense task",
+   "rationale": "Math vs common-sense sensitivity stated; GSM8K/StrategyQA mapping is plausible from Table 2 rows."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0236",
+   "status": "supported",
+   "evidence": "The Gemma model family is an exception, with its InContext Learning ability showing a lower tolerance to quantization compared to its Mathematical Multi-Step Reasoning ability",
+   "rationale": "Gemma exception stated for ICL vs mathematical reasoning."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0238",
+   "status": "partial",
+   "evidence": "for smaller LLMs (< 13B), W8, W8A8, or KV8 is more suitable to maintain Multi-Step Reasoning and Self-Calibration abilities within 2% performance loss",
+   "rationale": "Source hedges (\"for the evaluated benchmarks\", \"more suitable\", \"enough\"); statement says LLMs \"need\" these settings with no benchmark qualifier."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0239",
+   "status": "supported",
+   "evidence": "the phenomena of hallucination and adversarial tasks are similar to the basic NLP tasks",
+   "rationale": "Stated with \"Overall\"; tasks TruthfulQA/AdvGLUE per Table 2 rows for hallucination and robustness."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0240",
+   "status": "supported",
+   "evidence": "for W3, the model breaks this limitation and begins to provide informative answers. To this end, the performance will increase",
+   "rationale": "W3 weight-only effect on ethical questions and performance increase stated for small LLMs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0241",
+   "status": "supported",
+   "evidence": "After applying AWQ, there is a slight decrease in accuracy for the LLaMA2-7B model on the moral task because the LLM stops answering some sensitive questions",
+   "rationale": "AWQ LLaMA2-7B slight decrease on moral task and reason stated verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0242",
+   "status": "supported",
+   "evidence": "after quantizing the KV Cache of LLMs, they start to refrain from answering more questions, and the model's outputs become more restricted",
+   "rationale": "KV Cache effect stated, restricted to small models by the following sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0243",
+   "status": "supported",
+   "evidence": "Note that this phenomenon only appears in small models (< 7B). For large models, the lower the bit-width, the lower the performance (≥ 7B).",
+   "rationale": "Both small-model-only phenomenon and large-model trend stated as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0244",
+   "status": "supported",
+   "evidence": "For W3 quantization, we notice that after quantization, the model will pay more attention to the original questions, which is why the model will generate certain answers",
+   "rationale": "W3 increased attention to the question for LLaMA2-7B stated; Figure 6 caption gives layer 14 and Ethics."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0245",
+   "status": "supported",
+   "evidence": "with KV3 quantization, we observe a decrease in attention toward the original question after quantization, leading to less informative answers",
+   "rationale": "KV3 attention decrease and less informative answers stated; layer 14 from Figure 6 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0246",
+   "status": "partial",
+   "evidence": "within 2% accuracy loss, for smaller LLMs (< 7B), W8, W8A8, or KV8 is recommended. For larger LLMs (≥ 7B), W4, W4A8, or KV4 is recommended.",
+   "rationale": "Source says \"in our evaluation\" and \"recommended\"; statement says \"requires\" and \"suffices\", hardening the claim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0252",
+   "status": "supported",
+   "evidence": "the FP16 performance of some recent small models, such as StableLM-3B, is on par with that of Falcon-40B",
+   "rationale": "StableLM-3B on par with Falcon-40B at FP16 but more similar to Falcon-7B in quantization sensitivity; MT-bench section per b0305."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0253",
+   "status": "supported",
+   "evidence": "small models with enhanced FP16 performances might not necessarily have a higher tolerance to",
+   "rationale": "Hedged \"might not necessarily\" claim preserved; the sentence is cut off after \"tolerance to\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0255",
+   "status": "supported",
+   "evidence": "achieving a performance level similar to FP16 LLMs remains challenging when using extremely low bit-width, such as W2 or W4A4 with AWQ",
+   "rationale": "Challenge at W2 (AWQ) and W4A4 (SmoothQuant) stated for the dialogue task."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0256",
+   "status": "supported",
+   "evidence": "certain models, such as Falcon-7B and Falcon-40B, exhibit slight improvements in W2 quantization",
+   "rationale": "AWQ W2 slight improvement for Falcon-7B and Falcon-40B with coherent yet meaningless sentences is stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0257",
+   "status": "supported",
+   "evidence": "quantizing to W4A4 with SmoothQuant results in higher GPT-4 scores for LLaMA2-13B and LLaMA2-70B",
+   "rationale": "Higher scores with SmoothQuant at W4A4 and especially in the first turn are stated, consistent with Table 6 (e.g. 2.34 vs 1.00)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0258",
+   "status": "supported",
+   "evidence": "Long texts (≥4k) are more sensitive to Weight-only and KV Cache Quantization than short texts (<4k)",
+   "rationale": "Stated in the first sentence of the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0259",
+   "status": "supported",
+   "evidence": "when quantized to W3, both the Mixtral-8x7B and Vicuna-7B models experience a more significant accuracy loss on longer texts",
+   "rationale": "Both models at W3 are named in the Figure 7 (a) sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0260",
+   "status": "supported",
+   "evidence": "the quantized model does not show larger performance degradation in long texts than in short texts",
+   "rationale": "Weight-Activation result stated (Figure 7 (b))."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0261",
+   "status": "supported",
+   "evidence": "most LLMs are more sensitive to KV Cache Quantization than Weight-only and Weight-Activation Quantization",
+   "rationale": "Stated for long-context tasks of >=4k with the \"most LLMs\" hedge."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0262",
+   "status": "supported",
+   "evidence": "Within the LongChat (LLaMA-based) family, even KV8 quantization will cause notable performance degradation on long texts",
+   "rationale": "LongChat KV8 degradation stated verbatim."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0263",
+   "status": "supported",
+   "evidence": "For the Vicuna (LLaMA2-based) and ChatGLM family (32K), KV8 quantization is almost lossless",
+   "rationale": "KV8 almost lossless and degradation at KV4 for Vicuna/ChatGLM stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0264",
+   "status": "supported",
+   "evidence": "The Mistral family shows the highest tolerance to KV Cache Quantization",
+   "rationale": "Mistral highest KV tolerance and lossless KV4 stated; \"among evaluated families\" is a fair reading."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0265",
+   "status": "supported",
+   "evidence": "within 2% accuracy loss, most LLMs can be quantized to W4, W4A8, or KV4 for short texts (<4k), and W4, W4A8, or KV8 for long texts (≥4k)",
+   "rationale": "Setting lists, <2% threshold and the two benchmarks are all stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0266",
+   "status": "supported",
+   "evidence": "the memory overhead associated with the Key-Value Cache (KV Cache) surpasses that of the Weights",
+   "rationale": "Prefill compute-bound, decoding memory-bound and KV overhead exceeding weights for long texts/large batches stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0267",
+   "status": "supported",
+   "evidence": "The Weight-only Quantization methods prove effective in accelerating the memory-bounded General Matrix-Vector Multiply (GEMV) operators in the decoding stage",
+   "rationale": "Weight-only speeds up memory-bound GEMV in decoding stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0268",
+   "status": "supported",
+   "evidence": "The Weight-Activation Quantization methods enable the utilization of low-precision Tensor Cores in GPUs to mitigate the compute-bounded General Matrix Multiply (GEMM) operators in the prefill stage",
+   "rationale": "Low-precision Tensor Cores for compute-bound GEMM in prefill stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0269",
+   "status": "supported",
+   "evidence": "AWQ can improve the performance of quantized LLMs. Moreover, the larger the model, the closer the performance is to the FP16 baseline. However, in the case of W2 quantization",
+   "rationale": "AWQ improvement, larger-model trend and W2 failure stated; LLaMA2/LAMBADA from the Table 5 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0270",
+   "status": "supported",
+   "evidence": "While SmoothQuant can partially recover the performance for W4A4 quantization, the performance remains significantly lower than the FP16 baseline",
+   "rationale": "Partial SmoothQuant recovery at W4A4 stated; Table 5 caption gives LLaMA2 on LAMBADA."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0271",
+   "status": "supported",
+   "evidence": "The overhead of de-quantizing a fine-grained group-wise formatted tensor and a coarse-grained tensor is quite similar. Therefore, using a fine-grained group-wise format for weight and KV cache is appropriate.",
+   "rationale": "De-quantization overhead reasoning and conclusion stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0272",
+   "status": "supported",
+   "evidence": "If asymmetric group-wise quantization is applied to activation, the low-precision computing units cannot be utilized directly.",
+   "rationale": "Asymmetric group-wise activation blocks low-precision units; symmetric per-token \"is typically used\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2402.18158-0273",
+   "status": "supported",
+   "evidence": "In the decoding stage (with a small batch size), the bottleneck that limits inference speed lies in slow weight access, and saving activation memory does not lead to notable acceleration.",
+   "rationale": "Small-batch decoding bottleneck on weight access stated."
+  }
+ ]
+}

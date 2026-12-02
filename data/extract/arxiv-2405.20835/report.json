@@ -1,0 +1,15 @@
+{
+ "accepted": 39,
+ "rejected": 0,
+ "reasons": {},
+ "warnings": [
+  "spec_version '0.2' != 0.3",
+  "b0060: non-standard condition keys ['activation_granularity']",
+  "b0063: non-standard condition keys ['layers']",
+  "b0063: non-standard condition keys ['layers']",
+  "b0063: non-standard condition keys ['layers']",
+  "b0068: non-standard condition keys ['input', 'layers']",
+  "b0074: non-standard condition keys ['training_precision']"
+ ],
+ "rejected_items": []
+}

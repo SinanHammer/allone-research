@@ -3,36 +3,6 @@
  "checker": "code:cellcheck@0.1",
  "verdicts": [
   {
-   "assertion_id": "assertion:arxiv-2306.00978-0054",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 1 ('1.3B') holds 14.62; conditions ['activation_bits', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0055",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 2 ('2.7B') holds 12.47; conditions ['activation_bits', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0056",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 3 ('6.7B') holds 10.86; conditions ['activation_bits', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0057",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 4 ('13B') holds 10.13; conditions ['activation_bits', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0058",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 5 ('30B') holds 9.56; conditions ['activation_bits', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
    "assertion_id": "assertion:arxiv-2306.00978-0059",
    "status": "supported",
    "evidence": "r2: RTN | 119.47 | 298.00 | 23.54 | 46.04 | 18.80",
@@ -151,36 +121,6 @@
    "status": "supported",
    "evidence": "r5: AWQ | 16.32 | 13.58 | 11.39 | 10.56 | 9.77",
    "rationale": "code: row r5 ('AWQ'), column 5 ('30B') holds 9.77; conditions ['activation_bits', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0079",
-   "status": "supported",
-   "evidence": "r2: FP16 | - | 5.47 | 4.88 | 3.32 | 5.68 | 5.09 | 4.10 | 3.53",
-   "rationale": "code: row r2 ('FP16 -'), column 2 ('Llama-2 7B') holds 5.47; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0080",
-   "status": "supported",
-   "evidence": "r2: FP16 | - | 5.47 | 4.88 | 3.32 | 5.68 | 5.09 | 4.10 | 3.53",
-   "rationale": "code: row r2 ('FP16 -'), column 3 ('Llama-2 13B') holds 4.88; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0081",
-   "status": "supported",
-   "evidence": "r2: FP16 | - | 5.47 | 4.88 | 3.32 | 5.68 | 5.09 | 4.10 | 3.53",
-   "rationale": "code: row r2 ('FP16 -'), column 4 ('Llama-2 70B') holds 3.32; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0084",
-   "status": "supported",
-   "evidence": "r2: FP16 | - | 5.47 | 4.88 | 3.32 | 5.68 | 5.09 | 4.10 | 3.53",
-   "rationale": "code: row r2 ('FP16 -'), column 7 ('LLaMA 30B') holds 4.1; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0085",
-   "status": "supported",
-   "evidence": "r2: FP16 | - | 5.47 | 4.88 | 3.32 | 5.68 | 5.09 | 4.10 | 3.53",
-   "rationale": "code: row r2 ('FP16 -'), column 8 ('LLaMA 65B') holds 3.53; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0086",
@@ -423,18 +363,6 @@
    "rationale": "code: row r10 ('INT4 g128 AWQ'), column 8 ('LLaMA 65B') holds 3.62; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
   },
   {
-   "assertion_id": "assertion:arxiv-2306.00978-0142",
-   "status": "supported",
-   "evidence": "r1: FP16 | 5.94 | 4.14",
-   "rationale": "code: row r1 ('FP16'), column 1 ('Mixtral-8x7B') holds 5.94; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0143",
-   "status": "supported",
-   "evidence": "r1: FP16 | 5.94 | 4.14",
-   "rationale": "code: row r1 ('FP16'), column 2 ('Mistral-7B') holds 4.14; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
    "assertion_id": "assertion:arxiv-2306.00978-0144",
    "status": "supported",
    "evidence": "r2: INT4-g128 | 6.05 | 4.30",
@@ -457,36 +385,6 @@
    "status": "supported",
    "evidence": "r3: INT3-g128 | 6.52 | 4.83",
    "rationale": "code: row r3 ('INT3-g128'), column 2 ('Mistral-7B') holds 4.83; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0148",
-   "status": "supported",
-   "evidence": "r1: FP16 | - | 63.73 | 72.18 | 76.95 | 79.74 | 81.70 | -",
-   "rationale": "code: row r1 ('FP16 - -'), column 2 ('0-shot') holds 63.73; conditions ['activation_bits', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0149",
-   "status": "supported",
-   "evidence": "r1: FP16 | - | 63.73 | 72.18 | 76.95 | 79.74 | 81.70 | -",
-   "rationale": "code: row r1 ('FP16 - -'), column 3 ('4-shot') holds 72.18; conditions ['activation_bits', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0150",
-   "status": "supported",
-   "evidence": "r1: FP16 | - | 63.73 | 72.18 | 76.95 | 79.74 | 81.70 | -",
-   "rationale": "code: row r1 ('FP16 - -'), column 4 ('8-shot') holds 76.95; conditions ['activation_bits', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0151",
-   "status": "supported",
-   "evidence": "r1: FP16 | - | 63.73 | 72.18 | 76.95 | 79.74 | 81.70 | -",
-   "rationale": "code: row r1 ('FP16 - -'), column 5 ('16-shot') holds 79.74; conditions ['activation_bits', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0152",
-   "status": "supported",
-   "evidence": "r1: FP16 | - | 63.73 | 72.18 | 76.95 | 79.74 | 81.70 | -",
-   "rationale": "code: row r1 ('FP16 - -'), column 6 ('32-shot') holds 81.7; conditions ['activation_bits', 'eval_task', 'few_shot', 'method', 'model', 'weight_bits'] found in cited blocks."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0153",
@@ -873,36 +771,6 @@
    "rationale": "code: row r4 ('VILA-13B-AWQ'), column 11 ('MM-Vet') holds 42.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
   },
   {
-   "assertion_id": "assertion:arxiv-2306.00978-0233",
-   "status": "supported",
-   "evidence": "r1: FP16 | 38.53 | 49.77 | FP16 | 13.87 | 26.16 | 56.41",
-   "rationale": "code: row r1 ('FP16 FP16'), column 1 ('pass@1') holds 38.53; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0234",
-   "status": "supported",
-   "evidence": "r1: FP16 | 38.53 | 49.77 | FP16 | 13.87 | 26.16 | 56.41",
-   "rationale": "code: row r1 ('FP16 FP16'), column 2 ('pass@10') holds 49.77; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0235",
-   "status": "supported",
-   "evidence": "r1: FP16 | 38.53 | 49.77 | FP16 | 13.87 | 26.16 | 56.41",
-   "rationale": "code: row r1 ('FP16 FP16'), column 4 ('7B') holds 13.87; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0236",
-   "status": "supported",
-   "evidence": "r1: FP16 | 38.53 | 49.77 | FP16 | 13.87 | 26.16 | 56.41",
-   "rationale": "code: row r1 ('FP16 FP16'), column 5 ('13B') holds 26.16; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0237",
-   "status": "supported",
-   "evidence": "r1: FP16 | 38.53 | 49.77 | FP16 | 13.87 | 26.16 | 56.41",
-   "rationale": "code: row r1 ('FP16 FP16'), column 6 ('70B') holds 56.41; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
    "assertion_id": "assertion:arxiv-2306.00978-0238",
    "status": "supported",
    "evidence": "r2: RTN | 37.51 | 48.49 | RTN | 11.07 | 21.23 | 53.98",
@@ -991,36 +859,6 @@
    "status": "supported",
    "evidence": "r4: AWQ | 40.64 | 49.25 | AWQ | 13.57 | 25.25 | 56.40",
    "rationale": "code: row r4 ('AWQ AWQ'), column 6 ('70B') holds 56.4; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0253",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 1 ('1.3B') holds 14.62; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0254",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 2 ('2.7B') holds 12.47; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0255",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 3 ('6.7B') holds 10.86; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0256",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 4 ('13B') holds 10.13; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
-  },
-  {
-   "assertion_id": "assertion:arxiv-2306.00978-0257",
-   "status": "supported",
-   "evidence": "r1: FP16 | 14.62 | 12.47 | 10.86 | 10.13 | 9.56",
-   "rationale": "code: row r1 ('FP16'), column 5 ('30B') holds 9.56; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
   },
   {
    "assertion_id": "assertion:arxiv-2306.00978-0258",
@@ -1215,8 +1053,18 @@
   "assertion:arxiv-2306.00978-0051": "cell the statement points at holds 23.54, not 12.48",
   "assertion:arxiv-2306.00978-0052": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0053": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2306.00978-0054": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0055": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0056": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0057": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0058": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0079": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0080": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0081": "statement gloss not in allowed blocks: (unquantized)",
   "assertion:arxiv-2306.00978-0082": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0083": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2306.00978-0084": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0085": "statement gloss not in allowed blocks: (unquantized)",
   "assertion:arxiv-2306.00978-0089": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0090": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0096": "column not identified from statement (2 tied at score 1)",
@@ -1233,6 +1081,13 @@
   "assertion:arxiv-2306.00978-0132": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0138": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0139": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2306.00978-0142": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0143": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0148": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0149": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0150": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0151": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0152": "statement gloss not in allowed blocks: (unquantized)",
   "assertion:arxiv-2306.00978-0157": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0158": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0159": "merged row: 2 names match the statement",
@@ -1249,6 +1104,16 @@
   "assertion:arxiv-2306.00978-0182": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0187": "column not identified from statement (2 tied at score 1)",
   "assertion:arxiv-2306.00978-0188": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2306.00978-0233": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0234": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0235": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0236": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0237": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0253": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0254": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0255": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0256": "statement gloss not in allowed blocks: (unquantized)",
+  "assertion:arxiv-2306.00978-0257": "statement gloss not in allowed blocks: (unquantized)",
   "assertion:arxiv-2306.00978-0273": "table axes carry roles (calib/eval/...), left to the model",
   "assertion:arxiv-2306.00978-0274": "table axes carry roles (calib/eval/...), left to the model",
   "assertion:arxiv-2306.00978-0275": "table axes carry roles (calib/eval/...), left to the model",

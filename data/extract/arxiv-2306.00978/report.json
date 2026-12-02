@@ -3,6 +3,7 @@
  "rejected": 0,
  "reasons": {},
  "warnings": [
+  "spec_version '0.2' != 0.3",
   "b0091: non-standard condition keys ['fp16_channel_ratio', 'salient_selection']",
   "b0091: non-standard condition keys ['fp16_channel_ratio', 'salient_selection']",
   "b0091: non-standard condition keys ['fp16_channel_ratio', 'salient_selection']",
@@ -50,7 +51,6 @@
   "b0093: non-standard condition keys ['scale_s']",
   "b0093: non-standard condition keys ['scale_s']",
   "b0093: non-standard condition keys ['scale_s']",
-  "b0097: non-standard condition keys ['scale_s']",
   "b0097: non-standard condition keys ['scale_s']",
   "b0097: non-standard condition keys ['scale_s']"
  ],

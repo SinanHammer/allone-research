@@ -1,0 +1,1819 @@
+{
+ "paper": "arxiv-2206.01861",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.4",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0363",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [Lambada (↑)] = 61.3 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0364",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [PIQA (↑)] = 71.4 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0365",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [OpenBookQA (↑)] = 33.6 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0366",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [RTE (↑)] = 53.1 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0367",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [ReCoRd (↑)] = 82.6 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0368",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [Ave. 19 Tasks (↑)] = 42.4 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0369",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 61.3 | 71.4 | 33.6 | 53.1 | 82.6 | 42.4 | 15.3 | N/A",
+   "rationale": "Table cell [W16A16] x [Wikitext-2 (↓)] = 15.3 matches, but the statement adds the gloss \"unquantized FP16\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0370",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [Lambada (↑)] = 54.8 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0371",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [PIQA (↑)] = 67.7 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0372",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [OpenBookQA (↑)] = 16.6 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0373",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [RTE (↑)] = 54.5 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0374",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [ReCoRd (↑)] = 75.7 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0375",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [Ave. 19 Tasks (↑)] = 40.5 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0376",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [Wikitext-2 (↓)] = 18.9 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0377",
+   "status": "partial",
+   "evidence": "r2: W8A8 (PTQ) | 54.8 | 67.7 | 16.6 | 54.5 | 75.7 | 40.5 | 18.9 | 13 mins",
+   "rationale": "Table cell [W8A8 (PTQ)] x [Time Cost] = 13 mins matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0378",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [Lambada (↑)] = 62.6 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0379",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [PIQA (↑)] = 70.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0380",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [OpenBookQA (↑)] = 33.4 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0381",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [RTE (↑)] = 52.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0382",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [ReCoRd (↑)] = 80.9 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0383",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [Ave. 19 Tasks (↑)] = 42.3 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0384",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [Wikitext-2 (↓)] = 15.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0385",
+   "status": "partial",
+   "evidence": "r3: W8A8 (ZeroQuant) | 62.6 | 70.7 | 33.4 | 52.7 | 80.9 | 42.3 | 15.7 | 0",
+   "rationale": "Table cell [W8A8 (ZeroQuant)] x [Time Cost] = 0 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0386",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [Lambada (↑)] = 0.00 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0387",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [PIQA (↑)] = 50.4 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0388",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [OpenBookQA (↑)] = 27.0 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0389",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [RTE (↑)] = 50.9 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0390",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [ReCoRd (↑)] = 15.8 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0391",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [Ave. 19 Tasks (↑)] = 29.0 matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0392",
+   "status": "partial",
+   "evidence": "r4: W4/8A16 (PTQ) | 0.00 | 50.4 | 27.0 | 50.9 | 15.8 | 29.0 | 1.35e5 | 13 mins",
+   "rationale": "Table cell [W4/8A16 (PTQ)] x [Time Cost] = 13 mins matches, but the statement adds the gloss \"static calibrated activation ranges\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0393",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [Lambada (↑)] = 43.9 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0394",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [PIQA (↑)] = 66.5 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0395",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [OpenBookQA (↑)] = 30.0 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0396",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [RTE (↑)] = 52.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0397",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [ReCoRd (↑)] = 77.3 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0398",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [Ave. 19 Tasks (↑)] = 39.38 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0399",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [Wikitext-2 (↓)] = 21.9 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0400",
+   "status": "partial",
+   "evidence": "r5: W4/8A16 (ZeroQuant) | 43.9 | 66.5 | 30.0 | 52.7 | 77.3 | 39.38 | 21.9 | 0",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant)] x [Time Cost] = 0 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0401",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [Lambada (↑)] = 59.4 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0402",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [PIQA (↑)] = 69.5 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0403",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [OpenBookQA (↑)] = 31.6 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0404",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [RTE (↑)] = 52.7 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0405",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [ReCoRd (↑)] = 79.7 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0406",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [Ave. 19 Tasks (↑)] = 41.5 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0407",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [Wikitext-2 (↓)] = 17.6 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0408",
+   "status": "partial",
+   "evidence": "r6: W4/8A16 (ZeroQuant-LKD) | 59.4 | 69.5 | 31.6 | 52.7 | 79.7 | 41.5 | 17.6 | 3 hours",
+   "rationale": "Table cell [W4/8A16 (ZeroQuant-LKD)] x [Time Cost] = 3 hours matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state. FP16 activations for A16 also only inferred from b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0409",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [Lambada (↑)] = 46.8 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0410",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [PIQA (↑)] = 66.4 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0411",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [OpenBookQA (↑)] = 28.8 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0412",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [RTE (↑)] = 52.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0413",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [ReCoRd (↑)] = 76.2 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0414",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [Ave. 19 Tasks (↑)] = 39.24 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0415",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [Wikitext-2 (↓)] = 24.1 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0416",
+   "status": "partial",
+   "evidence": "r7: W4/8A8 (ZeroQuant) | 46.8 | 66.4 | 28.8 | 52.7 | 76.2 | 39.24 | 24.1 | 0",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant)] x [Time Cost] = 0 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0417",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [Lambada (↑)] = 48.7 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0418",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [PIQA (↑)] = 68.1 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0419",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [OpenBookQA (↑)] = 29.0 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0420",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [RTE (↑)] = 52.0 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0421",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [ReCoRd (↑)] = 77.4 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0422",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [Ave. 19 Tasks (↑)] = 39.90 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0423",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [Wikitext-2 (↓)] = 18.2 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0424",
+   "status": "partial",
+   "evidence": "r8: W4/8A8 (ZeroQuant-LKD) | 48.7 | 68.1 | 29.0 | 52.0 | 77.4 | 39.90 | 18.2 | 3 hours",
+   "rationale": "Table cell [W4/8A8 (ZeroQuant-LKD)] x [Time Cost] = 3 hours matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" that the blocks do not state."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0425",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [Lambada (↑)] = 10.5 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0426",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [PIQA (↑)] = 57.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0427",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [OpenBookQA (↑)] = 28.0 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0428",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [RTE (↑)] = 52.7 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0429",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [ReCoRd (↑)] = 55.3 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0430",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [Ave. 19 Tasks (↑)] = 33.4 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0431",
+   "status": "partial",
+   "evidence": "r1: ZeroQuant | - | 10.5 | 57.7 | 28.0 | 52.7 | 55.3 | 33.4 | 92.1",
+   "rationale": "Row [ZeroQuant / -] x [Wikitext-2 (↓)] = 92.1 matches, but the statement adds the gloss \"group-wise weight and token-wise activation quantization, no distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0432",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [Lambada (↑)] = 26.1 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0433",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [PIQA (↑)] = 59.3 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0434",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [OpenBookQA (↑)] = 29.2 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0435",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [RTE (↑)] = 50.5 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0436",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [ReCoRd (↑)] = 64.9 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0437",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [Ave. 19 Tasks (↑)] = 34.5 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0438",
+   "status": "partial",
+   "evidence": "r2: ZeroQuant-LKD | Random data | 26.1 | 59.3 | 29.2 | 50.5 | 64.9 | 34.5 | 40.6",
+   "rationale": "Row [ZeroQuant-LKD / Random data] x [Wikitext-2 (↓)] = 40.6 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0439",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [Lambada (↑)] = 33.9 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0440",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [PIQA (↑)] = 62.4 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0441",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [OpenBookQA (↑)] = 28.0 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0442",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [RTE (↑)] = 52.7 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0443",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [ReCoRd (↑)] = 69.5 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0444",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [Ave. 19 Tasks (↑)] = 36.2 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0445",
+   "status": "partial",
+   "evidence": "r3: ZeroQuant-LKD | Wikipedia | 33.9 | 62.4 | 28.0 | 52.7 | 69.5 | 36.2 | 30.4",
+   "rationale": "Row [ZeroQuant-LKD / Wikipedia] x [Wikitext-2 (↓)] = 30.4 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0446",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [Lambada (↑)] = 37.4 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0447",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [PIQA (↑)] = 61.8 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0448",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [OpenBookQA (↑)] = 28.2 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0449",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [RTE (↑)] = 53.1 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0450",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [ReCoRd (↑)] = 68.5 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0451",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [Ave. 19 Tasks (↑)] = 36.6 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0452",
+   "status": "partial",
+   "evidence": "r4: ZeroQuant-LKD | Original data | 37.4 | 61.8 | 28.2 | 53.1 | 68.5 | 36.6 | 31.1",
+   "rationale": "Row [ZeroQuant-LKD / Original data] x [Wikitext-2 (↓)] = 31.1 matches, but the statement adds the gloss \"ZeroQuant plus layer-by-layer knowledge distillation\" (and W4/8A8 detail) beyond the caption/blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0453",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 128, BS 1 = 2.45: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0454",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 128, BS 2 = 3.22: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0455",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 128, BS 4 = 3.85: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0456",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 128, BS 8 = 5.51: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0457",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 128, BS 16 = 9.96: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0458",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 128, BS 128 = 67.08: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0459",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 256, BS 1 = 3.13: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0460",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 256, BS 2 = 4.05: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0461",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 256, BS 4 = 5.70: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0462",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 256, BS 8 = 10.55: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0463",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 256, BS 16 = 19.27: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0464",
+   "status": "supported",
+   "evidence": "r2: BERTbase | W16A16 | 2.45 | 3.22 | 3.85 | 5.51 | 9.96 | 17.93 | 34.25 | 67.08 | 3.13 | 4.05 | 5.70 | 10.55 | 19.27 | 36.69 | 71.75 | 140.0",
+   "rationale": "BERTbase W16A16, seq 256, BS 128 = 140.0: positional cell in row r2, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0465",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 128, BS 1 = 1.08: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0466",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 128, BS 2 = 1.16: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0467",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 128, BS 4 = 1.42: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0468",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 128, BS 8 = 1.76: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0469",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 128, BS 16 = 2.58: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0470",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 128, BS 128 = 12.92: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0471",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 256, BS 1 = 1.22: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0472",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 256, BS 2 = 1.44: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0473",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 256, BS 4 = 2.08: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0474",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 256, BS 8 = 2.88: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0475",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 256, BS 16 = 4.10: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0476",
+   "status": "supported",
+   "evidence": "r3: BERTbase | W8A8 | 1.08 | 1.16 | 1.42 | 1.76 | 2.58 | 3.90 | 6.74 | 12.92 | 1.22 | 1.44 | 2.08 | 2.88 | 4.10 | 7.80 | 14.66 | 28.13",
+   "rationale": "BERTbase W8A8, seq 256, BS 128 = 28.13: positional cell in row r3, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0477",
+   "status": "supported",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 128, BS 1 = 2.27: positional cell in row r4, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0478",
+   "status": "supported",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 128, BS 2 = 2.78: positional cell in row r4, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0479",
+   "status": "supported",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 128, BS 4 = 2.71: positional cell in row r4, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0480",
+   "status": "supported",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 128, BS 8 = 3.13: positional cell in row r4, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0481",
+   "status": "supported",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 128, BS 16 = 3.86: positional cell in row r4, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0482",
+   "status": "supported",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 128, BS 128 = 5.19: positional cell in row r4, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0483",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 256, BS 1 = 2.57 fits by position, but this merged Speedup row has only 15 values for 16 columns (and header lists 7 batch sizes per length), so the seq-256 pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0484",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 256, BS 2 = 2.81 fits by position, but this merged Speedup row has only 15 values for 16 columns (and header lists 7 batch sizes per length), so the seq-256 pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0485",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 256, BS 4 = 2.74 fits by position, but this merged Speedup row has only 15 values for 16 columns (and header lists 7 batch sizes per length), so the seq-256 pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0486",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 256, BS 8 = 3.66 fits by position, but this merged Speedup row has only 15 values for 16 columns (and header lists 7 batch sizes per length), so the seq-256 pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0487",
+   "status": "partial",
+   "evidence": "r4: BERTbase | Speedup | 2.27 | 2.78 | 2.71 | 3.13 | 3.86 | 4.60 | 5.08 | 5.19 | 2.57 | 2.81 | 2.74 | 3.66 | 4.70 | 4.89 | 4.98",
+   "rationale": "BERTbase Speedup, seq 256, BS 16 = 4.70 fits by position, but this merged Speedup row has only 15 values for 16 columns (and header lists 7 batch sizes per length), so the seq-256 pairing is only inferable."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0488",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 128, BS 1 = 5.45: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0489",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 128, BS 2 = 6.38: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0490",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 128, BS 4 = 8.73: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0491",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 128, BS 8 = 13.88: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0492",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 128, BS 16 = 26.34: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0493",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 128, BS 128 = 183.4: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0494",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 256, BS 1 = 6.39: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0495",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 256, BS 2 = 8.94: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0496",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 256, BS 4 = 14.66: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0497",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 256, BS 8 = 27.99: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0498",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 256, BS 16 = 51.94: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0499",
+   "status": "supported",
+   "evidence": "r5: BERTlarge | W16A16 | 5.45 | 6.38 | 8.73 | 13.88 | 26.34 | 48.59 | 92.49 | 183.4 | 6.39 | 8.94 | 14.66 | 27.99 | 51.94 | 98.78 | 195.9 | 384.5",
+   "rationale": "BERTlarge W16A16, seq 256, BS 128 = 384.5: positional cell in row r5, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0500",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 128, BS 1 = 2.08: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0501",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 128, BS 2 = 2.58: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0502",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 128, BS 4 = 2.84: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0503",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 128, BS 8 = 3.79: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0504",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 128, BS 16 = 6.21: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0505",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 128, BS 128 = 36.62: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0506",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 256, BS 1 = 2.55: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0507",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 256, BS 2 = 3.36: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0508",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 256, BS 4 = 4.16: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0509",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 256, BS 8 = 6.88: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0510",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 256, BS 16 = 11.61: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0511",
+   "status": "supported",
+   "evidence": "r6: BERTlarge | W8A8 | 2.08 | 2.58 | 2.84 | 3.79 | 6.21 | 10.28 | 18.86 | 36.62 | 2.55 | 3.36 | 4.16 | 6.88 | 11.61 | 21.20 | 41.24 | 79.90",
+   "rationale": "BERTlarge W8A8, seq 256, BS 128 = 79.90: positional cell in row r6, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0512",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 128, BS 1 = 2.62: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0513",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 128, BS 2 = 2.47: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0514",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 128, BS 4 = 3.07: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0515",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 128, BS 8 = 3.66: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0516",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 128, BS 16 = 4.24: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0517",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 128, BS 128 = 5.01: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0518",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 256, BS 1 = 2.51: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0519",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 256, BS 2 = 2.66: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0520",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 256, BS 4 = 3.52: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0521",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 256, BS 8 = 4.07: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0522",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 256, BS 16 = 4.47: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0523",
+   "status": "supported",
+   "evidence": "r7: BERTlarge | Speedup | 2.62 | 2.47 | 3.07 | 3.66 | 4.24 | 4.73 | 4.90 | 5.01 | 2.51 | 2.66 | 3.52 | 4.07 | 4.47 | 4.66 | 4.75 | 4.81",
+   "rationale": "BERTlarge Speedup, seq 256, BS 128 = 4.81: positional cell in row r7, under the header lengths/batch sizes; caption gives end-to-end latency in ms, b0106 the 40G A100."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0524",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 20.47 | 10.35 | 29.13ms (1x)",
+   "rationale": "Table 7 W16A16 latency 29.13ms matches, but \"unquantized\" is an added characterisation of the W16A16 row."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0526",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 20.97 | 10.51 | 10.52 | 7.94ms (3.67x)",
+   "rationale": "W8A8 row, Wikitext-2 column = 10.51 (cells PTB 20.97, Wikitext-2 10.51, Wikitext-103 10.52); caption says zero-shot generation tasks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0528",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 20.97 | 10.51 | 10.52 | 7.94ms (3.67x)",
+   "rationale": "W8A8 row latency cell reads 7.94ms; b0114 says latency is for generating the first 50 tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0529",
+   "status": "supported",
+   "evidence": "r2: W8A8 | 20.97 | 10.51 | 10.52 | 7.94ms (3.67x)",
+   "rationale": "W8A8 row latency cell reads 7.94ms (3.67x); b0114 says up to 3.67x speedup vs FP16 for the first 50 tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0530",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "W16A16 LAMBADA 71.7 matches, but \"unquantized\" is added wording not stated for the W16A16 row."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0531",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "W16A16 PIQA 77.7 matches, but \"unquantized\" is an added characterisation of the baseline."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0532",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "W16A16 19-task average 50.5 matches (header \"19 Tasks\"), but \"unquantized\" is added wording."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0533",
+   "status": "partial",
+   "evidence": "r1: W16A16 | 71.7 | 77.7 | 50.5 | 2×65ms (1x)",
+   "rationale": "2x65ms in the W16A16 latency cell and b0115 \"from 2 A100 GPUs ... 65ms\" match, but \"unquantized\" is added wording."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0534",
+   "status": "supported",
+   "evidence": "r2: W8A8/16 | 71.9 | 78.3 | 50.4 | 1×25ms (5.2x)",
+   "rationale": "W8A8/16 row LAMBADA = 71.9; b0115 states input activation of self-attention in FP16 and the rest INT8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0535",
+   "status": "supported",
+   "evidence": "r2: W8A8/16 | 71.9 | 78.3 | 50.4 | 1×25ms (5.2x)",
+   "rationale": "W8A8/16 row PIQA = 78.3; activation scheme described in b0115."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0536",
+   "status": "supported",
+   "evidence": "r2: W8A8/16 | 71.9 | 78.3 | 50.4 | 1×25ms (5.2x)",
+   "rationale": "W8A8/16 row 19-task average = 50.4; scheme per b0115."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0537",
+   "status": "supported",
+   "evidence": "r2: W8A8/16 | 71.9 | 78.3 | 50.4 | 1×25ms (5.2x)",
+   "rationale": "Latency cell 1×25ms = 1 GPU, 25 ms; b0115 confirms 2 GPUs to 1 and 65ms to 25ms."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0538",
+   "status": "supported",
+   "evidence": "r2: W8A8/16 | 71.9 | 78.3 | 50.4 | 1×25ms (5.2x)",
+   "rationale": "Latency cell shows (5.2x); b0115 says GPU count and latency together give 5.2x better throughput/efficiency."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0539",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), CoLA: cell -0.79 gives -0.79; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0540",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), MNLI-m: cell 33.07 gives 33.07; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0541",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), MNLI-mm: cell 32.94 gives 32.94; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0542",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), MRPC: slash cell 68.38/80.54 (metric order from garbled b0256/b0252) gives 68.38; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0543",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), MRPC: slash cell 68.38/80.54 (metric order from garbled b0256/b0252) gives 80.54; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0544",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), QNLI: cell 49.42 gives 49.42; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0545",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), QQP: slash cell 63.18/0.00 (metric order from garbled b0256/b0252) gives 63.18; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0546",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), QQP: slash cell 63.18/0.00 (metric order from garbled b0256/b0252) gives 0.00; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0547",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), RTE: cell 52.71 gives 52.71; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0548",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), SST-2: cell 52.29 gives 52.29; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0549",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), STS-B: slash cell -4.27/-1.90 (metric order from garbled b0256/b0252) gives -4.27; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0550",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), STS-B: slash cell -4.27/-1.90 (metric order from garbled b0256/b0252) gives -1.90; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0551",
+   "status": "partial",
+   "evidence": "r1: ✗ | -0.79 | 33.07 | 32.94 | 68.38/80.54 | 49.42 | 63.18/0.00 | 52.71 | 52.29 | -4.27/-1.90 | 35.85",
+   "rationale": "PTQ (no GQ/TQ/LKD), Ave.: cell 35.85 gives 35.85; but the mark columns collapsed to a single \"✗\" for three columns, so no-GP/TQ/LKD is only inferable (b0118 \"from PTQ\"), and \"PTQ\" is not a row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0552",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, CoLA: cell 59.81 gives 59.81; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0553",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, MNLI-m: cell 66.63 gives 66.63; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0554",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, MNLI-mm: cell 68.79 gives 68.79; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0555",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, MRPC: slash cell 68.63/71.17 (metric order from garbled b0256/b0252) gives 68.63; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0556",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, MRPC: slash cell 68.63/71.17 (metric order from garbled b0256/b0252) gives 71.17; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0557",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, QNLI: cell 83.87 gives 83.87; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0558",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, QQP: slash cell 78.24/61.30 (metric order from garbled b0256/b0252) gives 78.24; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0559",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, QQP: slash cell 78.24/61.30 (metric order from garbled b0256/b0252) gives 61.30; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0560",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, RTE: cell 46.93 gives 46.93; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0561",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, SST-2: cell 89.45 gives 89.45; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0562",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, STS-B: slash cell 54.58/32.52 (metric order from garbled b0256/b0252) gives 54.58; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0563",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, STS-B: slash cell 54.58/32.52 (metric order from garbled b0256/b0252) gives 32.52; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0564",
+   "status": "partial",
+   "evidence": "r2: ✓ | ✗ | 59.81 | 66.63 | 68.79 | 68.63/71.17 | 83.87 | 78.24/61.30 | 46.93 | 89.45 | 54.58/32.52 | 66.52",
+   "rationale": "group-wise only, Ave.: cell 66.52 gives 66.52; but marks \"✓ | ✗\" cover only two of GQ/TQ/LKD, so group-wise-only is inferable from b0118 (66.52), and \"group-wise weight quantization only (no token-wise, no LKD)\" is partly inferred."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0565",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, CoLA: cell 62.34 gives 62.34; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0566",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, MNLI-m: cell 84.62 gives 84.62; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0567",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, MNLI-mm: cell 84.25 gives 84.25; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0568",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, MRPC: slash cell 87.75/91.38 (metric order from garbled b0256/b0252) gives 87.75; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0569",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, MRPC: slash cell 87.75/91.38 (metric order from garbled b0256/b0252) gives 91.38; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0570",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, QNLI: cell 91.87 gives 91.87; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0571",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, QQP: slash cell 89.86/86.09 (metric order from garbled b0256/b0252) gives 89.86; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0572",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, QQP: slash cell 89.86/86.09 (metric order from garbled b0256/b0252) gives 86.09; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0573",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, RTE: cell 47.65 gives 47.65; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0574",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, SST-2: cell 91.97 gives 91.97; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0575",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, STS-B: slash cell 89.39/89.17 (metric order from garbled b0256/b0252) gives 89.39; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0576",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, STS-B: slash cell 89.39/89.17 (metric order from garbled b0256/b0252) gives 89.17; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0577",
+   "status": "partial",
+   "evidence": "r3: ✓ | ✗ | 62.34 | 84.62 | 84.25 | 87.75/91.38 | 91.87 | 89.86/86.09 | 47.65 | 91.97 | 89.39/89.17 | 81.06",
+   "rationale": "ZeroQuant, Ave.: cell 81.06 gives 81.06; but marks \"✓ | ✗\" are ambiguous for GQ/TQ/LKD; identity follows only from b0118 \"(i.e., ZeroQuant)\", and the gloss \"group-wise weight plus token-wise activation quantization, no LKD\" is only partly stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0578",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, CoLA: cell 63.51 gives 63.51; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0579",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, MNLI-m: cell 84.70 gives 84.70; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0580",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, MNLI-mm: cell 84.71 gives 84.71; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0581",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, MRPC: slash cell 88.73/91.99 (metric order from garbled b0256/b0252) gives 88.73; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0582",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, MRPC: slash cell 88.73/91.99 (metric order from garbled b0256/b0252) gives 91.99; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0583",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, QNLI: cell 91.73 gives 91.73; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0584",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, QQP: slash cell 90.25/86.74 (metric order from garbled b0256/b0252) gives 90.25; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0585",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, QQP: slash cell 90.25/86.74 (metric order from garbled b0256/b0252) gives 86.74; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0586",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, RTE: cell 49.82 gives 49.82; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0587",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, SST-2: cell 92.09 gives 92.09; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0588",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, STS-B: slash cell 89.34/89.08 (metric order from garbled b0256/b0252) gives 89.34; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0589",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, STS-B: slash cell 89.34/89.08 (metric order from garbled b0256/b0252) gives 89.08; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0590",
+   "status": "partial",
+   "evidence": "r4: ✓ | 63.51 | 84.70 | 84.71 | 88.73/91.99 | 91.73 | 90.25/86.74 | 49.82 | 92.09 | 89.34/89.08 | 81.62",
+   "rationale": "ZeroQuant-LKD, Ave.: cell 81.62 gives 81.62; but a lone \"✓\" mark; the row is only inferable from b0118 as LKD on top of ZeroQuant, and the method gloss \"layer-by-layer knowledge distillation\" is not tied to this row by the marks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0591",
+   "status": "partial",
+   "evidence": "ZeroQuant can reduce the precision for weights and activations to INT8 in a cost-free way for both BERT and GPT-3-style models with minimal accuracy impact, which leads to up to 5.19x/4.16x speedup on those models compared to FP16 inference",
+   "rationale": "Abstract gives \"5.19x/4.16x\" for \"those models\" only; assigning 5.19x to BERT and 4.16x to GPT-3-style is inferred from order."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0592",
+   "status": "supported",
+   "evidence": "ZeroQuant plus LKD affordably quantize the weights in the fully-connected module to INT4 along with INT8 weights in the attention module and INT8 activations, resulting in 3x memory footprint reduction compared to the FP16 model",
+   "rationale": "Abstract states FC weights INT4, attention INT8, INT8 activations and 3x memory footprint reduction vs FP16 for ZeroQuant plus LKD."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0593",
+   "status": "supported",
+   "evidence": "ZeroQuant can be directly applied to two of the largest open-sourced language models, including GPT-J6B and GPT-NeoX20B, for which our INT8 model achieves similar accuracy as the FP16 model but achieves up to 5.2x better efficiency.",
+   "rationale": "Abstract states INT8 model on GPT-J6B/GPT-NeoX20B has similar accuracy to FP16 and up to 5.2x better efficiency."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0594",
+   "status": "partial",
+   "evidence": "Both quantization schemes can significantly reduce the quantization error and retain hardware acceleration properties.",
+   "rationale": "Block says both schemes \"can\" significantly reduce error; the statement drops the hedge \"can\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0595",
+   "status": "partial",
+   "evidence": "As such, at any given moment, the device memory is primarily populated only with a single extra layer's footprint, making billion-scale model distillation feasible with limited training budget and GPU devices.",
+   "rationale": "Block says memory is \"primarily populated only with a single extra layer's footprint\"; statement drops \"primarily\" and adds a causal \"Because\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0596",
+   "status": "partial",
+   "evidence": "Compared to FP16 inference, our INT8 model achieves up to 5.19x/4.16x speedup on BERTbase/GPT-3350M on A100 GPUs.",
+   "rationale": "Block says \"our INT8 model ... up to 5.19x/4.16x speedup on BERTbase/GPT-3350M on A100 GPUs\"; the added \"(W8A8)\" is not stated there."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0597",
+   "status": "partial",
+   "evidence": "Compared to FP16 inference, our INT8 model achieves up to 5.19x/4.16x speedup on BERTbase/GPT-3350M on A100 GPUs.",
+   "rationale": "4.16x for GPT-3350M is stated, but the added \"(W8A8)\" label is not in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0598",
+   "status": "supported",
+   "evidence": "Also, thanks to the lightweight of LKD, we can finish the quantization process in 33s (10 minutes) for BERTbase (BERTlarge).",
+   "rationale": "Block: LKD quantization finishes in 33s for BERTbase (10 minutes for BERTlarge)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0599",
+   "status": "supported",
+   "evidence": "Also, thanks to the lightweight of LKD, we can finish the quantization process in 33s (10 minutes) for BERTbase (BERTlarge).",
+   "rationale": "Block: 10 minutes for BERTlarge, given in the parenthetical after \"33s\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0600",
+   "status": "partial",
+   "evidence": "We also demonstrate that LKD can use other datasets to achieve similar performance to the original training data.",
+   "rationale": "Block says \"LKD can use other datasets to achieve similar performance\"; the statement adds the expansion \"Layer-by-layer knowledge distillation\" not given in the block or its context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0601",
+   "status": "supported",
+   "evidence": "ZeroQuant can achieve 3.67x speedup over the FP16 model for GPT-J6B and (2) reduce the GPU requirement for inference from 2 to 1 and latency from 65ms to 25ms for GPT-NeoX20B (i.e., 5.2x better system efficiency in total).",
+   "rationale": "Block: ZeroQuant can achieve 3.67x speedup over the FP16 model for GPT-J6B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0602",
+   "status": "supported",
+   "evidence": "ZeroQuant can achieve 3.67x speedup over the FP16 model for GPT-J6B and (2) reduce the GPU requirement for inference from 2 to 1 and latency from 65ms to 25ms for GPT-NeoX20B (i.e., 5.2x better system efficiency in total).",
+   "rationale": "Block: GPU requirement 2 to 1 and latency 65ms to 25ms, i.e. 5.2x better system efficiency, for GPT-NeoX20B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0603",
+   "status": "partial",
+   "evidence": "As can be seen, the INT8 activation quantization (i.e., the row of W16A8) causes the primary accuracy loss.",
+   "rationale": "Block says INT8 activation quantization (W16A8) causes the primary accuracy loss; the added comparison \"more than INT8 weight quantization\" is not stated in that sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0604",
+   "status": "supported",
+   "evidence": "Further pushing the weight to INT8 (i.e., the row of W8A8) does not change the accuracy of zero-shot evaluation tasks but leads the causal language modeling task (Wikitext-2) to worse perplexity score, which demonstrates the sensitivity of generation tasks as compared to other zero-shot evaluation problems.",
+   "rationale": "Block: W8A8 does not change zero-shot accuracy but worsens Wikitext-2 perplexity, showing sensitivity of generation tasks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0605",
+   "status": "partial",
+   "evidence": "Particularly, for Wikitext-2, GPT-3350M with W4/8A16 cannot generate any meaningful text anymore.",
+   "rationale": "Block says W4/8A16 GPT-3350M cannot generate meaningful text on Wikitext-2; the added \"FP16 activations\" for A16 is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0606",
+   "status": "supported",
+   "evidence": "For W4/8A16, on some accuracy-based tasks, GPT-3350M still achieves reasonable performance like OpenBookQA but it loses accuracy on the majority of the rest tasks.",
+   "rationale": "Block: W4/8A16 still reasonable on some tasks like OpenBookQA but loses accuracy on the majority of the rest; caption gives INT8 MHSA/INT4 FFC."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0607",
+   "status": "supported",
+   "evidence": "As can be seen, different tokens have dramatically different activation ranges. For example, the maximum range of the last layer is around 35 but the minimum range is close to 8.",
+   "rationale": "Block gives last-layer max around 35, min close to 8 for GPT-3350M token ranges (pretrained per Figure 1 caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0608",
+   "status": "partial",
+   "evidence": "This larger variance in the activation range makes it difficult to use a fixed quantization range (usually the maximum value) for all tokens to retain the prediction accuracy, because the limited representation power for small range tokens is going to hurt the accuracy performance.",
+   "rationale": "Block analyses GPT-3350M and says the variance \"makes it difficult\" to use a fixed range; the statement asserts it \"hurts\" accuracy for BERT and GPT-3-style and adds \"under INT8\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0609",
+   "status": "supported",
+   "evidence": "There is a 10x difference between the largest magnitudes of different rows and this leads to the worse generation performance of the INT8 weight PTQ.",
+   "rationale": "Block: 10x difference between largest magnitudes of rows of Wo in GPT-3350M leads to worse generation with INT8 weight PTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0610",
+   "status": "partial",
+   "evidence": "This also makes it very challenging when INT4 quantization is applied as the INT4 only has 16 numbers and a 10x smaller range leads to 2 (or 3) numbers for the representations of those smaller-range rows.",
+   "rationale": "Block says INT4 has 16 numbers and a 10x smaller range leaves 2 (or 3); the added \"single-matrix\" and the generalisation to GPT-3-style models are not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0611",
+   "status": "supported",
+   "evidence": "The key challenge is the representation of INT8 cannot fully capture the different numerical ranges of different rows in weight matrices and different activation tokens.",
+   "rationale": "Block: INT8 PTQ leads to significant degradation; key challenge is INT8 cannot capture different ranges of rows and tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0612",
+   "status": "supported",
+   "evidence": "Such a method might be sufficient for small scale models where the variance in the activation range is small. However, as analyzed in Section 3, there is a huge variance in the activation range for large-scale transformer models such as GPT-3350M and BERTbase.",
+   "rationale": "Block: static offline-calibrated activation quantization may suffice for small models but GPT-3350M/BERTbase have huge variance."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0613",
+   "status": "partial",
+   "evidence": "As such, a static quantization scheme (often applied to all tokens/samples) would lead to significant accuracy drop.",
+   "rationale": "Block says static quantization \"(often applied to all tokens/samples)\"; the statement drops the hedge \"often\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0614",
+   "status": "supported",
+   "evidence": "Our evaluation in Section 5 also shows that token-wise quantization for activation significantly improves the accuracy of GPT-3-style and BERT models.",
+   "rationale": "Block: token-wise activation quantization dynamically computes per-token min/max and significantly improves accuracy of GPT-3-style and BERT models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0615",
+   "status": "supported",
+   "evidence": "However, directly applying token-wise quantization using existing DL frameworks, such as the PyTorch quantization suite, would lead to significant quantization and dequantization cost because token-wise quantization introduces additional operations that lead to expensive data movement overhead between the GPU compute units and the main memory.",
+   "rationale": "Block: applying token-wise quantization with frameworks like PyTorch would cause significant quantization/dequantization cost due to data movement."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0616",
+   "status": "supported",
+   "evidence": "Also, as it does not need to calibrate the activation range, later we will show that there is no quantization-related cost (e.g., activation range calibration) for a moderate quantization scheme (INT8 weight with INT8 activation) for ZeroQuant.",
+   "rationale": "Block: no activation range calibration, hence no quantization-related cost for INT8 weight with INT8 activation for ZeroQuant."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0617",
+   "status": "supported",
+   "evidence": "As can be seen, (1) our LKD does not need to hold a separate teacher as we use the same L1 to Lk-1 for both teacher/student model. As such, the only extra model cost we have is Lk; (2) the memory overhead of optimizer states are significantly reduced as the only optimizing layer is Lk; (3) as we never optimize the end-to-end model, the training does not depend on the label anymore.",
+   "rationale": "Block lists no separate teacher, only layer Lk optimised (reduced optimizer memory) and no label dependence; context b0069 gives layer-by-layer distillation (LKD)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0618",
+   "status": "supported",
+   "evidence": "During inference, the batch size is often relatively small, so the inference latency of the model primarily depends on the time of loading inference needed data from the main memory.",
+   "rationale": "Block: small inference batch sizes make latency depend on loading data; lower precision reduces data volume."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0619",
+   "status": "supported",
+   "evidence": "However, simply converting weights/activations to INT8 does not guarantee improved latency because there are additional data movement overhead associated with quantization/dequantization operations as shown in Figure 2 (red box). Such an overhead becomes expensive and in some cases surpasses the performance benefits of using low precision.",
+   "rationale": "Block: simply converting to INT8 does not guarantee improved latency; quantization/dequantization overhead can surpass benefits in some cases."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0620",
+   "status": "supported",
+   "evidence": "For W8A8, the average accuracy of PTQ degrades more than 10 points.",
+   "rationale": "Block: for W8A8 the average accuracy of PTQ degrades more than 10 points (BERTbase, Table 2)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0621",
+   "status": "partial",
+   "evidence": "However, ZeroQuant can achieve 83.75 scores, which is only 0.2 lower than baseline.",
+   "rationale": "Block says ZeroQuant reaches 83.75, only 0.2 lower than \"baseline\"; the added \"FP16\" baseline is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0622",
+   "status": "partial",
+   "evidence": "As compared to [6], our method achieves a better average score (1.29 higher).",
+   "rationale": "Block says our method is 1.29 higher than [6] (mixed INT8/FP16 activation); the added label \"W8A8/16 PTQ\" for [6] is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0623",
+   "status": "supported",
+   "evidence": "Particularly, as ZeroQuant has no activation range calibration phase, the cost of ZeroQuant is 0 which is even cheaper than standard PTQ.",
+   "rationale": "Block: no activation range calibration phase so ZeroQuant cost is 0, cheaper than standard PTQ."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0624",
+   "status": "supported",
+   "evidence": "As can be seen, with comparable accuracy results as those QAT methods, ZeroQuant can save the retraining cost from 2900s to 0s for INT8 quantization.",
+   "rationale": "Block: comparable accuracy to QAT methods and retraining cost saved from 2900s to 0s for INT8 (BERTbase context b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0625",
+   "status": "partial",
+   "evidence": "For the more aggressive weight quantization with minimal (or no) training quantization, i.e., W4/8A16, PTQ fully loses all accuracy (pure random prediction). However, ZeroQuant can still achieve an 81.65 average score.",
+   "rationale": "Block says PTQ loses all accuracy (random prediction) and ZeroQuant gets 81.65 at W4/8A16; the added \"FP16 activations\" for A16 is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0626",
+   "status": "partial",
+   "evidence": "On top of ZeroQuant, if we add our LKD, the accuracy can be further boosted to 82.35 with a cost of 31s per task using only a single GPU, which is 93.5x cheaper than INT8 QAT quantization.",
+   "rationale": "82.35, 31s per task, single GPU and 93.5x are stated, but the added expansion \"layer-by-layer knowledge distillation\" is not in these blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0627",
+   "status": "supported",
+   "evidence": "On top of ZeroQuant, if we add our LKD, the accuracy can be further boosted to 82.35 with a cost of 31s per task using only a single GPU, which is 93.5x cheaper than INT8 QAT quantization.",
+   "rationale": "Block: LKD cost is 31s per task on a single GPU, 93.5x cheaper than INT8 QAT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0628",
+   "status": "partial",
+   "evidence": "We also test ZeroQuant and ZeroQuant-LKD under the W4/8A8 quantization scheme and both of them achieve similar accuracy performance as W4/8A16.",
+   "rationale": "Block says W4/8A8 results are similar to W4/8A16; the added \"(FP16 activations)\" for A16 is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0629",
+   "status": "supported",
+   "evidence": "If hyper-parameter tuning is applied to LKD, ZeroQuant-LKD can achieve an 83.22 average score under W4/8A8, which is similar to QAT's W8A8 result.",
+   "rationale": "Block: with LKD hyper-parameter tuning ZeroQuant-LKD gets 83.22 under W4/8A8, similar to QAT W8A8; weights per b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0630",
+   "status": "partial",
+   "evidence": "Similar to BERTbase, ZeroQuant achieves much better accuracy than PTQ methods. As compared to QAT methods, ZeroQuant has comparable results on larger datasets (like MNLI/QQP) and has better performance on small tasks (e.e., CoLA/MRPC/RTE).",
+   "rationale": "Block gives \"like MNLI/QQP\" and \"e.e., CoLA/MRPC/RTE\" as examples; the statement lists them as definitive sets, dropping \"like\"/\"e.g.\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0631",
+   "status": "supported",
+   "evidence": "For more aggressive quantization schemes, like W4/8A16 and W4/8A8, ZeroQuant and ZeroQuant-LKD still achieve good accuracy except for RTE but the model size is about 3x smaller than FP16 counterpart.",
+   "rationale": "Block: W4/8A16 and W4/8A8 still achieve good accuracy except RTE with model size about 3x smaller than FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0632",
+   "status": "partial",
+   "evidence": "Thanks to the lightweight cost of LKD, it only takes about 550s to finish each task even on BERTlarge, which is 13x cheaper than QAT.",
+   "rationale": "About 550s per task and 13x cheaper than QAT are stated, but the expansion \"Layer-by-layer knowledge distillation\" is not in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0633",
+   "status": "supported",
+   "evidence": "The first interesting finding of zero-shot evaluation on GPT-3-stype models is that the accuracy performance of accuracy-based tasks is more tolerant to quantization than generation tasks.",
+   "rationale": "Block: accuracy-based tasks are more tolerant to quantization than generation tasks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0634",
+   "status": "supported",
+   "evidence": "For instance, W8A8 PTQ has a 1.1% average accuracy drop on 19 accuracy-based tasks as compared to 4.7 points loss on Wikitext-2.",
+   "rationale": "Block: W8A8 PTQ has a 1.1% average accuracy drop on 19 accuracy-based tasks (GPT-3350M section)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0635",
+   "status": "supported",
+   "evidence": "For instance, W8A8 PTQ has a 1.1% average accuracy drop on 19 accuracy-based tasks as compared to 4.7 points loss on Wikitext-2.",
+   "rationale": "Block: 4.7 points loss on Wikitext-2 for W8A8 PTQ; the perplexity gap is 4.7."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0636",
+   "status": "partial",
+   "evidence": "Comparing ZeroQuant with PTQ using W8A8, we can reduce the accuracy gap from 1.1% to 0.2% and the perplexity (PPL) gap from 4.7 to 0.2 with no activation range calibration cost.",
+   "rationale": "Block says the accuracy gap falls from 1.1% to 0.2%; the reference \"to FP16\" is not named in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0637",
+   "status": "partial",
+   "evidence": "Comparing ZeroQuant with PTQ using W8A8, we can reduce the accuracy gap from 1.1% to 0.2% and the perplexity (PPL) gap from 4.7 to 0.2 with no activation range calibration cost.",
+   "rationale": "Block says PPL gap falls from 4.7 to 0.2; the reference \"to FP16\" is not named in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0638",
+   "status": "supported",
+   "evidence": "For W4/8A16 quantization scheme, PTQ can hardly predict reasonable answers for the majority of tasks and its generation performance on Wikitext-2 is fully crashed. As a comparison, ZeroQuant still achieves non-trivial performance on some tasks but its generation performance significantly degrades on Wikitext-2.",
+   "rationale": "Block: PTQ hardly predicts reasonable answers and Wikitext-2 crashes; ZeroQuant non-trivial on some tasks but degrades significantly on Wikitext-2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0639",
+   "status": "partial",
+   "evidence": "Note that ZeroQuant-LKD increases the accuracy from 33.5 to 37.0 and decreases the PPL from 88.6 to 30.6 compared to ZeroQuant, and the entire cost of this is just 3.1 hours on a single A100 GPU.",
+   "rationale": "Block says \"increases the accuracy from 33.5 to 37.0\"; \"average zero-shot\" is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0640",
+   "status": "supported",
+   "evidence": "Note that ZeroQuant-LKD increases the accuracy from 33.5 to 37.0 and decreases the PPL from 88.6 to 30.6 compared to ZeroQuant, and the entire cost of this is just 3.1 hours on a single A100 GPU.",
+   "rationale": "Block: LKD decreases PPL from 88.6 to 30.6 compared to ZeroQuant at W4/8A16 (Wikitext-2 generation context)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0641",
+   "status": "supported",
+   "evidence": "Note that ZeroQuant-LKD increases the accuracy from 33.5 to 37.0 and decreases the PPL from 88.6 to 30.6 compared to ZeroQuant, and the entire cost of this is just 3.1 hours on a single A100 GPU.",
+   "rationale": "Block: entire cost is just 3.1 hours on a single A100 GPU."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0642",
+   "status": "supported",
+   "evidence": "Note that this is about 0.027% GPU hours of the full pretraining cost (128 A100 GPUs for 32 hours).",
+   "rationale": "Block: about 0.027% GPU hours of full pretraining (128 A100 GPUs for 32 hours)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0643",
+   "status": "partial",
+   "evidence": "Similar to W4/8A16, ZeroQuant-LKD achieves much better performance than ZeroQuant on W4/8A8 by using the lightweight LKD.",
+   "rationale": "Block says ZeroQuant-LKD is much better than ZeroQuant on W4/8A8; the added \"zero-shot\" and \"without distillation\" gloss for ZeroQuant is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0644",
+   "status": "supported",
+   "evidence": "Similar to GPT-3350M, for W8A8, ZeroQuant has much better performance than PTQ with less no activation calibration cost, particularly for the generation task Wikitext-2 (3.2 points lower).",
+   "rationale": "Block: for W8A8 ZeroQuant is much better than PTQ, Wikitext-2 3.2 points lower, with no activation calibration cost."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0645",
+   "status": "supported",
+   "evidence": "Also, for W4/8 quantization, LKD can bring non-trivial performance gain for ZeroQuant.",
+   "rationale": "Block: for W4/8 quantization LKD brings non-trivial performance gain for ZeroQuant on GPT-31.3B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0646",
+   "status": "supported",
+   "evidence": "The cost of LKD is about 0.02% of the full pre-training cost (128 A100 GPUs for 120 hours)",
+   "rationale": "Block: LKD cost is about 0.02% of full pre-training (128 A100 GPUs for 120 hours)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0647",
+   "status": "supported",
+   "evidence": "Using our efficient quantization kernel implementation and operator fusion, the INT8 model can achieve 2.27-5.19x speedup on BERTbase and 2.47-5.01x on BERTlarge.",
+   "rationale": "Block: INT8 model achieves 2.27-5.19x speedup on BERTbase on single 40G-A100; Table 6 caption names W8A8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0648",
+   "status": "supported",
+   "evidence": "Using our efficient quantization kernel implementation and operator fusion, the INT8 model can achieve 2.27-5.19x speedup on BERTbase and 2.47-5.01x on BERTlarge.",
+   "rationale": "Block: 2.47-5.01x speedup on BERTlarge; Table 6 caption names W8A8."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0649",
+   "status": "supported",
+   "evidence": "Our INT8 model leads to 4.16x/4.06x speedup for GPT-3350M/GPT-31.3B as compared to the FP16 counterpart.",
+   "rationale": "Block: INT8 model gives 4.16x speedup for GPT-3350M vs FP16, measured generating the first 50 tokens."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0650",
+   "status": "supported",
+   "evidence": "Our INT8 model leads to 4.16x/4.06x speedup for GPT-3350M/GPT-31.3B as compared to the FP16 counterpart.",
+   "rationale": "Block: INT8 model gives 4.06x speedup for GPT-31.3B vs FP16 counterpart."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0651",
+   "status": "supported",
+   "evidence": "As can be seen, as compared to FP16 precision, ZeroQuant achieves similar PPL on all three different tasks.",
+   "rationale": "Block: compared to FP16, ZeroQuant achieves similar PPL on all three tasks (PTB, Wikitext-2, Wikitext-103); \"Our W8A8\"."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0652",
+   "status": "partial",
+   "evidence": "To quantize GPT-NeoX20B to W8A8 for all GeMMs, the accuracy significantly decreases.",
+   "rationale": "Block says quantizing all GeMMs to W8A8 significantly decreases accuracy but does not name ZeroQuant as the method in that sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0653",
+   "status": "supported",
+   "evidence": "We retrieve the quantization of each weight matrix and of each activation, and finally find out that the activation quantization for the attention calculation (i.e., the input of self-attention) causes the accuracy loss.",
+   "rationale": "Block: activation quantization for attention calculation (input of self-attention) causes the accuracy loss."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0654",
+   "status": "supported",
+   "evidence": "We conjecture that this is because of the sensitivity of the self-attention module for extra-large models (20B) but cannot verify this for other models due to the lack of open-sourced extra-large models and the full evaluation pipeline.",
+   "rationale": "Block: conjecture of self-attention sensitivity for extra-large (20B) models, unverified for other models."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0655",
+   "status": "partial",
+   "evidence": "Our W8A8/16 achieves similar accuracy performance but can reduce both the GPU resource requirement (from 2 A100 GPUs to 1) and the latency from 65ms to 25ms, which together lead to 5.2x better throughput/efficiency.",
+   "rationale": "Block says W8A8/16 achieves \"similar accuracy performance\", GPUs 2 to 1, latency 65ms to 25ms, 5.2x; the comparator \"FP16\" for accuracy is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0656",
+   "status": "supported",
+   "evidence": "As can be seen, group-wise weight quantization boosts the accuracy (random-guess prediction) from PTQ to a non-trivial result (66.52).",
+   "rationale": "Block: group-wise weight quantization lifts PTQ from random guess to 66.52; context b0117 gives BERTlarge W4/8A8 ablation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0657",
+   "status": "supported",
+   "evidence": "Further adding token-wise quantization improves 14.54 points accuracy performance.",
+   "rationale": "Block: further adding token-wise quantization improves 14.54 points."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0658",
+   "status": "supported",
+   "evidence": "On top of those (i.e., ZeroQuant), LKD further brings a 0.56 point gain.",
+   "rationale": "Block: on top of ZeroQuant, LKD brings 0.56 point gain; b0117 names layer-by-layer knowledge distillation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0659",
+   "status": "partial",
+   "evidence": "Compared to ZeroQuant, LKD using random data can boost the accuracy by 1.1% and reduce the PPL from 92.1 to 40.6.",
+   "rationale": "Block says LKD with random data boosts \"the accuracy by 1.1%\"; \"average zero-shot\" is not stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0660",
+   "status": "supported",
+   "evidence": "Compared to ZeroQuant, LKD using random data can boost the accuracy by 1.1% and reduce the PPL from 92.1 to 40.6.",
+   "rationale": "Block: LKD with random data reduces PPL from 92.1 to 40.6 versus ZeroQuant on W4/8A8 GPT-3350M."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0661",
+   "status": "supported",
+   "evidence": "The reason why random data can still significantly improve the performance is that LKD does not optimize the end-to-end pipeline and it only layer-by-layer learns the internal dependency from the teacher model. Therefore, random data can also provide meaningful information.",
+   "rationale": "Block: random data helps because LKD does not optimise the end-to-end pipeline and only layer-by-layer learns internal dependency from the teacher."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0662",
+   "status": "partial",
+   "evidence": "Using Wikipedia data from Huggingface can further improve the accuracy to 36.2 and reduce the PPL to 30.4, which is comparable to the results using the original data.",
+   "rationale": "Block says Wikipedia improves \"the accuracy to 36.2\", comparable to original data; \"average zero-shot\" is not stated in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0663",
+   "status": "supported",
+   "evidence": "Using Wikipedia data from Huggingface can further improve the accuracy to 36.2 and reduce the PPL to 30.4, which is comparable to the results using the original data.",
+   "rationale": "Block: Wikipedia data reduces PPL to 30.4, comparable to the original data."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0664",
+   "status": "supported",
+   "evidence": "This indicates that a clean text dataset can be used for LKD when we do not have access to the original full dataset.",
+   "rationale": "Block: indicates a clean text dataset can be used for LKD when the original dataset is not accessible."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0665",
+   "status": "supported",
+   "evidence": "In this work, we offer fine-grained compression schemes for both weight and activations to enable INT8 quantization for up to 20B-scale models (GPT-NeoX20B).",
+   "rationale": "Block: fine-grained compression for weight and activations enables INT8 quantization for up to 20B-scale models (GPT-NeoX20B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2206.01861-0666",
+   "status": "supported",
+   "evidence": "We also offer a novel affordable layer-by-layer knowledge distillation for ultra-low precision quantization, which leads to 3x model size reduction compared to FP16 model while achieving minimal accuracy degradation.",
+   "rationale": "Block: layer-by-layer knowledge distillation gives 3x model size reduction vs FP16 with minimal accuracy degradation."
+  }
+ ]
+}

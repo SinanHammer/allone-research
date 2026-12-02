@@ -1,0 +1,1753 @@
+{
+ "paper": "arxiv-2308.13137",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.5",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0190",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "Table 2 r1 (-, FP16), ARC-e column = 52.48; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0191",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "Table 2 r1 (-, FP16), Arc-c column = 41.46; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0195",
+   "status": "supported",
+   "evidence": "r1:  | FP16 | - | 77.47 | 52.48 | 41.46 | 73.08 | 73.00 | 67.07 | 64.09",
+   "rationale": "Table 2 r1 (-, FP16), Avg. column = 64.09; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0197",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "Table 2 r2 (SmoothQuant, W6A6), ARC-e column = 51.64; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0198",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "Table 2 r2 (SmoothQuant, W6A6), Arc-c column = 39.88; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0202",
+   "status": "supported",
+   "evidence": "r2:  | W6A6 | SmoothQuant | 76.75 | 51.64 | 39.88 | 71.75 | 71.67 | 65.03 | 62.81",
+   "rationale": "Table 2 r2 (SmoothQuant, W6A6), Avg. column = 62.81; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0204",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "Table 2 r3 (OS+, W6A6), ARC-e column = 51.35; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0205",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "Table 2 r3 (OS+, W6A6), Arc-c column = 41.13; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0209",
+   "status": "supported",
+   "evidence": "r3:  | W6A6 | OS+ | 76.82 | 51.35 | 41.13 | 72.08 | 71.42 | 65.98 | 61.13",
+   "rationale": "Table 2 r3 (OS+, W6A6), Avg. column = 61.13; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph. Note: the six task scores in this row average 63.13, not 61.13; the table prints 61.13."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0211",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "Table 2 r4 (OmniQuant, W6A6), ARC-e column = 51.89; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0212",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "Table 2 r4 (OmniQuant, W6A6), Arc-c column = 40.87; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0216",
+   "status": "supported",
+   "evidence": "r4: LLaMA-1-7B | W6A6 | OmniQuant | 77.09 | 51.89 | 40.87 | 72.53 | 71.61 | 65.03 | 63.17",
+   "rationale": "Table 2 r4 (OmniQuant, W6A6), Avg. column = 63.17; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0218",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "Table 2 r5 (SmoothQuant, W4A4), ARC-e column = 30.40; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0219",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "Table 2 r5 (SmoothQuant, W4A4), Arc-c column = 25.80; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0223",
+   "status": "supported",
+   "evidence": "r5:  | W4A4 | SmoothQuant | 49.80 | 30.40 | 25.80 | 49.10 | 27.40 | 48.00 | 38.41",
+   "rationale": "Table 2 r5 (SmoothQuant, W4A4), Avg. column = 38.41; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0225",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "Table 2 r6 (LLM-QAT, W4A4), ARC-e column = 27.90; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Bit setting from the #Bits column; no extra settings claimed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0226",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "Table 2 r6 (LLM-QAT, W4A4), Arc-c column = 23.90; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Bit setting from the #Bits column; no extra settings claimed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0230",
+   "status": "supported",
+   "evidence": "r6:  | W4A4 | LLM-QAT | 51.50 | 27.90 | 23.90 | 61.30 | 31.10 | 51.90 | 41.27",
+   "rationale": "Table 2 r6 (LLM-QAT, W4A4), Avg. column = 41.27; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Bit setting from the #Bits column; no extra settings claimed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0232",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "Table 2 r7 (LLM-QAT+SQ, W4A4), ARC-e column = 35.50; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Bit setting from the #Bits column; no extra settings claimed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0233",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "Table 2 r7 (LLM-QAT+SQ, W4A4), Arc-c column = 26.40; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Bit setting from the #Bits column; no extra settings claimed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0237",
+   "status": "supported",
+   "evidence": "r7:  | W4A4 | LLM-QAT+SQ | 55.90 | 35.50 | 26.40 | 62.40 | 47.80 | 50.60 | 46.43",
+   "rationale": "Table 2 r7 (LLM-QAT+SQ, W4A4), Avg. column = 46.43; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Bit setting from the #Bits column; no extra settings claimed."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0239",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "Table 2 r8 (OS+, W4A4), ARC-e column = 39.98; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0240",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "Table 2 r8 (OS+, W4A4), Arc-c column = 30.29; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0244",
+   "status": "supported",
+   "evidence": "r8:  | W4A4 | OS+ | 62.73 | 39.98 | 30.29 | 60.21 | 44.39 | 52.96 | 48.43",
+   "rationale": "Table 2 r8 (OS+, W4A4), Avg. column = 48.43; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0246",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "Table 2 r9 (OmniQuant, W4A4), ARC-e column = 45.20; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0247",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "Table 2 r9 (OmniQuant, W4A4), Arc-c column = 31.14; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0251",
+   "status": "supported",
+   "evidence": "r9:  | W4A4 | OmniQuant | 66.15 | 45.20 | 31.14 | 63.51 | 56.44 | 53.43 | 52.65",
+   "rationale": "Table 2 r9 (OmniQuant, W4A4), Avg. column = 52.65; row belongs to LLaMA-1-7B block (FP16 row 1 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0253",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "Table 2 r10 (-, FP16), ARC-e column = 59.89; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0254",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "Table 2 r10 (-, FP16), Arc-c column = 44.45; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0258",
+   "status": "supported",
+   "evidence": "r10:  | FP16 | - | 79.10 | 59.89 | 44.45 | 68.01 | 76.21 | 70.31 | 66.33",
+   "rationale": "Table 2 r10 (-, FP16), Avg. column = 66.33; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0260",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "Table 2 r11 (SmoothQuant, W6A6), ARC-e column = 56.60; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0261",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "Table 2 r11 (SmoothQuant, W6A6), Arc-c column = 42.40; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0265",
+   "status": "supported",
+   "evidence": "r11:  | W6A6 | SmoothQuant | 77.91 | 56.60 | 42.40 | 64.95 | 75.36 | 69.36 | 64.43",
+   "rationale": "Table 2 r11 (SmoothQuant, W6A6), Avg. column = 64.43; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0267",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "Table 2 r12 (OS+, W6A6), ARC-e column = 56.90; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0268",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "Table 2 r12 (OS+, W6A6), Arc-c column = 43.09; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0272",
+   "status": "supported",
+   "evidence": "r12: LLaMA-1-13B | W6A6 | OS+ | 78.29 | 56.90 | 43.09 | 66.98 | 75.09 | 69.22 | 64.92",
+   "rationale": "Table 2 r12 (OS+, W6A6), Avg. column = 64.92; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0274",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "Table 2 r13 (OmniQuant, W6A6), ARC-e column = 57.28; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0275",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "Table 2 r13 (OmniQuant, W6A6), Arc-c column = 42.91; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0279",
+   "status": "supported",
+   "evidence": "r13:  | W6A6 | OmniQuant | 78.40 | 57.28 | 42.91 | 67.00 | 75.82 | 68.27 | 64.95",
+   "rationale": "Table 2 r13 (OmniQuant, W6A6), Avg. column = 64.95; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0281",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "Table 2 r14 (SmoothQuant, W4A4), ARC-e column = 39.18; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0282",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "Table 2 r14 (SmoothQuant, W4A4), Arc-c column = 30.80; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0286",
+   "status": "supported",
+   "evidence": "r14:  | W4A4 | SmoothQuant | 61.04 | 39.18 | 30.80 | 61.80 | 52.29 | 51.06 | 49.36",
+   "rationale": "Table 2 r14 (SmoothQuant, W4A4), Avg. column = 49.36; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0288",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "Table 2 r15 (OS+, W4A4), ARC-e column = 40.32; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0289",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "Table 2 r15 (OS+, W4A4), Arc-c column = 30.38; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0293",
+   "status": "supported",
+   "evidence": "r15:  | W4A4 | OS+ | 63.00 | 40.32 | 30.38 | 60.34 | 53.61 | 51.54 | 49.86",
+   "rationale": "Table 2 r15 (OS+, W4A4), Avg. column = 49.86; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0295",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "Table 2 r16 (OmniQuant, W4A4), ARC-e column = 47.39; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0296",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "Table 2 r16 (OmniQuant, W4A4), Arc-c column = 33.10; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0300",
+   "status": "supported",
+   "evidence": "r16:  | W4A4 | OmniQuant | 69.69 | 47.39 | 33.10 | 62.84 | 58.96 | 55.80 | 54.37",
+   "rationale": "Table 2 r16 (OmniQuant, W4A4), Avg. column = 54.37; row belongs to LLaMA-1-13B block (FP16 row 2 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs. Note: the six task scores in this row average 54.63, not 54.37; the table prints 54.37."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0302",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "Table 2 r17 (-, FP16), ARC-e column = 58.92; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0303",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "Table 2 r17 (-, FP16), Arc-c column = 45.47; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0307",
+   "status": "supported",
+   "evidence": "r17:  | FP16 | - | 80.08 | 58.92 | 45.47 | 68.44 | 79.21 | 72.53 | 67.44",
+   "rationale": "Table 2 r17 (-, FP16), Avg. column = 67.44; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0309",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "Table 2 r18 (SmoothQuant, W6A6), ARC-e column = 57.61; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0310",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "Table 2 r18 (SmoothQuant, W6A6), Arc-c column = 42.91; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0314",
+   "status": "supported",
+   "evidence": "r18:  | W6A6 | SmoothQuant | 77.14 | 57.61 | 42.91 | 65.56 | 78.07 | 69.92 | 65.20",
+   "rationale": "Table 2 r18 (SmoothQuant, W6A6), Avg. column = 65.20; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0316",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "Table 2 r19 (OS+, W6A6), ARC-e column = 58.92; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0317",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "Table 2 r19 (OS+, W6A6), Arc-c column = 45.05; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0321",
+   "status": "supported",
+   "evidence": "r19: LLaMA-1-30B | W6A6 | OS+ | 80.14 | 58.92 | 45.05 | 68.02 | 77.96 | 71.98 | 67.01",
+   "rationale": "Table 2 r19 (OS+, W6A6), Avg. column = 67.01; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0323",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "Table 2 r20 (OmniQuant, W6A6), ARC-e column = 58.79; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0324",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "Table 2 r20 (OmniQuant, W6A6), Arc-c column = 45.22; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0328",
+   "status": "supported",
+   "evidence": "r20:  | W6A6 | OmniQuant | 79.81 | 58.79 | 45.22 | 68.38 | 78.95 | 72.21 | 67.23",
+   "rationale": "Table 2 r20 (OmniQuant, W6A6), Avg. column = 67.23; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0330",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "Table 2 r21 (SmoothQuant, W4A4), ARC-e column = 35.53; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0331",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "Table 2 r21 (SmoothQuant, W4A4), Arc-c column = 27.73; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0335",
+   "status": "supported",
+   "evidence": "r21:  | W4A4 | SmoothQuant | 58.65 | 35.53 | 27.73 | 60.42 | 35.56 | 48.06 | 44.83",
+   "rationale": "Table 2 r21 (SmoothQuant, W4A4), Avg. column = 44.83; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph. Note: the six task scores in this row average 44.32, not 44.83; the table prints 44.83."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0337",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "Table 2 r22 (OS+, W4A4), ARC-e column = 46.17; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0338",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "Table 2 r22 (OS+, W4A4), Arc-c column = 34.40; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0342",
+   "status": "supported",
+   "evidence": "r22:  | W4A4 | OS+ | 67.63 | 46.17 | 34.40 | 60.70 | 54.32 | 52.64 | 52.62",
+   "rationale": "Table 2 r22 (OS+, W4A4), Avg. column = 52.62; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0344",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "Table 2 r23 (OmniQuant, W4A4), ARC-e column = 49.45; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0345",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "Table 2 r23 (OmniQuant, W4A4), Arc-c column = 34.47; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0349",
+   "status": "supported",
+   "evidence": "r23:  | W4A4 | OmniQuant | 71.21 | 49.45 | 34.47 | 65.33 | 64.65 | 59.19 | 56.63",
+   "rationale": "Table 2 r23 (OmniQuant, W4A4), Avg. column = 56.63; row belongs to LLaMA-1-30B block (FP16 row 3 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs. Note: the six task scores in this row average 57.38, not 56.63; the table prints 56.63."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0351",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "Table 2 r24 (-, FP16), ARC-e column = 58.71; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0352",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "Table 2 r24 (-, FP16), Arc-c column = 46.24; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0356",
+   "status": "supported",
+   "evidence": "r24:  | FP16 | - | 80.79 | 58.71 | 46.24 | 82.29 | 80.72 | 77.50 | 71.04",
+   "rationale": "Table 2 r24 (-, FP16), Avg. column = 71.04; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). FP16 row; evaluation setup from lm-eval-harness paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0358",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "Table 2 r25 (SmoothQuant, W6A6), ARC-e column = 57.92; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0359",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "Table 2 r25 (SmoothQuant, W6A6), Arc-c column = 45.50; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0363",
+   "status": "supported",
+   "evidence": "r25:  | W6A6 | SmoothQuant | 80.25 | 57.92 | 45.50 | 80.22 | 80.18 | 74.76 | 69.80",
+   "rationale": "Table 2 r25 (SmoothQuant, W6A6), Avg. column = 69.80; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0365",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "Table 2 r26 (OS+, W6A6), ARC-e column = 55.68; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0366",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "Table 2 r26 (OS+, W6A6), Arc-c column = 45.22; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0370",
+   "status": "supported",
+   "evidence": "r26: LLaMA-1-65B | W6A6 | OS+ | 79.67 | 55.68 | 45.22 | 80.02 | 78.03 | 73.95 | 68.76",
+   "rationale": "Table 2 r26 (OS+, W6A6), Avg. column = 68.76; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0372",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "Table 2 r27 (OmniQuant, W6A6), ARC-e column = 58.12; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0373",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "Table 2 r27 (OmniQuant, W6A6), Arc-c column = 46.33; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0377",
+   "status": "supported",
+   "evidence": "r27:  | W6A6 | OmniQuant | 81.01 | 58.12 | 46.33 | 80.64 | 79.91 | 75.69 | 70.28",
+   "rationale": "Table 2 r27 (OmniQuant, W6A6), Avg. column = 70.28; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0379",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "Table 2 r28 (SmoothQuant, W4A4), ARC-e column = 40.44; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0380",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "Table 2 r28 (SmoothQuant, W4A4), Arc-c column = 29.82; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0384",
+   "status": "supported",
+   "evidence": "r28:  | W4A4 | SmoothQuant | 64.47 | 40.44 | 29.82 | 59.38 | 39.90 | 52.24 | 47.71",
+   "rationale": "Table 2 r28 (SmoothQuant, W4A4), Avg. column = 47.71; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0386",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "Table 2 r29 (OS+, W4A4), ARC-e column = 43.98; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0387",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "Table 2 r29 (OS+, W4A4), Arc-c column = 35.32; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0391",
+   "status": "supported",
+   "evidence": "r29:  | W4A4 | OS+ | 68.06 | 43.98 | 35.32 | 62.75 | 50.73 | 54.30 | 52.52",
+   "rationale": "Table 2 r29 (OS+, W4A4), Avg. column = 52.52; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token stated for reproduced SmoothQuant/OS+ in the Baselines paragraph."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0393",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "Table 2 r30 (OmniQuant, W4A4), ARC-e column = 48.02; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0394",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "Table 2 r30 (OmniQuant, W4A4), Arc-c column = 35.92; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0398",
+   "status": "supported",
+   "evidence": "r30:  | W4A4 | OmniQuant | 71.81 | 48.02 | 35.92 | 73.27 | 66.81 | 59.51 | 59.22",
+   "rationale": "Table 2 r30 (OmniQuant, W4A4), Avg. column = 59.22; row belongs to LLaMA-1-65B block (FP16 row 4 of 4 starts each model). Per-channel/per-token defaults and WikiText2 128-sample calibration stated in setup paragraphs."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0399",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 7B group, WM sub-column = 12.6G; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0400",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 7B group, RM sub-column = 14.4G; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0401",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 7B group, token/s sub-column = 69.2; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0402",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 13B group, WM sub-column = 24.3G; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0403",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 13B group, RM sub-column = 27.1G; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0404",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 13B group, token/s sub-column = 52.5; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0405",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 30B group, WM sub-column = 60.6G; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0406",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 30B group, RM sub-column = 66.1G; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0407",
+   "status": "supported",
+   "evidence": "r2: FP | 12.6G | 14.4G | 69.2 | 24.3G | 27.1G | 52.5 | 60.6G | 66.1G | 23.9 | OOM | -",
+   "rationale": "Table 3 r2 (FP), 30B group, token/s sub-column = 23.9; A100-80G in caption, MLC-LLM and 512-token generation in text. Row label is 'FP'; 16-bit full precision is stated in the text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0408",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 7B group, WM sub-column = 3.8G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0409",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 7B group, RM sub-column = 5.7G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0410",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 7B group, token/s sub-column = 134.2; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0411",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 13B group, WM sub-column = 7.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0412",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 13B group, RM sub-column = 10.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0413",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 13B group, token/s sub-column = 91.3; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0414",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 30B group, WM sub-column = 16.7G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0415",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 30B group, RM sub-column = 21.7G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0416",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 30B group, token/s sub-column = 43.6; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0417",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 65B group, WM sub-column = 33.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0418",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 65B group, RM sub-column = 41.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0419",
+   "status": "supported",
+   "evidence": "r3: W4A16g128 | 3.8G | 5.7G | 134.2 | 7.0G | 10.0G | 91.3 | 16.7G | 21.7G | 43.6 | 33.0G | 41.0G | 24.3",
+   "rationale": "Table 3 r3 (W4A16g128), 65B group, token/s sub-column = 24.3; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0420",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 7B group, WM sub-column = 3.2G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0421",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 7B group, RM sub-column = 5.1G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0422",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 7B group, token/s sub-column = 83.4; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0423",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 13B group, WM sub-column = 5.8G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0424",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 13B group, RM sub-column = 8.7G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0425",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 13B group, token/s sub-column = 57.6; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0426",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 30B group, WM sub-column = 13.7G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0427",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 30B group, RM sub-column = 18.7G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0428",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 30B group, token/s sub-column = 29.0; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0429",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 65B group, WM sub-column = 27.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0430",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 65B group, RM sub-column = 35.1G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0431",
+   "status": "supported",
+   "evidence": "r4: W3A16g128 | 3.2G | 5.1G | 83.4 | 5.8G | 8.7G | 57.6 | 13.7G | 18.7G | 29.0 | 27.0G | 35.1G | 15.2",
+   "rationale": "Table 3 r4 (W3A16g128), 65B group, token/s sub-column = 15.2; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0432",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 7B group, WM sub-column = 2.2G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0433",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 7B group, RM sub-column = 4.1G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0434",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 7B group, token/s sub-column = 83.9; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0435",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 13B group, WM sub-column = 4.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0436",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 13B group, RM sub-column = 7.5G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0437",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 13B group, token/s sub-column = 92.6; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0438",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 30B group, WM sub-column = 9.2G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0439",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 30B group, RM sub-column = 14.1G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0440",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 30B group, token/s sub-column = 36.7; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0441",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 65B group, WM sub-column = 18.0G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0442",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 65B group, RM sub-column = 25.6G; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0443",
+   "status": "supported",
+   "evidence": "r5: W2A16g128 | 2.2G | 4.1G | 83.9 | 4.0G | 7.5G | 92.6 | 9.2G | 14.1G | 36.7 | 18.0G | 25.6G | 24.8",
+   "rationale": "Table 3 r5 (W2A16g128), 65B group, token/s sub-column = 24.8; A100-80G in caption, MLC-LLM and 512-token generation in text. OmniQuant models run via MLC-LLM stated in text; g128 given by row label."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0444",
+   "status": "supported",
+   "evidence": "they hand-craft quantization parameters, leading to low performance, especially in extremely low-bit quantization",
+   "rationale": "Abstract states recent PTQ methods hand-craft parameters causing low performance, especially at extremely low bits."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0445",
+   "status": "supported",
+   "evidence": "the LLaMA-2 model family size 7-70B can be processed with OmniQuant on a single A100-40G GPU within 1-16 hours using 128 samples",
+   "rationale": "Abstract gives LLaMA-2 7-70B, single A100-40G, 1-16 hours and 128 samples, all matching."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0446",
+   "status": "partial",
+   "evidence": "Extensive experiments validate OmniQuant's superior performance across diverse quantization configurations such as W4A4 (4-bit weight, 4-bit activation), W6A6, W4A16, W3A16, and W2A16.",
+   "rationale": "Configurations listed, but 'such as' becomes an exhaustive list and 'prior LLM quantization methods' as comparator is not stated here."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0447",
+   "status": "supported",
+   "evidence": "OmniQuant demonstrates effectiveness in instruction-tuned models and delivers notable improvements in inference speed and memory reduction on real devices",
+   "rationale": "Abstract says exactly this effectiveness on instruction-tuned models and speed/memory gains on real devices."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0448",
+   "status": "supported",
+   "evidence": "LET tackles activation outliers by shifting the challenge of quantization from activations to weights",
+   "rationale": "Abstract describes LET as shifting quantization challenge from activations to weights to handle outliers."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0449",
+   "status": "supported",
+   "evidence": "they usually exhibit significant performance degradation when confronted with low-bit quantization, such as W2A16 and W4A4",
+   "rationale": "Introduction says methods good at W4A16/W8A8 usually degrade at low-bit settings such as W2A16 and W4A4."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0450",
+   "status": "supported",
+   "evidence": "primarily rely on handcrafted quantization parameters such as migration strength (Xiao et al., 2023) and scaling parameters (Wei et al., 2023)",
+   "rationale": "Source attributes (hedged 'can be attributed') shortfall of the cited GPTQ, AWQ and OS+ methods to handcrafted parameters."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0451",
+   "status": "supported",
+   "evidence": "GPTQ (Frantar et al., 2022), a PTQ approach, can complete the quantization of LLaMA-13B in an hour using 128 samples on a single A100 GPU, while LLM-QAT (Liu et al., 2023b) requires 100k samples and hundreds of GPU hours",
+   "rationale": "Both the GPTQ (1 hour, 128 samples, single A100) and LLM-QAT (100k samples, hundreds of GPU hours) figures match."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0452",
+   "status": "supported",
+   "evidence": "OmniQuant achieves state-of-the-art performance across various quantization scenarios, particularly in low-bit settings, while preserving the time and data efficiency of PTQ",
+   "rationale": "Introduction states this SOTA and PTQ-efficiency claim directly."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0453",
+   "status": "supported",
+   "evidence": "We find that LWC can mitigate the difficulty in quantizing weights and LET further shifts the challenge of quantization from activations to weights, facilitating OmniQuant a versatile quantization framework for both weight-only and weight-activation quantization",
+   "rationale": "Matches the sentence on LWC, LET and versatility for both weight-only and weight-activation quantization."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0454",
+   "status": "supported",
+   "evidence": "OmniQuant introduces no extra computation or parameters for the quantized model because the clipping threshold in LWC and equivalent factors in LET can be fused into quantized weights",
+   "rationale": "Source gives the same claim and the same reason (fusing into quantized weights)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0455",
+   "status": "supported",
+   "evidence": "LLaMA-13B is quantized into W2A16, OmniQuant achieves a perplexity of 13.21",
+   "rationale": "13.21 stated for LLaMA-13B at W2A16; Figure 1 caption (b0011) says (b)/(c) report WikiText2 perplexity of LLaMA-13B."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0456",
+   "status": "supported",
+   "evidence": "GPTQ incurs a significant increase in perplexity to 3832",
+   "rationale": "3832 stated for GPTQ on LLaMA-13B at W2A16; WikiText2 from Figure 1 caption (b0011)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0457",
+   "status": "partial",
+   "evidence": "A similar performance advancement is also observed in the W4A4 quantization.",
+   "rationale": "Text says W4A4 shows similar advancement, but the named comparison is only GPTQ at W2A16; 'prior PTQ methods' and 'large' generalize beyond the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0458",
+   "status": "supported",
+   "evidence": "OmniQuant outperforms previous methods across a spectrum of quantization settings (W416, W3A16, W2A16, W6A6, W4A4), various model families (OPT, LLaMA, LLaMA-2, LLaMA-2-chat, Falcon), and a range of model sizes (125M-180B)",
+   "rationale": "Contribution 3 lists exactly these settings, families and 125M-180B sizes (W416 is a typo for W4A16)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0459",
+   "status": "supported",
+   "evidence": "First, the activation is hard to quantize due to the existence of outlier channels.",
+   "rationale": "Stated verbatim as the first difficulty of LLM quantization."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0460",
+   "status": "supported",
+   "evidence": "the quantization error of weights also plays a pivotal role in the final performance due to the importance of weights corresponding to activations",
+   "rationale": "Stated as the second difficulty with the same reason."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0461",
+   "status": "supported",
+   "evidence": "they often lead to suboptimal performance and fail to deal with extremely low-bit quantization due to the crude design of hand-crafted quantization parameters such as migration strength and scaling factors",
+   "rationale": "'These methods' refers to the SmoothQuant, OS+, SpQR, OWQ and AWQ named just before; claim matches."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0462",
+   "status": "supported",
+   "evidence": "cannot be applied in models with billions of parameters because they are hard to optimize due to the huge solution space",
+   "rationale": "Source states AdaRound and BRECQ cannot scale to billion-parameter models due to the huge solution space."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0463",
+   "status": "supported",
+   "evidence": "Empirically, we find that all models from the LLaMA-2 family (Touvron et al., 2023b) can be quantized on a single A100-40G GPU utilizing only 128 training samples",
+   "rationale": "Single A100-40G and 128 samples for all LLaMA-2 models stated; method OmniQuant is the subject."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0464",
+   "status": "supported",
+   "evidence": "OmniQuant only determines a few quantization parameters with optimality, which is easier than optimizing the whole weights in previous PTQ-based methods",
+   "rationale": "Source says few parameters is easier than optimizing whole weights in previous PTQ methods; AdaRound/BRECQ named in b0101."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0465",
+   "status": "supported",
+   "evidence": "directly employing prior arts such as PACT (Choi et al., 2018) and LSQ (Esser et al., 2019) in quantization would produce unsatisfactory performance, as demonstrated in Table A14 in the Appendix",
+   "rationale": "Source states PACT/LSQ give unsatisfactory performance, contrasted with LWC; the Table A14 numbers are not given here."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0466",
+   "status": "supported",
+   "evidence": "LWC degrades into a vanilla MinMax quantization scheme used in existing works (Xiao et al., 2023),Frantar et al. (2022) when γ = 1 and β = 1",
+   "rationale": "Stated directly: LWC reduces to MinMax when gamma and beta equal 1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0467",
+   "status": "supported",
+   "evidence": "LWC only needs to adjust the clipping strengths to determine an optimal clipping threshold, which would reduce the optimization difficulty",
+   "rationale": "Source says only clipping strengths are adjusted, reducing difficulty; the contrast with direct threshold learning is in b0106."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0468",
+   "status": "supported",
+   "evidence": "our proposed learnable weight clipping method significantly outperforms previous weight-only quantization techniques (Frantar et al., 2022; Lin et al., 2023))",
+   "rationale": "Source claims LWC significantly outperforms GPTQ and AWQ per Table 1, whose caption covers LLaMA-1 and LLaMA-2."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0469",
+   "status": "supported",
+   "evidence": "previous methods such as SmoothQuant (Xiao et al., 2023) migrate the difficulty of quantization from activations to weights with a mathematically equivalent transformation. However, they hand-craft the equivalent parameters, leading to suboptimal results.",
+   "rationale": "Source says methods like SmoothQuant hand-craft equivalent parameters, giving suboptimal results."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0470",
+   "status": "supported",
+   "evidence": "the activations are transformed to be quantization-friendly at a cost of increased quantization difficulty in weights. In this sense, LWC in Sec. 3.2 can improve the performance of weight-activation quantization achieved by LET because it renders weights quantization-friendly",
+   "rationale": "Both the activation-friendly/weight-harder tradeoff and LWC's benefit are stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0471",
+   "status": "supported",
+   "evidence": "the equivalent transformation in Eqn.(3) can effectively reduce quantization errors without introducing additional parameters or costs",
+   "rationale": "Source states reduction of error with no extra parameters/costs, with absorption/fusion reasons given just before."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0472",
+   "status": "supported",
+   "evidence": "This may be because the high sparsity of features after the non-linear layer (Liu et al., 2023c) leads to unstable gradients when applying learnable equivalent transformations.",
+   "rationale": "Exclusion of the second FFN linear layer and the hedged ('may be') reason are both kept."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0473",
+   "status": "supported",
+   "evidence": "the explicit transformation of V is omitted as its distribution has already been channel-wise altered by the inverse transformation associated with the output projection linear layer",
+   "rationale": "Stated directly with the same reason."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0474",
+   "status": "supported",
+   "evidence": "All intermediate activations are quantized into low-bit, excluding the SoftMax output, kept at full precision due to its long-tail distribution making it unsuitable for uniform quantization",
+   "rationale": "Source gives SoftMax output at full precision due to long-tail distribution, in the weight-activation setting."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0475",
+   "status": "supported",
+   "evidence": "For weight-only, both are used for OPT, but only the clipping is for LLaMA, as Table A3 shows negligible benefits from the equivalent transformation for LLaMA.",
+   "rationale": "Weight-only LLaMA uses clipping only because LET benefit is negligible; both used for OPT."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0476",
+   "status": "supported",
+   "evidence": "OmniQuant consistently outperforms the prior LLM weight-only quantization method across various LLM families (OPT, LLaMA-1, LLaMA-2) and diverse quantization configurations, including W2A16, W2A16g128, W2A16g64, W3A16, W3A16g128, W4A16, and W4A16g128",
+   "rationale": "Families and configurations match; baselines RTN, GPTQ, AWQ are listed in b0128."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0477",
+   "status": "supported",
+   "evidence": "while AWQ (Lin et al., 2023) is particularly effective with group-wise quantization, OmniQuant demonstrates superior performance across both channel-wise and group-wise quantization",
+   "rationale": "Stated directly (channel-wise = per-channel)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0478",
+   "status": "supported",
+   "evidence": "the performance benefits of OmniQuant become more pronounced as the quantization bit size decreases",
+   "rationale": "Stated directly; 'weight bit-width' is the natural reading in a weight-only section."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0479",
+   "status": "supported",
+   "evidence": "We exclude W8A8 quantization as SmoothQuant can nearly achieve lossless W8A8 quantized models when compared with full-precision counterparts.",
+   "rationale": "Source says SmoothQuant can nearly achieve lossless W8A8 versus full precision."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0480",
+   "status": "partial",
+   "evidence": "OmniQuant markedly enhances the average accuracy by +4.99% ∼ +11.80% across various models at W4A4 quantization",
+   "rationale": "Range 4.99-11.80 at W4A4 matches, but 'LLaMA-1 models', 'relative to prior methods' and 'percentage points' are not stated (text says 'various models' and '%')."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0481",
+   "status": "supported",
+   "evidence": "in the LLaMA-7B, OmniQuant even surpasses the recent QAT method, LLM-QAT (Liu et al., 2023b), by an impressive margin of +6.22%",
+   "rationale": "+6.22% over LLM-QAT on LLaMA-7B in the W4A4 discussion; 6-zero-shot-task average from the Table 2 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0482",
+   "status": "supported",
+   "evidence": "This improvement demonstrates the efficacy of incorporating additional learnable parameters, which proves to be more beneficial than the global weight tuning utilized by QAT.",
+   "rationale": "Source draws this conclusion about learnable parameters versus QAT global tuning from the LLaMA-7B result."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0483",
+   "status": "supported",
+   "evidence": "In LLaMA-2-7b-chat, OmniQuant matches AWQ with a 50% win rate",
+   "rationale": "50% win rate vs AWQ for LLaMA-2-7b-chat; W3A16g128 from Figure 4 caption (b0135), GPT-4 protocol and Vicuna benchmark in the block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0484",
+   "status": "supported",
+   "evidence": "but surpasses RTN more (80.3% vs. 69.4%)",
+   "rationale": "80.3% is read as OmniQuant's win rate against RTN (69.4% being AWQ's), consistent with the 'surpasses RTN more' wording; W3A16g128 from Figure 4 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0485",
+   "status": "supported",
+   "evidence": "but surpasses RTN more (80.3% vs. 69.4%)",
+   "rationale": "Reading of 80.3% (OmniQuant vs RTN) exceeding 69.4% (AWQ vs RTN) is consistent with 'surpasses RTN more'; setting from Figure 4 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0486",
+   "status": "supported",
+   "evidence": "In LLaMA-2-13b-chat, while AWQ lags behind RTN, OmniQuant consistently improves quantization model performance.",
+   "rationale": "AWQ behind RTN and OmniQuant consistently improving for 13b-chat; W3A16g128 from Figure 4 caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0487",
+   "status": "supported",
+   "evidence": "'Running Memory (RM)' indicates the memory for inference, with the latter being higher due to certain retained activations",
+   "rationale": "Source says RM exceeds WM due to retained activations."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0488",
+   "status": "supported",
+   "evidence": "It is evident that quantized models significantly reduce memory usage compared to 16-bit full-precision models.",
+   "rationale": "Source states significant memory reduction vs 16-bit; A100-80G and MLC-LLM stated in the block; OmniQuant named in the preceding text."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0489",
+   "status": "supported",
+   "evidence": "For instance, models with W4A16g128 and W2A16g128 quantization almost double the inference speed.",
+   "rationale": "Source says W4A16g128 and W2A16g128 almost double inference speed; the 16-bit baseline is implicit from the preceding sentence."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0490",
+   "status": "supported",
+   "evidence": "MLC-LLM's support for INT3/INT2 is currently suboptimal, particularly for INT3",
+   "rationale": "Stated directly; text ties it to speed enhancements on the roadmap."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0491",
+   "status": "supported",
+   "evidence": "It outperforms current methods in language generation and zero-shot tasks and is suited for instruction-tuned LLMs.",
+   "rationale": "Conclusion states both claims."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0492",
+   "status": "supported",
+   "evidence": "While incorporating gradient updates, OmniQuant maintains training efficiency comparable to existing PTQ methods.",
+   "rationale": "Stated directly in the conclusion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0493",
+   "status": "supported",
+   "evidence": "OmniQuant also ensures hardware compatibility as its added parameters can be absorbed",
+   "rationale": "Stated directly in the conclusion."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0029",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-7B: 1.9e3; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0030",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-13B: 781.20; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0031",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-30B: 68.04; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0032",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-1-65B: 15.08; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0033",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-2-7B: 4.2e3; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0034",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-2-13B: 122.08; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0035",
+   "status": "supported",
+   "evidence": "r5: W2A16 g128 | RTN | 1.9e3 | 781.20 | 68.04 | 15.08 | 4.2e3 | 122.08 | 27.27",
+   "rationale": "Table 1 RTN row W2A16 g128, column LLaMA-2-70B: 27.27; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0036",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-7B GPTQ W2A16 g128: column 1-7B = 44.01 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0037",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-13B GPTQ W2A16 g128: column 1-13B = 15.60 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0038",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-30B GPTQ W2A16 g128: column 1-30B = 10.92 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0039",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-1-65B GPTQ W2A16 g128: column 1-65B = 9.51 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0040",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-2-7B GPTQ W2A16 g128: column 2-7B = 36.77 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0041",
+   "status": "supported",
+   "evidence": "r6:  | GPTQ | 44.01 | 15.60 | 10.92 | 9.51 | 36.77 | 28.14 | NAN",
+   "rationale": "LLaMA-2-13B GPTQ W2A16 g128: column 2-13B = 28.14 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0042",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-7B AWQ W2A16 g128: column 1-7B = 2.6e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0043",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-13B AWQ W2A16 g128: column 1-13B = 2.8e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0044",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-30B AWQ W2A16 g128: column 1-30B = 2.4e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0045",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-65B AWQ W2A16 g128: column 1-65B = 7.4e4 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0046",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-7B AWQ W2A16 g128: column 2-7B = 2.2e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0047",
+   "status": "supported",
+   "evidence": "r7:  | AWQ | 2.6e5 | 2.8e5 | 2.4e5 | 7.4e4 | 2.2e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-13B AWQ W2A16 g128: column 2-13B = 1.2e5 (row label inherited from the merged-cell row above); weight-only from caption, W2A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0048",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-7B OmniQuant W2A16 g128: column 1-7B = 9.72 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0049",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-13B OmniQuant W2A16 g128: column 1-13B = 7.93 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0050",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-30B OmniQuant W2A16 g128: column 1-30B = 7.12 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0051",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-1-65B OmniQuant W2A16 g128: column 1-65B = 5.95 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0052",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-2-7B OmniQuant W2A16 g128: column 2-7B = 11.06 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0053",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-2-13B OmniQuant W2A16 g128: column 2-13B = 8.26 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0054",
+   "status": "supported",
+   "evidence": "r8:  | OmniQuant | 9.72 | 7.93 | 7.12 | 5.95 | 11.06 | 8.26 | 6.55",
+   "rationale": "LLaMA-2-70B OmniQuant W2A16 g128: column 2-70B = 6.55 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0055",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-7B: 188.32; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0056",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-13B: 101.87; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0057",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-30B: 19.20; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0058",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-1-65B: 9.39; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0059",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-2-7B: 431.97; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0060",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-2-13B: 26.22; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0061",
+   "status": "supported",
+   "evidence": "r9: W2A16 g64 | RTN | 188.32 | 101.87 | 19.20 | 9.39 | 431.97 | 26.22 | 10.31",
+   "rationale": "Table 1 RTN row W2A16 g64, column LLaMA-2-70B: 10.31; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0062",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-7B GPTQ W2A16 g64: column 1-7B = 22.10; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0063",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-13B GPTQ W2A16 g64: column 1-13B = 10.06; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0064",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-30B GPTQ W2A16 g64: column 1-30B = 8.54; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0065",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-1-65B GPTQ W2A16 g64: column 1-65B = 8.31; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0066",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-2-7B GPTQ W2A16 g64: column 2-7B = 20.85; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0067",
+   "status": "supported",
+   "evidence": "r10: W2A16 g64 | GPTQ | 22.10 | 10.06 | 8.54 | 8.31 | 20.85 | 22.44 | NAN",
+   "rationale": "LLaMA-2-13B GPTQ W2A16 g64: column 2-13B = 22.44; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0068",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-7B AWQ W2A16 g64: column 1-7B = 2.5e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0069",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-13B AWQ W2A16 g64: column 1-13B = 2.7e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0070",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-30B AWQ W2A16 g64: column 1-30B = 2.3e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0071",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-1-65B AWQ W2A16 g64: column 1-65B = 7.4e4; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0072",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-7B AWQ W2A16 g64: column 2-7B = 2.1e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0073",
+   "status": "supported",
+   "evidence": "r11: W2A16 g64 | AWQ | 2.5e5 | 2.7e5 | 2.3e5 | 7.4e4 | 2.1e5 | 1.2e5 | -",
+   "rationale": "LLaMA-2-13B AWQ W2A16 g64: column 2-13B = 1.2e5; weight-only from caption, W2A16 g64 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0074",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-7B OmniQuant W2A16 g64: column 1-7B = 8.90; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0075",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-13B OmniQuant W2A16 g64: column 1-13B = 7.34; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0076",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-30B OmniQuant W2A16 g64: column 1-30B = 6.59; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0077",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-1-65B OmniQuant W2A16 g64: column 1-65B = 5.65; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0078",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-2-7B OmniQuant W2A16 g64: column 2-7B = 9.62; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0079",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-2-13B OmniQuant W2A16 g64: column 2-13B = 7.56; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0080",
+   "status": "supported",
+   "evidence": "r12: W2A16 g64 | OmniQuant | 8.90 | 7.34 | 6.59 | 5.65 | 9.62 | 7.56 | 6.11",
+   "rationale": "LLaMA-2-70B OmniQuant W2A16 g64: column 2-70B = 6.11; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0108",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-7B: 7.01; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0109",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-13B: 5.88; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0110",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-30B: 4.87; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0111",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-1-65B: 4.24; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0112",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-2-7B: 6.66; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0113",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-2-13B: 5.51; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0114",
+   "status": "supported",
+   "evidence": "r17: W3A16 g128 | RTN | 7.01 | 5.88 | 4.87 | 4.24 | 6.66 | 5.51 | 3.97",
+   "rationale": "Table 1 RTN row W3A16 g128, column LLaMA-2-70B: 3.97; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0115",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-7B GPTQ W3A16 g128: column 1-7B = 6.55; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0116",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-13B GPTQ W3A16 g128: column 1-13B = 5.62; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0117",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-30B GPTQ W3A16 g128: column 1-30B = 4.80; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0118",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-1-65B GPTQ W3A16 g128: column 1-65B = 4.17; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0119",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-2-7B GPTQ W3A16 g128: column 2-7B = 6.29; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0120",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-2-13B GPTQ W3A16 g128: column 2-13B = 5.42; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0121",
+   "status": "supported",
+   "evidence": "r18: W3A16 g128 | GPTQ | 6.55 | 5.62 | 4.80 | 4.17 | 6.29 | 5.42 | 3.85",
+   "rationale": "LLaMA-2-70B GPTQ W3A16 g128: column 2-70B = 3.85; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0122",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-7B AWQ W3A16 g128: column 1-7B = 6.46; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0123",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-13B AWQ W3A16 g128: column 1-13B = 5.51; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0124",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-30B AWQ W3A16 g128: column 1-30B = 4.63; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0125",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-1-65B AWQ W3A16 g128: column 1-65B = 3.99; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0126",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-2-7B AWQ W3A16 g128: column 2-7B = 6.24; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0127",
+   "status": "supported",
+   "evidence": "r19: W3A16 g128 | AWQ | 6.46 | 5.51 | 4.63 | 3.99 | 6.24 | 5.32 | -",
+   "rationale": "LLaMA-2-13B AWQ W3A16 g128: column 2-13B = 5.32; weight-only from caption, W3A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0128",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-7B OmniQuant W3A16 g128: column 1-7B = 6.15; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0129",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-13B OmniQuant W3A16 g128: column 1-13B = 5.44; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0130",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-30B OmniQuant W3A16 g128: column 1-30B = 4.56; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0131",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-1-65B OmniQuant W3A16 g128: column 1-65B = 3.94; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0132",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-2-7B OmniQuant W3A16 g128: column 2-7B = 6.03; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0133",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-2-13B OmniQuant W3A16 g128: column 2-13B = 5.28; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0134",
+   "status": "supported",
+   "evidence": "r20: W3A16 g128 | OmniQuant | 6.15 | 5.44 | 4.56 | 3.94 | 6.03 | 5.28 | 3.78",
+   "rationale": "LLaMA-2-70B OmniQuant W3A16 g128: column 2-70B = 3.78; 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0162",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-7B: 5.96; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0163",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-13B: 5.25; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0164",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-30B: 4.23; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0165",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-1-65B: 3.67; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0166",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-2-7B: 5.72; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0167",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-2-13B: 4.98; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0168",
+   "status": "supported",
+   "evidence": "r25: W4A16 g128 | RTN | 5.96 | 5.25 | 4.23 | 3.67 | 5.72 | 4.98 | 3.46",
+   "rationale": "Table 1 RTN row W4A16 g128, column LLaMA-2-70B: 3.46; wikitext2 per caption, weight-only and g notation per b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0169",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-7B GPTQ W4A16 g128: column 1-7B = 5.85 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0170",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-13B GPTQ W4A16 g128: column 1-13B = 5.20 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0171",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-30B GPTQ W4A16 g128: column 1-30B = 4.23 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0172",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-1-65B GPTQ W4A16 g128: column 1-65B = 3.65 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0173",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-2-7B GPTQ W4A16 g128: column 2-7B = 5.61 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0174",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-2-13B GPTQ W4A16 g128: column 2-13B = 4.98 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0175",
+   "status": "supported",
+   "evidence": "r26:  | GPTQ | 5.85 | 5.20 | 4.23 | 3.65 | 5.61 | 4.98 | 3.42",
+   "rationale": "LLaMA-2-70B GPTQ W4A16 g128: column 2-70B = 3.42 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0176",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-7B AWQ W4A16 g128: column 1-7B = 5.81 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0177",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-13B AWQ W4A16 g128: column 1-13B = 5.20 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0178",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-30B AWQ W4A16 g128: column 1-30B = 4.21 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0179",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-1-65B AWQ W4A16 g128: column 1-65B = 3.62 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0180",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-2-7B AWQ W4A16 g128: column 2-7B = 5.62 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0181",
+   "status": "supported",
+   "evidence": "r27:  | AWQ | 5.81 | 5.20 | 4.21 | 3.62 | 5.62 | 4.97 | -",
+   "rationale": "LLaMA-2-13B AWQ W4A16 g128: column 2-13B = 4.97 (row label inherited from the merged-cell row above); weight-only from caption, W4A16 g128 defined in b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0182",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-7B OmniQuant W4A16 g128: column 1-7B = 5.77 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0183",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-13B OmniQuant W4A16 g128: column 1-13B = 5.17 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0184",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-30B OmniQuant W4A16 g128: column 1-30B = 4.19 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0185",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-1-65B OmniQuant W4A16 g128: column 1-65B = 3.62 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0186",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-2-7B OmniQuant W4A16 g128: column 2-7B = 5.58 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0187",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-2-13B OmniQuant W4A16 g128: column 2-13B = 4.95 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2308.13137-0188",
+   "status": "supported",
+   "evidence": "r28:  | OmniQuant | 5.77 | 5.17 | 4.19 | 3.62 | 5.58 | 4.95 | 3.40",
+   "rationale": "LLaMA-2-70B OmniQuant W4A16 g128: column 2-70B = 3.40 (row label inherited from the merged-cell row above); 128 WikiText2 calibration samples from b0125, g and bit-width from b0122."
+  }
+ ]
+}
