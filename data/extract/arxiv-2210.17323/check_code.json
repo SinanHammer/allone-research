@@ -1,0 +1,830 @@
+{
+ "paper": "arxiv-2210.17323",
+ "checker": "code:cellcheck@0.1",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0031",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 2 ('125M') holds 27.65; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0032",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 3 ('350M') holds 22.0; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0033",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 4 ('1.3B') holds 14.63; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0034",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 5 ('2.7B') holds 12.47; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0035",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 6 ('6.7B') holds 10.86; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0036",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 7 ('13B') holds 10.13; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0037",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 8 ('30B') holds 9.56; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0038",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 9 ('66B') holds 9.34; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0039",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 27.65 | 22.00 | 14.63 | 12.47 | 10.86 | 10.13 | 9.56 | 9.34 | 8.34",
+   "rationale": "code: row r1 ('full'), column 10 ('175B') holds 8.34; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0040",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 2 ('125M') holds 37.28; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0041",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 2 ('125M'), position 1 holds 31.12; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0042",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 3 ('350M') holds 25.94; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0043",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 3 ('350M'), position 1 holds 24.24; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0044",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 4 ('1.3B') holds 48.17; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0045",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 4 ('1.3B'), position 1 holds 15.47; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0046",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 5 ('2.7B') holds 16.92; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0047",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 5 ('2.7B'), position 1 holds 12.87; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0048",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 6 ('6.7B') holds 12.1; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0049",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 6 ('6.7B'), position 1 holds 11.39; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0050",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 7 ('13B') holds 11.32; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0051",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 7 ('13B'), position 1 holds 10.31; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0052",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 8 ('30B') holds 10.98; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0053",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 8 ('30B'), position 1 holds 9.63; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0054",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 9 ('66B') holds 110; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0055",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 9 ('66B'), position 1 holds 9.55; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0056",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('RTN'), column 10 ('175B') holds 10.54; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0057",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 4 | 37.28 31.12 | 25.94 24.24 | 48.17 15.47 | 16.92 12.87 | 12.10 11.39 | 11.32 10.31 | 10.98 9.63 | 110 9.55 | 10.54 8.37",
+   "rationale": "code: row r2 ('GPTQ'), column 10 ('175B'), position 1 holds 8.37; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0058",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 2 ('125M') holds 1300.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0059",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 2 ('125M'), position 1 holds 53.85; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0060",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 3 ('350M') holds 64.57; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0061",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 3 ('350M'), position 1 holds 33.79; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0062",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 4 ('1.3B') holds 13000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0063",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 4 ('1.3B'), position 1 holds 20.97; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0064",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 5 ('2.7B') holds 16000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0065",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 5 ('2.7B'), position 1 holds 16.88; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0066",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 6 ('6.7B') holds 5800.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0067",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 6 ('6.7B'), position 1 holds 14.86; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0068",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 7 ('13B') holds 3400.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0069",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 7 ('13B'), position 1 holds 11.61; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0070",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 8 ('30B') holds 1600.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0071",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 8 ('30B'), position 1 holds 10.27; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0072",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 9 ('66B') holds 6100.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0073",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 9 ('66B'), position 1 holds 14.16; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0074",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('RTN'), column 10 ('175B') holds 7300.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0075",
+   "status": "supported",
+   "evidence": "r3: RTN GPTQ | 3 3 | 1.3e3 53.85 | 64.57 33.79 | 1.3e4 20.97 | 1.6e4 16.88 | 5.8e3 14.86 | 3.4e3 11.61 | 1.6e3 10.27 | 6.1e3 14.16 | 7.3e3 8.68",
+   "rationale": "code: row r3 ('GPTQ'), column 10 ('175B'), position 1 holds 8.68; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0076",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "code: row r1 ('full'), column 2 ('560M') holds 22.42; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0077",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "code: row r1 ('full'), column 3 ('1.1B') holds 17.69; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0078",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "code: row r1 ('full'), column 4 ('1.7B') holds 15.39; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0079",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "code: row r1 ('full'), column 5 ('3B') holds 13.48; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0080",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "code: row r1 ('full'), column 6 ('7.1B') holds 11.37; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0081",
+   "status": "supported",
+   "evidence": "r1: full | 16 | 22.42 | 17.69 | 15.39 | 13.48 | 11.37 | 8.11",
+   "rationale": "code: row r1 ('full'), column 7 ('176B') holds 8.11; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0082",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('RTN'), column 2 ('560M') holds 25.9; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0083",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('GPTQ'), column 2 ('560M'), position 1 holds 24.03; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0084",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('RTN'), column 3 ('1.1B') holds 22.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0085",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('GPTQ'), column 3 ('1.1B'), position 1 holds 19.05; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0086",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('RTN'), column 4 ('1.7B') holds 16.97; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0087",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('GPTQ'), column 4 ('1.7B'), position 1 holds 16.48; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0088",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('RTN'), column 5 ('3B') holds 14.76; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0089",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('GPTQ'), column 5 ('3B'), position 1 holds 14.2; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0090",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('RTN'), column 6 ('7.1B') holds 12.1; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0091",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('GPTQ'), column 6 ('7.1B'), position 1 holds 11.73; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0092",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('RTN'), column 7 ('176B') holds 8.37; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0093",
+   "status": "supported",
+   "evidence": "r2: RTN GPTQ | 4 | 25.90 24.03 | 22.00 19.05 | 16.97 16.48 | 14.76 14.20 | 12.10 11.73 | 8.37 8.21",
+   "rationale": "code: row r2 ('GPTQ'), column 7 ('176B'), position 1 holds 8.21; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0094",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('RTN'), column 2 ('560M') holds 57.08; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0095",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('GPTQ'), column 2 ('560M'), position 1 holds 32.31; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0096",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('RTN'), column 3 ('1.1B') holds 50.19; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0097",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('GPTQ'), column 3 ('1.1B'), position 1 holds 25.08; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0098",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('RTN'), column 4 ('1.7B') holds 63.59; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0099",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('GPTQ'), column 4 ('1.7B'), position 1 holds 21.11; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0100",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('RTN'), column 7 ('176B') holds 571; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0101",
+   "status": "supported",
+   "evidence": "r4: RTN GPTQ | 3 3 | 57.08 32.31 | 50.19 25.08 | 63.59 21.11 |  | 13.47 | 571 8.64",
+   "rationale": "code: row r4 ('GPTQ'), column 7 ('176B'), position 1 holds 8.64; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0102",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 2 ('OPT-175B Wiki2') holds 8.34; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0103",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 3 ('OPT-175B PTB') holds 12.01; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0104",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 4 ('OPT-175B C4') holds 10.13; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0105",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 5 ('OPT-175B LAMB. ↑') holds 75.59; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0106",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 6 ('BLOOM-176B Wiki2') holds 8.11; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0107",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 7 ('BLOOM-176B PTB') holds 14.59; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0108",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 8 ('BLOOM-176B C4') holds 11.71; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0109",
+   "status": "supported",
+   "evidence": "r2: Baseline | 16 | 8.34 | 12.01 | 10.13 | 75.59 | 8.11 | 14.59 | 11.71 | 67.40",
+   "rationale": "code: row r2 ('Baseline'), column 9 ('BLOOM-176B LAMB. ↑') holds 67.4; conditions ['activation_bits', 'eval_task', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0110",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 2 ('OPT-175B Wiki2') holds 10.54; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0111",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 3 ('OPT-175B PTB') holds 14.22; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0112",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 4 ('OPT-175B C4') holds 11.61; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0113",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 5 ('OPT-175B LAMB. ↑') holds 71.34; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0114",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 6 ('BLOOM-176B Wiki2') holds 8.37; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0115",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 7 ('BLOOM-176B PTB') holds 15.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0116",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 8 ('BLOOM-176B C4') holds 12.04; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0117",
+   "status": "supported",
+   "evidence": "r3: RTN | 4 | 10.54 | 14.22 | 11.61 | 71.34 | 8.37 | 15.00 | 12.04 | 66.70",
+   "rationale": "code: row r3 ('RTN'), column 9 ('BLOOM-176B LAMB. ↑') holds 66.7; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0118",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 2 ('OPT-175B Wiki2') holds 8.37; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0119",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 3 ('OPT-175B PTB') holds 12.26; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0120",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 4 ('OPT-175B C4') holds 10.28; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0121",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 5 ('OPT-175B LAMB. ↑') holds 76.8; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0122",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 6 ('BLOOM-176B Wiki2') holds 8.21; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0123",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 7 ('BLOOM-176B PTB') holds 14.75; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0124",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 8 ('BLOOM-176B C4') holds 11.81; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0125",
+   "status": "supported",
+   "evidence": "r4: GPTQ | 4 | 8.37 | 12.26 | 10.28 | 76.80 | 8.21 | 14.75 | 11.81 | 67.71",
+   "rationale": "code: row r4 ('GPTQ'), column 9 ('BLOOM-176B LAMB. ↑') holds 67.71; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0126",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 2 ('OPT-175B Wiki2') holds 7300.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0127",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 3 ('OPT-175B PTB') holds 8000.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0128",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 4 ('OPT-175B C4') holds 4600.0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0129",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 5 ('OPT-175B LAMB. ↑') holds 0; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0130",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 6 ('BLOOM-176B Wiki2') holds 571; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0131",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 7 ('BLOOM-176B PTB') holds 107; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0132",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 8 ('BLOOM-176B C4') holds 598; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0133",
+   "status": "supported",
+   "evidence": "r5: RTN | 3 | 7.3e3 | 8.0e3 | 4.6e3 | 0 | 571. | 107. | 598. | 0.17",
+   "rationale": "code: row r5 ('RTN'), column 9 ('BLOOM-176B LAMB. ↑') holds 0.17; conditions ['activation_bits', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0134",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 2 ('OPT-175B Wiki2') holds 8.68; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0135",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 3 ('OPT-175B PTB') holds 12.68; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0136",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 4 ('OPT-175B C4') holds 10.67; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0137",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 5 ('OPT-175B LAMB. ↑') holds 76.19; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0138",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 6 ('BLOOM-176B Wiki2') holds 8.64; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0139",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 7 ('BLOOM-176B PTB') holds 15.57; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0140",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 8 ('BLOOM-176B C4') holds 12.27; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0141",
+   "status": "supported",
+   "evidence": "r6: GPTQ | 3 | 8.68 | 12.68 | 10.67 | 76.19 | 8.64 | 15.57 | 12.27 | 65.10",
+   "rationale": "code: row r6 ('GPTQ'), column 9 ('BLOOM-176B LAMB. ↑') holds 65.1; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0142",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 2 ('OPT-175B Wiki2') holds 8.45; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0143",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 3 ('OPT-175B PTB') holds 12.48; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0144",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 4 ('OPT-175B C4') holds 10.47; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0145",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 5 ('OPT-175B LAMB. ↑') holds 77.39; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0146",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 6 ('BLOOM-176B Wiki2') holds 8.35; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0147",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 7 ('BLOOM-176B PTB') holds 15.01; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0148",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 8 ('BLOOM-176B C4') holds 11.98; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0149",
+   "status": "supported",
+   "evidence": "r7: GPTQ | 3/g1024 | 8.45 | 12.48 | 10.47 | 77.39 | 8.35 | 15.01 | 11.98 | 67.47",
+   "rationale": "code: row r7 ('GPTQ 3/g1024'), column 9 ('BLOOM-176B LAMB. ↑') holds 67.47; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0150",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 2 ('OPT-175B Wiki2') holds 8.45; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0151",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 3 ('OPT-175B PTB') holds 12.37; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0152",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 4 ('OPT-175B C4') holds 10.36; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0153",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 5 ('OPT-175B LAMB. ↑') holds 76.42; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0154",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 6 ('BLOOM-176B Wiki2') holds 8.26; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0155",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 7 ('BLOOM-176B PTB') holds 14.89; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0156",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 8 ('BLOOM-176B C4') holds 11.85; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0157",
+   "status": "supported",
+   "evidence": "r8: GPTQ | 3/g128 | 8.45 | 12.37 | 10.36 | 76.42 | 8.26 | 14.89 | 11.85 | 67.86",
+   "rationale": "code: row r8 ('GPTQ 3/g128'), column 9 ('BLOOM-176B LAMB. ↑') holds 67.86; conditions ['activation_bits', 'calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0172",
+   "status": "supported",
+   "evidence": "r1: OPT-175B | 8.34 | 9.58 | 9.18 | 8.94 | 8.68",
+   "rationale": "code: row r1 ('OPT-175B'), column 5 ('3-bit') holds 8.68; conditions ['calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0177",
+   "status": "supported",
+   "evidence": "r2: BLOOM | 8.11 | 9.55 | 9.17 | 8.83 | 8.64",
+   "rationale": "code: row r2 ('BLOOM'), column 5 ('3-bit') holds 8.64; conditions ['calibration_data', 'calibration_samples', 'eval_task', 'group_size', 'method', 'model', 'weight_bits'] found in cited blocks."
+  }
+ ],
+ "deferred": {
+  "assertion:arxiv-2210.17323-0001": "value is in a header row",
+  "assertion:arxiv-2210.17323-0002": "value is in a header row",
+  "assertion:arxiv-2210.17323-0003": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0004": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0005": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0006": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0007": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0008": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0009": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0010": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0011": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0012": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0013": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0014": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0015": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0016": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0017": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0018": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0019": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0020": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0021": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0022": "column not identified from statement (2 tied at score 1)",
+  "assertion:arxiv-2210.17323-0023": "value is in a header row",
+  "assertion:arxiv-2210.17323-0024": "value is in a header row",
+  "assertion:arxiv-2210.17323-0025": "value is in a header row",
+  "assertion:arxiv-2210.17323-0026": "value is in a header row",
+  "assertion:arxiv-2210.17323-0027": "value is in a header row",
+  "assertion:arxiv-2210.17323-0028": "value is in a header row",
+  "assertion:arxiv-2210.17323-0029": "value is in a header row",
+  "assertion:arxiv-2210.17323-0030": "value is in a header row",
+  "assertion:arxiv-2210.17323-0158": "value is in a header row",
+  "assertion:arxiv-2210.17323-0159": "value is in a header row",
+  "assertion:arxiv-2210.17323-0160": "value is in a header row",
+  "assertion:arxiv-2210.17323-0161": "value is in a header row",
+  "assertion:arxiv-2210.17323-0162": "value is in a header row",
+  "assertion:arxiv-2210.17323-0163": "value is in a header row",
+  "assertion:arxiv-2210.17323-0164": "value is in a header row",
+  "assertion:arxiv-2210.17323-0165": "value is in a header row",
+  "assertion:arxiv-2210.17323-0166": "value is in a header row",
+  "assertion:arxiv-2210.17323-0167": "value is in a header row",
+  "assertion:arxiv-2210.17323-0168": "conditions not found in allowed blocks: ['method']",
+  "assertion:arxiv-2210.17323-0169": "column not identified from statement (5 tied at score 0)",
+  "assertion:arxiv-2210.17323-0170": "column not identified from statement (5 tied at score 0)",
+  "assertion:arxiv-2210.17323-0171": "column not identified from statement (5 tied at score 0)",
+  "assertion:arxiv-2210.17323-0173": "conditions not found in allowed blocks: ['method']",
+  "assertion:arxiv-2210.17323-0174": "column not identified from statement (5 tied at score 0)",
+  "assertion:arxiv-2210.17323-0175": "column not identified from statement (5 tied at score 0)",
+  "assertion:arxiv-2210.17323-0176": "column not identified from statement (5 tied at score 0)"
+ }
+}

@@ -1,0 +1,3187 @@
+{
+ "2210.17323": {
+  "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+  "authors": [
+   "Elias Frantar",
+   "Saleh Ashkboos",
+   "Torsten Hoefler",
+   "Dan Alistarh"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2023-03-22"
+ },
+ "2211.10438": {
+  "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+  "authors": [
+   "Guangxuan Xiao",
+   "Ji Lin",
+   "Mickael Seznec",
+   "Hao Wu",
+   "Julien Demouth",
+   "Song Han"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2024-03-29"
+ },
+ "2206.01861": {
+  "title": "ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers",
+  "authors": [
+   "Zhewei Yao",
+   "Reza Yazdani Aminabadi",
+   "Minjia Zhang",
+   "Xiaoxia Wu",
+   "Conglong Li",
+   "Yuxiong He"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2022-06-04"
+ },
+ "2308.13137": {
+  "title": "OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models",
+  "authors": [
+   "Wenqi Shao",
+   "Mengzhao Chen",
+   "Zhaoyang Zhang",
+   "Peng Xu",
+   "Lirui Zhao",
+   "Zhiqian Li",
+   "Kaipeng Zhang",
+   "Peng Gao",
+   "Yu Qiao",
+   "Ping Luo"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-03-18"
+ },
+ "2405.16406": {
+  "title": "SpinQuant: LLM quantization with learned rotations",
+  "authors": [
+   "Zechun Liu",
+   "Changsheng Zhao",
+   "Igor Fedorov",
+   "Bilge Soran",
+   "Dhruv Choudhary",
+   "Raghuraman Krishnamoorthi",
+   "Vikas Chandra",
+   "Yuandong Tian",
+   "Tijmen Blankevoort"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL",
+   "cs.CV"
+  ],
+  "created": "2025-02-20"
+ },
+ "2306.07629": {
+  "title": "SqueezeLLM: Dense-and-Sparse Quantization",
+  "authors": [
+   "Sehoon Kim",
+   "Coleman Hooper",
+   "Amir Gholami",
+   "Zhen Dong",
+   "Xiuyu Li",
+   "Sheng Shen",
+   "Michael W. Mahoney",
+   "Kurt Keutzer"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2024-06-05"
+ },
+ "2305.17888": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2023-05-29"
+ },
+ "2402.04291": {
+  "title": "BiLLM: Pushing the Limit of Post-Training Quantization for LLMs",
+  "authors": [
+   "Wei Huang",
+   "Yangdong Liu",
+   "Haotong Qin",
+   "Ying Li",
+   "Shiming Zhang",
+   "Xianglong Liu",
+   "Michele Magno",
+   "Xiaojuan Qi"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-05-15"
+ },
+ "2304.01089": {
+  "title": "RPTQ: Reorder-based Post-training Quantization for Large Language Models",
+  "authors": [
+   "Zhihang Yuan",
+   "Lin Niu",
+   "Jiawei Liu",
+   "Wenyu Liu",
+   "Xinggang Wang",
+   "Yuzhang Shang",
+   "Guangyu Sun",
+   "Qiang Wu",
+   "Jiaxiang Wu",
+   "Bingzhe Wu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2023-05-17"
+ },
+ "2410.09426": {
+  "title": "FlatQuant: Flatness Matters for LLM Quantization",
+  "authors": [
+   "Yuxuan Sun",
+   "Ruikang Liu",
+   "Haoli Bai",
+   "Han Bao",
+   "Kang Zhao",
+   "Yuening Li",
+   "Jiaxin Hu",
+   "Xianzhi Yu",
+   "Lu Hou",
+   "Chun Yuan",
+   "Xin Jiang",
+   "Wulong Liu",
+   "Jun Yao"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2025-08-10"
+ },
+ "2402.18158": {
+  "title": "Evaluating Quantized Large Language Models",
+  "authors": [
+   "Shiyao Li",
+   "Xuefei Ning",
+   "Luning Wang",
+   "Tengxuan Liu",
+   "Xiangsheng Shi",
+   "Shengen Yan",
+   "Guohao Dai",
+   "Huazhong Yang",
+   "Yu Wang"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2024-06-06"
+ },
+ "2303.08302": {
+  "title": "ZeroQuant-V2: Exploring Post-training Quantization in LLMs from Comprehensive Study to Low Rank Compensation",
+  "authors": [
+   "Zhewei Yao",
+   "Xiaoxia Wu",
+   "Cheng Li",
+   "Stephen Youn",
+   "Yuxiong He"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2023-05-26"
+ },
+ "2404.14047": {
+  "title": "An empirical study of LLaMA3 quantization: from LLMs to MLLMs",
+  "authors": [
+   "Wei Huang",
+   "Xingyu Zheng",
+   "Xudong Ma",
+   "Haotong Qin",
+   "Chengtao Lv",
+   "Hong Chen",
+   "Jie Luo",
+   "Xiaojuan Qi",
+   "Xianglong Liu",
+   "Michele Magno"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-01-13"
+ },
+ "2504.03360": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.CY",
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2025-04-04"
+ },
+ "2405.14917": {
+  "title": "SliM-LLM: Salience-Driven Mixed-Precision Quantization for Large Language Models",
+  "authors": [
+   "Wei Huang",
+   "Haotong Qin",
+   "Yangdong Liu",
+   "Yawei Li",
+   "Qinshuo Liu",
+   "Xianglong Liu",
+   "Luca Benini",
+   "Michele Magno",
+   "Shiming Zhang",
+   "Xiaojuan Qi"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-05-25"
+ },
+ "2310.08041": {
+  "title": "QLLM: Accurate and Efficient Low-Bitwidth Quantization for Large Language Models",
+  "authors": [
+   "Jing Liu",
+   "Ruihao Gong",
+   "Xiuying Wei",
+   "Zhiwei Dong",
+   "Jianfei Cai",
+   "Bohan Zhuang"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2024-04-06"
+ },
+ "2403.12544": {
+  "title": "AffineQuant: Affine Transformation Quantization for Large Language Models",
+  "authors": [
+   "Yuexiao Ma",
+   "Huixia Li",
+   "Xiawu Zheng",
+   "Feng Ling",
+   "Xuefeng Xiao",
+   "Rui Wang",
+   "Shilei Wen",
+   "Fei Chao",
+   "Rongrong Ji"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-03-19"
+ },
+ "2501.13987": {
+  "title": "OstQuant: Refining Large Language Model Quantization with Orthogonal and Scaling Transformations for Better Distribution Fitting",
+  "authors": [
+   "Xing Hu",
+   "Yuan Cheng",
+   "Dawei Yang",
+   "Zukang Xu",
+   "Zhihang Yuan",
+   "Jiangyong Yu",
+   "Chen Xu",
+   "Zhe Jiang",
+   "Sifan Zhou"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-01-23"
+ },
+ "2410.08119": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2025-02-24"
+ },
+ "2412.19509": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2025-03-21"
+ },
+ "2109.15082": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2021-09-30"
+ },
+ "2306.00317": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-07-16"
+ },
+ "2406.06385": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-09-03"
+ },
+ "2402.02446": {
+  "title": "LQER: Low-Rank Quantization Error Reconstruction for LLMs",
+  "authors": [
+   "Cheng Zhang",
+   "Jianyi Cheng",
+   "George A. Constantinides",
+   "Yiren Zhao"
+  ],
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-05-30"
+ },
+ "2502.00425": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2025-08-10"
+ },
+ "2408.08554": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-07-27"
+ },
+ "2504.09629": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG",
+   "stat.AP",
+   "stat.ME",
+   "stat.ML"
+  ],
+  "created": "2026-01-13"
+ },
+ "2412.14363": {
+  "title": "ResQ: Mixed-Precision Quantization of Large Language Models with Low-Rank Residuals",
+  "authors": [
+   "Utkarsh Saxena",
+   "Sayeh Sharify",
+   "Kaushik Roy",
+   "Xin Wang"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-02-03"
+ },
+ "2309.14592": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-03-31"
+ },
+ "2406.08155": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2025-02-25"
+ },
+ "2405.17849": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-06-05"
+ },
+ "2312.07950": {
+  "title": "CBQ: Cross-Block Quantization for Large Language Models",
+  "authors": [
+   "Xin Ding",
+   "Xiaoyu Liu",
+   "Zhijun Tu",
+   "Yun Zhang",
+   "Wei Li",
+   "Jie Hu",
+   "Hanting Chen",
+   "Yehui Tang",
+   "Zhiwei Xiong",
+   "Baoqun Yin",
+   "Yunhe Wang"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-02-25"
+ },
+ "2410.13229": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-12-07"
+ },
+ "2505.07004": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-09-22"
+ },
+ "2505.03804": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-05-02"
+ },
+ "2308.15987": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2023-08-30"
+ },
+ "2505.02214": {
+  "title": "An Empirical Study of Qwen3 Quantization",
+  "authors": [
+   "Xingyu Zheng",
+   "Yuye Li",
+   "Haoran Chu",
+   "Yue Feng",
+   "Xudong Ma",
+   "Jie Luo",
+   "Jinyang Guo",
+   "Haotong Qin",
+   "Michele Magno",
+   "Xianglong Liu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-05-04"
+ },
+ "2309.01885": {
+  "title": "QuantEase: Optimization-based Quantization for Language Models",
+  "authors": [
+   "Kayhan Behdin",
+   "Ayan Acharya",
+   "Aman Gupta",
+   "Qingquan Song",
+   "Siyu Zhu",
+   "Sathiya Keerthi",
+   "Rahul Mazumder"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "stat.ML",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2023-12-01"
+ },
+ "2508.14896": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2026-03-13"
+ },
+ "2411.06084": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-11-09"
+ },
+ "2507.18553": {
+  "title": "The Geometry of LLM Quantization: GPTQ as Babai's Nearest Plane Algorithm",
+  "authors": [
+   "Jiale Chen",
+   "Yalda Shabanzadeh",
+   "Elvir Crn\u010devi\u0107",
+   "Torsten Hoefler",
+   "Dan Alistarh"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.DS",
+   "cs.IT",
+   "math.IT"
+  ],
+  "created": "2026-05-13"
+ },
+ "2502.09720": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.IT",
+   "math.IT"
+  ],
+  "created": "2025-07-26"
+ },
+ "2502.15799": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "created": "2025-06-29"
+ },
+ "2405.07135": {
+  "title": "Post Training Quantization of Large Language Models with Microscaling Formats",
+  "authors": [
+   "Sayeh Sharify",
+   "Utkarsh Saxena",
+   "Zifei Xu",
+   "Wanzin Yazar",
+   "Ilya Soloveychik",
+   "Xin Wang"
+  ],
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-10-15"
+ },
+ "2404.03605": {
+  "title": "Mitigating the Impact of Outlier Channels for Language Model Quantization with Activation Regularization",
+  "authors": [
+   "Aniruddha Nrusimha",
+   "Mayank Mishra",
+   "Naigang Wang",
+   "Dan Alistarh",
+   "Rameswar Panda",
+   "Yoon Kim"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-08-26"
+ },
+ "2606.00206": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-05-29"
+ },
+ "2407.10032": {
+  "title": "LeanQuant: Accurate and Scalable Large Language Model Quantization with Loss-error-aware Grid",
+  "authors": [
+   "Tianyi Zhang",
+   "Anshumali Shrivastava"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-01-01"
+ },
+ "2511.10645": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2026-02-14"
+ },
+ "2410.06040": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-02-15"
+ },
+ "2309.01729": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CV"
+  ],
+  "created": "2023-09-04"
+ },
+ "2210.03858": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2022-10-08"
+ },
+ "2511.04214": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-11-06"
+ },
+ "2502.13178": {
+  "title": "Benchmarking Post-Training Quantization in LLMs: Comprehensive Taxonomy, Unified Evaluation, and Comparative Analysis",
+  "authors": [
+   "Jiaqi Zhao",
+   "Ming Wang",
+   "Miao Zhang",
+   "Yuzhang Shang",
+   "Xuebo Liu",
+   "Yaowei Wang",
+   "Min Zhang",
+   "Liqiang Nie"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-05-21"
+ },
+ "2312.03788": {
+  "title": "SmoothQuant+: Accurate and Efficient 4-bit Post-Training WeightQuantization for LLM",
+  "authors": [
+   "Jiayi Pan",
+   "Chengcan Wang",
+   "Kaifu Zheng",
+   "Yangguang Li",
+   "Zhenyu Wang",
+   "Bin Feng"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2023-12-06"
+ },
+ "2305.12356": {
+  "title": "Integer or Floating Point? New Outlooks for Low-Bit Quantization on Large Language Models",
+  "authors": [
+   "Yijia Zhang",
+   "Lingran Zhao",
+   "Shijie Cao",
+   "Wenqiang Wang",
+   "Ting Cao",
+   "Fan Yang",
+   "Mao Yang",
+   "Shanghang Zhang",
+   "Ningyi Xu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2023-05-21"
+ },
+ "2405.14428": {
+  "title": "Mitigating Quantization Errors Due to Activation Spikes in GLU-Based LLMs",
+  "authors": [
+   "Jaewoo Yang",
+   "Hayun Kim",
+   "Younghoon Kim"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2024-05-23"
+ },
+ "2510.06213": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-01-30"
+ },
+ "2406.13474": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-06-06"
+ },
+ "2408.13933": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-10-04"
+ },
+ "2405.20835": {
+  "title": "Outliers and Calibration Sets have Diminishing Effect on Quantization of Modern LLMs",
+  "authors": [
+   "Davide Paglieri",
+   "Saurabh Dash",
+   "Tim Rockt\u00e4schel",
+   "Jack Parker-Holder"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-06-05"
+ },
+ "2402.08958": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-11-05"
+ },
+ "2510.03274": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-09-27"
+ },
+ "2409.17092": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.DM"
+  ],
+  "created": "2025-07-31"
+ },
+ "2406.10251": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.IR"
+  ],
+  "created": "2024-08-01"
+ },
+ "2405.15025": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-05-05"
+ },
+ "2409.16997": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-09-26"
+ },
+ "2606.13054": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-06-12"
+ },
+ "2411.07762": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-12-12"
+ },
+ "2503.01901": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-02-28"
+ },
+ "2509.16989": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-01-01"
+ },
+ "2506.09104": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-06-10"
+ },
+ "2410.19103": {
+  "title": "TesseraQ: Ultra Low-Bit LLM Post-Training Quantization with Block Reconstruction",
+  "authors": [
+   "Yuhang Li",
+   "Priyadarshini Panda"
+  ],
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-10-24"
+ },
+ "2503.07103": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.SE"
+  ],
+  "created": "2026-01-27"
+ },
+ "2603.17809": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2026-03-18"
+ },
+ "2502.05376": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-02-13"
+ },
+ "2502.09003": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-06-06"
+ },
+ "2604.10091": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2026-04-11"
+ },
+ "2409.17634": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2024-09-26"
+ },
+ "2309.05210": {
+  "title": "Understanding the Impact of Post-Training Quantization on Large Language Models",
+  "authors": [
+   "Somnath Roy"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2023-09-17"
+ },
+ "2510.16805": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-10-19"
+ },
+ "2605.15208": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-05-02"
+ },
+ "2507.11017": {
+  "title": "First-Order Error Matters: Accurate Compensation for Quantized Large Language Models",
+  "authors": [
+   "Xingyu Zheng",
+   "Haotong Qin",
+   "Yuye Li",
+   "Haoran Chu",
+   "Jiakai Wang",
+   "Jinyang Guo",
+   "Michele Magno",
+   "Xianglong Liu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL",
+   "cs.CV"
+  ],
+  "created": "2025-11-14"
+ },
+ "2308.05600": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "created": "2023-08-10"
+ },
+ "2605.16343": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-10-12"
+ },
+ "2512.04746": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2026-05-18"
+ },
+ "2412.09282": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-02-19"
+ },
+ "2506.05413": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2025-07-29"
+ },
+ "2505.15030": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-03-16"
+ },
+ "2505.00850": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-08-24"
+ },
+ "2602.01037": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2026-02-01"
+ },
+ "2603.25284": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.AI"
+  ],
+  "created": "2026-03-26"
+ },
+ "2602.06181": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2026-08-31"
+ },
+ "2504.03717": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-10-31"
+ },
+ "2408.15301": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-10-01"
+ },
+ "2406.17542": {
+  "title": "CDQuant: Greedy Coordinate Descent for Accurate LLM Quantization",
+  "authors": [
+   "Pranav Ajit Nair",
+   "Arun Sai Suggala"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-10-22"
+ },
+ "2603.16590": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2026-03-17"
+ },
+ "2505.13430": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL",
+   "cs.CV"
+  ],
+  "created": "2026-02-12"
+ },
+ "2603.04800": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2026-03-05"
+ },
+ "2505.21591": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-05-27"
+ },
+ "2510.20984": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-01-26"
+ },
+ "2410.12119": {
+  "title": "Scaling Laws for Post Training Quantized Large Language Models",
+  "authors": [
+   "Zifei Xu",
+   "Alexander Lan",
+   "Wanzin Yazar",
+   "Tristan Webb",
+   "Sayeh Sharify",
+   "Xin Wang"
+  ],
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-12-05"
+ },
+ "2404.01892": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2024-04-02"
+ },
+ "2608.06564": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2026-10-05"
+ },
+ "2607.08734": {
+  "title": "The Illusion of Equivalency: Statistical Characterization of Quantization Effects in LLMs",
+  "authors": [
+   "Baha Rababah",
+   "Shahzeb Qamar",
+   "Lorenz Sparrenberg",
+   "Rafet Sifa",
+   "Murat Kantarcioglu",
+   "Cuneyt Gurcan Akcora",
+   "Carson K. Leung"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AI"
+  ],
+  "created": "2026-08-21"
+ },
+ "2512.03383": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-02-26"
+ },
+ "2602.05902": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-11-18"
+ },
+ "2509.18763": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2025-09-23"
+ },
+ "2512.00862": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-12-12"
+ },
+ "2407.02891": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-07-03"
+ },
+ "2405.13358": {
+  "title": "AdpQ: A Zero-shot Calibration Free Adaptive Post Training Quantization Method for LLMs",
+  "authors": [
+   "Alireza Ghaffari",
+   "Sharareh Younesian",
+   "Vahid Partovi Nia",
+   "Boxing Chen",
+   "Masoud Asgharian"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-05-22"
+ },
+ "2306.00014": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2023-05-30"
+ },
+ "2507.17417": {
+  "title": "A Comprehensive Evaluation on Quantization Techniques for Large Language Models",
+  "authors": [
+   "Yutong Liu",
+   "Cairong Zhao",
+   "Guosheng Hu"
+  ],
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-10-21"
+ },
+ "2509.23729": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "created": "2026-06-22"
+ },
+ "2502.19662": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AR",
+   "cs.AI"
+  ],
+  "created": "2025-11-17"
+ },
+ "2412.03599": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2024-12-03"
+ },
+ "2406.18832": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-06-27"
+ },
+ "2405.17233": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-06-03"
+ },
+ "2607.07964": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-08-08"
+ },
+ "2605.12245": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-05-12"
+ },
+ "2604.19884": {
+  "title": "From Signal Degradation to Computation Collapse: Uncovering the Two Failure Modes of LLM Quantization",
+  "authors": [
+   "Chenxi Zhou",
+   "Pengfei Cao",
+   "Jiang Li",
+   "Bohan Yu",
+   "Jinyu Ye",
+   "Jun Zhao",
+   "Kang Liu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2026-04-21"
+ },
+ "2602.09883": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2026-02-10"
+ },
+ "2602.03120": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-06-12"
+ },
+ "2512.24124": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2026-01-12"
+ },
+ "2512.06490": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-12-06"
+ },
+ "2412.04180": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-12-07"
+ },
+ "2503.06930": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2025-03-29"
+ },
+ "2602.04163": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-05-15"
+ },
+ "2602.06694": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-06-14"
+ },
+ "2604.11080": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2026-05-28"
+ },
+ "2606.10520": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2026-07-01"
+ },
+ "2306.00978": {
+  "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+  "authors": [
+   "Ji Lin",
+   "Jiaming Tang",
+   "Haotian Tang",
+   "Shang Yang",
+   "Wei-Ming Chen",
+   "Wei-Chen Wang",
+   "Guangxuan Xiao",
+   "Xingyu Dang",
+   "Chuang Gan",
+   "Song Han"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2026-04-25"
+ },
+ "2206.09557": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.DC",
+   "cs.CL"
+  ],
+  "created": "2024-04-01"
+ },
+ "2411.05007": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "created": "2025-11-08"
+ },
+ "2402.12065": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-02-20"
+ },
+ "2312.05693": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2025-04-21"
+ },
+ "2309.02784": {
+  "title": "Norm Tweaking: High-performance Low-bit Quantization of Large Language Models",
+  "authors": [
+   "Liang Li",
+   "Qingyuan Li",
+   "Bo Zhang",
+   "Xiangxiang Chu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2023-12-13"
+ },
+ "2310.02410": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2023-10-03"
+ },
+ "2309.15531": {
+  "title": "Rethinking Channel Dimensions to Isolate Outliers for Low-bit Weight Quantization of Large Language Models",
+  "authors": [
+   "Jung Hwan Heo",
+   "Jeonghoon Kim",
+   "Beomseok Kwon",
+   "Byeongwook Kim",
+   "Se Jung Kwon",
+   "Dongsoo Lee"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-04-14"
+ },
+ "2409.11055": {
+  "title": "Exploring the Trade-Offs: Quantization Methods, Task Difficulty, and Model Size in Large Language Models From Edge to Giant",
+  "authors": [
+   "Jemin Lee",
+   "Sihyeong Park",
+   "Jinse Kwon",
+   "Jihun Oh",
+   "Yongin Kwon"
+  ],
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2025-06-04"
+ },
+ "2308.09723": {
+  "title": "FineQuant: Unlocking Efficiency with Fine-Grained Weight-Only Quantization for LLMs",
+  "authors": [
+   "Young Jin Kim",
+   "Rawn Henry",
+   "Raffy Fahim",
+   "Hany Hassan Awadalla"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2023-08-16"
+ },
+ "2410.13056": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2026-06-04"
+ },
+ "2605.24011": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "created": "2026-11-05"
+ },
+ "2502.16440": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-02-23"
+ },
+ "2507.03236": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "created": "2025-07-08"
+ },
+ "2404.12759": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-04-19"
+ },
+ "2310.10944": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2023-10-17"
+ },
+ "2601.17187": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.IT",
+   "cs.AI",
+   "math.IT"
+  ],
+  "created": "2026-05-13"
+ },
+ "2605.13768": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.IT",
+   "math.IT"
+  ],
+  "created": "2026-06-08"
+ },
+ "2412.17560": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-07-27"
+ },
+ "2511.08914": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2025-11-12"
+ },
+ "2501.16385": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-05-23"
+ },
+ "2507.23035": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AR"
+  ],
+  "created": "2026-06-02"
+ },
+ "2602.02581": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-01-31"
+ },
+ "2512.17970": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-12-19"
+ },
+ "2411.03934": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-11-06"
+ },
+ "2410.12187": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-10-17"
+ },
+ "2605.04738": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-05-09"
+ },
+ "2602.05790": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.IT",
+   "cs.LG",
+   "math.IT",
+   "stat.ML"
+  ],
+  "created": "2026-06-15"
+ },
+ "2605.08692": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2026-06-05"
+ },
+ "2507.18073": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-09-29"
+ },
+ "2405.15346": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2024-05-24"
+ },
+ "2609.24875": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2026-09-21"
+ },
+ "2609.06473": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-09-06"
+ },
+ "2607.08993": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.AR"
+  ],
+  "created": "2026-07-09"
+ },
+ "2606.07819": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2026-06-05"
+ },
+ "2611.37751": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-11-27"
+ },
+ "2610.30480": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AR",
+   "cs.LG"
+  ],
+  "created": "2026-10-21"
+ },
+ "2610.17531": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CY"
+  ],
+  "created": "2026-10-13"
+ },
+ "2610.14745": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AI"
+  ],
+  "created": "2026-10-10"
+ },
+ "2610.07443": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AR"
+  ],
+  "created": "2026-10-05"
+ },
+ "2609.23585": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2026-09-20"
+ },
+ "2609.21038": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "physics.med-ph",
+   "cs.ET",
+   "q-bio.QM"
+  ],
+  "created": "2026-09-17"
+ },
+ "2609.00450": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.AR"
+  ],
+  "created": "2026-09-21"
+ },
+ "2606.21257": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-08-07"
+ },
+ "2305.14314": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2023-05-23"
+ },
+ "2401.18079": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-05-28"
+ },
+ "2310.19102": {
+  "title": "Atom: Low-bit Quantization for Efficient and Accurate LLM Serving",
+  "authors": [
+   "Yilong Zhao",
+   "Chien-Yu Lin",
+   "Kan Zhu",
+   "Zihao Ye",
+   "Lequn Chen",
+   "Size Zheng",
+   "Luis Ceze",
+   "Arvind Krishnamurthy",
+   "Tianqi Chen",
+   "Baris Kasikci"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-04-16"
+ },
+ "2401.06118": {
+  "title": "Extreme Compression of Large Language Models via Additive Quantization",
+  "authors": [
+   "Vage Egiazarian",
+   "Andrei Panferov",
+   "Denis Kuznedelev",
+   "Elias Frantar",
+   "Artem Babenko",
+   "Dan Alistarh"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-09-11"
+ },
+ "2310.08659": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2023-11-28"
+ },
+ "2306.02272": {
+  "title": "OWQ: Outlier-Aware Weight Quantization for Efficient Fine-Tuning and Inference of Large Language Models",
+  "authors": [
+   "Changhun Lee",
+   "Jungyu Jin",
+   "Taesu Kim",
+   "Hyungjun Kim",
+   "Eunhyeok Park"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-01-24"
+ },
+ "2406.01721": {
+  "title": "DuQuant: Distributing Outliers via Dual Transformation Makes Stronger Quantized LLMs",
+  "authors": [
+   "Haokun Lin",
+   "Haobo Xu",
+   "Yichen Wu",
+   "Jingzhi Cui",
+   "Yingtao Zhang",
+   "Linzhan Mou",
+   "Linqi Song",
+   "Zhenan Sun",
+   "Ying Wei"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-11-01"
+ },
+ "2405.04532": {
+  "title": "QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving",
+  "authors": [
+   "Yujun Lin",
+   "Haotian Tang",
+   "Shang Yang",
+   "Zhekai Zhang",
+   "Guangxuan Xiao",
+   "Chuang Gan",
+   "Song Han"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG",
+   "cs.PF"
+  ],
+  "created": "2025-05-01"
+ },
+ "2305.14152": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2023-10-28"
+ },
+ "2502.02631": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL",
+   "cs.CV"
+  ],
+  "created": "2025-10-13"
+ },
+ "2405.03917": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-05-07"
+ },
+ "2501.17116": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-05-23"
+ },
+ "2405.06219": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-11-12"
+ },
+ "2501.16383": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2025-02-02"
+ },
+ "2502.04420": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2025-11-20"
+ },
+ "2307.08072": {
+  "title": "Do Emergent Abilities Exist in Quantized Large Language Models: An Empirical Study",
+  "authors": [
+   "Peiyu Liu",
+   "Zikang Liu",
+   "Ze-Feng Gao",
+   "Dawei Gao",
+   "Wayne Xin Zhao",
+   "Yaliang Li",
+   "Bolin Ding",
+   "Ji-Rong Wen"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2023-07-26"
+ },
+ "2501.03035": {
+  "title": "Quantization Meets Reasoning: Exploring LLM Low-Bit Quantization Degradation for Mathematical Reasoning",
+  "authors": [
+   "Zhen Li",
+   "Yupeng Su",
+   "Runming Yang",
+   "Congkai Xie",
+   "Zheng Wang",
+   "Zhongwei Xie",
+   "Ngai Wong",
+   "Hongxia Yang"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2025-02-24"
+ },
+ "2407.08296": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-07-11"
+ },
+ "2502.18755": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.AR"
+  ],
+  "created": "2025-02-26"
+ },
+ "2411.05282": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AR",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2025-04-29"
+ },
+ "2602.03782": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV",
+   "cs.RO"
+  ],
+  "created": "2026-02-03"
+ },
+ "2502.10424": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-02-05"
+ },
+ "2406.19657": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-11-27"
+ },
+ "2411.17691": {
+  "title": "Low-Bit Quantization Favors Undertrained LLMs: Scaling Laws for Quantized LLMs with 100T Training Tokens",
+  "authors": [
+   "Xu Ouyang",
+   "Tao Ge",
+   "Thomas Hartvigsen",
+   "Zhisong Zhang",
+   "Haitao Mi",
+   "Dong Yu"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-11-27"
+ },
+ "2402.13533": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL",
+   "cs.DC"
+  ],
+  "created": "2024-02-21"
+ },
+ "2501.15021": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2025-01-25"
+ },
+ "2411.00850": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2025-05-29"
+ },
+ "2512.00956": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2026-05-30"
+ },
+ "2410.14766": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.SE",
+   "cs.AI",
+   "cs.ET",
+   "cs.LG",
+   "cs.PL"
+  ],
+  "created": "2024-10-18"
+ },
+ "2605.17757": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.DC",
+   "cs.PF"
+  ],
+  "created": "2026-11-10"
+ },
+ "2410.09615": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.PF"
+  ],
+  "created": "2025-08-14"
+ },
+ "2506.13771": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2026-02-05"
+ },
+ "2501.01144": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2025-07-24"
+ },
+ "2504.07389": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2025-07-17"
+ },
+ "2412.14590": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-04-22"
+ },
+ "2406.12928": {
+  "title": "Evaluating the Generalization Ability of Quantized LLMs: Benchmark, Analysis, and Toolbox",
+  "authors": [
+   "Yijun Liu",
+   "Yuan Meng",
+   "Fang Wu",
+   "Shenhao Peng",
+   "Hang Yao",
+   "Chaoyu Guan",
+   "Chen Tang",
+   "Xinzhu Ma",
+   "Zhi Wang",
+   "Wenwu Zhu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-06-15"
+ },
+ "2601.19213": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AR"
+  ],
+  "created": "2026-01-28"
+ },
+ "2511.11663": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-04-08"
+ },
+ "2507.07877": {
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.SD",
+   "cs.LG",
+   "eess.AS"
+  ],
+  "created": "2025-08-01"
+ },
+ "2505.18231": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-07-15"
+ },
+ "2508.02343": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-03-30"
+ },
+ "2501.02423": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AR",
+   "cs.CL"
+  ],
+  "created": "2025-06-04"
+ },
+ "2411.16158": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.AR"
+  ],
+  "created": "2024-11-25"
+ },
+ "2605.23078": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2026-05-21"
+ },
+ "2604.18556": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2026-11-10"
+ },
+ "2501.12956": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "math.OC"
+  ],
+  "created": "2025-06-09"
+ },
+ "2509.00404": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-09-30"
+ },
+ "2604.07853": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-04-09"
+ },
+ "2602.11184": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-02-24"
+ },
+ "2501.13331": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-02-05"
+ },
+ "2404.02837": {
+  "title": "Cherry on Top: Parameter Heterogeneity and Quantization in Large Language Models",
+  "authors": [
+   "Wanyun Cui",
+   "Qianle Wang"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-11-29"
+ },
+ "2510.10467": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-02-02"
+ },
+ "2511.15015": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.PF",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2026-09-10"
+ },
+ "2510.05373": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-10-06"
+ },
+ "2506.05432": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-06-26"
+ },
+ "2603.08713": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.AR",
+   "cs.AI",
+   "cs.LG",
+   "cs.PF"
+  ],
+  "created": "2026-01-30"
+ },
+ "2604.04722": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2026-04-06"
+ },
+ "2601.14888": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2026-01-21"
+ },
+ "2412.01129": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-03-28"
+ },
+ "2603.04956": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.IT",
+   "math.IT"
+  ],
+  "created": "2026-06-01"
+ },
+ "2306.03078": {
+  "title": "SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression",
+  "authors": [
+   "Tim Dettmers",
+   "Ruslan Svirschevski",
+   "Vage Egiazarian",
+   "Denis Kuznedelev",
+   "Elias Frantar",
+   "Saleh Ashkboos",
+   "Alexander Borzunov",
+   "Torsten Hoefler",
+   "Dan Alistarh"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "created": "2023-06-05"
+ },
+ "2410.16454": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2025-03-21"
+ },
+ "2402.15319": {
+  "title": "GPTVQ: The Blessing of Dimensionality for LLM Quantization",
+  "authors": [
+   "Mart van Baalen",
+   "Andrey Kuzmin",
+   "Ivan Koryakovskiy",
+   "Markus Nagel",
+   "Peter Couperus",
+   "Cedric Bastoul",
+   "Eric Mahurin",
+   "Tijmen Blankevoort",
+   "Paul Whatmough"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-06-03"
+ },
+ "2402.14866": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-04-16"
+ },
+ "2505.19115": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-08-10"
+ },
+ "2406.09904": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-07-31"
+ },
+ "2403.06408": {
+  "title": "What Makes Quantization for Large Language Models Hard? An Empirical Study from the Lens of Perturbation",
+  "authors": [
+   "Zhuocheng Gong",
+   "Jiahao Liu",
+   "Jingang Wang",
+   "Xunliang Cai",
+   "Dongyan Zhao",
+   "Rui Yan"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2024-03-11"
+ },
+ "2311.16442": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.DC"
+  ],
+  "created": "2024-11-09"
+ },
+ "2505.14302": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-05-20"
+ },
+ "2503.02236": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.DC"
+  ],
+  "created": "2025-06-30"
+ },
+ "2312.08583": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "stat.ML"
+  ],
+  "created": "2023-12-18"
+ },
+ "2507.09665": {
+  "license": "cc-by-sa",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+   "cs.SE"
+  ],
+  "created": "2025-07-13"
+ },
+ "2501.10534": {
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-01-17"
+ },
+ "2311.09550": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2023-11-16"
+ },
+ "2512.03673": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CV"
+  ],
+  "created": "2025-12-03"
+ },
+ "2501.04052": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2026-01-31"
+ },
+ "2412.04787": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2025-10-10"
+ },
+ "2506.19505": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2025-10-18"
+ },
+ "2402.17985": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-02-28"
+ },
+ "2412.20185": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2025-06-24"
+ },
+ "2506.01352": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-05-08"
+ },
+ "2605.02404": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2026-08-09"
+ },
+ "2411.10656": {
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.SE"
+  ],
+  "created": "2026-04-03"
+ },
+ "2504.03661": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.DC"
+  ],
+  "created": "2025-04-08"
+ },
+ "2509.04534": {
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2025-09-04"
+ },
+ "2208.07339": {
+  "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+  "authors": [
+   "Tim Dettmers",
+   "Mike Lewis",
+   "Younes Belkada",
+   "Luke Zettlemoyer"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2022-11-10"
+ },
+ "2307.13304": {
+  "title": "QuIP: 2-Bit Quantization of Large Language Models With Guarantees",
+  "authors": [
+   "Jerry Chee",
+   "Yaohui Cai",
+   "Volodymyr Kuleshov",
+   "Christopher De Sa"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "created": "2024-01-15"
+ },
+ "2402.04396": {
+  "title": "QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks",
+  "authors": [
+   "Albert Tseng",
+   "Jerry Chee",
+   "Qingyao Sun",
+   "Volodymyr Kuleshov",
+   "Christopher De Sa"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "created": "2024-06-04"
+ },
+ "2304.09145": {
+  "title": "Outlier Suppression+: Accurate quantization of large language models by equivalent and optimal shifting and scaling",
+  "authors": [
+   "Xiuying Wei",
+   "Yunchen Zhang",
+   "Yuhang Li",
+   "Xiangguo Zhang",
+   "Ruihao Gong",
+   "Jinyang Guo",
+   "Xianglong Liu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2023-10-23"
+ },
+ "2310.16836": {
+  "title": "LLM-FP4: 4-Bit Floating-Point Quantized Transformers",
+  "authors": [
+   "Shih-yang Liu",
+   "Zechun Liu",
+   "Xijie Huang",
+   "Pingcheng Dong",
+   "Kwang-Ting Cheng"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.AR",
+   "cs.CV"
+  ],
+  "created": "2023-10-25"
+ },
+ "2309.05516": {
+  "title": "Optimize Weight Rounding via Signed Gradient Descent for the Quantization of LLMs",
+  "authors": [
+   "Wenhua Cheng",
+   "Weiwei Zhang",
+   "Haihao Shen",
+   "Yiyang Cai",
+   "Xin He",
+   "Kaokao Lv",
+   "Yi Liu"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2024-10-08"
+ },
+ "2403.02775": {
+  "title": "EasyQuant: An Efficient Data-free Quantization Algorithm for LLMs",
+  "authors": [
+   "Hanlin Tang",
+   "Yifu Sun",
+   "Decheng Wu",
+   "Kai Liu",
+   "Jianchen Zhu",
+   "Zhanhui Kang"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "created": "2024-03-05"
+ },
+ "2404.00456": {
+  "title": "QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs",
+  "authors": [
+   "Saleh Ashkboos",
+   "Amirkeivan Mohtashami",
+   "Maximilian L. Croci",
+   "Bo Li",
+   "Pashmina Cameron",
+   "Martin Jaggi",
+   "Dan Alistarh",
+   "Torsten Hoefler",
+   "James Hensman"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG"
+  ],
+  "created": "2024-10-29"
+ },
+ "2407.11534": {
+  "title": "LRQ: Optimizing Post-Training Quantization for Large Language Models by Learning Low-Rank Weight-Scaling Matrices",
+  "authors": [
+   "Jung Hyun Lee",
+   "Jeonghoon Kim",
+   "June Yong Yang",
+   "Se Jung Kwon",
+   "Eunho Yang",
+   "Kang Min Yoo",
+   "Dongsoo Lee"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-02-09"
+ },
+ "2409.17066": {
+  "title": "VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models",
+  "authors": [
+   "Yifei Liu",
+   "Jicheng Wen",
+   "Yang Wang",
+   "Shengyu Ye",
+   "Li Lyna Zhang",
+   "Ting Cao",
+   "Cheng Li",
+   "Mao Yang"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.AI"
+  ],
+  "created": "2024-10-22"
+ },
+ "2502.13179": {
+  "title": "PTQ1.61: Push the Real Limit of Extremely Low-Bit Post-Training Quantization Methods for Large Language Models",
+  "authors": [
+   "Jiaqi Zhao",
+   "Miao Zhang",
+   "Ming Wang",
+   "Yuzhang Shang",
+   "Kaihao Zhang",
+   "Weili Guan",
+   "Yaowei Wang",
+   "Min Zhang"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-08-06"
+ },
+ "2311.09755": {
+  "title": "On the Impact of Calibration Data in Post-training Quantization and Pruning",
+  "authors": [
+   "Miles Williams",
+   "Nikolaos Aletras"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL"
+  ],
+  "created": "2024-08-12"
+ },
+ "2402.16775": {
+  "title": "A Comprehensive Evaluation of Quantization Strategies for Large Language Models",
+  "authors": [
+   "Renren Jin",
+   "Jiangcun Du",
+   "Wuwei Huang",
+   "Wei Liu",
+   "Jian Luan",
+   "Bin Wang",
+   "Deyi Xiong"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2024-06-06"
+ },
+ "2411.02355": {
+  "title": "\"Give Me BF16 or Give Me Death\"? Accuracy-Performance Trade-Offs in LLM Quantization",
+  "authors": [
+   "Eldar Kurtic",
+   "Alexandre Marques",
+   "Shubhra Pandit",
+   "Mark Kurtz",
+   "Dan Alistarh"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2026-05-26"
+ },
+ "2505.20276": {
+  "title": "Does quantization affect models' performance on long-context tasks?",
+  "authors": [
+   "Anmol Mekala",
+   "Anirudh Atmakuru",
+   "Yixiao Song",
+   "Marzena Karpinska",
+   "Mohit Iyyer"
+  ],
+  "license": "cc-by",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2025-09-20"
+ },
+ "2506.12044": {
+  "title": "Why Do Some Inputs Break Low-Bit LLM Quantization?",
+  "authors": [
+   "Ting-Yun Chang",
+   "Muru Zhang",
+   "Jesse Thomason",
+   "Robin Jia"
+  ],
+  "license": "cc-by-nc-nd",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "created": "2025-09-24"
+ },
+ "2601.09555": {
+  "title": "Benchmarking Post-Training Quantization of Large Language Models under Microscaling Floating Point Formats",
+  "authors": [
+   "Manyi Zhang",
+   "Ji-Fu Li",
+   "Zhongao Sun",
+   "Haoli Bai",
+   "Hui-Ling Zhen",
+   "Zhenhua Dong",
+   "Xianzhi Yu"
+  ],
+  "license": "arxiv-nonexclusive",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "created": "2026-01-14"
+ }
+}

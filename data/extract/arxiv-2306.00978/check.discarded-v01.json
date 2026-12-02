@@ -1,0 +1,1917 @@
+{
+ "paper": "arxiv-2306.00978",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.1",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0001",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0002",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0003",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0004",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0005",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0006",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0007",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0008",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0009",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0010",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0011",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0012",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0013",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0014",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0015",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0016",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0017",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0018",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0019",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0020",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0021",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0022",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0023",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0024",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0025",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0026",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0027",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0028",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0029",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0030",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0031",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0032",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0033",
+   "status": "supported",
+   "rationale": "Value matches the correct column of Table 1 (INT3 g128, WikiText PPL per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0034",
+   "status": "partial",
+   "rationale": "Value matches r1, but the block only says proportion of changed Delta; 'quantization groups' is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0035",
+   "status": "partial",
+   "rationale": "Value matches r1, but the block only says proportion of changed Delta; 'quantization groups' is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0036",
+   "status": "partial",
+   "rationale": "Value matches r1, but the block only says proportion of changed Delta; 'quantization groups' is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0037",
+   "status": "partial",
+   "rationale": "Value matches r1, but the block only says proportion of changed Delta; 'quantization groups' is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0038",
+   "status": "partial",
+   "rationale": "Value matches r1, but the block only says proportion of changed Delta; 'quantization groups' is not stated in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0039",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0040",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0041",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0042",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0043",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0044",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0045",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0046",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0047",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0048",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0049",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0050",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0051",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0052",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0053",
+   "status": "supported",
+   "rationale": "Value matches the correct s column of Table 2 (OPT-6.7B)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0054",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0055",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0056",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0057",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0058",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0059",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0060",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0061",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0062",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0063",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0064",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0065",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0066",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0067",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0068",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0069",
+   "status": "partial",
+   "rationale": "Value matches the 's = 2' row, but '1% salient channels' is not stated in the Table 3 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0070",
+   "status": "partial",
+   "rationale": "Value matches the 's = 2' row, but '1% salient channels' is not stated in the Table 3 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0071",
+   "status": "partial",
+   "rationale": "Value matches the 's = 2' row, but '1% salient channels' is not stated in the Table 3 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0072",
+   "status": "partial",
+   "rationale": "Value matches the 's = 2' row, but '1% salient channels' is not stated in the Table 3 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0073",
+   "status": "partial",
+   "rationale": "Value matches the 's = 2' row, but '1% salient channels' is not stated in the Table 3 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0074",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0075",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0076",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0077",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0078",
+   "status": "supported",
+   "rationale": "Value matches the correct row/column of Table 3 (3-bit g128 per caption)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0079",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0080",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0081",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0082",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0083",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0084",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0085",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0086",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0087",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0088",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0089",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0090",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0091",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0092",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0093",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0094",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0095",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0096",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0097",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0098",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0099",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0100",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0101",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0102",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0103",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0104",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0105",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0106",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0107",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0108",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0109",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0110",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0111",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0112",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0113",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0114",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0115",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0116",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0117",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0118",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0119",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0120",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0121",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0122",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0123",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0124",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0125",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0126",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0127",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0128",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0129",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0130",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0131",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0132",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0133",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0134",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0135",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0136",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0137",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0138",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0139",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0140",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0141",
+   "status": "partial",
+   "rationale": "Value matches the Table 4 cell, but the WikiText-2 evaluation is not stated in the Table 4 block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0142",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell; models and AWQ stated in caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0143",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell; models and AWQ stated in caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0144",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell; models and AWQ stated in caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0145",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell; models and AWQ stated in caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0146",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell; models and AWQ stated in caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0147",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell; models and AWQ stated in caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0148",
+   "status": "supported",
+   "rationale": "FP16 value matches the table row for the stated shot column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0149",
+   "status": "supported",
+   "rationale": "FP16 value matches the table row for the stated shot column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0150",
+   "status": "supported",
+   "rationale": "FP16 value matches the table row for the stated shot column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0151",
+   "status": "supported",
+   "rationale": "FP16 value matches the table row for the stated shot column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0152",
+   "status": "supported",
+   "rationale": "FP16 value matches the table row for the stated shot column."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0153",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0154",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0155",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0156",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0157",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0158",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0159",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0160",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0161",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0162",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0163",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0164",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0165",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0166",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0167",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0168",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0169",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0170",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0171",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0172",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0173",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0174",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0175",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0176",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0177",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0178",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0179",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0180",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0181",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0182",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0183",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0184",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0185",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0186",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0187",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0188",
+   "status": "partial",
+   "rationale": "Value matches the table cell, but 'language part only' quantization is not stated in the block, caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0189",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0190",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0191",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0192",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0193",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0194",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0195",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0196",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0197",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0198",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0199",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0200",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0201",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0202",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0203",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0204",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0205",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0206",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0207",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0208",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0209",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0210",
+   "status": "supported",
+   "rationale": "Value matches VILA-7B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0211",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0212",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0213",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0214",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0215",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0216",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0217",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0218",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0219",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0220",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0221",
+   "status": "partial",
+   "rationale": "Value matches the VILA row, but the table never says that the plain VILA row is unquantized/FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0222",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0223",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0224",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0225",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0226",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0227",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0228",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0229",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0230",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0231",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0232",
+   "status": "supported",
+   "rationale": "Value matches VILA-13B-AWQ row; INT4-g128 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0233",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0234",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0235",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0236",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0237",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0238",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0239",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0240",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0241",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0242",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0243",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0244",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0245",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0246",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0247",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0248",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0249",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0250",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0251",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0252",
+   "status": "supported",
+   "rationale": "Value matches the Table 8 cell; INT4-g128 and models from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0253",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0254",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0255",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0256",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0257",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0258",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0259",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0260",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0261",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0262",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0263",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0264",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0265",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0266",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0267",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0268",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0269",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0270",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0271",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0272",
+   "status": "supported",
+   "rationale": "Value matches the Table 9 cell; INT2-g64 and WikiText-2 from caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0273",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0274",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0275",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0276",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0277",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0278",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0279",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0280",
+   "status": "partial",
+   "rationale": "Value matches a cell, but 'Pile' and 'Abstracts/Emails' are not in the block or caption; calibration/eval row-column labelling is also swapped/ambiguous in the extracted header (deltas in the cells support the assertion)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0281",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0282",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0283",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0284",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0285",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0286",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0287",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0288",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0289",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0290",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0291",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0292",
+   "status": "supported",
+   "rationale": "Value matches the Table 10 cell for the stated model, precision and platform."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0293",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0294",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0295",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0296",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0297",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0298",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0299",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0300",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0301",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0302",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0303",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0304",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0305",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0306",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0307",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0308",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0309",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0310",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0311",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0312",
+   "status": "partial",
+   "rationale": "Caption gives PPL 43.2 for the left panel but does not say the left panel is RTN (also conflicts with Table 1 RTN 23.54)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0313",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0314",
+   "status": "partial",
+   "rationale": "Block only says '(c) ... (PPL 13.0)'; OPT-6.7B, INT3 and group size 128 are not stated in block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0315",
+   "status": "partial",
+   "rationale": "Text says INT3 quantized models and Table 1; 'OPT models' is not stated in this block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0316",
+   "status": "partial",
+   "rationale": "Text says INT3 quantized models; 'OPT models' is not stated in this block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0317",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0318",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0319",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0320",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0321",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0322",
+   "status": "partial",
+   "rationale": "Numbers and s values match, but 'WikiText-2' is not stated in this block or its context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0323",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0324",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0325",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0326",
+   "status": "partial",
+   "rationale": "Text says approximated-gradient techniques give unstable convergence; 'straight-through style' is not stated."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0327",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0328",
+   "status": "partial",
+   "rationale": "Text says 'comparable performance' to mixed precision; 'matches' overstates."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0329",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0330",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0331",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0332",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0333",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0334",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0335",
+   "status": "partial",
+   "rationale": "Text says weight access dominates traffic, but never states weight-only is more effective than activation quantization."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0336",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0337",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0338",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0339",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0340",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0341",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0342",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0343",
+   "status": "partial",
+   "rationale": "Caption says Vicuna models under INT3-g128, GPT-4 protocol; 7B/13B and 80 questions are not stated in the caption or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0344",
+   "status": "partial",
+   "rationale": "Text says AWQ outperforms RTN/GPTQ across 7B-70B, but WikiText-2 and INT3/INT4 group-size-128 are not stated in this block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0345",
+   "status": "partial",
+   "rationale": "Text says AWQ is superior on Mistral and Mixtral; 7B, 8x7B and GQA are not stated in this block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0346",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0347",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0348",
+   "status": "partial",
+   "rationale": "4.57 to 1.17 and 4x are stated, but attributing 4.57 to RTN is not stated in this block (CIDEr is also not named)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0349",
+   "status": "partial",
+   "rationale": "Text says AWQ outperforms 'existing methods'; RTN and GPTQ are not named in the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0350",
+   "status": "partial",
+   "rationale": "Text says lossless on 11 benchmarks for VILA; INT4 g128 and 7B/13B are not stated in this block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0351",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0352",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0353",
+   "status": "partial",
+   "rationale": "Text says AWQ outperforms 'existing methods'; naming RTN and GPTQ is not supported by the block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0354",
+   "status": "partial",
+   "rationale": "Block says RTN fails and AWQ improves on GPTQ; INT2, group size 64, OPT and WikiText-2 are not stated in block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0355",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0356",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0357",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0358",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0359",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0360",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0361",
+   "status": "partial",
+   "rationale": "Caption says up to 3.1x for VILA-7B but does not say the baseline is FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0362",
+   "status": "partial",
+   "rationale": "Caption says up to 2.9x for VILA-13B but does not say the baseline is FP16."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0363",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0364",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0365",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0366",
+   "status": "partial",
+   "rationale": "Caption says 1.2-3.0x over 'existing systems'; the named systems (AutoGPTQ, llama.cpp, exllama) are not listed in block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0367",
+   "status": "partial",
+   "rationale": "Caption says at least 2.6x over AutoGPTQ for general-purpose and coding LLMs; the model names are not listed in block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0368",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0369",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0370",
+   "status": "partial",
+   "rationale": "Text says 52 to 62 tokens/s via FP16 kernel fusion; that 52 is the Huggingface FP16 speed is only implied."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0371",
+   "status": "partial",
+   "rationale": "Text gives 52 tokens/s as the starting speed but does not explicitly say it is the Huggingface FP16 implementation."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0372",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0373",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0374",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0375",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0376",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0377",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0378",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0379",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0380",
+   "status": "partial",
+   "rationale": "Text gives 0.7 tokens/s for 7B models on Raspberry Pi 4B; '4-bit' is not stated in this block or context."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0381",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2306.00978-0382",
+   "status": "supported",
+   "rationale": "Statement is stated in the block text/caption as written, with its conditions."
+  }
+ ]
+}

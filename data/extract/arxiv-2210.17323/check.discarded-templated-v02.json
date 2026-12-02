@@ -1,0 +1,1267 @@
+{
+ "paper": "arxiv-2210.17323",
+ "checker": "claude-sonnet-5-5",
+ "spec_version": "0.2",
+ "verdicts": [
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0001",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0002",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0003",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0004",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0005",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0006",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0007",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0008",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0009",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0010",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0011",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0012",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0013",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0014",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0015",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0016",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0017",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0018",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0019",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0020",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0021",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0022",
+   "status": "supported",
+   "rationale": "Value matches the Table 1 cell for this method/column per header r0; setup stated in b0093."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0023",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0024",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0025",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0026",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0027",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0028",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0029",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0030",
+   "status": "supported",
+   "rationale": "Value matches Table 2 runtime cell; single A100 80GB, C4 128 samples stated in b0094/b0090."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0031",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0032",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0033",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0034",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0035",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0036",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0037",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0038",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0039",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0040",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0041",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0042",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0043",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0044",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0045",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0046",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0047",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0048",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0049",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0050",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0051",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0052",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0053",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0054",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0055",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0056",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0057",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0058",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0059",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0060",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0061",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0062",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0063",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0064",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0065",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0066",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0067",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0068",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0069",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0070",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0071",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0072",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0073",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0074",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0075",
+   "status": "supported",
+   "rationale": "Value matches the Table 3 cell for this model column and method order (WikiText2 per caption; per-row/C4 setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0076",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0077",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0078",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0079",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0080",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0081",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0082",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0083",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0084",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0085",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0086",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0087",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0088",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0089",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0090",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0091",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0092",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0093",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0094",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0095",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0096",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0097",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0098",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0099",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0100",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0101",
+   "status": "supported",
+   "rationale": "Value matches the Table 4 cell for this BLOOM size and method order (WikiText2 per caption; setup in b0090/b0092)."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0102",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0103",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0104",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0105",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0106",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0107",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0108",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0109",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0110",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0111",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0112",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0113",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0114",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0115",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0116",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0117",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0118",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0119",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0120",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0121",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0122",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0123",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0124",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0125",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0126",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0127",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0128",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0129",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0130",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0131",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0132",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0133",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0134",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0135",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0136",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0137",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0138",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0139",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0140",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0141",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0142",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0143",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0144",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0145",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0146",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0147",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0148",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0149",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0150",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0151",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0152",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0153",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0154",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0155",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0156",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0157",
+   "status": "supported",
+   "rationale": "Value matches the Table 5 cell for this method row and model/task column per r0/r1."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0158",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0159",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0160",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0161",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0162",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0163",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0164",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0165",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0166",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0167",
+   "status": "supported",
+   "rationale": "Value matches Table 6 merged row (A6000 first, A100 second); batch 1, length 128 in caption; GPU counts in b0114."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0168",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0169",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0170",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0171",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0172",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0173",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0174",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0175",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0176",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0177",
+   "status": "supported",
+   "rationale": "Value matches the Table 7 cell for this model row and column; 2-bit/WikiText2 per caption."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0178",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0179",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0180",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0200",
+   "status": "partial",
+   "rationale": "Abstract says 'more than doubles the compression gains relative to previously-proposed one-shot methods, preserving accuracy'; the round-to-nearest example and 'at similar accuracy' are not stated in this block."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0201",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0181",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0182",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0207",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0244",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0183",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0220",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0184",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0185",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0216",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0217",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0218",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0219",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0186",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0187",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0221",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0222",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0223",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0224",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0225",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0227",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0188",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0189",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0190",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0191",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0192",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0193",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0235",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0194",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0195",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0196",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0239",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0240",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0197",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0198",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0199",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0228",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0229",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0202",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0203",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0204",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0205",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0206",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0208",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0245",
+   "status": "partial",
+   "rationale": "Text hedges ('Most likely, this is because...'); statement presents the explanation as established fact and paraphrases it loosely."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0209",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0210",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0246",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0211",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0212",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0249",
+   "status": "partial",
+   "rationale": "Text says repeated applications of Equation (5) accumulate errors; nothing in the allowed blocks identifies Eq. (5) as the block inverse-Hessian update."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0250",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0213",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0214",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0251",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0252",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0215",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0226",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0230",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0231",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0232",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0233",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0234",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0236",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0237",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0238",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0241",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0242",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0243",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0247",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  },
+  {
+   "assertion_id": "assertion:arxiv-2210.17323-0248",
+   "status": "supported",
+   "rationale": "Stated in the cited block as written."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "accepted": 252,
+ "rejected": 0,
+ "reasons": {},
+ "warnings": [
+  "b0113: non-standard condition keys ['batch_size', 'generation_length', 'num_gpus']",
+  "b0113: non-standard condition keys ['batch_size', 'generation_length', 'num_gpus']",
+  "b0113: non-standard condition keys ['baseline', 'batch_size', 'generation_length']",
+  "b0113: non-standard condition keys ['batch_size', 'generation_length', 'num_gpus']",
+  "b0113: non-standard condition keys ['batch_size', 'generation_length', 'num_gpus']",
+  "b0113: non-standard condition keys ['baseline', 'batch_size', 'generation_length']",
+  "b0006: non-standard condition keys ['baseline']",
+  "b0006: non-standard condition keys ['baseline']",
+  "b0058: non-standard condition keys ['model_size']",
+  "b0094: non-standard condition keys ['model_size']",
+  "b0114: non-standard condition keys ['baseline']",
+  "b0114: non-standard condition keys ['num_gpus']"
+ ],
+ "rejected_items": []
+}
