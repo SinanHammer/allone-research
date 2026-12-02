@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>评测标注</title>
+<style>
+:root {
+  --bg: #f7f7f5; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e2dd;
+  --accent: #2f5fd0; --accent-soft: #e8eefc; --ok: #1f8a4c; --warn: #b7791f; --bad: #c53030;
+  --mark: #fff1a8; --chip: #f0efea;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161615; --panel: #1f1f1d; --text: #ecebe7; --muted: #a09f99; --line: #34332f;
+    --accent: #7ea2ff; --accent-soft: #23304f; --ok: #4cc283; --warn: #e2b04a; --bad: #f07575;
+    --mark: #5a4b12; --chip: #2a2a27; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.55 -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+header { position: sticky; top: 0; z-index: 2; background: var(--panel); border-bottom: 1px solid var(--line);
+  padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+header h1 { font-size: 16px; margin: 0; font-weight: 600; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab { border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 8px;
+  padding: 5px 10px; cursor: pointer; font-size: 14px; }
+.tab.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.progress { flex: 1; min-width: 160px; display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+.bar { flex: 1; height: 6px; background: var(--chip); border-radius: 3px; overflow: hidden; }
+.bar > div { height: 100%; background: var(--accent); }
+label.toggle { font-size: 13px; color: var(--muted); display: flex; gap: 4px; align-items: center; cursor: pointer; }
+main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 8px; }
+.badge { display: inline-block; padding: 1px 8px; border-radius: 10px; background: var(--chip); font-size: 12px; }
+.statement { font-size: 18px; line-height: 1.5; margin: 4px 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.chip { background: var(--chip); border-radius: 6px; padding: 2px 8px; font-size: 12.5px; font-family: ui-monospace, Consolas, monospace; }
+h3 { font-size: 13px; color: var(--muted); font-weight: 600; margin: 14px 0 6px; text-transform: none; }
+.source { white-space: pre-wrap; font-size: 13.5px; background: var(--bg); border: 1px solid var(--line);
+  border-radius: 8px; padding: 10px 12px; max-height: 320px; overflow: auto; font-family: ui-monospace, Consolas, monospace; }
+mark { background: var(--mark); color: inherit; border-radius: 2px; }
+details summary { cursor: pointer; color: var(--muted); font-size: 13px; margin-top: 8px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+.side { border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.side .tag { font-weight: 700; color: var(--accent); margin-right: 6px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.actions button { border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 8px;
+  padding: 8px 12px; cursor: pointer; font-size: 14px; }
+.actions button:hover { border-color: var(--accent); }
+.actions button.sel { background: var(--accent); color: #fff; border-color: var(--accent); }
+.actions kbd { font-size: 11px; color: var(--muted); margin-left: 4px; }
+.actions button.sel kbd { color: #dfe7ff; }
+.reasons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.reasons button { border: 1px dashed var(--line); background: transparent; color: var(--muted); border-radius: 14px;
+  padding: 3px 10px; cursor: pointer; font-size: 12.5px; }
+.reasons button.on { border-style: solid; border-color: var(--warn); color: var(--warn); }
+textarea { width: 100%; margin-top: 10px; min-height: 52px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg); color: var(--text); padding: 8px; font: inherit; font-size: 14px; }
+.nav { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; color: var(--muted); font-size: 13px; }
+.nav button { border: none; background: none; color: var(--accent); cursor: pointer; font-size: 14px; padding: 4px 0; }
+.status { font-size: 13px; }
+.status.ok { color: var(--ok); } .status.err { color: var(--bad); }
+a { color: var(--accent); }
+.guide { margin-top: 18px; font-size: 13.5px; color: var(--muted); }
+.guide dt { color: var(--text); font-weight: 600; margin-top: 6px; }
+.guide dd { margin: 0 0 4px 0; }
+.missing { margin-top: 18px; }
+.missing input { width: 90px; border: 1px solid var(--line); border-radius: 6px; padding: 5px; background: var(--bg); color: var(--text); }
+.empty { text-align: center; color: var(--muted); padding: 60px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>评测标注</h1>
+  <div class="tabs" id="tabs"></div>
+  <div class="progress"><span id="count">–</span><div class="bar"><div id="barfill" style="width:0"></div></div></div>
+  <label class="toggle"><input type="checkbox" id="onlyOpen" checked> 只看未标注</label>
+</header>
+<main>
+  <div class="card" id="card"><div class="empty">加载中…</div></div>
+  <div class="nav">
+    <button id="prev">← 上一条</button>
+    <span id="pos"></span>
+    <span class="status" id="status"></span>
+    <button id="next">下一条 →</button>
+  </div>
+  <div id="guide" class="guide"></div>
+</main>
+<script>
+const EXTRACTION = [
+  ["correct", "正确", "1"], ["partial", "部分正确", "2"], ["wrong", "错误", "3"], ["skip", "跳过", "s"]];
+const IDENTITY = [
+  ["same", "相同", "1"], ["refines", "一条细化另一条", "2"], ["conditions_differ", "条件不同", "3"],
+  ["contradicts", "矛盾", "4"], ["different", "不同命题", "5"], ["skip", "跳过", "s"]];
+const REASON_NAMES = {number: "数值", condition: "条件", scope_or_hedge: "范围/限定语", citation_flag: "引用标记",
+  not_a_claim: "不是结论", locator: "位置", other: "其他"};
+const GUIDES = {
+  extraction: [
+    ["正确", "陈述被所引原文完整支持：数值、模型、方法、设置、范围和语气都对得上。"],
+    ["部分正确", "核心对，但有偏差：漏了或多了条件、夸大或缩小范围、丢掉“可能”等限定语、表格行列对应要靠猜。请勾选原因。"],
+    ["错误", "数值错、张冠李戴（值属于别的方法/模型/设置）、原文没这么说，或者根本不是论文的结论。"],
+    ["判断依据", "只看本条给出的原文块和条件来源块；需要时点“打开 PDF”核对原页。不必判断论文本身对不对。"],
+  ],
+  identity: [
+    ["相同", "同一个命题：同一对象、同一结论、同样的范围、条件和语气，可以合并成一条。"],
+    ["一条细化另一条", "一条是另一条更具体、且一致的情形（例如特定模型上的结果 vs 一般规律）。"],
+    ["条件不同", "说的是同一件事的测量，但实验条件不同（模型尺寸、位宽、序列长度、校准集……），不能合并。"],
+    ["矛盾", "在相同或重叠的条件下，结论互不相容。不同条件下结果不同不算矛盾。"],
+    ["不同命题", "不是同一件事。"],
+  ],
+};
+let sets = [], cur = null, data = null, order = [], idx = 0, state = {};
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+  if (!r.ok) throw new Error((await r.json()).error || r.status);
+  return r.json();
+}
+
+async function loadSets() {
+  sets = await api("/api/sets");
+  $("tabs").innerHTML = sets.map((s) => `<button class="tab" data-n="${s.name}">${s.kind === "extraction" ? "抽取" : "同一性"} · ${esc(s.name)}</button>`).join("");
+  document.querySelectorAll(".tab").forEach((b) => b.onclick = () => openSet(b.dataset.n));
+  let last = null;
+  try { last = localStorage.getItem("eval.set"); } catch (e) {}
+  openSet(sets.some((s) => s.name === last) ? last : sets[0].name);
+}
+
+async function openSet(name) {
+  cur = name;
+  try { localStorage.setItem("eval.set", name); } catch (e) {}
+  document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("on", b.dataset.n === name));
+  data = await api("/api/set/" + name);
+  state = {};
+  buildOrder();
+  idx = 0;
+  renderGuide();
+  render();
+}
+
+function buildOrder() {
+  const only = $("onlyOpen").checked;
+  order = data.items.map((_, i) => i).filter((i) => !only || !data.labels[data.items[i].item_id]);
+  if (!order.length) order = data.items.map((_, i) => i);
+}
+
+function highlight(text, quote) {
+  // keep the block's line breaks (table rows); match the quote with flexible whitespace
+  const t = esc(text);
+  if (!quote) return t;
+  const words = esc(quote.replace(/^r\d+:\s*/, "")).trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return t;
+  const re = new RegExp(words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+"));
+  const m = t.match(re);
+  if (!m) return t;
+  return t.slice(0, m.index) + "<mark>" + m[0] + "</mark>" + t.slice(m.index + m[0].length);
+}
+
+function pdfLink(paper, page) {
+  return `<a href="/pdf/${encodeURIComponent(paper)}${page ? "#page=" + page : ""}" target="_blank" rel="noopener">打开 PDF${page ? " 第 " + page + " 页" : ""}</a>`;
+}
+
+function chipsOf(conds, qty) {
+  const parts = Object.entries(conds || {}).map(([k, v]) => `<span class="chip">${esc(k)}=${esc(v)}</span>`);
+  if (qty && qty.value !== undefined && qty.value !== null) parts.unshift(`<span class="chip">${esc(qty.property)} = ${esc(qty.value)}${esc(qty.unit || "")}</span>`);
+  return parts.join("");
+}
+
+function render() {
+  const total = data.items.length, done = Object.keys(data.labels).length;
+  $("count").textContent = `${done} / ${total}`;
+  $("barfill").style.width = (100 * done / total) + "%";
+  if (!order.length) { $("card").innerHTML = `<div class="empty">这个集合已全部标完。</div>`; return; }
+  const it = data.items[order[idx]];
+  const prev = data.labels[it.item_id];
+  const s = state[it.item_id] || (state[it.item_id] = {
+    label: prev?.label || null, reasons: new Set(prev?.reasons || []), note: prev?.note || ""});
+  $("pos").textContent = `第 ${idx + 1} / ${order.length} 条${prev ? " · 已标注" : ""}`;
+  const buttons = (data.kind === "extraction" ? EXTRACTION : IDENTITY).map(([v, name, key]) =>
+    `<button data-v="${v}" class="${s.label === v ? "sel" : ""}">${name}<kbd>${key}</kbd></button>`).join("");
+  const reasons = data.kind === "extraction" ? `<div class="reasons">${data.reasons.map((r) =>
+    `<button data-r="${r}" class="${s.reasons.has(r) ? "on" : ""}">${REASON_NAMES[r] || r}</button>`).join("")}</div>` : "";
+  let body;
+  if (data.kind === "extraction") {
+    const loc = [it.page ? "第 " + it.page + " 页" : "", it.table || "", it.section || ""].filter(Boolean).join(" · ");
+    body = `
+      <div class="meta"><span class="badge">${esc(it.granularity)}</span>${it.is_citation ? '<span class="badge">转述他人结果</span>' : ""}
+        <span>${esc(it.paper)} · ${esc(it.title)}</span></div>
+      <div class="statement">${esc(it.statement)}</div>
+      <div class="chips">${chipsOf(it.conditions, it.quantity)}</div>
+      <h3>所引原文（${esc(loc)} · ${pdfLink(it.paper, it.page)}）</h3>
+      <div class="source">${highlight(it.block_text, it.quote)}</div>
+      ${it.condition_texts?.length ? `<details><summary>条件来源块（${it.condition_texts.length}）</summary>${it.condition_texts.map((t) => `<div class="source" style="margin-top:6px">${esc(t)}</div>`).join("")}</details>` : ""}
+      <details class="missing"><summary>这篇论文漏抽了重要结论？</summary>
+        <textarea id="missText" placeholder="写下漏掉的结论（尽量带上数值和条件）"></textarea>
+        <div style="margin-top:6px">页码 <input id="missPage" type="number" min="1"> <button id="missSave">记录</button></div>
+      </details>`;
+  } else {
+    const side = (x, tag) => `<div class="side"><div class="meta"><span class="tag">${tag}</span>${esc(x.paper)} · ${pdfLink(x.paper, x.page)}${x.table ? " · " + esc(x.table) : ""}</div>
+      <div class="statement" style="font-size:16px">${esc(x.statement)}</div>
+      <h3>原文</h3><div class="source">${esc(x.quote)}</div></div>`;
+    body = `<div class="cols">${side(it.a, "A")}${side(it.b, "B")}</div>`;
+  }
+  $("card").innerHTML = body + `<div class="actions">${buttons}</div>${reasons}
+    <textarea id="note" placeholder="备注（可选）">${esc(s.note)}</textarea>`;
+  document.querySelectorAll(".actions button").forEach((b) => b.onclick = () => choose(b.dataset.v));
+  document.querySelectorAll(".reasons button").forEach((b) => b.onclick = () => {
+    s.reasons.has(b.dataset.r) ? s.reasons.delete(b.dataset.r) : s.reasons.add(b.dataset.r);
+    b.classList.toggle("on");
+  });
+  $("note").oninput = (e) => s.note = e.target.value;
+  const ms = $("missSave");
+  if (ms) ms.onclick = async () => {
+    const text = $("missText").value.trim();
+    if (!text) return;
+    try { await api("/api/missing", {paper: it.paper, text, page: Number($("missPage").value) || null});
+      $("missText").value = ""; flash("已记录漏抽结论", true); } catch (e) { flash("保存失败：" + e.message, false); }
+  };
+}
+
+async function choose(v) {
+  const it = data.items[order[idx]];
+  const s = state[it.item_id];
+  s.label = v;
+  try {
+    const rec = await api("/api/label", {set: cur, item_id: it.item_id, label: v, reasons: [...s.reasons], note: s.note});
+    data.labels[it.item_id] = rec;
+    flash("已保存", true);
+    if (idx < order.length - 1) idx++;
+    render();
+  } catch (e) { flash("保存失败：" + e.message, false); }
+}
+
+function flash(msg, ok) {
+  const el = $("status"); el.textContent = msg; el.className = "status " + (ok ? "ok" : "err");
+  clearTimeout(flash.t); flash.t = setTimeout(() => el.textContent = "", 1800);
+}
+
+function renderGuide() {
+  $("guide").innerHTML = `<details open><summary>标注说明</summary><dl>${GUIDES[data.kind].map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join("")}</dl>
+    <p>快捷键：数字键选择标签（保存后自动跳到下一条），s 跳过，← → 翻页。结果直接写入 eval/labels/，可以随时关掉页面，下次接着标。</p></details>`;
+}
+
+document.addEventListener("keydown", (e) => {
+  if (["TEXTAREA", "INPUT"].includes(document.activeElement.tagName)) return;
+  const opts = data?.kind === "extraction" ? EXTRACTION : IDENTITY;
+  const hit = opts?.find(([, , k]) => k === e.key);
+  if (hit) { choose(hit[0]); e.preventDefault(); }
+  else if (e.key === "ArrowRight" && idx < order.length - 1) { idx++; render(); }
+  else if (e.key === "ArrowLeft" && idx > 0) { idx--; render(); }
+});
+$("prev").onclick = () => { if (idx > 0) { idx--; render(); } };
+$("next").onclick = () => { if (idx < order.length - 1) { idx++; render(); } };
+$("onlyOpen").onchange = () => { buildOrder(); idx = 0; render(); };
+loadSets().catch((e) => $("card").innerHTML = `<div class="empty">无法连接标注服务器：${esc(e.message)}</div>`);
+</script>
+</body>
+</html>
