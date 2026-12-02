@@ -65,12 +65,14 @@ class KB:
     # ------------------------------------------------------------------ search
 
     def search(self, text: str = "", *, model=None, method=None, task=None, metric=None,
-               min_level: int = 0, limit: int = 10) -> list[ClaimView]:
+               min_level: int = 0, limit: int = 10, granularities: Optional[set[str]] = None) -> list[ClaimView]:
         q = {t: 1.0 for t in _tokens(text) if t in self.idf_vocab}
         filt = {"model": norm_model(model), "method": norm_method(method), "eval_task": norm_task(task)}
         hits = []
         for c, v in zip(self.claims, self.vecs):
             if c.verification.level < min_level:
+                continue
+            if granularities and c.granularity.value not in granularities:
                 continue
             if any(val and _cond(c, key) != val for key, val in filt.items()):
                 continue

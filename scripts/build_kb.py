@@ -305,6 +305,19 @@ def main() -> None:
     for i in range(0, len(rels), 500):
         store.submit(rels[i:i + 500], author=ACTOR, rationale="relations from matching")
 
+    # ---- concept layer (learning paths): screened model-proposed concepts and prerequisite edges
+    from kb.concepts import load as load_concepts, screen as screen_concepts, to_records as concept_records
+
+    cpath = ROOT / "data" / "kb" / "views" / "concepts.json"
+    if cpath.exists():
+        short_ids = {c.id.split(":", 1)[1] for c in store.all_latest("claim")}
+        cons, edges, cproblems = screen_concepts(load_concepts(cpath), short_ids)
+        c_ents, c_rels, _ = concept_records(cons, edges, {e.id for e in store.all_latest("entity")})
+        store.submit(c_ents, author=ACTOR, rationale="concept entities") if c_ents else None
+        store.submit(c_rels, author=ACTOR, rationale="prerequisite edges") if c_rels else None
+        print(f"concepts: {len(cons)} ({len(c_ents)} new entities), prerequisite edges {len(c_rels)}; "
+              f"screening problems {len(cproblems)} {cproblems[:3]}")
+
     review_path = db.parent / ("match_review.jsonl" if not cutoff else f"match_review.before-{cutoff}.jsonl")
     with review_path.open("w", encoding="utf-8") as f:
         for r in result.review:

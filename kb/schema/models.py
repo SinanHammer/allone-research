@@ -433,6 +433,8 @@ class RelationType(str, Enum):
     GENERALIZES = "generalizes"
     EQUIVALENT = "equivalent"
     SUPERSEDED_BY = "superseded_by"
+    # concept structure for learning paths: subject entity requires understanding object entity
+    PREREQUISITE = "prerequisite"
 
 
 # allowed (subject kinds, object kinds) per relation type
@@ -446,6 +448,7 @@ RELATION_ENDPOINTS: dict[RelationType, tuple[frozenset[str], frozenset[str]]] = 
     RelationType.GENERALIZES: (frozenset({"claim"}), frozenset({"claim"})),
     RelationType.EQUIVALENT: (frozenset({"claim"}), frozenset({"claim"})),
     RelationType.SUPERSEDED_BY: (frozenset({"claim"}), frozenset({"claim"})),
+    RelationType.PREREQUISITE: (frozenset({"entity"}), frozenset({"entity"})),
 }
 
 SYMMETRIC_RELATIONS = frozenset({RelationType.CONTRADICTS, RelationType.EQUIVALENT})
@@ -459,9 +462,13 @@ class Relation(Record):
     object: str
     active: bool = Field(default=True, description="retract by writing a new version with active=False")
     note: Optional[str] = None
+    cites: tuple[str, ...] = Field(default=(), description="claims that ground this relation (e.g. a prerequisite edge)")
 
     @model_validator(mode="after")
     def _endpoints(self) -> "Relation":
+        _check_ids(self.cites, "claim", "cites")
+        if self.relation_type == RelationType.PREREQUISITE and not self.cites:
+            raise ValueError("a prerequisite edge must cite the claims that ground it")
         subj_kinds, obj_kinds = RELATION_ENDPOINTS[self.relation_type]
         sk, ok = kind_of(self.subject), kind_of(self.object)
         if sk not in subj_kinds or ok not in obj_kinds:

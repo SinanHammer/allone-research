@@ -304,7 +304,7 @@ def _references(rec: Record) -> list[str]:
         v = getattr(rec, field, None)
         if v:
             refs.append(v)
-    for field in ("entities", "assertions", "evidence", "based_on"):
+    for field in ("entities", "assertions", "evidence", "based_on", "cites"):
         refs.extend(getattr(rec, field, ()) or ())
     for r in refs:
         kind_of(r)  # validates shape
