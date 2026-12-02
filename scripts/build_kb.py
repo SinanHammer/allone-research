@@ -137,10 +137,38 @@ def apply_semantic_decisions(claims: list[Claim]) -> tuple[list[Relation], int]:
     return rels, n_merged
 
 
+def arxiv_month(key: str):
+    """First-submission month from the arXiv id ('arxiv-2306.00978' -> 2023-06-01). The OAI
+    `created` date and OpenAlex dates describe the latest version, not first availability."""
+    import re
+    m = re.match(r"arxiv-(\d{2})(\d{2})\.", key)
+    return date(2000 + int(m.group(1)), int(m.group(2)), 1) if m else None
+
+
+# entities that did not exist before a cutoff: (term regex, first public month)
+LATER_ENTITIES = [
+    (r"llama[\s-]*2|llama2", date(2023, 7, 1)), (r"llama[\s-]*3|llama3", date(2024, 4, 1)),
+    (r"mistral", date(2023, 9, 1)), (r"mixtral", date(2023, 12, 1)), (r"\bvila\b", date(2023, 12, 1)),
+    (r"qwen", date(2023, 8, 1)), (r"command[\s-]*r", date(2024, 3, 1)), (r"codellama|code llama", date(2023, 8, 1)),
+    (r"omniquant|quarot|quip#|spinquant|aqlm|squeezellm", date(2023, 6, 1)),
+]
+
+
+def leaks_after(item: dict, cutoff) -> bool:
+    """True if an assertion mentions something that only appeared on/after the cutoff (later paper
+    versions add such results; they must not enter a pre-cutoff knowledge base)."""
+    import re
+    text = (item["statement"] + " " + json.dumps(item.get("conditions") or {})).lower()
+    return any(first >= cutoff and re.search(pat, text) for pat, first in LATER_ENTITIES)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=str(ROOT / "data" / "kb" / "kb.sqlite"))
+    ap.add_argument("--before", help="only papers first submitted before this date (YYYY-MM-DD), for backtests")
+    ap.add_argument("--no-writeback", action="store_true", help="do not replay the write-back log")
     args = ap.parse_args()
+    cutoff = date.fromisoformat(args.before) if args.before else None
     db = Path(args.db)
     db.parent.mkdir(parents=True, exist_ok=True)
     if db.exists():
@@ -151,11 +179,18 @@ def main() -> None:
                 for r in (json.loads(l) for l in (ROOT / "data" / "corpus" / "manifest.jsonl").open(encoding="utf-8"))}
     keys = sorted(p.name for p in (ROOT / "data" / "extract").iterdir()
                   if p.name.startswith("arxiv-") and (p / "checked.jsonl").exists())
+    if cutoff:
+        keys = [k for k in keys if arxiv_month(k) and arxiv_month(k) < cutoff]
+    leaked = 0
 
     items: list[dict] = []  # validated items with paper key and check status
     for key in keys:
         ex = ROOT / "data" / "extract" / key
         validated = [json.loads(l) for l in (ex / "validated.jsonl").open(encoding="utf-8")]
+        if cutoff:
+            n0 = len(validated)
+            validated = [v for v in validated if not leaks_after(v, cutoff)]
+            leaked += n0 - len(validated)
         checked = {json.loads(l)["id"]: json.loads(l) for l in (ex / "checked.jsonl").open(encoding="utf-8")}
         src = source_from_manifest(manifest[key], key)
         v1 = [Assertion.model_validate(v["assertion"]) for v in validated]
@@ -270,7 +305,7 @@ def main() -> None:
     for i in range(0, len(rels), 500):
         store.submit(rels[i:i + 500], author=ACTOR, rationale="relations from matching")
 
-    review_path = ROOT / "data" / "kb" / "match_review.jsonl"
+    review_path = db.parent / ("match_review.jsonl" if not cutoff else f"match_review.before-{cutoff}.jsonl")
     with review_path.open("w", encoding="utf-8") as f:
         for r in result.review:
             a, b = result.groups[r["a"]], result.groups[r["b"]]
@@ -291,8 +326,10 @@ def main() -> None:
     from kb.verify import apply_to_store
     from kb.writeback import OpLog, replay
 
+    if cutoff:
+        print(f"backtest build: {len(keys)} papers before {cutoff}; {leaked} assertions dropped for mentioning later entities")
     log = OpLog(ROOT / "data" / "writeback" / "oplog.jsonl")
-    if log.read():
+    if log.read() and not args.no_writeback:
         # levels first, so replayed refutations of level >= 2 claims are held for review exactly as
         # they were when first written; then levels again with the write-back evidence included
         apply_to_store(store)

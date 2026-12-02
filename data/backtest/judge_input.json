@@ -1,0 +1,155 @@
+{
+ "cutoff": "2023-07-01",
+ "hypotheses": [
+  {
+   "hypothesis_id": "h001",
+   "statement": "LoRA fine-tuning on top of a GPTQ-quantized 3-bit (or 2-bit) frozen base model, QLoRA-style, will recover most of the quantization loss: 3-bit g128 LLaMA-7B plus LoRA will match or beat 4-bit GPTQ without fine-tuning on perplexity and MMLU.",
+   "prediction": "Later papers on quantization-aware LoRA report that adapters trained on low-bit GPTQ bases close more than half the gap to FP16, with the largest gains at 2-3 bits."
+  },
+  {
+   "hypothesis_id": "h002",
+   "statement": "On LLaMA-7B and LLaMA-13B, W4A8 quantization (4-bit group-128 weights via GPTQ or AWQ applied after a SmoothQuant-style smoothing with alpha about 0.8, and per-token dynamic INT8 activations) will be within 0.3 WikiText-2 perplexity of the same W4A16 model.",
+   "prediction": "LLaMA-7B W4A8 g128 WikiText-2 at most 6.1 (W4A16 GPTQ/AWQ about 5.8-6.2), with zero-shot accuracy within 1 point of W4A16; the combination without smoothing is at least 0.3 worse."
+  },
+  {
+   "hypothesis_id": "h003",
+   "statement": "Applying AWQ-style activation-aware per-channel scaling before GPTQ's Hessian-based rounding (AWQ then GPTQ) at 3-bit weight-only, group size 128, will give lower WikiText-2 perplexity on LLaMA-7B and LLaMA-13B than either AWQ or GPTQ alone.",
+   "prediction": "A later paper reports the combined pipeline beating the better of AWQ/GPTQ by roughly 0.1-0.4 perplexity at 3-bit g128 on LLaMA-7B/13B, with a smaller (<0.05) gain at 4-bit."
+  },
+  {
+   "hypothesis_id": "h004",
+   "statement": "Instruction-tuned/chat models (e.g. Vicuna, Alpaca derivatives of LLaMA) will show the same near-lossless 4-bit g128 behaviour on perplexity, but at 3-bit their instruction-following quality (GPT-4-judged or MT-Bench-style scores) will degrade proportionally more than base-model perplexity and zero-shot accuracy suggest.",
+   "prediction": "Later evaluations of quantized chat models show 4-bit chat scores within a few percent of FP16, but 3-bit losses of 10%+ in judged quality while perplexity rises only ~1 point."
+  },
+  {
+   "hypothesis_id": "h005",
+   "statement": "SmoothQuant's mechanism (migrating activation difficulty into weights) is not enough for 4-bit activations: W4A4 with SmoothQuant smoothing (any alpha) and per-token INT4 activations on LLaMA-7B will raise WikiText-2 perplexity to more than 2x FP16.",
+   "prediction": "LLaMA-7B W4A4 with SmoothQuant + RTN or GPTQ weights: WikiText-2 above 12 (FP16 5.68) for every alpha in 0.3-0.9; reaching under 1.5x FP16 at W4A4 requires extra machinery beyond smoothing (e.g. mixed precision for outlier channels or learned transforms)."
+  },
+  {
+   "hypothesis_id": "h006",
+   "statement": "Falcon-7B/40B (multi-query attention, trained on RefinedWeb) will quantize to 4-bit g128 with GPTQ/AWQ within about 0.3 WikiText-2 perplexity of FP16, as OPT, BLOOM and LLaMA do, but will be more sensitive than LLaMA of similar size at 3-bit.",
+   "prediction": "Later papers including Falcon show near-lossless 4-bit and a larger-than-LLaMA degradation at 3-bit."
+  },
+  {
+   "hypothesis_id": "h007",
+   "statement": "The claim that accuracy-based zero-shot tasks tolerate quantization will fail for multi-step reasoning: LLaMA-13B/65B quantized to 3-bit g128 with AWQ or GPTQ (WikiText-2 increase at most 0.6) will lose at least 3x as many points (relative) on GSM8K chain-of-thought accuracy as on the average of commonsense zero-shot tasks (PIQA, HellaSwag, WinoGrande, ARC).",
+   "prediction": "For LLaMA-13B W3 g128 (AWQ or GPTQ), commonsense zero-shot average drops by at most 1.5 points, while 8-shot GSM8K drops by at least 15% relative (e.g. 17 to at most 14.5); the 4-bit g128 drop on GSM8K is at least 2x the commonsense drop."
+  },
+  {
+   "hypothesis_id": "h008",
+   "statement": "On LLaMA-7B under INT3 group-size-128 RTN weight quantization, keeping the 1% of input channels with the largest average activation magnitude in FP16 will recover at least half of the RTN-to-FP16 WikiText-2 perplexity gap, while keeping the 1% of channels with the largest weight norm (or random channels) will recover less than 20% of it.",
+   "prediction": "LLaMA-7B W3 g128 WikiText-2: RTN about 7.0, RTN+1% activation-selected FP16 at or below 6.35, RTN+1% weight-norm-selected or random FP16 at or above 6.75 (FP16 5.68)."
+  },
+  {
+   "hypothesis_id": "h009",
+   "statement": "For code LLMs (e.g. StarCoder-15B or CodeGen-16B), INT4 group-128 AWQ will keep HumanEval pass@1 within 1 point of FP16, while INT3 g128 GPTQ calibrated on generic text (C4) will lose at least 3 points more than INT3 AWQ.",
+   "prediction": "HumanEval pass@1: AWQ W4 g128 drop at most 1.0; at W3 g128, AWQ drop at most 3 points and GPTQ (C4 calibration) drop at least 6 points; GPTQ calibrated on code narrows the gap to at most 2 points."
+  },
+  {
+   "hypothesis_id": "h010",
+   "statement": "SmoothQuant-O3 (per-tensor static activation scales), reported lossless on OPT-175B, will not be lossless on LLaMA-65B or Falcon-40B: it will raise WikiText-2 perplexity by at least 0.3 and cut average zero-shot accuracy by at least 1 point, whereas per-token dynamic SmoothQuant (O1) stays within 0.1 perplexity.",
+   "prediction": "LLaMA-65B SmoothQuant-O3 WikiText-2 increase at least 0.3 (vs about 0.03 for the per-token variant); on Falcon-40B, O3 degrades by at least 0.2; the gap to O1 is largest on long-sequence evaluations."
+  },
+  {
+   "hypothesis_id": "h011",
+   "statement": "Across OPT, BLOOM and LLaMA, going from per-channel to group size 128 helps far more at 3-bit than at 4-bit; this pattern will hold for the next model families, with smaller groups (g32-g64) giving a further >0.2 perplexity gain at 3-bit but under 0.05 at 4-bit on 7B-class models.",
+   "prediction": "Later ablations on new 7B-class models report group-size sensitivity concentrated at 3 bits and below, and negligible group-size benefit beyond g128 at 4 bits."
+  },
+  {
+   "hypothesis_id": "h012",
+   "statement": "Combining SmoothQuant activation smoothing with GPTQ 4-bit weight quantization (W4A8, per-token dynamic activations) will keep LLaMA-7B to 65B within about 0.5 WikiText-2 perplexity of FP16, contrary to ZeroQuant-V2's indication that W4A8 is substantially lossy.",
+   "prediction": "A later W4A8 paper on LLaMA reports perplexity within ~0.3-0.5 of FP16 using smoothing plus second-order weight rounding, and real kernel speedups over W4A16 at large batch."
+  },
+  {
+   "hypothesis_id": "h013",
+   "statement": "The massive activation outliers that complicate W8A8 quantization are concentrated on a few tokens (the first/BOS token and delimiter tokens) that attention heads use as 'no-op' sinks; keeping just those tokens' activations/KV entries in full precision will recover most of the per-tensor W8A8 or low-bit KV quantization loss.",
+   "prediction": "Later analyses report extremely large activations at fixed initial/delimiter tokens tied to attention-sink behaviour, and quantization methods that treat those tokens specially obtain large accuracy gains at low activation/KV bit widths."
+  },
+  {
+   "hypothesis_id": "h014",
+   "statement": "Quantization difficulty grows with training tokens per parameter rather than shrinking with scale alone: a dense decoder of about 7B parameters trained on at least 2T tokens will suffer a larger relative WikiText-2 increase under 4-bit g128 RTN and 3-bit g128 AWQ than LLaMA-7B (1T tokens), and within the LLaMA-1 family 65B (1.4T tokens) will not be relatively easier than 13B.",
+   "prediction": "W3 g128 AWQ relative perplexity increase: at least 12% for a 7B model trained on at least 2T tokens (vs about 11.8% for LLaMA-7B); W4 g128 RTN increase at least 5% (vs about 4.9%). The ordering of relative degradation tracks tokens/parameter more closely than parameter count."
+  },
+  {
+   "hypothesis_id": "h015",
+   "statement": "Blockwise learned rounding/clipping (AdaRound/BRECQ-style optimization of the output reconstruction of each transformer block on calibration data) will beat GPTQ at 3-bit and especially W4A4/2-bit settings on LLaMA-7B/13B perplexity.",
+   "prediction": "A later LLM PTQ method that learns clipping ranges and/or scaling parameters per block with gradient descent reports lower WikiText-2 perplexity than GPTQ and AWQ at W3A16 and W2A16, and workable W4A4."
+  },
+  {
+   "hypothesis_id": "h016",
+   "statement": "W4A4 for LLaMA-7B becomes feasible (within ~1.5 WikiText-2 perplexity of FP16) if a small set of outlier activation channels (on the order of 1-2% of hidden dims) is kept at 8-bit with the rest of activations quantized per-token to 4-bit, together with GPTQ weights.",
+   "prediction": "Later W4A4 work using mixed-precision outlier channels (or transformations that remove outliers) reports LLaMA perplexity within 1-2 points of FP16, whereas naive or SmoothQuant-only W4A4 diverges (perplexity > 50)."
+  },
+  {
+   "hypothesis_id": "h017",
+   "statement": "Models trained on more tokens per parameter are harder to quantize: at a fixed bit width (3-4 bit RTN or GPTQ), relative perplexity degradation will increase with training tokens for the same architecture, e.g. across Pythia training checkpoints, and LLaMA-7B (1T tokens) will degrade more than OPT-6.7B (~180B tokens) relative to its FP16 baseline.",
+   "prediction": "A study sweeping checkpoints of one model shows the FP16-to-quantized perplexity gap growing monotonically with training tokens at 3-bit; scaling-law work later includes precision/data interaction terms."
+  },
+  {
+   "hypothesis_id": "h018",
+   "statement": "Because LLM activation outliers sit in fixed channels that persist across tokens, the key cache of LLaMA-7B/13B will have fixed outlier channels; 4-bit key-cache quantization will therefore lose much less with per-channel scales (grouped along tokens) than with per-token scales, while the value cache will do fine with per-token scales.",
+   "prediction": "LLaMA-7B with 4-bit KV cache: per-channel keys + per-token values increase WikiText-2 perplexity by at most 0.1; per-token keys + per-token values increase it by at least 0.3; at 2-bit, per-token keys collapse (more than 2x perplexity) while per-channel keys stay below 1.5x."
+  },
+  {
+   "hypothesis_id": "h019",
+   "statement": "For LLaMA-7B/13B, 4-bit weight-only PTQ (GPTQ or AWQ, g128) that raises WikiText-2 perplexity by under 0.2 will still drop GSM8K or HumanEval accuracy by at least 2 absolute points (a relative drop several times larger than the perplexity change suggests).",
+   "prediction": "Evaluations on multi-step reasoning/code generation show absolute drops of 2-5 points at 4-bit for 7B-13B models, while perplexity and common-sense zero-shot tasks (PIQA, HellaSwag) move by under 1 point."
+  },
+  {
+   "hypothesis_id": "h020",
+   "statement": "GPTQ is more sensitive to calibration-data domain than AWQ: calibrating on C4 versus on the evaluation domain will shift GPTQ's 3-bit perplexity on out-of-domain text (code, non-English) by noticeably more than AWQ's.",
+   "prediction": "A calibration-sensitivity study finds GPTQ's perplexity varies across calibration sets by several times AWQ's variation at 3-bit, with GPTQ overfitting the calibration distribution."
+  },
+  {
+   "hypothesis_id": "h021",
+   "statement": "In KV-cache quantization, keys should be quantized per-channel and values per-token: at 4-bit and below, per-channel key quantization will give clearly lower perplexity than per-token key quantization on LLaMA-7B, enabling ~3-bit (or lower) KV cache with under 0.3 WikiText-2 perplexity increase when combined with grouping or a few full-precision outliers.",
+   "prediction": "Later KV-cache quantization work reports that key activations have fixed outlier channels (like LLM.int8 activation outliers) and that per-channel keys + per-token values beats uniform per-token schemes, with usable 2-3 bit KV caches."
+  },
+  {
+   "hypothesis_id": "h022",
+   "statement": "Because W4A16 kernels must dequantize inside the main GEMM loop and gain speed only from reduced memory traffic, their speedup over FP16 on A100 for LLaMA-13B-sized linear layers will vanish and become a slowdown once the batch reaches about 32-64 tokens, whereas INT8 W8A8 GEMMs will remain at least 1.3x faster than FP16 at batch 64 and above.",
+   "prediction": "Measured layer-level throughput for 5120x5120 / 5120x13824 GEMMs: W4A16 (g128) at least 2.5x faster than FP16 at batch 1, at or below 1.0x at batch 64 or more; W8A8 at least 1.3x at batch 64-512. End-to-end serving throughput at large batch favours W8A8 over W4A16."
+  },
+  {
+   "hypothesis_id": "h023",
+   "statement": "Despite LLaMA-7B being above the 6.7B scale where Int8 methods were reported to fail, naive W8A8 RTN on LLaMA-7B (per-channel INT8 weights, per-token dynamic INT8 activations, no smoothing or outlier decomposition) will stay within 0.3 WikiText-2 perplexity of FP16.",
+   "prediction": "LLaMA-7B naive W8A8 per-token/per-channel: WikiText-2 increase at most 0.3 over FP16 (seq len 2048) and average zero-shot accuracy drop under 1 point; OPT-6.7B under the same scheme degrades far more."
+  },
+  {
+   "hypothesis_id": "h024",
+   "statement": "Rankings of 3-4 bit weight-only PTQ methods by WikiText-2/C4 perplexity will not reliably predict their ranking on MMLU and instruction-following benchmarks; when perplexity gaps between methods are under 0.1, downstream rankings will be inconsistent.",
+   "prediction": "A benchmark study of GPTQ, AWQ, RTN-g128 and SpQR-like methods on LLaMA-family models finds rank correlation between perplexity and MMLU/chat-quality ordering that is weak (well below 1) for methods within 0.1 ppl of each other."
+  },
+  {
+   "hypothesis_id": "h025",
+   "statement": "GPTQ without act-order is worse than plain RTN on LLaMA-7B at 3-bit group-128 (8.81 vs 7.01 WikiText-2) because a few input columns have very large Hessian diagonals (activation outlier channels) that make the default 1% dampening and fixed quantization order numerically harmful; raising dampening to about 10% of the mean diagonal (with no reordering) will remove the regression.",
+   "prediction": "GPTQ W3 g128 on LLaMA-7B with no act-order but dampening of 0.1 gives WikiText-2 perplexity at or below 6.7 (better than RTN at 7.01 and close to GPTQ with reordering at 6.53); with 1% dampening the error is concentrated in layers whose inputs carry the largest-magnitude channels."
+  },
+  {
+   "hypothesis_id": "h026",
+   "statement": "OPT-66B's anomalous per-row 4-bit RTN collapse (WikiText-2 perplexity about 110) comes from a few extreme-range rows or channels in its early layers (linked to dead units), so switching RTN to group size 128 will remove most of the anomaly.",
+   "prediction": "RTN W4 g128 on OPT-66B reaches WikiText-2 perplexity at or below 10.0 (FP16 9.34), i.e. in line with OPT-30B and OPT-175B, and the per-layer error of per-row RTN concentrates in the first few decoder blocks."
+  },
+  {
+   "hypothesis_id": "h027",
+   "statement": "Dettmers & Zettlemoyer's finding that 4-bit is the bit-optimal precision for zero-shot accuracy per total model bits will fail once stronger quantizers (second-order rounding plus outlier handling or non-uniform/vector codebooks) are used: 3-bit, and eventually ~2-bit, models of larger size will Pareto-dominate 4-bit models of smaller size.",
+   "prediction": "Later work shows e.g. a 2-3 bit LLaMA-65B/70B-class model beating a 4-bit model of half its parameter count at equal memory, on perplexity and zero-shot accuracy."
+  },
+  {
+   "hypothesis_id": "h028",
+   "statement": "Applying AWQ scaling before GPTQ at INT2 group-size-64 will carry over from OPT to LLaMA-65B: the combination will reach WikiText-2 perplexity at or below 6.5, while GPTQ alone at the same setting will be at least 1.0 perplexity worse and RTN will diverge (above 100).",
+   "prediction": "LLaMA-65B W2 g64: AWQ+GPTQ at or below 6.5 (FP16 3.53), GPTQ alone at or above 7.5, RTN above 100; for LLaMA-7B, AWQ+GPTQ stays above 2x FP16."
+  },
+  {
+   "hypothesis_id": "h029",
+   "statement": "SpQR's bilevel trick (small groups whose scales and zero-points are themselves quantized to 3 bits) carries over to plain GPTQ without sparse outliers: on LLaMA-7B and LLaMA-13B, 3-bit GPTQ with group size 16-32 and 3-bit second-level statistics will beat 3-bit GPTQ with group size 128 and FP16 statistics at the same average bit budget (about 3.25 bits).",
+   "prediction": "At matched about 3.25 avg bits, GPTQ g32 with quantized statistics improves LLaMA-7B WikiText-2 perplexity by at least 0.15 over GPTQ g128 (with act-order), and the gain is smaller (at most 0.05) on LLaMA-65B."
+  },
+  {
+   "hypothesis_id": "h030",
+   "statement": "The GPT-4-judged quality loss of GPTQ on instruction-tuned models (e.g. Vicuna-7B/13B at INT3 g128) is mostly calibration-distribution mismatch: calibrating GPTQ on instruction/chat data instead of C4/Pile text will close most of its gap to AWQ, while AWQ's results will barely change with the calibration source.",
+   "prediction": "Vicuna-7B INT3 g128: GPTQ calibrated on conversation data wins at least 45% of GPT-4 pairwise comparisons against AWQ (vs a clear loss with generic text calibration); swapping AWQ's calibration source changes its win rate against FP16 by at most 5 points."
+  }
+ ]
+}

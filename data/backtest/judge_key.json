@@ -1,0 +1,375 @@
+{
+ "h001": {
+  "arm": "no_kb",
+  "n": 7,
+  "strategy": "chain",
+  "leaks": [],
+  "based_on": []
+ },
+ "h002": {
+  "arm": "with_kb",
+  "n": 6,
+  "strategy": "gap",
+  "leaks": [],
+  "based_on": [
+   "dp-55cc2661697b9757",
+   "dp-9c0ca682116007bd",
+   "a-ecdc25ab7a80e79f",
+   "a-6ed30b7be4abf037",
+   "dp-8a45f43fccdcacd1",
+   "dp-c8f5636785bdc7b2",
+   "dp-47a97f0d756f3a77",
+   "a-0bbcf15cb8988c19",
+   "a-92bdd989c907da27",
+   "a-d1b0764cedc06e71"
+  ]
+ },
+ "h003": {
+  "arm": "no_kb",
+  "n": 1,
+  "strategy": "gap",
+  "leaks": [],
+  "based_on": []
+ },
+ "h004": {
+  "arm": "no_kb",
+  "n": 15,
+  "strategy": "induction",
+  "leaks": [],
+  "based_on": []
+ },
+ "h005": {
+  "arm": "with_kb",
+  "n": 8,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": [
+   "a-33da6b6d9be2718d",
+   "a-f5794ae8bd9b97aa",
+   "a-77846d749e424d50",
+   "a-92bdd989c907da27",
+   "a-ad44033e02bd0d08",
+   "a-d1b0764cedc06e71",
+   "a-507e35a476c2e202",
+   "dp-55cc2661697b9757",
+   "a-48c36acbfee10435"
+  ]
+ },
+ "h006": {
+  "arm": "no_kb",
+  "n": 14,
+  "strategy": "induction",
+  "leaks": [],
+  "based_on": []
+ },
+ "h007": {
+  "arm": "with_kb",
+  "n": 10,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": [
+   "a-7ddce5b7515e3d85",
+   "a-b7aa60ce35d88bae",
+   "a-cc0293a462161157",
+   "a-18438435bc8991d0",
+   "a-09fcab6fa8debc34",
+   "dp-a92ea5f3d7a70f1c",
+   "dp-151eb855ef3f750e",
+   "dp-f9b5c5b74f859af4",
+   "a-591c1f0313ecea39"
+  ]
+ },
+ "h008": {
+  "arm": "with_kb",
+  "n": 1,
+  "strategy": "induction",
+  "leaks": [],
+  "based_on": [
+   "dp-74daa2a9f5ef0a97",
+   "dp-e171f648c7dd2d07",
+   "dp-b9da641477fae60d",
+   "dp-52ad2faae09040c2",
+   "dp-2336eff549961cec",
+   "dp-1964452ee4c57a01",
+   "dp-f17bc743a449b1cb",
+   "a-2a1887250b57d22a",
+   "a-bdea7eed916c4e22",
+   "a-6ed30b7be4abf037",
+   "dp-8bbd033c7a706545",
+   "dp-1eaa562c17143752"
+  ]
+ },
+ "h009": {
+  "arm": "with_kb",
+  "n": 14,
+  "strategy": "gap",
+  "leaks": [],
+  "based_on": [
+   "a-8f4f001eb2b7a10d",
+   "a-0b184ebb022d23a2",
+   "a-32602f8fe5c98daa",
+   "a-09fcab6fa8debc34",
+   "a-7ddce5b7515e3d85",
+   "a-cc0293a462161157",
+   "a-b01e440eb6b9c642"
+  ]
+ },
+ "h010": {
+  "arm": "with_kb",
+  "n": 9,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": [
+   "dp-e4af61aeab001969",
+   "dp-6d557247fc50d8bd",
+   "dp-5f121180976942ac",
+   "dp-f3890c0112bf3540",
+   "a-29e01cda452f13b1",
+   "a-31698685d0a35478",
+   "a-544a3de4302bf58b",
+   "a-51acf3ec9590b10a",
+   "a-b01f6ee92e8a0b00",
+   "a-8c74ab163f3d462d"
+  ]
+ },
+ "h011": {
+  "arm": "no_kb",
+  "n": 13,
+  "strategy": "induction",
+  "leaks": [],
+  "based_on": []
+ },
+ "h012": {
+  "arm": "no_kb",
+  "n": 8,
+  "strategy": "chain",
+  "leaks": [],
+  "based_on": []
+ },
+ "h013": {
+  "arm": "no_kb",
+  "n": 12,
+  "strategy": "abduction",
+  "leaks": [],
+  "based_on": []
+ },
+ "h014": {
+  "arm": "with_kb",
+  "n": 15,
+  "strategy": "induction",
+  "leaks": [],
+  "based_on": [
+   "dp-ecbede0321b9a08e",
+   "dp-a92ea5f3d7a70f1c",
+   "dp-f9b5c5b74f859af4",
+   "dp-1eaa562c17143752",
+   "dp-fef98a3ccec55b2c",
+   "dp-d97d98d8883b96b2",
+   "dp-151eb855ef3f750e",
+   "dp-1059b3078a173458",
+   "dp-932aab1102083e76",
+   "dp-5d2c43ae9abf0a9f",
+   "dp-1c999b52dda089a3",
+   "a-c2afd9028a836be6",
+   "a-378421973cc413a7",
+   "a-a7a0ae4c5f5a3ca0",
+   "a-9c531490ef0987e5"
+  ]
+ },
+ "h015": {
+  "arm": "no_kb",
+  "n": 9,
+  "strategy": "analogy",
+  "leaks": [],
+  "based_on": []
+ },
+ "h016": {
+  "arm": "no_kb",
+  "n": 10,
+  "strategy": "gap",
+  "leaks": [],
+  "based_on": []
+ },
+ "h017": {
+  "arm": "no_kb",
+  "n": 5,
+  "strategy": "abduction",
+  "leaks": [],
+  "based_on": []
+ },
+ "h018": {
+  "arm": "with_kb",
+  "n": 7,
+  "strategy": "analogy",
+  "leaks": [],
+  "based_on": [
+   "a-a59f6bbe1c975dd4",
+   "a-de79f0df28ce1c71",
+   "a-3585d02cf208fbb9",
+   "a-df4189cf82698ceb",
+   "a-fa03fae60f486ba4",
+   "a-6181a502d264eee0",
+   "a-f13f9fa706c394cb",
+   "a-48c36acbfee10435"
+  ]
+ },
+ "h019": {
+  "arm": "no_kb",
+  "n": 2,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": []
+ },
+ "h020": {
+  "arm": "no_kb",
+  "n": 11,
+  "strategy": "abduction",
+  "leaks": [],
+  "based_on": []
+ },
+ "h021": {
+  "arm": "no_kb",
+  "n": 4,
+  "strategy": "analogy",
+  "leaks": [],
+  "based_on": []
+ },
+ "h022": {
+  "arm": "with_kb",
+  "n": 12,
+  "strategy": "chain",
+  "leaks": [],
+  "based_on": [
+   "a-2578e475530aa972",
+   "a-ab5b3aca29447c06",
+   "a-985511c93021ae43",
+   "a-289a0a49b418cd8e",
+   "a-7d23be6385f8c77a",
+   "a-21d1ccbc95e9e90a",
+   "a-fc355d24d207c8e5",
+   "a-1cd2c31c36c7b7ee",
+   "a-59e7df25c98fc039"
+  ]
+ },
+ "h023": {
+  "arm": "with_kb",
+  "n": 4,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": [
+   "a-0c32b0eb2fc4cae9",
+   "a-e0438a1ef0187064",
+   "a-5a78051b97ce0b2f",
+   "a-a8af39b6c3c34d8a",
+   "a-137b6a8b6eafbe78",
+   "a-6ed30b7be4abf037",
+   "dp-55cc2661697b9757",
+   "dp-b0883afe57145fc3",
+   "a-48c36acbfee10435",
+   "a-e5262c6093ca2875"
+  ]
+ },
+ "h024": {
+  "arm": "no_kb",
+  "n": 3,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": []
+ },
+ "h025": {
+  "arm": "with_kb",
+  "n": 3,
+  "strategy": "abduction",
+  "leaks": [],
+  "based_on": [
+   "dp-267ca6ba5b8f5ecd",
+   "dp-8bbd033c7a706545",
+   "dp-7bbb7b138eca417a",
+   "a-817cb701f5e179d0",
+   "a-5ea879562c0ddefa",
+   "a-7fb0943b811a7ecd",
+   "a-6839b8abd2d87b19",
+   "a-93833967ba9bd22e",
+   "a-e2668807122b3d36",
+   "a-51f97a86f07d1c4f"
+  ]
+ },
+ "h026": {
+  "arm": "with_kb",
+  "n": 2,
+  "strategy": "abduction",
+  "leaks": [],
+  "based_on": [
+   "dp-81c33ff869e2b07c",
+   "dp-fa606700d5ec7b37",
+   "dp-5cc680565fde2ab1",
+   "dp-c1c87ca831df869a",
+   "dp-1d0fb02400fd445f",
+   "dp-f2e5b21c29233606",
+   "a-1e60599c83df2529",
+   "a-c2afd9028a836be6",
+   "a-b9c73147c234598a",
+   "a-a5fd50959f946af6",
+   "a-817cb701f5e179d0"
+  ]
+ },
+ "h027": {
+  "arm": "no_kb",
+  "n": 6,
+  "strategy": "stress_test",
+  "leaks": [],
+  "based_on": []
+ },
+ "h028": {
+  "arm": "with_kb",
+  "n": 13,
+  "strategy": "gap",
+  "leaks": [],
+  "based_on": [
+   "a-5cba55fc7f5c2961",
+   "a-7651dfd62b0da350",
+   "dp-e262380669642b23",
+   "dp-c1ab95a1d9739cad",
+   "dp-6eb59c730ca4fee0",
+   "dp-21b3418a40b2a105",
+   "dp-8c1d370740cbf6c4",
+   "a-fe13e695253af777",
+   "a-2591d172529ca675",
+   "dp-f9b5c5b74f859af4"
+  ]
+ },
+ "h029": {
+  "arm": "with_kb",
+  "n": 5,
+  "strategy": "analogy",
+  "leaks": [],
+  "based_on": [
+   "a-4f00873407ea6d22",
+   "a-2f132d5049aed618",
+   "dp-3c502a4aca340a66",
+   "dp-bdaf8893ac94c62a",
+   "a-0f22151695a19029",
+   "a-9bd6684bff6d6d02",
+   "a-fe13e695253af777",
+   "a-4eb3239f7a125a00",
+   "dp-7bbb7b138eca417a"
+  ]
+ },
+ "h030": {
+  "arm": "with_kb",
+  "n": 11,
+  "strategy": "chain",
+  "leaks": [],
+  "based_on": [
+   "t-372580f4ddb861fb",
+   "a-32602f8fe5c98daa",
+   "a-cc5772c998a6d1a2",
+   "a-dedde4d19298a58e",
+   "a-0b184ebb022d23a2",
+   "a-7452857c0cea32d7",
+   "dp-fe0fc5a135ffafe3",
+   "dp-0315f12ff5440bed",
+   "a-a1f8acd48c64e187"
+  ]
+ }
+}
