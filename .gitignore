@@ -13,6 +13,8 @@ data/extract/*/check_input*.jsonl
 data/inject/*/check_input*.jsonl
 # write-back demo runs on a KB copy with its own log (mock results); the real log is data/writeback/oplog.jsonl
 data/writeback/demo_oplog.jsonl
+# derived export for the browser page (scripts/export_showcase.py)
+data/showcase/data.json
 # run logs and per-run status files
 *.log
 data/corpus/*_status.jsonl

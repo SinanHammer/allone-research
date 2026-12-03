@@ -6,6 +6,12 @@
       "runtimeExecutable": ".venv/Scripts/python.exe",
       "runtimeArgs": ["scripts/label_server.py", "--port", "8765"],
       "port": 8765
+    },
+    {
+      "name": "showcase",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": ["-m", "http.server", "8766", "--bind", "127.0.0.1", "--directory", "data/showcase"],
+      "port": 8766
     }
   ]
 }

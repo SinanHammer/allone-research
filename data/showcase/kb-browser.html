@@ -1,0 +1,383 @@
+<meta charset="utf-8">
+<title>量化知识基座</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: a working tool — slim header with section tabs, one view at a time, claim cards as the unit of reading. */
+:root {
+  --bg: #f4f6f8; --panel: #ffffff; --ink: #18212b; --muted: #5d6b79; --line: #dde3ea; --soft: #eef2f6;
+  --accent: #0f6b78; --accent-soft: #dff0f2;
+  --l0: #9aa5b1; --l1: #5f7fa3; --l2: #1d8a76; --l3: #2f9e44;
+  --bad: #c2410c; --bad-soft: #fdeee6; --mock: #a16207; --mock-soft: #fbf3dc; --ok: #1d8a76;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f151b; --panel: #151d25; --ink: #e5ebf1; --muted: #93a2b1; --line: #26313c; --soft: #1b252f;
+  --accent: #4fb6c4; --accent-soft: #15323a;
+  --l0: #6b7785; --l1: #7f9fc4; --l2: #42b89f; --l3: #5cc46e;
+  --bad: #fb8a52; --bad-soft: #3a2218; --mock: #e0b04a; --mock-soft: #33280f; --ok: #42b89f; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0f151b; --panel: #151d25; --ink: #e5ebf1; --muted: #93a2b1; --line: #26313c; --soft: #1b252f;
+  --accent: #4fb6c4; --accent-soft: #15323a;
+  --l0: #6b7785; --l1: #7f9fc4; --l2: #42b89f; --l3: #5cc46e;
+  --bad: #fb8a52; --bad-soft: #3a2218; --mock: #e0b04a; --mock-soft: #33280f; --ok: #42b89f; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--body); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--panel); }
+a { color: var(--accent); }
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; padding-block: 12px; }
+.brand { font-family: var(--display); font-weight: 700; font-size: 18px; letter-spacing: .01em; }
+.brand small { font-family: var(--body); font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 8px; }
+nav.tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+nav.tabs a { text-decoration: none; color: var(--muted); padding: 6px 11px; border-radius: 7px; font-size: 14px; font-weight: 500; }
+nav.tabs a:hover { background: var(--soft); color: var(--ink); }
+nav.tabs a.on { background: var(--accent-soft); color: var(--accent); }
+main { padding-block: 22px 60px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; line-height: 1.25; margin: 0; }
+h1 { font-size: 26px; } h2 { font-size: 19px; } h3 { font-size: 15.5px; }
+.lede { color: var(--muted); max-width: 68ch; margin: 6px 0 0; }
+.section { display: grid; gap: 14px; margin-top: 26px; }
+.eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+.mono, .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 18px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; min-width: 0; }
+.stat b { display: block; font-family: var(--display); font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 13px; }
+.ladder { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 8px; }
+.rung { display: grid; grid-template-columns: 44px minmax(0, 1fr) 70px; gap: 12px; align-items: center; font-size: 13.5px; }
+.rung .lv { font-family: var(--mono); font-weight: 500; }
+.rung .track { height: 10px; background: var(--soft); border-radius: 5px; overflow: hidden; }
+.rung .track i { display: block; height: 100%; border-radius: 5px; }
+.rung .cnt { text-align: right; font-family: var(--mono); color: var(--muted); }
+.rung .desc { grid-column: 2 / 4; color: var(--muted); font-size: 12.5px; margin-top: -6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 5px 11px; font-size: 13px; cursor: pointer; font-family: var(--body); }
+.chip:hover { border-color: var(--accent); }
+.chip.on { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+.search { display: flex; gap: 8px; }
+.search input { flex: 1; min-width: 0; font: 16px var(--body); padding: 11px 14px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.search input:focus, select:focus, .chip:focus-visible, button:focus-visible, nav.tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+select { font: 15px var(--body); padding: 9px 12px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); max-width: 100%; }
+.meta { color: var(--muted); font-size: 13px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 11px; padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
+.card.disputed { border-left: 3px solid var(--bad); }
+.card .stmt { font-size: 15.5px; overflow-wrap: anywhere; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.b { font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 5px; background: var(--soft); color: var(--muted); letter-spacing: .02em; }
+.b.lv { color: var(--panel); font-family: var(--mono); }
+.b.dis { background: var(--bad-soft); color: var(--bad); }
+.b.mock { background: var(--mock-soft); color: var(--mock); border: 1px dashed var(--mock); }
+.ev { display: grid; gap: 6px; border-top: 1px solid var(--line); padding-top: 8px; }
+.ev .row { font-size: 13px; display: grid; gap: 2px; }
+.ev q { font-family: var(--mono); font-size: 12.5px; color: var(--muted); quotes: none; overflow-wrap: anywhere; }
+.links { display: grid; gap: 4px; font-size: 13.5px; }
+.links .x { color: var(--bad); }
+.links .t-ok { color: var(--ok); } .links .t-no { color: var(--bad); }
+.linkbtn { background: none; border: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-align: left; }
+.list { display: grid; gap: 10px; }
+.more { justify-self: start; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 10px; align-items: stretch; }
+.pair .vs { align-self: center; font-family: var(--display); font-weight: 700; color: var(--bad); }
+@media (max-width: 720px) { .pair { grid-template-columns: minmax(0, 1fr); } .pair .vs { justify-self: center; } }
+.big { font-family: var(--mono); font-size: 22px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.steps { display: grid; gap: 12px; counter-reset: s; }
+.step { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; }
+.step .n { counter-increment: s; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-family: var(--mono); font-weight: 500; font-size: 13px; }
+.step.target .n { background: var(--accent); color: var(--panel); }
+.step .n::before { content: counter(s); }
+.step .body { display: grid; gap: 6px; min-width: 0; }
+.needs { font-size: 13px; color: var(--muted); }
+.why { font-size: 13px; color: var(--muted); }
+details summary { cursor: pointer; color: var(--accent); font-size: 13.5px; }
+.timeline { display: grid; gap: 0; }
+.tl { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 14px; }
+.tl .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); margin: 6px auto 0; position: relative; }
+.tl .dot::after { content: ""; position: absolute; left: 6px; top: 16px; width: 2px; height: calc(100% + 40px); background: var(--line); }
+.tl:last-child .dot::after { display: none; }
+.tl .body { padding-bottom: 18px; display: grid; gap: 6px; min-width: 0; }
+.tl .who { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+.crit { font-family: var(--mono); font-size: 12.5px; background: var(--soft); border-radius: 8px; padding: 10px 12px; overflow-x: auto; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+.note { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+.loading { color: var(--muted); padding: 40px 0; }
+@media (prefers-reduced-motion: no-preference) { .card { transition: border-color .15s; } .card:hover { border-color: var(--accent); } }
+</style>
+
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand">量化知识基座<small>LLM 训练后量化 · 12 篇论文试点</small></div>
+    <nav class="tabs" id="tabs">
+      <a href="#overview" data-v="overview">总览</a>
+      <a href="#search" data-v="search">搜索主张</a>
+      <a href="#paths" data-v="paths">学习路径</a>
+      <a href="#conflicts" data-v="conflicts">矛盾</a>
+      <a href="#loop" data-v="loop">写回闭环</a>
+      <a href="#papers" data-v="papers">论文</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app"><div class="loading">正在载入知识基座…</div></main>
+
+<script>
+const LV_COLOR = ["var(--l0)", "var(--l1)", "var(--l2)", "var(--l3)", "var(--l3)", "var(--l3)"];
+const LV_DESC = ["已抽取，未核对；或作者给出的解释（不算证据）", "单一来源，已核对", "多个独立团队一致", "代码复现", "独立实验重复", "形式化证明"];
+const KIND = {d: "数据点", f: "经验结论", m: "机理解释"};
+let D = null, byId = {}, idf = {}, docs = [];
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const fmt = (n) => Number(n).toLocaleString("en-US");
+const toks = (s) => String(s).toLowerCase().split(/[^a-z0-9.#+]+/).filter((t) => t.length > 1);
+
+function buildIndex() {
+  const df = {};
+  docs = D.claims.map((c) => {
+    const t = new Set(toks(`${c.s} ${c.m} ${c.mo} ${c.t}`));
+    t.forEach((w) => df[w] = (df[w] || 0) + 1);
+    return t;
+  });
+  const n = D.claims.length;
+  for (const w in df) idf[w] = Math.log((n + 1) / (df[w] + 1)) + 1;
+}
+
+function search(q, opts = {}) {
+  const qt = [...new Set(toks(q))];
+  const out = [];
+  D.claims.forEach((c, i) => {
+    if (opts.kind && c.g !== opts.kind) return;
+    if (opts.minLevel && c.l < opts.minLevel) return;
+    if (opts.disputed && !c.f.includes("disputed")) return;
+    let s = 0;
+    for (const w of qt) if (docs[i].has(w)) s += idf[w] || 0;
+    if (qt.length && s === 0) return;
+    out.push([s + c.l * 0.15 + (c.g !== "d" ? 0.4 : 0), c]);
+  });
+  out.sort((a, b) => b[0] - a[0]);
+  return out.map((x) => x[1]);
+}
+
+function badges(c) {
+  const lv = `<span class="b lv" style="background:${LV_COLOR[c.l]}">L${c.l}</span>`;
+  const kind = `<span class="b">${KIND[c.g]}</span>`;
+  const ind = c.i ? `<span class="b">${c.i} 个独立来源</span>` : "";
+  const dis = c.f.includes("disputed") ? `<span class="b dis">有争议</span>` : "";
+  const pend = c.f.includes("pending_review") ? `<span class="b">待审核</span>` : "";
+  return `<div class="badges">${lv}${kind}${ind}${dis}${pend}</div>`;
+}
+
+function evidence(c, max = 3) {
+  if (!c.ev.length) return "";
+  const rows = c.ev.slice(0, max).map((e) => `<div class="row">
+      <span><a href="https://arxiv.org/abs/${esc(e.p)}" target="_blank" rel="noopener" class="mono">arXiv:${esc(e.p)}</a>
+      <span class="meta"> · ${esc(e.loc)}${e.cit ? " · 转述他人结果" : ""} · 核对：${e.chk === "supported" ? "支持" : e.chk === "partial" ? "部分支持" : esc(e.chk)}</span></span>
+      <q>“${esc(e.q)}”</q></div>`).join("");
+  const more = c.ev.length > max ? `<div class="meta">另有 ${c.ev.length - max} 处出处</div>` : "";
+  return `<div class="ev">${rows}${more}</div>`;
+}
+
+function relations(c) {
+  const out = [];
+  (c.x || []).forEach((id) => { const o = byId[id]; if (o) out.push(`<div class="x">⚠ 与之矛盾：<button class="linkbtn" data-claim="${o.id}">${esc(o.s)}</button> <span class="meta">(${o.ev.map((e) => e.p).filter((v, i, a) => a.indexOf(v) === i).join(", ")})</span></div>`); });
+  (c.r || []).forEach((id) => { const o = byId[id]; if (o) out.push(`<div>细化了：<button class="linkbtn" data-claim="${o.id}">${esc(o.s)}</button></div>`); });
+  (c.rb || []).forEach((id) => { const o = byId[id]; if (o) out.push(`<div>被细化为：<button class="linkbtn" data-claim="${o.id}">${esc(o.s)}</button></div>`); });
+  return out.length ? `<div class="links">${out.join("")}</div>` : "";
+}
+
+function card(c, opts = {}) {
+  return `<article class="card ${c.f.includes("disputed") ? "disputed" : ""}" id="c-${c.id}">
+    ${badges(c)}<div class="stmt">${esc(c.s)}</div>${evidence(c, opts.ev ?? 2)}${relations(c)}</article>`;
+}
+
+function bindClaimLinks(root) {
+  root.querySelectorAll("[data-claim]").forEach((b) => b.onclick = () => showClaim(b.dataset.claim));
+}
+
+function showClaim(id) {
+  location.hash = "search";
+  setTimeout(() => { const i = $("#q"); i.value = "#" + id; runSearch(); }, 0);
+}
+
+// ---------------------------------------------------------------- views
+
+function viewOverview() {
+  const s = D.stats, max = Math.max(...Object.values(s.levels));
+  const rungs = [0, 1, 2, 3, 4, 5].map((l) => {
+    const n = s.levels[l] || 0;
+    return `<div class="rung"><span class="lv">L${l}</span><span class="track"><i style="width:${n ? Math.max(1.5, 100 * n / max) : 0}%;background:${LV_COLOR[l]}"></i></span><span class="cnt">${fmt(n)}</span><span class="desc">${LV_DESC[l]}</span></div>`;
+  }).join("");
+  const examples = ["calibration data robustness", "activation outliers per-channel", "GPTQ 3-bit LLaMA-7B wikitext2", "rotation Hadamard incoherence", "2-bit vector quantization", "KV cache quantization long context"];
+  const dis = D.claims.filter((c) => c.x && c.g === "d").slice(0, 4);
+  return `<h1>从论文到可追溯的主张</h1>
+    <p class="lede">这个试点把 12 篇大模型训练后量化论文拆成一条条带出处的主张：每条都能追到原文页码和表格，标出验证等级、独立来源数，以及与其他论文的矛盾。下面的数字来自当前基座。</p>
+    <div class="stats">
+      <div class="stat"><b>${fmt(s.papers)}</b><span>篇论文（74 篇语料已解析）</span></div>
+      <div class="stat"><b>${fmt(s.claims)}</b><span>个主张：${fmt(s.by_kind.d)} 数据点、${fmt(s.by_kind.f)} 结论、${fmt(s.by_kind.m)} 解释</span></div>
+      <div class="stat"><b>${fmt(s.multi)}</b><span>个主张有多个独立团队支持</span></div>
+      <div class="stat"><b>${fmt(s.contradictions)}</b><span>处跨论文矛盾，系统只记录、不裁决</span></div>
+      <div class="stat"><b>${fmt(s.concepts)}</b><span>个概念，${fmt(s.edges)} 条先修关系</span></div>
+    </div>
+    <div class="section"><div class="eyebrow">验证等级阶梯</div><div class="ladder">${rungs}</div>
+      <p class="note">L3 及以上需要代码复现、独立实验或证明。写回闭环已经能产生这类证据，目前只用模拟实验跑通过流程，所以这里还没有 L3。</p></div>
+    <div class="section"><div class="eyebrow">试试这些问题</div>
+      <div class="chips">${examples.map((e) => `<button class="chip" data-ex="${esc(e)}">${esc(e)}</button>`).join("")}</div></div>
+    <div class="section"><div class="eyebrow">基座发现的矛盾（节选）</div><div class="list">${dis.map((c) => card(c, {ev: 1})).join("")}</div>
+      <a href="#conflicts">查看全部 ${fmt(s.contradictions)} 处矛盾 →</a></div>`;
+}
+
+let searchState = {kind: "", minLevel: 0, disputed: false, shown: 25};
+function viewSearch() {
+  const k = searchState;
+  const chip = (attr, val, label, on) => `<button class="chip ${on ? "on" : ""}" data-${attr}="${val}">${label}</button>`;
+  return `<h1>搜索主张</h1>
+    <p class="lede">输入问题、方法、模型或数据集。结论和解释优先，其次是数据点；同分时等级高的在前。输入 <span class="mono">#主张编号</span> 可以直接定位。</p>
+    <div class="section">
+      <div class="search"><input id="q" type="search" placeholder="例如：GPTQ 3-bit LLaMA-7B wikitext2" autocomplete="off"></div>
+      <div class="chips">
+        ${chip("kind", "", "全部类型", !k.kind)}${chip("kind", "f", "经验结论", k.kind === "f")}${chip("kind", "m", "机理解释", k.kind === "m")}${chip("kind", "d", "数据点", k.kind === "d")}
+        ${chip("lvl", "2", "仅多来源 (≥L2)", k.minLevel === 2)}${chip("dis", "1", "仅有争议", k.disputed)}
+      </div>
+      <div class="meta" id="count"></div>
+      <div class="list" id="results"></div>
+      <button class="chip more" id="more" hidden>显示更多</button>
+    </div>`;
+}
+
+function runSearch() {
+  const q = $("#q").value.trim();
+  let res;
+  if (q.startsWith("#")) res = byId[q.slice(1)] ? [byId[q.slice(1)]] : [];
+  else res = search(q, searchState);
+  $("#count").textContent = q ? `${fmt(res.length)} 条相关主张` : `全部 ${fmt(res.length)} 条主张（输入关键词以筛选）`;
+  $("#results").innerHTML = res.slice(0, searchState.shown).map((c) => card(c, {ev: q.startsWith("#") ? 8 : 2})).join("");
+  $("#more").hidden = res.length <= searchState.shown;
+  bindClaimLinks($("#results"));
+}
+
+function bindSearch() {
+  let t;
+  $("#q").oninput = () => { clearTimeout(t); searchState.shown = 25; t = setTimeout(runSearch, 120); };
+  document.querySelectorAll("[data-kind]").forEach((b) => b.onclick = () => { searchState.kind = b.dataset.kind; rerender(); });
+  document.querySelectorAll("[data-lvl]").forEach((b) => b.onclick = () => { searchState.minLevel = searchState.minLevel ? 0 : 2; rerender(); });
+  document.querySelectorAll("[data-dis]").forEach((b) => b.onclick = () => { searchState.disputed = !searchState.disputed; rerender(); });
+  $("#more").onclick = () => { searchState.shown += 25; runSearch(); };
+  function rerender() { const v = $("#q").value; render(); $("#q").value = v; runSearch(); }
+}
+
+let pathTarget = "quarot";
+function viewPaths() {
+  const cs = [...D.concepts].sort((a, b) => a.name.localeCompare(b.name));
+  return `<h1>学习路径</h1>
+    <p class="lede">选一个目标，按先修顺序展开：先学的在上面。每一步是模型根据所引主张写的摘要，下面是这些主张本身。结果类主张带验证等级，作者给出的机理解释标为“解释”，不算证据。</p>
+    <div class="section"><label class="meta" for="target">目标概念</label>
+      <select id="target">${cs.map((c) => `<option value="${esc(c.k)}" ${c.k === pathTarget ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select>
+      <div id="path"></div></div>`;
+}
+
+function order(key) {
+  const by = Object.fromEntries(D.concepts.map((c) => [c.k, c]));
+  const out = [], seen = new Set();
+  (function visit(k) {
+    if (!k || seen.has(k) || !by[k]) return;
+    seen.add(k);
+    [...by[k].needs].sort().forEach(visit);
+    out.push(by[k]);
+  })(key);
+  return out;
+}
+
+function renderPath() {
+  const steps = order(pathTarget);
+  const by = Object.fromEntries(D.concepts.map((c) => [c.k, c]));
+  $("#path").innerHTML = `<p class="meta">${steps.length} 步</p><div class="steps">${steps.map((c, i) => {
+    const claims = c.claims.map((id) => byId[id]).filter(Boolean);
+    const needs = c.needs.filter(Boolean).map((k) => by[k]?.name).filter(Boolean);
+    const why = Object.entries(c.why || {}).filter(([k, w]) => k && w).map(([k, w]) => `<div class="why">需要「${esc(by[k]?.name || k)}」：${esc(w)}</div>`).join("");
+    return `<div class="step ${i === steps.length - 1 ? "target" : ""}"><span class="n"></span><div class="body">
+      <h3>${esc(c.name)}</h3>
+      ${needs.length ? `<div class="needs">先修：${needs.map(esc).join("、")}</div>` : ""}
+      <div>${esc(c.summary)}</div>${why}
+      <details><summary>依据的 ${claims.length} 条主张</summary><div class="list" style="margin-top:8px">${claims.map((x) => card(x, {ev: 1})).join("")}</div></details>
+    </div></div>`;
+  }).join("")}</div>`;
+  bindClaimLinks($("#path"));
+}
+
+function viewConflicts() {
+  const seen = new Set(), pairs = [];
+  D.claims.forEach((c) => (c.x || []).forEach((id) => {
+    const key = [c.id, id].sort().join("|");
+    if (!seen.has(key) && byId[id]) { seen.add(key); pairs.push([c, byId[id]]); }
+  }));
+  const side = (c) => `<div class="card disputed">${badges(c)}<div class="stmt">${esc(c.s)}</div>
+    ${c.v !== undefined ? `<div class="big">${c.v}</div>` : ""}${evidence(c, 1)}</div>`;
+  return `<h1>跨论文矛盾</h1>
+    <p class="lede">在写明的条件相同（模型、方法、位宽、任务、指标及全部其他条件）时，不同论文报告了超出容差的数值。系统把两边都保存下来，并给两边打上“有争议”标记，不判断谁对。注意：当前容差为 0.5%，一部分属于重跑时的正常波动。</p>
+    <div class="section"><div class="list">${pairs.map(([a, b]) => `<div class="pair">${side(a)}<span class="vs">≠</span>${side(b)}</div>`).join("")}</div></div>`;
+}
+
+function viewLoop() {
+  const L = D.loop;
+  if (!L) return `<h1>写回闭环</h1><p class="lede">还没有运行过写回演示。</p>`;
+  const h = L.hypothesis;
+  const crit = h.criteria ? h.criteria.checks.map((c) => `${c.role === "predict" ? "预测" : "对照"}  ${c.measure} ≈ ${c.target} (±${(c.rel_tol * 100).toFixed(0)}%)  → ${byId[c.claim?.split(":")[1]] ? "主张 " + c.claim.split(":")[1].slice(0, 14) + "…" : ""}`).join("\n") : "";
+  const tgt = L.targets.map((t) => `<div class="card ${t.f.includes("disputed") ? "disputed" : ""}">
+      <div class="badges"><span class="b lv" style="background:${LV_COLOR[t.l]}">L${t.l}</span>${t.f.includes("disputed") ? '<span class="b dis">有争议</span>' : ""}<span class="b">${t.papers.join(", ")}</span></div>
+      <div class="stmt">${esc(t.s)}</div>
+      <div class="links">${t.tested.map((x) => `<div class="${x.relation === "supports" ? "t-ok" : "t-no"}">${x.relation === "supports" ? "✓ 被实验支持" : "✗ 被实验反驳"} <span class="b mock">模拟</span> <span class="meta">${esc(x.note)}</span></div>`).join("")}</div>
+      <div class="meta">验证等级保持 L${t.l}：模拟实验不计入任何等级。</div></div>`).join("");
+  const at = (s) => s ? new Date(s).toLocaleString("zh-CN", {hour12: false}) : "";
+  return `<h1>写回闭环</h1>
+    <p class="lede">基座里的矛盾可以变成研究目标。下面是一次完整的闭环，对象是基座发现的真实矛盾：GPTQ 3 位 LLaMA-7B 的 WikiText-2 困惑度，OmniQuant 报告 6.55，AWQ 报告 8.81。实验一步使用的是<b>模拟结果</b>，用来演示流程；它会被如实标出，不会提升任何验证等级。</p>
+    <div class="section timeline">
+      <div class="tl"><span class="dot"></span><div class="body"><span class="who">研究目标 · 由人创建</span><h3>${esc(L.goal?.title)}</h3><div class="meta">${esc(L.goal?.description)}</div></div></div>
+      <div class="tl"><span class="dot"></span><div class="body"><span class="who">假设 · AI 提出</span><h3>${esc(h.statement)}</h3><div class="meta">${esc(h.rationale)}</div><div class="meta">优先级（单位成本信息量）${h.priority}</div></div></div>
+      <div class="tl"><span class="dot"></span><div class="body"><span class="who">新颖性检查</span><div>${esc(h.novelty)}</div><div class="meta">检查范围包括以往的假设（含已证伪的）和基座中最相近的主张。</div></div></div>
+      <div class="tl"><span class="dot"></span><div class="body"><span class="who">预登记 · ${at(h.preregistered_at)}</span><div>${esc(h.prediction)}</div><pre class="crit">${esc(crit)}</pre><div class="meta">预登记之后，改动预测或判定标准的提案会自动进入人工审核队列。</div></div></div>
+      <div class="tl"><span class="dot"></span><div class="body"><span class="who">实验 <span class="b mock">模拟</span></span><div>${L.runs.map((r) => esc(r.title)).join("<br>")}</div></div></div>
+      <div class="tl"><span class="dot"></span><div class="body"><span class="who">写回 · 假设状态：${h.status === "confirmed" ? "证实" : h.status === "refuted" ? "证伪" : esc(h.status)}</span>
+        <div class="meta">成功和失败都写回：实验来源、带执行记录的证据、AI 主张，以及对两边主张的支持和反驳关系。</div><div class="list">${tgt}</div></div></div>
+    </div>
+    <p class="note">接上真实实验（GPU，或下载 OPT-125M 在 CPU 上跑）后，通过复现的主张会升到 L3。</p>`;
+}
+
+function viewPapers() {
+  const rows = [...D.papers].sort((a, b) => a.k.localeCompare(b.k)).map((p) => `<tr>
+    <td class="mono"><a href="https://arxiv.org/abs/${esc(p.k)}" target="_blank" rel="noopener">${esc(p.k)}</a></td>
+    <td>${esc(p.title)}<div class="meta">${esc(p.authors.join(", "))}${p.authors.length >= 6 ? " 等" : ""}</div></td>
+    <td class="mono">${esc(p.month)}</td><td class="num">${fmt(p.n)}</td><td class="mono">${esc(p.license)}</td></tr>`).join("");
+  return `<h1>论文</h1><p class="lede">已抽取并核对的 12 篇论文。日期取 arXiv 首次提交月份；许可决定能否保存全文（这里只保存短引文和原文位置）。</p>
+    <div class="section"><div class="tablewrap"><table><thead><tr><th>arXiv</th><th>标题</th><th>首次提交</th><th>出处数</th><th>许可</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+}
+
+// ---------------------------------------------------------------- router
+
+const VIEWS = {overview: viewOverview, search: viewSearch, paths: viewPaths, conflicts: viewConflicts, loop: viewLoop, papers: viewPapers};
+function current() { const h = location.hash.slice(1); return VIEWS[h] ? h : "overview"; }
+function render() {
+  const v = current();
+  document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("on", a.dataset.v === v));
+  $("#app").innerHTML = VIEWS[v]();
+  bindClaimLinks($("#app"));
+  if (v === "overview") document.querySelectorAll("[data-ex]").forEach((b) => b.onclick = () => {
+    location.hash = "search"; setTimeout(() => { $("#q").value = b.dataset.ex; runSearch(); }, 0); });
+  if (v === "search") { bindSearch(); runSearch(); }
+  if (v === "paths") { $("#target").onchange = (e) => { pathTarget = e.target.value; renderPath(); }; renderPath(); }
+}
+window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+
+fetch("data.json").then((r) => r.json()).then((d) => {
+  D = d;
+  D.claims.forEach((c) => byId[c.id] = c);
+  buildIndex();
+  render();
+}).catch((e) => { $("#app").innerHTML = `<p class="loading">无法载入数据：${esc(e.message)}</p>`; });
+</script>
